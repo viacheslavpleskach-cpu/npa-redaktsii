@@ -5226,10 +5226,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "92d27573dc18b7805959197f14ace46bafc73627f75713788860fa0ccccf5c17",
+   "document_date": "20220327",
+   "text_source": "txt-api"
   },
   {
    "ed": "20220403",
@@ -5251,10 +5254,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "8ef1735d020fd5a74f1914eb05db80e7586e2fc139c765279d8bde9e82bb6cdb",
+   "document_date": "20220403",
+   "text_source": "txt-api"
   },
   {
    "ed": "20220413",
@@ -5272,10 +5278,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "fe3a41ba7e84c91ef388848a8174692f136cae7aa4df85939e43e1ca0b603fd2",
+   "document_date": "20220413",
+   "text_source": "txt-api"
   },
   {
    "ed": "20220423",
@@ -5293,10 +5302,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "7a99004dafbac3ea50e94035d47ec74a12c0a12f9e5422c6a7a52af2e2b4f540",
+   "document_date": "20220423",
+   "text_source": "txt-api"
   },
   {
    "ed": "20220507",
@@ -5314,10 +5326,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "e39d5a6fefd5a2dc60b4d67aa8e55bde433bbe12ec77a6ef4724343532f940e0",
+   "document_date": "20220507",
+   "text_source": "txt-api"
   },
   {
    "ed": "20220819",
@@ -5335,10 +5350,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "686686c884be4f6ffdbc27300944ea9e36165f074c1c9e4549f2f90e411e97d5",
+   "document_date": "20220819",
+   "text_source": "txt-api"
   },
   {
    "ed": "20221106",
@@ -5356,10 +5374,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "d42d04175fc66a4ded0098ce3c01ddefd27f60af47cfd1c16dea53cb16ecc5f1",
+   "document_date": "20221106",
+   "text_source": "txt-api"
   },
   {
    "ed": "20221229",
@@ -5381,10 +5402,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "7a549d7671770d9a527eb6dcb2b072c437ff6f1c639eb88a6d191be8211458c5",
+   "document_date": "20221229",
+   "text_source": "txt-api"
   },
   {
    "ed": "20230127",
@@ -5402,10 +5426,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "eb766894ddf46f258642dce8d2199f8a14f9099aa8b8523047c22694c8e822f7",
+   "document_date": "20230127",
+   "text_source": "txt-api"
   },
   {
    "ed": "20230415",
@@ -5423,10 +5450,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "63c1719fe5ee85423ea2fb756ac0a1c41ddff5b14aed6bb8379f889e3b4e57c3",
+   "document_date": "20230415",
+   "text_source": "txt-api"
   },
   {
    "ed": "20230428",
@@ -5444,10 +5474,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "8ef683afcd8b3dd9c22dc2a7b707c4acadbc830c690e081d6f7390882121f84e",
+   "document_date": "20230428",
+   "text_source": "txt-api"
   },
   {
    "ed": "20230811",
@@ -5465,10 +5498,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "b4add79bb85697de66a68bd6545e465cf859495287ea84461414583b2486ffcd",
+   "document_date": "20230811",
+   "text_source": "txt-api"
   },
   {
    "ed": "20231005",
@@ -5486,10 +5522,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "ae87f43e28333d6a000f979761b468dc50004fd224a05932072464078c1cce55",
+   "document_date": "20231005",
+   "text_source": "txt-api"
   },
   {
    "ed": "20231201",
@@ -5507,10 +5546,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "a2ec864253c8c4a0eb3d19ccac26123ffc715a671002dab38d271096e578ea2b",
+   "document_date": "20231201",
+   "text_source": "txt-api"
   },
   {
    "ed": "20240101",
@@ -5528,10 +5570,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "57e245429eea05bcd3ed260cdc53e0e9f3cf1c9ff954bbc6c75841d2d0652972",
+   "document_date": "20240101",
+   "text_source": "txt-api"
   },
   {
    "ed": "20240328",
@@ -5552,7 +5597,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-11-28T07:38:27+00:00",
+    "api_sha256": "db036ee07e1431b69ca1340268cd27e2937d9724298e5baf03d11ec90bd827f6",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …тисяпевноюдіяльністюнастрокдотрьохроків.Стаття351-1.Перешкоджаннядіяльностіорганудержавногофінансово… / API: …тисяпевноюдіяльністюнастрокдотрьохроків./--/Стаття351-1.Перешкоджаннядіяльностіорганудержавногофінан…"
+   }
   },
   {
    "ed": "20240519",
@@ -5573,7 +5626,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-11-28T07:38:39+00:00",
+    "api_sha256": "065b3b69aa1c2e6254cb6d214bfd99c8e0d370e5d6060ace9f5dd9734e0e3ca3",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …тисяпевноюдіяльністюнастрокдотрьохроків.Стаття351-1.Перешкоджаннядіяльностіорганудержавногофінансово… / API: …тисяпевноюдіяльністюнастрокдотрьохроків./--/Стаття351-1.Перешкоджаннядіяльностіорганудержавногофінан…"
+   }
   },
   {
    "ed": "20240907",
@@ -5594,7 +5655,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-11-28T07:38:49+00:00",
+    "api_sha256": "17c7f3c3dcd601b12d06995b1c6ff10ff712cf8c5678292164f9a64792d5d590",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …тисяпевноюдіяльністюнастрокдотрьохроків.Стаття351-1.Перешкоджаннядіяльностіорганудержавногофінансово… / API: …тисяпевноюдіяльністюнастрокдотрьохроків./--/Стаття351-1.Перешкоджаннядіяльностіорганудержавногофінан…"
+   }
   },
   {
    "ed": "20241024",
@@ -5615,7 +5684,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-11-28T07:39:02+00:00",
+    "api_sha256": "cd11c52383dcb0011778e5c038a3f3d9037b7d510f62a7a449ba797143ee80ae",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …тисяпевноюдіяльністюнастрокдотрьохроків.Стаття351-1.Перешкоджаннядіяльностіорганудержавногофінансово… / API: …тисяпевноюдіяльністюнастрокдотрьохроків./--/Стаття351-1.Перешкоджаннядіяльностіорганудержавногофінан…"
+   }
   },
   {
    "ed": "20241025",
@@ -5636,7 +5713,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-11-28T07:39:14+00:00",
+    "api_sha256": "0e568ebb69f93f99bbd55eacc82325fee40c646ab280973f04590a9a808bf703",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …тисяпевноюдіяльністюнастрокдотрьохроків.Стаття351-1.Перешкоджаннядіяльностіорганудержавногофінансово… / API: …тисяпевноюдіяльністюнастрокдотрьохроків./--/Стаття351-1.Перешкоджаннядіяльностіорганудержавногофінан…"
+   }
   },
   {
    "ed": "20241101",
@@ -5657,7 +5742,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-11-28T07:39:26+00:00",
+    "api_sha256": "5e97d1d0d0aeb1058b45fc29d94508ce29d1f5b95ce067b49245178f2a9a2489",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …тисяпевноюдіяльністюнастрокдотрьохроків.Стаття351-1.Перешкоджаннядіяльностіорганудержавногофінансово… / API: …тисяпевноюдіяльністюнастрокдотрьохроків./--/Стаття351-1.Перешкоджаннядіяльностіорганудержавногофінан…"
+   }
   },
   {
    "ed": "20241121",
@@ -5678,7 +5771,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-11-28T07:39:37+00:00",
+    "api_sha256": "9db6eb617f432c6df09df914eadc32eb4bb9e4eb937c88e9f42a05dd6fded4f6",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …тисяпевноюдіяльністюнастрокдотрьохроків.Стаття351-1.Перешкоджаннядіяльностіорганудержавногофінансово… / API: …тисяпевноюдіяльністюнастрокдотрьохроків./--/Стаття351-1.Перешкоджаннядіяльностіорганудержавногофінан…"
+   }
   },
   {
    "ed": "20241219",
@@ -5699,7 +5800,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-11-28T07:39:51+00:00",
+    "api_sha256": "7bc5d74de64c90cd9ba77f9777fb965925c247c5cbd67901ad6e8b85031f76ef",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …тисяпевноюдіяльністюнастрокдотрьохроків.Стаття351-1.Перешкоджаннядіяльностіорганудержавногофінансово… / API: …тисяпевноюдіяльністюнастрокдотрьохроків./--/Стаття351-1.Перешкоджаннядіяльностіорганудержавногофінан…"
+   }
   },
   {
    "ed": "20241226",
@@ -5720,7 +5829,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-11-28T07:40:08+00:00",
+    "api_sha256": "cd37dfb52c0d23ed1d6a49d7455d7fb514e5b2ede4b98b3a0176c9e08415c362",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …тисяпевноюдіяльністюнастрокдотрьохроків.Стаття351-1.Перешкоджаннядіяльностіорганудержавногофінансово… / API: …тисяпевноюдіяльністюнастрокдотрьохроків./--/Стаття351-1.Перешкоджаннядіяльностіорганудержавногофінан…"
+   }
   },
   {
    "ed": "20250201",
@@ -5741,7 +5858,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-11-28T07:40:23+00:00",
+    "api_sha256": "89516c61cbf5386a5b3eb5d5913e86c9d6cc768c5463fa460b918226a5aaf143",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …тисяпевноюдіяльністюнастрокдотрьохроків.Стаття351-1.Перешкоджаннядіяльностіорганудержавногофінансово… / API: …тисяпевноюдіяльністюнастрокдотрьохроків./--/Стаття351-1.Перешкоджаннядіяльностіорганудержавногофінан…"
+   }
   },
   {
    "ed": "20250509",
@@ -5762,7 +5887,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-11-28T07:40:36+00:00",
+    "api_sha256": "5e97a8eceb4af10b5c56a108eb34ab129daad18515e4c7143e3a40a71c017c61",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …тисяпевноюдіяльністюнастрокдотрьохроків.Стаття351-1.Перешкоджаннядіяльностіорганудержавногофінансово… / API: …тисяпевноюдіяльністюнастрокдотрьохроків./--/Стаття351-1.Перешкоджаннядіяльностіорганудержавногофінан…"
+   }
   },
   {
    "ed": "20250607",
@@ -5783,7 +5916,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-11-28T07:40:51+00:00",
+    "api_sha256": "0ee8f18c40253ec43a6b2a6864c880cea766f3be410a8c6582da0f7ed47edf34",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …тисяпевноюдіяльністюнастрокдотрьохроків.Стаття351-1.Перешкоджаннядіяльностіорганудержавногофінансово… / API: …тисяпевноюдіяльністюнастрокдотрьохроків./--/Стаття351-1.Перешкоджаннядіяльностіорганудержавногофінан…"
+   }
   },
   {
    "ed": "20250717",
@@ -5806,7 +5947,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-11-28T07:41:04+00:00",
+    "api_sha256": "8a3aad7d82607571eeef43aaa6bcd63fee48a92ae3bd5ecdfe4d047cbd3bd2a7",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …тисяпевноюдіяльністюнастрокдотрьохроків.Стаття351-1.Перешкоджаннядіяльностіорганудержавногофінансово… / API: …тисяпевноюдіяльністюнастрокдотрьохроків./--/Стаття351-1.Перешкоджаннядіяльностіорганудержавногофінан…"
+   }
   },
   {
    "ed": "20260415",
@@ -5827,7 +5976,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-11-28T07:41:16+00:00",
+    "api_sha256": "1e17a8b2b9cc2a6cce75c4a8fd468be7b997f241096a3f8e493c8b618aa8062e",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …тисяпевноюдіяльністюнастрокдотрьохроків.Стаття351-1.Перешкоджаннядіяльностіорганудержавногофінансово… / API: …тисяпевноюдіяльністюнастрокдотрьохроків./--/Стаття351-1.Перешкоджаннядіяльностіорганудержавногофінан…"
+   }
   },
   {
    "ed": "20260918",
@@ -5848,7 +6005,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-11-28T07:41:29+00:00",
+    "api_sha256": "d680bd32ffc5a1116f60bce49d35fa7886dca134bd78f742fbab9fef48fad30c",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …тисяпевноюдіяльністюнастрокдотрьохроків.Стаття351-1.Перешкоджаннядіяльностіорганудержавногофінансово… / API: …тисяпевноюдіяльністюнастрокдотрьохроків./--/Стаття351-1.Перешкоджаннядіяльностіорганудержавногофінан…"
+   }
   },
   {
    "ed": "20261115",
@@ -5869,7 +6034,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-11-28T07:41:42+00:00",
+    "api_sha256": "cee1f00cd9356a9af30d75d09346e3f1200546cf188db4c28347fa544fb52707",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …тисяпевноюдіяльністюнастрокдотрьохроків.Стаття351-1.Перешкоджаннядіяльностіорганудержавногофінансово… / API: …тисяпевноюдіяльністюнастрокдотрьохроків./--/Стаття351-1.Перешкоджаннядіяльностіорганудержавногофінан…"
+   }
   }
  ],
  "podii": [
