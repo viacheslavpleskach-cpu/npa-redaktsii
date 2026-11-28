@@ -228,7 +228,8 @@ def stattia_z(radky, n):
 
 
 def shapka(k, r, na, pop):
-    url = f"{k['dzherelo']}/ed{r['ed']}" if r['ed'] != 'bez_redaktsii' else k['dzherelo']
+    zakon = 'zakon.rada.gov.ua' in k['dzherelo']
+    url = f"{k['dzherelo']}/ed{r['ed']}" if r['ed'] != 'bez_redaktsii' and zakon else k['dzherelo']
     s = [f"Акт: {k['nazva']} ({k['nreg']})"]
     if r['ed'] != 'bez_redaktsii':
         s.append(f"Редакція від {ukr(ed2d(r['ed']))}, {r['opys']}  [чинна на {ukr(na)}]")
@@ -289,7 +290,7 @@ def cmd_stattia(a):
     radky, p = tekst(k['nreg'], r['ed'])
     if radky is None:
         sys.exit(shapka(k, r, na, pop) + f'\nТексту цієї редакції в архіві немає (режим «{k["rezhym"]}»). '
-                 f'Отримати з сайту: {k["dzherelo"]}/ed{r["ed"]}')
+                 f'Отримати з сайту: {k["dzherelo"] + ("/ed" + r["ed"] if "zakon.rada.gov.ua" in k["dzherelo"] else "")}')
     st = stattia_z(radky, a.stattia)
     print(shapka(k, r, na, pop))
     print('—' * 40)
