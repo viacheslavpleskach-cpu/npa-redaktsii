@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Безпечна безбраузерна синхронізація архіву npa-redaktsii (v4.1.5).
+"""Безпечна безбраузерна синхронізація архіву npa-redaktsii (v4.2.0).
 
 Автор: В'ячеслав Плескач.
 
@@ -25,6 +25,12 @@
   акти поза API позначаються «оновлювати вручну»;
 * старі офіційні номери підстав зберігаються; нові номери беруться з картки акта-підстави,
   а не виводяться евристично із суфікса nreg.
+
+v4.2.0 (29.11.2026) додає:
+* дата з HTTP-заголовка DocumentDate — за київським часом, а не за GMT: портал повертає дату редакції
+  разом із поточним часом доби, і з 00:00 до ~03:00 за Києвом дата за GMT — попередній день (раніше
+  така відповідь відхилялася як «Сервер повернув редакцію від …»). База часових поясів — zoneinfo
+  (Europe/Kyiv); без неї (Windows без пакета tzdata) — правило ЄС для EET/EEST.
 
 v4.1.9 (27.11.2026) додає:
 * відновлення верхніх індексів за HTML API: коли текст TXT API втратив «N-M» (заміна старого тексту
@@ -105,6 +111,15 @@ from pathlib import Path
 from typing import Any, Iterable
 from urllib.parse import quote, urlparse
 
+try:  # v4.2.0: київський час для DocumentDate (на Windows без пакета tzdata — запасне правило нижче)
+    from zoneinfo import ZoneInfo
+    try:
+        KYIV_TZ = ZoneInfo("Europe/Kyiv")
+    except Exception:  # noqa: BLE001 — стара база часових поясів знає лише «Europe/Kiev»
+        KYIV_TZ = ZoneInfo("Europe/Kiev")
+except Exception:  # noqa: BLE001 — немає zoneinfo або бази часових поясів
+    KYIV_TZ = None
+
 try:
     import requests
 except ImportError as exc:  # pragma: no cover - runtime diagnostic
@@ -112,7 +127,7 @@ except ImportError as exc:  # pragma: no cover - runtime diagnostic
 
 DATA_HOST = "https://data.rada.gov.ua"
 PUBLIC_HOST = "https://zakon.rada.gov.ua"
-VERSION = "4.1.9"
+VERSION = "4.2.0"
 USER_AGENT = "OpenData"
 DOC_UPDATE_URL = f"{DATA_HOST}/ogd/zak/laws/data/csv/doc-update.txt"
 PODIA_URL = f"{DATA_HOST}/ogd/zak/laws/data/csv/podia.txt"
@@ -297,6 +312,31 @@ def _records(value: Any) -> list[Any]:
     return [value]
 
 
+def _kyiv_offset_fallback(utc: dt.datetime) -> dt.timedelta:
+    """Зсув київського часу без бази часових поясів: EET (+2) / EEST (+3) за правилом ЄС
+    (з останньої неділі березня до останньої неділі жовтня, перехід о 01:00 UTC)."""
+    def last_sunday(month: int) -> dt.datetime:
+        d = dt.datetime(utc.year, month, 31, 1, 0, tzinfo=dt.timezone.utc)
+        return d - dt.timedelta(days=(d.weekday() + 1) % 7)
+    return dt.timedelta(hours=3 if last_sunday(3) <= utc < last_sunday(10) else 2)
+
+
+def kyiv_date(value: dt.datetime) -> dt.date:
+    """Календарна дата моменту за київським часом (v4.2.0).
+
+    Портал повертає DocumentDate як «дата редакції + поточний час доби за Києвом», переведене в GMT
+    (заміри 28–29.11.2026: «Fri, 15 Nov 2024 08:00:00 GMT» о 10:07 за Києвом і
+    «Thu, 14 Nov 2024 23:00:00 GMT» о 01:06 для тієї самої ed20241115). Дата за GMT з 00:00 до ~03:00
+    за Києвом — попередній день, тому дату беремо за київським часом. Без часового поясу — як є.
+    """
+    if value.tzinfo is None or value.utcoffset() is None:
+        return value.date()
+    if KYIV_TZ is not None:
+        return value.astimezone(KYIV_TZ).date()
+    utc = value.astimezone(dt.timezone.utc)
+    return (utc + _kyiv_offset_fallback(utc)).date()
+
+
 def _date_from_http_header(value: str | None) -> str | None:
     """Парсить DocumentDate; Last-Modified для цього не підходить."""
     if not value:
@@ -305,7 +345,7 @@ def _date_from_http_header(value: str | None) -> str | None:
     try:
         parsed = email.utils.parsedate_to_datetime(value)
         if parsed:
-            return parsed.date().strftime("%Y%m%d")
+            return kyiv_date(parsed).strftime("%Y%m%d")
     except (TypeError, ValueError, OverflowError):
         pass
     for fmt in ("%a, %d %b %Y", "%d.%m.%Y", "%Y-%m-%d", "%Y%m%d"):
