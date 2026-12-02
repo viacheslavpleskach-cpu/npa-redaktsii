@@ -127,7 +127,7 @@ except ImportError as exc:  # pragma: no cover - runtime diagnostic
 
 DATA_HOST = "https://data.rada.gov.ua"
 PUBLIC_HOST = "https://zakon.rada.gov.ua"
-VERSION = "4.2.0"
+VERSION = "4.2.1"
 USER_AGENT = "OpenData"
 DOC_UPDATE_URL = f"{DATA_HOST}/ogd/zak/laws/data/csv/doc-update.txt"
 PODIA_URL = f"{DATA_HOST}/ogd/zak/laws/data/csv/podia.txt"
@@ -490,6 +490,9 @@ def _flat_content(text: str, drop_notes: bool = True) -> str:
     return flat.replace(" ", "")
 
 
+_FIRST_ARTICLE_RE = re.compile(r"Стаття\d+(?:-\d+)*\.")
+
+
 def legacy_matches_api(old_body: str, new_body: str) -> tuple[bool, str]:
     """Чи збігається зміст старого тексту (браузерний імпорт) з текстом API.
 
@@ -500,6 +503,11 @@ def legacy_matches_api(old_body: str, new_body: str) -> tuple[bool, str]:
         return True, ""
     # Вирівнювання за початком першої статті: у старому тексті перед ним — зміст сторінки.
     k = b.find("Стаття1.")
+    if k < 0:
+        # v4.2.1: документ починається не зі статті 1 (напр. 80732-10 — статті 213–330): вирівнювання
+        # за першою статтею тексту API, інакше зміст старого тексту порівнюється з назвою акта.
+        m = _FIRST_ARTICLE_RE.search(b)
+        k = m.start() if m else -1
     if k >= 0:
         ia = a.rfind(b[k:k + 20], 0, 40000 + k)
         if ia >= 0:
