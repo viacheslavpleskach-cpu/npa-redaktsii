@@ -91,3 +91,12 @@ python3 skrypty/sync_api_v4_1.py status --out stan.md    # стан актів: 
 (`edition_catalog_complete`) і чи перевірено тексти; `npa.py` попереджає, якщо ні. Шість актів,
 недоступних через API, перелічено в `dani/manual_only.json` (оновлюються вручну). Нові акти додає
 власник репозиторію.
+
+## Скіл для Claude
+
+Скіл «npa-redaktsii» містить копію теки `skrypty/` (у скілі — `scripts/skrypty/`): у чатах клонують лише дані, а скрипти копіюють зі скіла поверх клону.
+
+- `skil/SKILL.md` — текст скіла. Змінювати тут, а не карткою в чаті: під час збирання ZIP текст береться звідси.
+- `skil/zibraty.sh` — збирає ZIP скіла: `bash skil/zibraty.sh <тека для результату>`.
+- GitHub Actions (`.github/workflows/skil.yml`) після push у main, що змінює `skrypty/` або `skil/`, збирає ZIP і публікує його в Releases, якщо вміст скіла змінився. Свіжий архів: https://github.com/viacheslavpleskach-cpu/npa-redaktsii/releases/latest/download/npa-redaktsii.zip
+- Встановити: claude.ai → Customize → Skills → Upload a skill, підтвердити заміну. Сам репозиторій скіл у Claude не оновлює — цей крок ручний.
