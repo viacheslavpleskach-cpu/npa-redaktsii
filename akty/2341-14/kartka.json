@@ -4,7 +4,7 @@
  "stan": "Чинний",
  "rezhym": "povna",
  "dzherelo": "https://zakon.rada.gov.ua/laws/show/2341-14",
- "perevireno": "2026-11-24T16:16:02+00:00",
+ "perevireno": "2026-12-02T05:51:43+00:00",
  "redaktsii": [
   {
    "ed": "20010405",
@@ -6043,6 +6043,48 @@
     "vtracheni_indeksy": [],
     "rozbizhnist": "старий: …тисяпевноюдіяльністюнастрокдотрьохроків.Стаття351-1.Перешкоджаннядіяльностіорганудержавногофінансово… / API: …тисяпевноюдіяльністюнастрокдотрьохроків./--/Стаття351-1.Перешкоджаннядіяльностіорганудержавногофінан…"
    }
+  },
+  {
+   "ed": "20261128",
+   "data": "28.11.2026",
+   "umovna": false,
+   "data_na_saiti": "28.11.2026",
+   "opys": "Редакція, підстава - 5052-IX",
+   "podid": "0",
+   "pidstava": [
+    "5052-IX"
+   ],
+   "pidstava_nreg": [
+    "5052-20"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "69f76671b77cc39d8a0395c27a0059f7e55ffc22ef9206eea14eb3701875d264",
+   "document_date": "20261128",
+   "text_source": "txt-api",
+   "api_text_issue": "TXT API втрачає верхні індекси (31-1, 43-1, 54-1, 59-1, 69-1 у попередній редакції записані через дефіс); номери з верхніми індексами звіряти із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-02T05:51:54+00:00",
+    "api_sha256": "69f76671b77cc39d8a0395c27a0059f7e55ffc22ef9206eea14eb3701875d264",
+    "vtracheni_indeksy": [
+     "31-1",
+     "43-1",
+     "54-1",
+     "59-1",
+     "69-1",
+     "69-2",
+     "81-1",
+     "84-1",
+     "91-1",
+     "96-1"
+    ],
+    "html": "зміст HTML відрізняється від TXT біля «ттями 210, 354, 364, 3641, 3652, 368-3692 цього Кодексу. Кримінальними правопору»"
+   }
   }
  ],
  "podii": [
@@ -6117,47 +6159,61 @@
   {
    "data": "28.10.2026",
    "opys": "Визнання конституційними окремих положень, підстава - v013p710-26"
+  },
+  {
+   "data": "18.11.2026",
+   "opys": "Визнання конституційними окремих положень, підстава - v015p710-26",
+   "podid": "25",
+   "pidstava": [
+    "v015p710-26"
+   ],
+   "pidstava_nreg": [
+    "v015p710-26"
+   ],
+   "basis_unresolved": [
+    "v015p710-26"
+   ]
   }
  ],
  "bez_redaktsii": false,
  "api": {
-  "datred": "20261115",
-  "edcnt": 245,
+  "datred": "20261128",
+  "edcnt": 246,
   "orgdat": "20010405",
   "orgnum": "2341-III",
-  "poddat": "20261115",
+  "poddat": "20261128",
   "status_id": "5",
   "pidstava_nreg": [
-   "5038-20"
+   "5052-20"
   ],
   "source": "json-card",
   "history_complete": true,
-  "history_reason": "знайдено 245 з edcnt=245",
+  "history_reason": "знайдено 246 з edcnt=246",
   "edition_catalog_complete": true,
   "unresolved_edition_ids": [],
   "invalid_source_records": [],
   "resolved_edition_ids": [],
   "separate_edition_ids": [],
   "counts": {
-   "edcnt": 245,
-   "json_valid_dates": 245,
+   "edcnt": 246,
+   "json_valid_dates": 246,
    "doc_update_added": [],
-   "datred": "20261115",
-   "editions_total": 245,
+   "datred": "20261128",
+   "editions_total": 246,
    "invalid_unique": 0
   },
   "texts": {
-   "verified": 0,
-   "legacy_unverified": 245,
+   "verified": 228,
+   "legacy_unverified": 18,
    "corrupt": 0,
    "date_mismatch": 0,
    "missing": 0,
-   "expected": 245
+   "expected": 246
   },
   "all_texts_verified": false,
-  "doc_update_modified": "2026-11-17T17:05:06",
-  "sync_version": "4.1.7",
-  "checked_at": "2026-11-24T16:16:02+00:00",
+  "doc_update_modified": "2026-11-28T02:25:10",
+  "sync_version": "4.2.0",
+  "checked_at": "2026-12-02T05:51:43+00:00",
   "snapshot_only": false
  }
 }

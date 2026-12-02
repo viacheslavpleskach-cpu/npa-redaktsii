@@ -4,7 +4,7 @@
  "stan": "Чинний",
  "rezhym": "povna",
  "dzherelo": "https://zakon.rada.gov.ua/laws/show/4651-17",
- "perevireno": "2026-11-24T16:15:11+00:00",
+ "perevireno": "2026-12-02T05:51:06+00:00",
  "redaktsii": [
   {
    "ed": "20120413",
@@ -3245,6 +3245,48 @@
     ],
     "rozbizhnist": "старий: …ьсярозслідуваннякримінальнихпроступків;4-1)дізнавач-службоваособапідрозділудізнанняоргануНаціонально… / API: …ьсярозслідуваннякримінальнихпроступків;41)дізнавач-службоваособапідрозділудізнанняоргануНаціональної…"
    }
+  },
+  {
+   "ed": "20261128",
+   "data": "28.11.2026",
+   "umovna": false,
+   "data_na_saiti": "28.11.2026",
+   "opys": "Редакція, підстава - 5052-IX",
+   "podid": "0",
+   "pidstava": [
+    "5052-IX"
+   ],
+   "pidstava_nreg": [
+    "5052-20"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "bf77b0d260146ef6e737757d1d6d3cd119cdd96aa174ea72fc25986b659a0ae6",
+   "document_date": "20261128",
+   "text_source": "txt-api",
+   "api_text_issue": "TXT API втрачає верхні індекси (33-1, 39-1, 40-1, 64-1, 64-2 у попередній редакції записані через дефіс); номери з верхніми індексами звіряти із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-02T05:51:20+00:00",
+    "api_sha256": "bf77b0d260146ef6e737757d1d6d3cd119cdd96aa174ea72fc25986b659a0ae6",
+    "vtracheni_indeksy": [
+     "33-1",
+     "39-1",
+     "40-1",
+     "64-1",
+     "64-2",
+     "72-1",
+     "88-1",
+     "106-1",
+     "130-1",
+     "155-1"
+    ],
+    "html": "зміст HTML відрізняється від TXT біля «ного провадження, визначених розділом IX1 цього Кодексу. {Статтю 7 доповнено час»"
+   }
   }
  ],
  "podii": [
@@ -3351,47 +3393,61 @@
   {
    "data": "14.10.2026",
    "opys": "Визнання конституційними окремих положень, підстава - v012p710-26"
+  },
+  {
+   "data": "17.11.2026",
+   "opys": "Визнання неконституційними окремих положень, підстава - va07p710-26",
+   "podid": "26",
+   "pidstava": [
+    "va07p710-26"
+   ],
+   "pidstava_nreg": [
+    "va07p710-26"
+   ],
+   "basis_unresolved": [
+    "va07p710-26"
+   ]
   }
  ],
  "bez_redaktsii": false,
  "api": {
-  "datred": "20261119",
-  "edcnt": 134,
+  "datred": "20261128",
+  "edcnt": 135,
   "orgdat": "20120413",
   "orgnum": "4651-VI",
-  "poddat": "20261119",
+  "poddat": "20261128",
   "status_id": "5",
   "pidstava_nreg": [
-   "5057-20"
+   "5052-20"
   ],
   "source": "json-card",
   "history_complete": true,
-  "history_reason": "знайдено 134 з edcnt=134",
+  "history_reason": "знайдено 135 з edcnt=135",
   "edition_catalog_complete": true,
   "unresolved_edition_ids": [],
   "invalid_source_records": [],
   "resolved_edition_ids": [],
   "separate_edition_ids": [],
   "counts": {
-   "edcnt": 134,
-   "json_valid_dates": 134,
+   "edcnt": 135,
+   "json_valid_dates": 135,
    "doc_update_added": [],
-   "datred": "20261119",
-   "editions_total": 134,
+   "datred": "20261128",
+   "editions_total": 135,
    "invalid_unique": 0
   },
   "texts": {
-   "verified": 56,
-   "legacy_unverified": 78,
+   "verified": 125,
+   "legacy_unverified": 10,
    "corrupt": 0,
    "date_mismatch": 0,
    "missing": 0,
-   "expected": 134
+   "expected": 135
   },
   "all_texts_verified": false,
-  "doc_update_modified": "2026-11-19T02:10:06",
-  "sync_version": "4.1.7",
-  "checked_at": "2026-11-24T16:15:11+00:00",
+  "doc_update_modified": "2026-11-28T02:25:10",
+  "sync_version": "4.2.0",
+  "checked_at": "2026-12-02T05:51:06+00:00",
   "snapshot_only": false
  }
 }

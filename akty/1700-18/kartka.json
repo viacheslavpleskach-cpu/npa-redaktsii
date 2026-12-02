@@ -4,7 +4,7 @@
  "stan": "Чинний",
  "rezhym": "povna",
  "dzherelo": "https://zakon.rada.gov.ua/laws/show/1700-18",
- "perevireno": "2026-11-24T16:20:17+00:00",
+ "perevireno": "2026-12-02T05:52:16+00:00",
  "redaktsii": [
   {
    "ed": "20141014",
@@ -1821,6 +1821,48 @@
    "snapshot_only": false
   },
   {
+   "ed": "20261128",
+   "data": "28.11.2026",
+   "umovna": false,
+   "data_na_saiti": "28.11.2026",
+   "opys": "Редакція, підстава - 5052-IX",
+   "podid": "0",
+   "pidstava": [
+    "5052-IX"
+   ],
+   "pidstava_nreg": [
+    "5052-20"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "4b627d2baa9e545398c6d4b077ebefe91763410fda8e7d8ef34b3a182960beb2",
+   "document_date": "20261128",
+   "text_source": "txt-api",
+   "api_text_issue": "TXT API втрачає верхні індекси (13-1, 17-1, 18-1, 18-2, 18-3 у попередній редакції записані через дефіс); номери з верхніми індексами звіряти із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-02T05:52:26+00:00",
+    "api_sha256": "4b627d2baa9e545398c6d4b077ebefe91763410fda8e7d8ef34b3a182960beb2",
+    "vtracheni_indeksy": [
+     "13-1",
+     "17-1",
+     "18-1",
+     "18-2",
+     "18-3",
+     "18-4",
+     "35-1",
+     "51-1",
+     "51-2",
+     "51-3"
+    ],
+    "html": "зміст HTML відрізняється від TXT біля «Я, ПОВ'ЯЗАНІ З КОРУПЦІЄЮ\"; д) статті 1724-1728 викласти в такій редакції: \"Статт»"
+   }
+  },
+  {
    "ed": "20261211",
    "data": "11.12.2026",
    "umovna": false,
@@ -1954,43 +1996,43 @@
  ],
  "bez_redaktsii": false,
  "api": {
-  "datred": "20261023",
-  "edcnt": 91,
+  "datred": "20261128",
+  "edcnt": 92,
   "orgdat": "20141014",
   "orgnum": "1700-VII",
-  "poddat": "20261023",
+  "poddat": "20261128",
   "status_id": "5",
   "pidstava_nreg": [
-   "4903-20"
+   "5052-20"
   ],
   "source": "json-card",
   "history_complete": true,
-  "history_reason": "знайдено 91 з edcnt=91",
+  "history_reason": "знайдено 92 з edcnt=92",
   "edition_catalog_complete": true,
   "unresolved_edition_ids": [],
   "invalid_source_records": [],
   "resolved_edition_ids": [],
   "separate_edition_ids": [],
   "counts": {
-   "edcnt": 91,
-   "json_valid_dates": 91,
+   "edcnt": 92,
+   "json_valid_dates": 92,
    "doc_update_added": [],
-   "datred": "20261023",
-   "editions_total": 91,
+   "datred": "20261128",
+   "editions_total": 92,
    "invalid_unique": 0
   },
   "texts": {
-   "verified": 0,
+   "verified": 1,
    "legacy_unverified": 87,
    "corrupt": 0,
    "date_mismatch": 0,
    "missing": 0,
-   "expected": 87
+   "expected": 88
   },
   "all_texts_verified": false,
-  "doc_update_modified": "2026-11-11T11:10:07",
-  "sync_version": "4.1.7",
-  "checked_at": "2026-11-24T16:20:17+00:00",
+  "doc_update_modified": "2026-11-28T02:25:10",
+  "sync_version": "4.2.0",
+  "checked_at": "2026-12-02T05:52:16+00:00",
   "snapshot_only": false
  }
 }
