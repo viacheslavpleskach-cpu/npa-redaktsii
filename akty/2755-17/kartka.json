@@ -4,7 +4,7 @@
  "stan": "Чинний",
  "rezhym": "chynna",
  "dzherelo": "https://zakon.rada.gov.ua/laws/show/2755-17",
- "perevireno": "2026-12-02T05:52:53+00:00",
+ "perevireno": "2026-12-09T05:51:22+00:00",
  "redaktsii": [
   {
    "ed": "20101202",
@@ -5269,7 +5269,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-07T05:59:26+00:00",
+    "api_sha256": "18a369ee67cfaf754257a13df4d240ea16f9bd02367803bbfb6703a7435845e3",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …аретрозраховуєтьсязатакоюформулою:Част.=∑подат.зобов/Цінасер.зваж.х100%,деЧаст.-частказагальноїсумип… / API: …аретрозраховуєтьсязатакоюформулою:Част.=&sum;подат.зобов/Цінасер.зваж.х100%,деЧаст.-частказагальноїс…"
+   }
   },
   {
    "ed": "20261101",
@@ -5292,7 +5300,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-07T05:59:48+00:00",
+    "api_sha256": "3a6c50a074779ac1e96bac8176a369cf0e0320981858806de77a29c91ff03a7a",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …аретрозраховуєтьсязатакоюформулою:Част.=∑подат.зобов/Цінасер.зваж.х100%,деЧаст.-частказагальноїсумип… / API: …аретрозраховуєтьсязатакоюформулою:Част.=&sum;подат.зобов/Цінасер.зваж.х100%,деЧаст.-частказагальноїс…"
+   }
   },
   {
    "ed": "20261126",
@@ -5524,9 +5540,9 @@
    "expected": 1
   },
   "all_texts_verified": true,
-  "doc_update_modified": "2026-11-30T17:15:08",
-  "sync_version": "4.2.0",
-  "checked_at": "2026-12-02T05:52:53+00:00",
+  "doc_update_modified": "2026-12-02T17:35:08",
+  "sync_version": "4.2.1",
+  "checked_at": "2026-12-09T05:51:22+00:00",
   "snapshot_only": false
  }
 }

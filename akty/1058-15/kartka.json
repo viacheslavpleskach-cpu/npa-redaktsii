@@ -21,7 +21,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-07T06:49:34+00:00",
+    "api_sha256": "b403c379013ead8c7ace45cb9a0b65588eca56d29b3d576e477120d6dbc80e74",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …еннярозмірупенсіїнавиходунапенсіюзавіком--------------------------------+---------------------------… / API: …еннярозмірупенсіїнавиходунапенсіюзавіком|--------------------------------+--------------------------…"
+   }
   },
   {
    "ed": "20040101",
@@ -42,7 +50,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-07T06:49:42+00:00",
+    "api_sha256": "ff086d50def092216aabe41e104dda6f9647fdf34123a909edcb3252dad8ecf7",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …еннярозмірупенсіїнавиходунапенсіюзавіком--------------------------------+---------------------------… / API: …еннярозмірупенсіїнавиходунапенсіюзавіком|--------------------------------+--------------------------…"
+   }
   },
   {
    "ed": "20041124",
@@ -63,7 +79,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-07T06:49:51+00:00",
+    "api_sha256": "5f140cf156c21fc529d0a4033f1c678cba3cb0c07989ae63db18ec6a70c91560",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …еннярозмірупенсіїнавиходунапенсіюзавіком--------------------------------+---------------------------… / API: …еннярозмірупенсіїнавиходунапенсіюзавіком|--------------------------------+--------------------------…"
+   }
   },
   {
    "ed": "20050101",
@@ -88,7 +112,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-07T06:49:59+00:00",
+    "api_sha256": "10be4eb4ac63c8300a80178cf986e75d85b8c2bc64dbcd30045991eecc9f8a5f",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …еннярозмірупенсіїнавиходунапенсіюзавіком--------------------------------+---------------------------… / API: …еннярозмірупенсіїнавиходунапенсіюзавіком|--------------------------------+--------------------------…"
+   }
   },
   {
    "ed": "20050112",
@@ -111,7 +143,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-07T06:50:07+00:00",
+    "api_sha256": "214371fb088cdfce60ff2c7c4817ef65478d56f6572300d652f84c452ab5ba33",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …еннярозмірупенсіїнавиходунапенсіюзавіком--------------------------------+---------------------------… / API: …еннярозмірупенсіїнавиходунапенсіюзавіком|--------------------------------+--------------------------…"
+   }
   },
   {
    "ed": "20050127",
@@ -132,7 +172,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-07T06:50:15+00:00",
+    "api_sha256": "20eb01d6d16fde1090d2d62f8e5ab1b61d30b462d6f1f25a5e5d8e43bb599d8c",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …еннярозмірупенсіїнавиходунапенсіюзавіком--------------------------------+---------------------------… / API: …еннярозмірупенсіїнавиходунапенсіюзавіком|--------------------------------+--------------------------…"
+   }
   },
   {
    "ed": "20050331",
@@ -153,7 +201,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-07T06:50:23+00:00",
+    "api_sha256": "7d3d47fb3cb0a3e4a01ab71aa8fbac579d72c547c3b5a00455a7d1c4d72d825f",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …еннярозмірупенсіїнавиходунапенсіюзавіком--------------------------------+---------------------------… / API: …еннярозмірупенсіїнавиходунапенсіюзавіком|--------------------------------+--------------------------…"
+   }
   },
   {
    "ed": "20051213",
@@ -174,7 +230,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-07T06:50:33+00:00",
+    "api_sha256": "6c195c5f6a5d2206c8542e3e99fffb7e2671b3178d2a353139f3b5daab95fac0",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …еннярозмірупенсіїнавиходунапенсіюзавіком--------------------------------+---------------------------… / API: …еннярозмірупенсіїнавиходунапенсіюзавіком|--------------------------------+--------------------------…"
+   }
   },
   {
    "ed": "20060101",
@@ -203,7 +267,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-07T06:50:42+00:00",
+    "api_sha256": "f2544666714d05396b7415c93ef66f4116064aae7f277175d8eeddd4033bb89b",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …еннярозмірупенсіїнавиходунапенсіюзавіком--------------------------------+---------------------------… / API: …еннярозмірупенсіїнавиходунапенсіюзавіком|--------------------------------+--------------------------…"
+   }
   },
   {
    "ed": "20060208",
@@ -224,7 +296,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-07T06:50:51+00:00",
+    "api_sha256": "8e8c9f32b8d985d834738788257d6c15ef49c952d9de50fbee8151ea979d4230",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …еннярозмірупенсіїнавиходунапенсіюзавіком--------------------------------+---------------------------… / API: …еннярозмірупенсіїнавиходунапенсіюзавіком|--------------------------------+--------------------------…"
+   }
   },
   {
    "ed": "20060429",
@@ -245,7 +325,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-07T06:51:00+00:00",
+    "api_sha256": "5712a99dc36b48ec28a8cb7b8e6765fb77c31987413c6cdd835640512da1d8a0",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …еннярозмірупенсіїнавиходунапенсіюзавіком--------------------------------+---------------------------… / API: …еннярозмірупенсіїнавиходунапенсіюзавіком|--------------------------------+--------------------------…"
+   }
   },
   {
    "ed": "20060817",
@@ -266,7 +354,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-07T06:51:09+00:00",
+    "api_sha256": "611ba174e99d3f3c0c342d898e5854fc8e2d614cc873ac9403955e0650952681",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …еннярозмірупенсіїнавиходунапенсіюзавіком--------------------------------+---------------------------… / API: …еннярозмірупенсіїнавиходунапенсіюзавіком|--------------------------------+--------------------------…"
+   }
   },
   {
    "ed": "20060930",
@@ -287,7 +383,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-07T06:51:17+00:00",
+    "api_sha256": "a5daf61e86032eb4bf87ce44c68449ccdaf33522867163de58c70c61203b0688",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …еннярозмірупенсіїнавиходунапенсіюзавіком--------------------------------+---------------------------… / API: …еннярозмірупенсіїнавиходунапенсіюзавіком|--------------------------------+--------------------------…"
+   }
   },
   {
    "ed": "20061123",
@@ -308,7 +412,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-07T06:51:26+00:00",
+    "api_sha256": "5f75c3d1c86e1abc27357c64a4014e595bacfb81529dc969c992041e99504864",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …еннярозмірупенсіїнавиходунапенсіюзавіком--------------------------------+---------------------------… / API: …еннярозмірупенсіїнавиходунапенсіюзавіком|--------------------------------+--------------------------…"
+   }
   },
   {
    "ed": "20061207",
@@ -329,7 +441,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-07T06:51:35+00:00",
+    "api_sha256": "47724b963abd0602945207c015f431269017119f51ca3161e9e2b07f5699a6c9",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …еннярозмірупенсіїнавиходунапенсіюзавіком--------------------------------+---------------------------… / API: …еннярозмірупенсіїнавиходунапенсіюзавіком|--------------------------------+--------------------------…"
+   }
   },
   {
    "ed": "20061229",
@@ -350,7 +470,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-07T06:51:44+00:00",
+    "api_sha256": "b28051d6bc0679c88f3ad160a30da3bd7a61e0d0d48e47b0e85be88c0cef9e2a",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …еннярозмірупенсіїнавиходунапенсіюзавіком--------------------------------+---------------------------… / API: …еннярозмірупенсіїнавиходунапенсіюзавіком|--------------------------------+--------------------------…"
+   }
   },
   {
    "ed": "20070101",
@@ -371,7 +499,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-07T06:51:52+00:00",
+    "api_sha256": "1a6b77fda4dfd1943a697be8b90b3d631a262beb4d24a8352906b7a0a479e115",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …еннярозмірупенсіїнавиходунапенсіюзавіком--------------------------------+---------------------------… / API: …еннярозмірупенсіїнавиходунапенсіюзавіком|--------------------------------+--------------------------…"
+   }
   },
   {
    "ed": "20070412",
@@ -392,7 +528,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-07T06:52:00+00:00",
+    "api_sha256": "fd5cbf748636f01279f8efa3adab148a85bf5b2d5b6f2c97e486959a68801fde",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …еннярозмірупенсіїнавиходунапенсіюзавіком--------------------------------+---------------------------… / API: …еннярозмірупенсіїнавиходунапенсіюзавіком|--------------------------------+--------------------------…"
+   }
   },
   {
    "ed": "20070608",
@@ -415,7 +559,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-07T06:52:08+00:00",
+    "api_sha256": "db9155876289e45e0e5b5b1599ec1df03f71a9fd4bcdf5dd010255a965534753",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …еннярозмірупенсіїнавиходунапенсіюзавіком--------------------------------+---------------------------… / API: …еннярозмірупенсіїнавиходунапенсіюзавіком|--------------------------------+--------------------------…"
+   }
   },
   {
    "ed": "20070618",
@@ -436,7 +588,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-07T06:52:17+00:00",
+    "api_sha256": "f7ef6d42a180f50c4e592a2dc790c447e9ca1f23a04168dc2b76397259fb427f",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …еннярозмірупенсіїнавиходунапенсіюзавіком--------------------------------+---------------------------… / API: …еннярозмірупенсіїнавиходунапенсіюзавіком|--------------------------------+--------------------------…"
+   }
   },
   {
    "ed": "20070709",
@@ -457,7 +617,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-07T06:52:26+00:00",
+    "api_sha256": "9083f7094a88eddbfb57662e1e51efa252c531a2a4007af89fb9ca90be028191",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …еннярозмірупенсіїнавиходунапенсіюзавіком--------------------------------+---------------------------… / API: …еннярозмірупенсіїнавиходунапенсіюзавіком|--------------------------------+--------------------------…"
+   }
   },
   {
    "ed": "20080101",
@@ -478,7 +646,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-07T06:52:34+00:00",
+    "api_sha256": "9f16758239f360c1ac4daf8392939e25858024b6bd6a9ec6f0699d6d8fa8f8e5",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …еннярозмірупенсіїнавиходунапенсіюзавіком--------------------------------+---------------------------… / API: …еннярозмірупенсіїнавиходунапенсіюзавіком|--------------------------------+--------------------------…"
+   }
   },
   {
    "ed": "20080604",
@@ -499,7 +675,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-07T06:52:42+00:00",
+    "api_sha256": "1004fa1576bebda594786658a0081489ceacdcd294ceb849fda4c62be31776f0",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …еннярозмірупенсіїнавиходунапенсіюзавіком--------------------------------+---------------------------… / API: …еннярозмірупенсіїнавиходунапенсіюзавіком|--------------------------------+--------------------------…"
+   }
   },
   {
    "ed": "20080916",
@@ -520,7 +704,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-07T06:52:51+00:00",
+    "api_sha256": "6aa20b8211068c79790f7baa5b51a4ea48a81eaeb2c0088c0e8de14b746d6623",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …еннярозмірупенсіїнавиходунапенсіюзавіком--------------------------------+---------------------------… / API: …еннярозмірупенсіїнавиходунапенсіюзавіком|--------------------------------+--------------------------…"
+   }
   },
   {
    "ed": "20081001",
@@ -541,7 +733,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-07T06:52:58+00:00",
+    "api_sha256": "d1ee5fc6b0484bc2908fe27e4e967e1656f118e58bb914b6ce3614a6b3472c1b",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …еннярозмірупенсіїнавиходунапенсіюзавіком--------------------------------+---------------------------… / API: …еннярозмірупенсіїнавиходунапенсіюзавіком|--------------------------------+--------------------------…"
+   }
   },
   {
    "ed": "20081105",
@@ -562,7 +762,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-07T06:53:08+00:00",
+    "api_sha256": "64d3e990cb7c36ccc2b545e72e7090698134851c77a867c9634ba1ef99983a6e",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …еннярозмірупенсіїнавиходунапенсіюзавіком--------------------------------+---------------------------… / API: …еннярозмірупенсіїнавиходунапенсіюзавіком|--------------------------------+--------------------------…"
+   }
   },
   {
    "ed": "20090109",
@@ -583,7 +791,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-07T06:53:17+00:00",
+    "api_sha256": "fb90a734ade2d7947369f04da36ad875265a1f1cf7c47cf94cdfbecc27ed9b15",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …еннярозмірупенсіїнавиходунапенсіюзавіком--------------------------------+---------------------------… / API: …еннярозмірупенсіїнавиходунапенсіюзавіком|--------------------------------+--------------------------…"
+   }
   },
   {
    "ed": "20090113",
@@ -604,7 +820,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-07T06:53:26+00:00",
+    "api_sha256": "189b4a460a888ad71292fab7f3fff23a5c9ead64d286cbe3ba3df91a1326180b",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …еннярозмірупенсіїнавиходунапенсіюзавіком--------------------------------+---------------------------… / API: …еннярозмірупенсіїнавиходунапенсіюзавіком|--------------------------------+--------------------------…"
+   }
   },
   {
    "ed": "20090507",
@@ -625,7 +849,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-07T06:53:34+00:00",
+    "api_sha256": "7269467d198024b007fc24dfd03c1695d5a8be74081c611175645510a2214b8a",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …еннярозмірупенсіїнавиходунапенсіюзавіком--------------------------------+---------------------------… / API: …еннярозмірупенсіїнавиходунапенсіюзавіком|--------------------------------+--------------------------…"
+   }
   },
   {
    "ed": "20090611",
@@ -646,7 +878,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-08T05:50:36+00:00",
+    "api_sha256": "7008fbc5cf735d6c4adce727b0b3659da28cc53c65add6f3c6708e627fadccc0",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …еннярозмірупенсіїнавиходунапенсіюзавіком--------------------------------+---------------------------… / API: …еннярозмірупенсіїнавиходунапенсіюзавіком|--------------------------------+--------------------------…"
+   }
   },
   {
    "ed": "20090717",
@@ -667,7 +907,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-08T05:50:45+00:00",
+    "api_sha256": "3274546bf4bb18e9e3523b91d2816d3eabc6377e6b0a4e607b4ef5d1720c8c6e",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …еннярозмірупенсіїнавиходунапенсіюзавіком--------------------------------+---------------------------… / API: …еннярозмірупенсіїнавиходунапенсіюзавіком|--------------------------------+--------------------------…"
+   }
   },
   {
    "ed": "20090722",
@@ -688,7 +936,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-08T05:50:54+00:00",
+    "api_sha256": "ab7eb6e095d974106e8eedcb6e06313bdd47ba53967e060e90a8fb446dfa6fe4",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …еннярозмірупенсіїнавиходунапенсіюзавіком--------------------------------+---------------------------… / API: …еннярозмірупенсіїнавиходунапенсіюзавіком|--------------------------------+--------------------------…"
+   }
   },
   {
    "ed": "20100717",
@@ -709,7 +965,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-08T05:51:02+00:00",
+    "api_sha256": "a47325dfb24e87337f925006a70de0c4b63b7bfe41033f5184e6ac5abb00cf71",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …еннярозмірупенсіїнавиходунапенсіюзавіком--------------------------------+---------------------------… / API: …еннярозмірупенсіїнавиходунапенсіюзавіком|--------------------------------+--------------------------…"
+   }
   },
   {
    "ed": "20100727",
@@ -730,7 +994,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-08T05:51:11+00:00",
+    "api_sha256": "ed6aa26a72f60fdf01f07203fcaf50e13da2c5f490c2f1cbfa2ca59aa8424510",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …еннярозмірупенсіїнавиходунапенсіюзавіком--------------------------------+---------------------------… / API: …еннярозмірупенсіїнавиходунапенсіюзавіком|--------------------------------+--------------------------…"
+   }
   },
   {
    "ed": "20101012",
@@ -751,7 +1023,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-08T05:51:20+00:00",
+    "api_sha256": "d8b86122b094859d59842cbdc9616127fd830501f7f7c1be51efb6ec8be3b998",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …еннярозмірупенсіїнавиходунапенсіюзавіком--------------------------------+---------------------------… / API: …еннярозмірупенсіїнавиходунапенсіюзавіком|--------------------------------+--------------------------…"
+   }
   },
   {
    "ed": "20110101",
@@ -774,7 +1054,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-08T05:51:29+00:00",
+    "api_sha256": "494869e0d47bed77dce01ddc972e1685f3d97d7f16487513b389312329af7fbf",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …еннярозмірупенсіїнавиходунапенсіюзавіком--------------------------------+---------------------------… / API: …еннярозмірупенсіїнавиходунапенсіюзавіком|--------------------------------+--------------------------…"
+   }
   },
   {
    "ed": "20110115",
@@ -795,7 +1083,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-08T05:51:38+00:00",
+    "api_sha256": "602704b095e0c6df7fbdbd95e5fbfd99722adae4da55409da39bbb5b024a0b49",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …еннярозмірупенсіїнавиходунапенсіюзавіком--------------------------------+---------------------------… / API: …еннярозмірупенсіїнавиходунапенсіюзавіком|--------------------------------+--------------------------…"
+   }
   },
   {
    "ed": "20110209",
@@ -816,7 +1112,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-08T05:51:47+00:00",
+    "api_sha256": "6946f88d6fca183d79a6ae941057238d99508d395655ecb97f0457febc04ffef",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …еннярозмірупенсіїнавиходунапенсіюзавіком--------------------------------+---------------------------… / API: …еннярозмірупенсіїнавиходунапенсіюзавіком|--------------------------------+--------------------------…"
+   }
   },
   {
    "ed": "20110806",
@@ -837,7 +1141,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-08T05:51:56+00:00",
+    "api_sha256": "5e5a941e100c24bd99919ec8f1b84a87aa8489b7c37363e0ac44de06498a363d",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …еннярозмірупенсіїнавиходунапенсіюзавіком--------------------------------+---------------------------… / API: …еннярозмірупенсіїнавиходунапенсіюзавіком|--------------------------------+--------------------------…"
+   }
   },
   {
    "ed": "20110807",
@@ -858,7 +1170,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-08T05:52:05+00:00",
+    "api_sha256": "6708ceaf92aec381c35ffb033479106125839a38ad905daf0019839394926254",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …еннярозмірупенсіїнавиходунапенсіюзавіком--------------------------------+---------------------------… / API: …еннярозмірупенсіїнавиходунапенсіюзавіком|--------------------------------+--------------------------…"
+   }
   },
   {
    "ed": "20111001",
@@ -876,10 +1196,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "ff56f2d1d8bddd9f9b603671c49553152a5e3f47714e6b83868492625250144e",
+   "document_date": "20111001",
+   "text_source": "txt-api"
   },
   {
    "ed": "20120101",
@@ -897,10 +1220,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "e2150e89cc5a93312b60d685c59a849c9572887c6dc67b929070241f1856bead",
+   "document_date": "20120101",
+   "text_source": "txt-api"
   },
   {
    "ed": "20120613",
@@ -918,10 +1244,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "c16511fbbfa9fe099cfb486caed2a77d318d072ba827f5e3c7536c43f6b22ffe",
+   "document_date": "20120613",
+   "text_source": "txt-api"
   },
   {
    "ed": "20120617",
@@ -939,10 +1268,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "e4f29d965cc6d2e826f2ca82b68512959decbc64cb51584a52df37c0d6208375",
+   "document_date": "20120617",
+   "text_source": "txt-api"
   },
   {
    "ed": "20121030",
@@ -960,10 +1292,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "bacd44ee5579a970335af4abeaa980146c4cccadc5f2bbae645917584306952b",
+   "document_date": "20121030",
+   "text_source": "txt-api"
   },
   {
    "ed": "20121206",
@@ -981,10 +1316,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "fea25723be77ff725558b028cec7bad6e1569bc2db1022ddc26183c37797c344",
+   "document_date": "20121206",
+   "text_source": "txt-api"
   },
   {
    "ed": "20121209",
@@ -1002,10 +1340,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "a1997e724ed98f42563531cdb2899835cbd4031d1184535d389f9709473ea095",
+   "document_date": "20121209",
+   "text_source": "txt-api"
   },
   {
    "ed": "20130428",
@@ -1023,10 +1364,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "2fb48ecbb935b611a0beff8c59a479c741fa325ae5e2dd0c11d3e061db4b5fc3",
+   "document_date": "20130428",
+   "text_source": "txt-api"
   },
   {
    "ed": "20130701",
@@ -1044,10 +1388,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "ac2195a287012d59b74a3af3f4877ff83db2ce37685fb74689d9e95c85adef86",
+   "document_date": "20130701",
+   "text_source": "txt-api"
   },
   {
    "ed": "20130811",
@@ -1065,10 +1412,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "5291596013d8b2259bdd34b84d203c0763aec5f769b97c4d1a9bedf277b6eb60",
+   "document_date": "20130811",
+   "text_source": "txt-api"
   },
   {
    "ed": "20131011",
@@ -1086,10 +1436,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "12ddd57c3f774de016951a8da2f520c141a2832c1150d6dc384bcf3c3bc78a4d",
+   "document_date": "20131011",
+   "text_source": "txt-api"
   },
   {
    "ed": "20140401",
@@ -1107,10 +1460,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "1cdc8ace81d3441be2992d0f39bb3a974c231e78d81abcdf1ae2b6b49a598d90",
+   "document_date": "20140401",
+   "text_source": "txt-api"
   },
   {
    "ed": "20140419",
@@ -1128,10 +1484,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "85d4900b1fdd4caa4a990d75e6040cf50499a42bd2d1badf4a78b3595b6d7905",
+   "document_date": "20140419",
+   "text_source": "txt-api"
   },
   {
    "ed": "20140707",
@@ -1149,10 +1508,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "8af2c41983f652b54e6ef17e751af877384734beb03673721e27e4dd21641279",
+   "document_date": "20140707",
+   "text_source": "txt-api"
   },
   {
    "ed": "20150101",
@@ -1173,7 +1535,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-08T05:54:19+00:00",
+    "api_sha256": "b6e62f471ff98d3b982dcf813bcfca6cb7979363c49ad54c30db3d4a40100910",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп⋅Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)застр… / API: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп&sdot;Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)…"
+   }
   },
   {
    "ed": "20150401",
@@ -1194,7 +1564,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-08T05:54:28+00:00",
+    "api_sha256": "3d35298efdb8185cfbeed9ee9911619b0052493a229b7f6e2ea6cbd538b27f92",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп⋅Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)застр… / API: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп&sdot;Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)…"
+   }
   },
   {
    "ed": "20151219",
@@ -1215,7 +1593,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-08T05:54:37+00:00",
+    "api_sha256": "346bf3572f377694f20bfde14cadf5afb99838a1afd8dd5015ebc103698beee8",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп⋅Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)застр… / API: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп&sdot;Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)…"
+   }
   },
   {
    "ed": "20151228",
@@ -1236,7 +1622,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-08T05:54:45+00:00",
+    "api_sha256": "eb86f8f80f14b65df40f50959775037c1a5424716726370e6d8bf23832ff5692",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп⋅Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)застр… / API: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп&sdot;Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)…"
+   }
   },
   {
    "ed": "20160101",
@@ -1259,7 +1653,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-08T05:54:54+00:00",
+    "api_sha256": "f72b6e5c6318f001ea0095522819358ea9aa0d75da8ed7c4bf5acd3e874aa490",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп⋅Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)застр… / API: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп&sdot;Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)…"
+   }
   },
   {
    "ed": "20160313",
@@ -1280,7 +1682,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-08T05:55:03+00:00",
+    "api_sha256": "a2c1e0169d51ca1997f29816be097a34a248d73f182aa15ae0d310c89a4f00f7",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп⋅Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)застр… / API: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп&sdot;Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)…"
+   }
   },
   {
    "ed": "20160415",
@@ -1301,7 +1711,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-08T05:55:12+00:00",
+    "api_sha256": "371ab3ef47d0a9daf020a3a7de0a150f380f17aa0e14901093a7ac2fb1844657",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп⋅Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)застр… / API: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп&sdot;Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)…"
+   }
   },
   {
    "ed": "20160512",
@@ -1324,7 +1742,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-08T05:55:21+00:00",
+    "api_sha256": "32f5eb0d9e65de3794ed3a9564da4f927b9cc5b3b71088ebd78db7a9e9dc4fe4",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп⋅Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)застр… / API: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп&sdot;Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)…"
+   }
   },
   {
    "ed": "20161008",
@@ -1345,7 +1771,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-08T05:55:30+00:00",
+    "api_sha256": "87b1a25438408e43e339e6f69732c59791b966b7dd5b1ba162677aae52fee61d",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп⋅Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)застр… / API: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп&sdot;Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)…"
+   }
   },
   {
    "ed": "20161110",
@@ -1366,7 +1800,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-08T05:55:39+00:00",
+    "api_sha256": "fd7f2ff373641630be481438037b404239b5558b468ee26db9490c2ca36bdcf2",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп⋅Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)застр… / API: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп&sdot;Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)…"
+   }
   },
   {
    "ed": "20170101",
@@ -1389,7 +1831,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-08T05:55:46+00:00",
+    "api_sha256": "3e5965a44740771062dd74a64cf1f0e13c5bf12d469e16a7c1c3b508217a78af",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп⋅Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)застр… / API: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп&sdot;Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)…"
+   }
   },
   {
    "ed": "20170206",
@@ -1410,7 +1860,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-08T05:55:55+00:00",
+    "api_sha256": "591a758595504ac768c89f1979323b7b2c56c0612e377ad1b47a35351779b10d",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп⋅Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)застр… / API: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп&sdot;Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)…"
+   }
   },
   {
    "ed": "20171011",
@@ -1431,7 +1889,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-08T05:56:03+00:00",
+    "api_sha256": "72720d49fd2cb18182396ffb28921078b8b02d76db978e9d4d417235344e8d4c",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп⋅Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)застр… / API: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп&sdot;Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)…"
+   }
   },
   {
    "ed": "20180101",
@@ -1452,7 +1918,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-08T05:56:11+00:00",
+    "api_sha256": "98a496a8bf94ccb044e32eda54cef07ead64b05bcd36ca620a12e9caf3578b3c",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп⋅Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)застр… / API: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп&sdot;Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)…"
+   }
   },
   {
    "ed": "20180120",
@@ -1473,7 +1947,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-08T05:56:21+00:00",
+    "api_sha256": "648083784df9cae6076d8bbe9f3a9ed57db88999e0ca86b4cc2f4ca6b45d2ad0",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп⋅Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)застр… / API: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп&sdot;Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)…"
+   }
   },
   {
    "ed": "20180221",
@@ -1494,7 +1976,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-08T05:56:30+00:00",
+    "api_sha256": "2bd78de5f61349fd4ebaf38f36488e255830a9dde28ee1d4f562e7eb4587b248",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп⋅Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)застр… / API: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп&sdot;Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)…"
+   }
   },
   {
    "ed": "20180802",
@@ -1515,7 +2005,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-08T05:56:38+00:00",
+    "api_sha256": "9befc4162a64c6e434bb87cd85a647cf181d936cff05a09ad4ff1a3f7166ce2e",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп⋅Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)застр… / API: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп&sdot;Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)…"
+   }
   },
   {
    "ed": "20180831",
@@ -1536,7 +2034,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-08T05:56:48+00:00",
+    "api_sha256": "3aad4a0f449e6a9ada8d856cc45566801f6ebae7e2d8bcf1ce185263a1173e6f",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп⋅Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)застр… / API: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп&sdot;Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)…"
+   }
   },
   {
    "ed": "20181219",
@@ -1557,7 +2063,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-08T05:56:56+00:00",
+    "api_sha256": "08ffa6160501e8521429258e69138863a29f87286d47d2ccd540917f4dfb6529",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп⋅Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)застр… / API: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп&sdot;Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)…"
+   }
   },
   {
    "ed": "20190101",
@@ -1580,7 +2094,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-08T05:57:04+00:00",
+    "api_sha256": "9dd5a4ea7462d440b67b36de3758718dfb1f72e9aad009fa2c7ad6c62269c9ac",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп⋅Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)застр… / API: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп&sdot;Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)…"
+   }
   },
   {
    "ed": "20191221",
@@ -1601,7 +2123,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-08T05:57:13+00:00",
+    "api_sha256": "45a7ff322442147383b9f20131d689f4b98ae3b29d013e3bfaa78a6cc6978ad1",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп⋅Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)застр… / API: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп&sdot;Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)…"
+   }
   },
   {
    "ed": "20200101",
@@ -1622,7 +2152,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-08T05:57:22+00:00",
+    "api_sha256": "e8d873fd473783d18af344535703fcc4ca8eeb721382b5997842c58dce3d20eb",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп⋅Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)застр… / API: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп&sdot;Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)…"
+   }
   },
   {
    "ed": "20200213",
@@ -1643,7 +2181,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-08T05:57:30+00:00",
+    "api_sha256": "cad834a116a64f962b9c97d6eeac0086c5e2afb7f90ce39fcccbded22f99b21d",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп⋅Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)застр… / API: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп&sdot;Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)…"
+   }
   },
   {
    "ed": "20200318",
@@ -1664,7 +2210,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-08T05:57:40+00:00",
+    "api_sha256": "7b9131dbe19e8d5c37c9ca9898031e2a7c2445a36d68b7facd4820119e0a46dc",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп⋅Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)застр… / API: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп&sdot;Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)…"
+   }
   },
   {
    "ed": "20200320",
@@ -1685,7 +2239,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-08T05:57:49+00:00",
+    "api_sha256": "33854fa2a6daf3258a2b45ce1af61a27acb18db9d3c0f392283ec36fdd0d1730",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп⋅Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)застр… / API: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп&sdot;Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)…"
+   }
   },
   {
    "ed": "20200402",
@@ -1706,7 +2268,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-08T05:57:57+00:00",
+    "api_sha256": "58bf278ff9e203e233825167ba28fa3b303af8efdffb38b11b4fbd5ddf4d3dec",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп⋅Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)застр… / API: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп&sdot;Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)…"
+   }
   },
   {
    "ed": "20200529",
@@ -1727,7 +2297,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-08T05:58:06+00:00",
+    "api_sha256": "c77f313e120a88156a1692c3bcf20c63299dfac7d5d7ce860cd60f7566c46cca",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп⋅Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)застр… / API: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп&sdot;Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)…"
+   }
   },
   {
    "ed": "20200701",
@@ -1748,7 +2326,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-08T05:58:14+00:00",
+    "api_sha256": "1d8dfcb9bde51ff879f1a0065e02740538b39a72e8d0553d44046f9a25a79b3e",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп⋅Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)застр… / API: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп&sdot;Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)…"
+   }
   },
   {
    "ed": "20200703",
@@ -1769,7 +2355,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-08T05:58:22+00:00",
+    "api_sha256": "796c22912d94d94782006914b0d8c947d92e33286b8792b5d037992c85b176c6",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп⋅Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)застр… / API: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп&sdot;Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)…"
+   }
   },
   {
    "ed": "20201025",
@@ -1790,7 +2384,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-08T05:58:31+00:00",
+    "api_sha256": "131881de31fc7a3d59062127a156f586f1742e900c54773dc6177f311f0f575f",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп⋅Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)застр… / API: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп&sdot;Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)…"
+   }
   },
   {
    "ed": "20201210",
@@ -1813,7 +2415,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-08T05:58:39+00:00",
+    "api_sha256": "482bb64f01276169a628505204d6979fa0cecb12f92d8c469300f130dc8b2553",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп⋅Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)застр… / API: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп&sdot;Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)…"
+   }
   },
   {
    "ed": "20210610",
@@ -1834,7 +2444,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-08T05:58:48+00:00",
+    "api_sha256": "f35756bcb9208da315860eacb8d89820369716036b1bdb24d6ab80df6f4dde64",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп⋅Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)застр… / API: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп&sdot;Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)…"
+   }
   },
   {
    "ed": "20210701",
@@ -1855,7 +2473,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-08T05:58:56+00:00",
+    "api_sha256": "fe18650f20748b5b35f0dfc6b28190998e86cee60fb86df728586a99c291d462",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп⋅Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)застр… / API: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп&sdot;Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)…"
+   }
   },
   {
    "ed": "20210814",
@@ -1876,7 +2502,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-08T05:59:05+00:00",
+    "api_sha256": "f01c790ed211e9f214ab5e0eaefe604f7394c1f55b4164352790bf3bcfb1b24f",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп⋅Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)застр… / API: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп&sdot;Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)…"
+   }
   },
   {
    "ed": "20211201",
@@ -1897,7 +2531,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-08T05:59:13+00:00",
+    "api_sha256": "1632ec96f4efca0168b58b010b225fcf3898f8bbf85245843e88af54e74ceb1e",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп⋅Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)застр… / API: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп&sdot;Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)…"
+   }
   },
   {
    "ed": "20220321",
@@ -1918,7 +2560,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-08T05:59:22+00:00",
+    "api_sha256": "feee8835c0b4950aac2ca301cd87f6d073c8440dcd904b76099dc7dda21b931b",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп⋅Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)застр… / API: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп&sdot;Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)…"
+   }
   },
   {
    "ed": "20220427",
@@ -1939,7 +2589,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-08T05:59:31+00:00",
+    "api_sha256": "1489ae3ec561b0f39f5930b7f297e5df7d03ea7ec343e5b2046ff7016ccbda97",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп⋅Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)застр… / API: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп&sdot;Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)…"
+   }
   },
   {
    "ed": "20220430",
@@ -1960,7 +2618,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-08T05:59:41+00:00",
+    "api_sha256": "ef83138f1f49ccdf6cf9de013dc60c18453dd62173b400162f241784ee8a1908",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп⋅Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)застр… / API: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп&sdot;Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)…"
+   }
   },
   {
    "ed": "20220902",
@@ -1981,7 +2647,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-08T05:59:50+00:00",
+    "api_sha256": "0b70628eefbf267820454c02403da690826efdf78bad5de50db69efea14e6606",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп⋅Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)застр… / API: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп&sdot;Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)…"
+   }
   },
   {
    "ed": "20221106",
@@ -2002,7 +2676,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-08T05:59:58+00:00",
+    "api_sha256": "09176abd02930ca6dd4f6be173ed9898cfedd16884c7894c691fd3fa20bb4a27",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп⋅Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)застр… / API: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп&sdot;Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)…"
+   }
   },
   {
    "ed": "20221119",
@@ -2023,7 +2705,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-08T06:00:18+00:00",
+    "api_sha256": "e0cf071058009b5622a8799e8bca3ac825fc213b7d79bd86ed0a9fde2e8ae9f3",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп⋅Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)застр… / API: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп&sdot;Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)…"
+   }
   },
   {
    "ed": "20221204",
@@ -2044,7 +2734,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-08T06:00:30+00:00",
+    "api_sha256": "30c4d71ffe3d3a5f57af4f8211363445182998543c70d016ded7861ebc626cf5",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп⋅Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)застр… / API: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп&sdot;Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)…"
+   }
   },
   {
    "ed": "20230101",
@@ -2065,7 +2763,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-08T06:00:41+00:00",
+    "api_sha256": "da87f6620d5dff65bae493eeb70fac0e8af233e4efa6c349704d2239ceebf9bf",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп⋅Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)застр… / API: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп&sdot;Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)…"
+   }
   },
   {
    "ed": "20230331",
@@ -2086,7 +2792,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-08T06:00:51+00:00",
+    "api_sha256": "230bfd40f807cccccb71994581e8ad06001ad9246398e78eea27bb25621c286a",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп⋅Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)застр… / API: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп&sdot;Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)…"
+   }
   },
   {
    "ed": "20230415",
@@ -2107,7 +2821,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-08T06:01:01+00:00",
+    "api_sha256": "5f7bb8cae26d693039daf71ff608acbaf07f79d76cc2225d2e2ed1880a940714",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп⋅Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)застр… / API: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп&sdot;Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)…"
+   }
   },
   {
    "ed": "20230721",
@@ -2128,7 +2850,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-08T06:01:10+00:00",
+    "api_sha256": "1e2824d58f976f4256e5b30b4dda1893ab45e62dbc8b94ba7e3e925b0e03b86f",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп⋅Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)застр… / API: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп&sdot;Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)…"
+   }
   },
   {
    "ed": "20230907",
@@ -2149,7 +2879,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-08T06:01:19+00:00",
+    "api_sha256": "1119e35bd9731ad81b41e202b917aa20f3682e9b98ae3a37ade925c4b049ef29",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп⋅Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)застр… / API: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп&sdot;Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)…"
+   }
   },
   {
    "ed": "20231224",
@@ -2170,7 +2908,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-08T06:01:28+00:00",
+    "api_sha256": "0f278fd5f123c55add271ffaa43515d824d4daf1e18190274e509178959914aa",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп⋅Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)застр… / API: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп&sdot;Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)…"
+   }
   },
   {
    "ed": "20240101",
@@ -2195,7 +2941,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-08T06:01:37+00:00",
+    "api_sha256": "efcb8b62924d63ead7578c7dbafd4c86380ac3f7e58046d9e1001741eaccd8d0",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп⋅Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)застр… / API: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп&sdot;Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)…"
+   }
   },
   {
    "ed": "20240504",
@@ -2216,7 +2970,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-08T06:01:45+00:00",
+    "api_sha256": "a54af82cc3818870eb6e9fd41e584ad6aa482d704723390a3ed520ded4947b8a",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп⋅Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)застр… / API: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп&sdot;Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)…"
+   }
   },
   {
    "ed": "20240623",
@@ -2237,7 +2999,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-08T06:01:54+00:00",
+    "api_sha256": "05ad5d07339334b33702089a82e01d5f9eb4182383537b6f8389a19c76e991e5",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп⋅Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)застр… / API: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп&sdot;Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)…"
+   }
   },
   {
    "ed": "20240809",
@@ -2258,7 +3028,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-08T06:02:02+00:00",
+    "api_sha256": "07f5a52b817aac021c751b76a39a59c4e334db15becf942ea7d2c8a4e4e9f31c",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп⋅Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)застр… / API: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп&sdot;Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)…"
+   }
   },
   {
    "ed": "20240824",
@@ -2279,7 +3057,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-08T06:02:10+00:00",
+    "api_sha256": "9f5b5bb44f879828b118e327b3299acc1b0113dfa68075cb621042c8e528d666",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп⋅Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)застр… / API: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп&sdot;Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)…"
+   }
   },
   {
    "ed": "20241115",
@@ -2300,7 +3086,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-08T06:02:20+00:00",
+    "api_sha256": "04750721a7908ecaae2399d3bd203a061e3a91df30b6d48528e5bb21bf284ca5",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп⋅Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)застр… / API: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп&sdot;Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)…"
+   }
   },
   {
    "ed": "20241219",
@@ -2321,7 +3115,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-08T06:02:29+00:00",
+    "api_sha256": "86ba775e931b2f8647cb83edca853a939ddec20fc14c5cea22b9c3d7b3fe6da7",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп⋅Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)застр… / API: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп&sdot;Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)…"
+   }
   },
   {
    "ed": "20250101",
@@ -2344,7 +3146,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-08T06:02:38+00:00",
+    "api_sha256": "7270af1e631faffc493886f93d0af40f37ae0a78ffc7fdec7ce0055514b75a4d",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп⋅Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)застр… / API: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп&sdot;Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)…"
+   }
   },
   {
    "ed": "20250404",
@@ -2367,7 +3177,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-08T06:02:46+00:00",
+    "api_sha256": "3ef3ed5b6d7934028085858960498d087577259230a1f925f789bb9a4394a8cd",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп⋅Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)застр… / API: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп&sdot;Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)…"
+   }
   },
   {
    "ed": "20250907",
@@ -2388,7 +3206,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-08T06:02:55+00:00",
+    "api_sha256": "18a2f1566b400fc4cc9026422c5a56cf67190887f0ac8cfb57be8a47d22a04a6",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп⋅Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)застр… / API: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп&sdot;Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)…"
+   }
   },
   {
    "ed": "20260101",
@@ -2415,7 +3241,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-08T06:03:03+00:00",
+    "api_sha256": "2e3e9252be13cee2f08267d4a935455bd394a11119bf02d11e2c471156bd72b9",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп⋅Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)застр… / API: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп&sdot;Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)…"
+   }
   },
   {
    "ed": "20260126",
@@ -2436,7 +3270,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-08T06:03:11+00:00",
+    "api_sha256": "a7b87f0bc22042440a472b21d79c83755c7c0c33895239a9817a4a08458ba0af",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп⋅Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)застр… / API: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп&sdot;Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)…"
+   }
   },
   {
    "ed": "20260802",
@@ -2457,7 +3299,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-08T06:03:20+00:00",
+    "api_sha256": "82c9f26ced892619b9558f3d3dd2b7cdece5361c732a49437c26122aff6e9dd1",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп⋅Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)застр… / API: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп&sdot;Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)…"
+   }
   },
   {
    "ed": "20261022",
@@ -2478,7 +3328,27 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "TXT API втрачає верхні індекси (24-1, 26-1, 47-1, 48-1, 72-1); залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-08T06:03:37+00:00",
+    "api_sha256": "c5fe9271a77401d69f5e079a6b0869686afaac614c28c6512feb5a18296b1af8",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [
+     "24-1",
+     "26-1",
+     "47-1",
+     "48-1",
+     "72-1",
+     "103-1",
+     "4-1",
+     "11-1",
+     "11-2",
+     "3-1"
+    ],
+    "rozbizhnist": "старий: …овістьякихнаданаВерховноюРадоюУкраїни);4-1)працівникидипломатичноїслужби,направленіудовготерміновеві… / API: …овістьякихнаданаВерховноюРадоюУкраїни);41)працівникидипломатичноїслужби,направленіудовготерміновевід…",
+    "html": "HTML API: зміст HTML відрізняється від TXT біля «віком визначається за формулою: П = Зп Ч Кс, де: П - розмір пенсії, у гривнях;»"
+   }
   },
   {
    "ed": "20270701",
@@ -2499,7 +3369,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-08T06:03:47+00:00",
+    "api_sha256": "44cfe977b9d738113b7a56310c3f9c400c3bb2945044e8f1bfad3f7b24235c22",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп⋅Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)застр… / API: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп&sdot;Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)…"
+   }
   },
   {
    "ed": "20280101",
@@ -2520,7 +3398,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-08T06:03:57+00:00",
+    "api_sha256": "2f932331bf909c51fcf35a72e724de62e67c6724bd9f60127070c022f763f85f",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп⋅Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)застр… / API: …пенсіїзавікомвизначаєтьсязаформулою:П=Зп&sdot;Кс,де:П-розмірпенсії,угривнях;Зп-заробітнаплата(дохід)…"
+   }
   }
  ],
  "podii": [

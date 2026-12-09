@@ -18,10 +18,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "5101be982950ab9a081d647fb9f5a0cbbf7cd9c0d1d91c661b4aacabbab95bba",
+   "document_date": "20110113",
+   "text_source": "txt-api"
   },
   {
    "ed": "20120613",
@@ -39,10 +42,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "6e0bfbdf132ad7b5c73ce06b0b7195d70a6f70bd6a7577abedc74bcf2e05c85c",
+   "document_date": "20120613",
+   "text_source": "txt-api"
   },
   {
    "ed": "20121119",
@@ -60,10 +66,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "e7a19c375e80ca0f6e4c557b9849defe9d59129e5ccdb82f21bb5eef22927fef",
+   "document_date": "20121119",
+   "text_source": "txt-api"
   },
   {
    "ed": "20130609",
@@ -81,10 +90,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "619c3d70ed70a71c96f173d59d652da4d0147d266c9aacf505afec572389c56c",
+   "document_date": "20130609",
+   "text_source": "txt-api"
   },
   {
    "ed": "20150426",
@@ -102,10 +114,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "ccbaf356f634bc458d143f53d68a3ca02c856b55dc9536fd2a495dd6f1c7e03b",
+   "document_date": "20150426",
+   "text_source": "txt-api"
   },
   {
    "ed": "20150501",
@@ -123,10 +138,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "f22582fcc49acdefbb8bedf2a40a90ee93d94915c6068bb1c64d07d4b9cfe3be",
+   "document_date": "20150501",
+   "text_source": "txt-api"
   },
   {
    "ed": "20191201",
@@ -144,10 +162,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "0e2b1e6686669c3f845105fd107ffe74c5d408ef2b13961ae42e27e8b572d78a",
+   "document_date": "20191201",
+   "text_source": "txt-api"
   },
   {
    "ed": "20200703",
@@ -165,10 +186,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "0147a75d2fc83b75c7e21eb2b99b5227127a084149b8e8bce43029b8e7d641ff",
+   "document_date": "20200703",
+   "text_source": "txt-api"
   },
   {
    "ed": "20200815",
@@ -186,10 +210,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "70a308a3df85004d592f33fa7a3220d2541d55f484f2da10007b44994f4d13d1",
+   "document_date": "20200815",
+   "text_source": "txt-api"
   },
   {
    "ed": "20201001",
@@ -207,10 +234,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "a90dd37cdc63f942fec8b8f94f0cf4a7e5ce3aa06af069408276f83aeb496cf7",
+   "document_date": "20201001",
+   "text_source": "txt-api"
   },
   {
    "ed": "20201024",
@@ -228,10 +258,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "7b94cf62fed50440fe005eb2d1aa7fb74bb664bdbc35f9b7f527e61f0a6ce502",
+   "document_date": "20201024",
+   "text_source": "txt-api"
   },
   {
    "ed": "20211002",
@@ -249,10 +282,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "03056660dbe3ae92f614591b7a729801d164c639ebae343d826dab14aab78942",
+   "document_date": "20211002",
+   "text_source": "txt-api"
   },
   {
    "ed": "20220101",
@@ -270,10 +306,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "d5c57a3f16bab1bab2fca5dd784b0c42afb52bff8dfe4ed52c3505bde2ebd2c6",
+   "document_date": "20220101",
+   "text_source": "txt-api"
   },
   {
    "ed": "20220219",
@@ -291,10 +330,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "2896d204b74a07df78ddc54778e8b1279260f25c546a19ac794158e2777cb112",
+   "document_date": "20220219",
+   "text_source": "txt-api"
   },
   {
    "ed": "20230101",
@@ -312,10 +354,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "833b8cb0178cb62df73faaf724e4117dfb17799589595cc00fd18aefc40321ca",
+   "document_date": "20230101",
+   "text_source": "txt-api"
   },
   {
    "ed": "20230331",
@@ -333,10 +378,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "edeb264774d89a0bc1c1293ec422622ffacc3bbd0448e2a1c59b3692d1ee6d81",
+   "document_date": "20230331",
+   "text_source": "txt-api"
   },
   {
    "ed": "20231008",
@@ -354,10 +402,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "b847d9111cec6f11837b5b2a7e34de8795b429411da2c464dd1d8d3a0c61c8e2",
+   "document_date": "20231008",
+   "text_source": "txt-api"
   },
   {
    "ed": "20250808",
@@ -375,10 +426,19 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "1b14255c253d365db9f1d91d7a14e3659c889cf9fd4b6d0b8bf3d198f630d45c",
+   "document_date": "20250808",
+   "text_source": "txt-api+html-api",
+   "api_text_fix": {
+    "checked_at": "2026-12-06T06:53:14+00:00",
+    "txt_sha256": "ee25a41507463b0357277819a6497f5dc8f5589ba633f16f743d47cdb4d0864c",
+    "dzherelo": "https://data.rada.gov.ua/laws/show/2939-17/ed20250808.htm",
+    "vidnovleno_indeksiv": 10
+   }
   },
   {
    "ed": "30000101",

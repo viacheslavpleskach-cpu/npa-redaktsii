@@ -18,10 +18,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "a85cf1b4c2baf230ed7eeb61919b719635d439203247df3d238ef13ea702fc2d",
+   "document_date": "20230824",
+   "text_source": "txt-api"
   },
   {
    "ed": "20240918",
@@ -39,10 +42,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "cffc873b0827df72b65ab13577b89374a4a511535b4eb7b211603861dd3d0370",
+   "document_date": "20240918",
+   "text_source": "txt-api"
   },
   {
    "ed": "20250419",
@@ -60,10 +66,19 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "fc9d661b59a8c3983f59fb88ce997c953fda7b96e017366f9b27cccccc95d0ee",
+   "document_date": "20250419",
+   "text_source": "txt-api+html-api",
+   "api_text_fix": {
+    "checked_at": "2026-12-09T05:56:07+00:00",
+    "txt_sha256": "57b8bd4b8663821bc9578db35d672d0adac20dbb387b4d1a3907073176d8d115",
+    "dzherelo": "https://data.rada.gov.ua/laws/show/3354-20/ed20250419.htm",
+    "vidnovleno_indeksiv": 10
+   }
   }
  ],
  "podii": [

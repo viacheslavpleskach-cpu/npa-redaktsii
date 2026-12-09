@@ -4,7 +4,7 @@
  "stan": "Чинний",
  "rezhym": "povna",
  "dzherelo": "https://zakon.rada.gov.ua/laws/show/4651-17",
- "perevireno": "2026-12-02T05:51:06+00:00",
+ "perevireno": "2026-12-09T05:51:04+00:00",
  "redaktsii": [
   {
    "ed": "20120413",
@@ -3407,6 +3407,20 @@
    "basis_unresolved": [
     "va07p710-26"
    ]
+  },
+  {
+   "data": "25.11.2026",
+   "opys": "Визнання конституційними окремих положень, підстава - v016p710-26",
+   "podid": "25",
+   "pidstava": [
+    "v016p710-26"
+   ],
+   "pidstava_nreg": [
+    "v016p710-26"
+   ],
+   "basis_unresolved": [
+    "v016p710-26"
+   ]
   }
  ],
  "bez_redaktsii": false,
@@ -3445,9 +3459,9 @@
    "expected": 135
   },
   "all_texts_verified": false,
-  "doc_update_modified": "2026-11-28T02:25:10",
-  "sync_version": "4.2.0",
-  "checked_at": "2026-12-02T05:51:06+00:00",
+  "doc_update_modified": "2026-12-07T11:15:07",
+  "sync_version": "4.2.1",
+  "checked_at": "2026-12-09T05:51:04+00:00",
   "snapshot_only": false
  }
 }

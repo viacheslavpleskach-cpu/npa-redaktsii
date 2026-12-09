@@ -18,10 +18,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "c853a13448681111c541d62b37aea77f0a68e55aa53375c516353d9b8c92e3ec",
+   "document_date": "20150512",
+   "text_source": "txt-api"
   },
   {
    "ed": "20151209",
@@ -39,10 +42,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "8981fc6cbe7ddfa6d18d769364eccf3859c17c786a153317ea4162689f5b4326",
+   "document_date": "20151209",
+   "text_source": "txt-api"
   },
   {
    "ed": "20160709",
@@ -60,10 +66,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "0078f53860b70c34fbcb7b1239da1f6205da648d466fce1a89ef241d9cac3185",
+   "document_date": "20160709",
+   "text_source": "txt-api"
   },
   {
    "ed": "20180224",
@@ -81,10 +90,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "0f4bf4000fa5a3812bebf057b9b2e9e1dc53db85c506d7e991b83e993485b83b",
+   "document_date": "20180224",
+   "text_source": "txt-api"
   },
   {
    "ed": "20180526",
@@ -102,10 +114,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "da58a5424c28cbe55673438c936d69dfc52f26d3b34fa34d0a3b704765e77c96",
+   "document_date": "20180526",
+   "text_source": "txt-api"
   },
   {
    "ed": "20210801",
@@ -123,10 +138,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "9a94ff58e4cd5372555b9091b42a6c9340a303a0972d1ed770dcf72f3f45383d",
+   "document_date": "20210801",
+   "text_source": "txt-api"
   },
   {
    "ed": "20220101",
@@ -144,10 +162,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "a7b9579d33c3a550dfbc2e446822cd4e7e9b8779b16ec4c877b011ba79540dd4",
+   "document_date": "20220101",
+   "text_source": "txt-api"
   },
   {
    "ed": "20220219",
@@ -165,10 +186,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "1e4c8c6c5f98ca2b11d4e6bd11fc263dd4d9d83ec79720f4db74198c95067909",
+   "document_date": "20220219",
+   "text_source": "txt-api"
   },
   {
    "ed": "20220320",
@@ -186,10 +210,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "c4598cd4b0923804f51124474c356578e654f84a8f73ae3a22bc19c4e9b012c5",
+   "document_date": "20220320",
+   "text_source": "txt-api"
   },
   {
    "ed": "20220321",
@@ -207,10 +234,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "064d0f93872055d12079497743ed5168264edea06b2fb1b95051f222b6ba76c6",
+   "document_date": "20220321",
+   "text_source": "txt-api"
   },
   {
    "ed": "20220401",
@@ -228,10 +258,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "eb2556a56db9cc963282898a1de091a60cb9c39b0e3f5fd300cf246427866391",
+   "document_date": "20220401",
+   "text_source": "txt-api"
   },
   {
    "ed": "20220427",
@@ -249,10 +282,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "a3b5b7e137d7afb29ef11f58a858833916f00e882a46637748df604839f0b7a8",
+   "document_date": "20220427",
+   "text_source": "txt-api"
   },
   {
    "ed": "20220520",
@@ -270,10 +306,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "1d1ed341d2c28c867c155ca985bb982afac234944e3f4c4f7fd0e56ff8f70d1d",
+   "document_date": "20220520",
+   "text_source": "txt-api"
   },
   {
    "ed": "20220524",
@@ -291,10 +330,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "233a64856e48292a5e318b4c58b9237480168815597cacb3bd019f20ff6c002a",
+   "document_date": "20220524",
+   "text_source": "txt-api"
   },
   {
    "ed": "20220609",
@@ -312,10 +354,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "0c6d8f566a421d70adb883edaa969917ab6671d3bb08f8c4dc4fc9717f82c5d2",
+   "document_date": "20220609",
+   "text_source": "txt-api"
   },
   {
    "ed": "20220615",
@@ -333,10 +378,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "35409576bcc56c63c93facca6925505f0f116298482967b83dcfa17e56d9e807",
+   "document_date": "20220615",
+   "text_source": "txt-api"
   },
   {
    "ed": "20220803",
@@ -354,10 +402,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "5ee8e67a830cc31153f2e707f72386391826ea0023523e7e6242d38a9d0f1d6a",
+   "document_date": "20220803",
+   "text_source": "txt-api"
   },
   {
    "ed": "20220910",
@@ -375,10 +426,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "561a37d2f35883fe014b485457d7bf909f00ca9763cd29926f8ad6afc28fda78",
+   "document_date": "20220910",
+   "text_source": "txt-api"
   },
   {
    "ed": "20220929",
@@ -396,10 +450,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "b9cdbd039be188a63a6993b2e08178e7b4ad4142addfa3f0a9a10f137293e5fb",
+   "document_date": "20220929",
+   "text_source": "txt-api"
   },
   {
    "ed": "20230331",
@@ -417,10 +474,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "8ec4e69267cc976d34c3a2325e6297ffea1ccbe4cc8a32d7459bd61c8975ff9e",
+   "document_date": "20230331",
+   "text_source": "txt-api"
   },
   {
    "ed": "20230709",
@@ -438,10 +498,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "c1b38155992ba41e6c6230feda5059b6d90632ad48427739467a174cba74bf39",
+   "document_date": "20230709",
+   "text_source": "txt-api"
   },
   {
    "ed": "20230803",
@@ -459,10 +522,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "cc43d14449b7695555884f363a5eb223398eaade53b5803c0a62d66cba435bd8",
+   "document_date": "20230803",
+   "text_source": "txt-api"
   },
   {
    "ed": "20230820",
@@ -480,10 +546,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "eb3cfe7df53bde4385302bae584a4bb17095220f920c7cea49f8052fa792d088",
+   "document_date": "20230820",
+   "text_source": "txt-api"
   },
   {
    "ed": "20231012",
@@ -501,10 +570,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "5aa7be3fb5e80922efaab8b8da90d25fa4919924ca860ee777c50e40ddb73004",
+   "document_date": "20231012",
+   "text_source": "txt-api"
   },
   {
    "ed": "20231019",
@@ -522,10 +594,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "d78715e709d05814887c2c98e5fab097ca9fb721a3bb40b5ab45c5ddff46e7d5",
+   "document_date": "20231019",
+   "text_source": "txt-api"
   },
   {
    "ed": "20240419",
@@ -543,10 +618,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "3ca93ccbe3fffbbf9fc6040875664a921d624453ae40efb7454762e027a3e0e1",
+   "document_date": "20240419",
+   "text_source": "txt-api"
   },
   {
    "ed": "20240518",
@@ -564,10 +642,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "8ffca77b5bd432280c0a04d3c335ec0fe1eb5e2707d0027e30d22d0e2d5a9ffc",
+   "document_date": "20240518",
+   "text_source": "txt-api"
   },
   {
    "ed": "20240630",
@@ -585,10 +666,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "3b1749f1aad884c6601af6a6e3f973475fa9b9580cea16945e928213bfe59dc9",
+   "document_date": "20240630",
+   "text_source": "txt-api"
   },
   {
    "ed": "20240727",
@@ -606,10 +690,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "1753da5c7f798ff0ebe0bc283ccb66761a314636f683b2cd1f369c7e855056b5",
+   "document_date": "20240727",
+   "text_source": "txt-api"
   },
   {
    "ed": "20241219",
@@ -627,10 +714,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "d2cabb42de1c87e61244db254480d6a6a2342eebf98b9aca6258764386665765",
+   "document_date": "20241219",
+   "text_source": "txt-api"
   },
   {
    "ed": "20250108",
@@ -648,10 +738,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "3cde176da59ce767c66c0e5dd320426649b2a05d197bef4c29be63e698c7f868",
+   "document_date": "20250108",
+   "text_source": "txt-api"
   },
   {
    "ed": "20250208",
@@ -669,10 +762,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "6f3d3c28c34dad82c192ac9551ab6a09fdbc43dbddfe55c328c064ebc8c25925",
+   "document_date": "20250208",
+   "text_source": "txt-api"
   },
   {
    "ed": "20250514",
@@ -690,10 +786,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "6f82c6f7e90fda43431d56fd5e0c890766441a38433497b69952dec11c1edf82",
+   "document_date": "20250514",
+   "text_source": "txt-api"
   },
   {
    "ed": "20260304",
@@ -711,10 +810,19 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "c0e32dceb6346557307de65f4b1b8631a16164d98868031670f31cfd1e05c3f7",
+   "document_date": "20260304",
+   "text_source": "txt-api+html-api",
+   "api_text_fix": {
+    "checked_at": "2026-12-09T06:01:25+00:00",
+    "txt_sha256": "3c252e6d8bdc473f937ef631b683c6ac7c6e6316c75007fc96c0adae9ae49cb8",
+    "dzherelo": "https://data.rada.gov.ua/laws/show/389-19/ed20260304.htm",
+    "vidnovleno_indeksiv": 31
+   }
   },
   {
    "ed": "20261211",
@@ -732,10 +840,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "c0034a8f07c2972a67276a84a96bd1cfe2f819451aedcfbd73c86d53fa9df787",
+   "document_date": "20261211",
+   "text_source": "txt-api"
   },
   {
    "ed": "20270514",
@@ -753,10 +864,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "537960a33d6d5d9a25b1f86fbde7b477dc440960a2b0ffdfcfa75dca7c43e253",
+   "document_date": "20270514",
+   "text_source": "txt-api"
   }
  ],
  "podii": [

@@ -18,10 +18,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "63e0ce5035088a576adf9df1ec17b5136c31e494c19ae49590621c3ec495b4e4",
+   "document_date": "20221213",
+   "text_source": "txt-api"
   },
   {
    "ed": "20240926",
@@ -39,10 +42,19 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "abfc99217c331cbad4a07391f8e04711de5f72b13bb14c22811beb15c61c692c",
+   "document_date": "20240926",
+   "text_source": "txt-api+html-api",
+   "api_text_fix": {
+    "checked_at": "2026-12-06T06:23:00+00:00",
+    "txt_sha256": "2539a782317cc7a4a4932079f58b30958873398a5f1f0eda53bab4721db25033",
+    "dzherelo": "https://data.rada.gov.ua/laws/show/2825-20/ed20240926.htm",
+    "vidnovleno_indeksiv": 4
+   }
   }
  ],
  "podii": [

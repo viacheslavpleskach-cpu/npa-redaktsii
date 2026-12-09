@@ -4,7 +4,7 @@
  "stan": "Чинний",
  "rezhym": "povna",
  "dzherelo": "https://zakon.rada.gov.ua/laws/show/2341-14",
- "perevireno": "2026-12-02T05:51:43+00:00",
+ "perevireno": "2026-12-09T05:51:14+00:00",
  "redaktsii": [
   {
    "ed": "20010405",
@@ -6211,9 +6211,9 @@
    "expected": 246
   },
   "all_texts_verified": false,
-  "doc_update_modified": "2026-11-28T02:25:10",
-  "sync_version": "4.2.0",
-  "checked_at": "2026-12-02T05:51:43+00:00",
+  "doc_update_modified": "2026-12-02T09:05:07",
+  "sync_version": "4.2.1",
+  "checked_at": "2026-12-09T05:51:14+00:00",
   "snapshot_only": false
  }
 }

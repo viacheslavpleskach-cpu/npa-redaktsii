@@ -4,7 +4,7 @@
  "stan": "Чинний",
  "rezhym": "povna",
  "dzherelo": "https://zakon.rada.gov.ua/laws/show/254к/96-вр",
- "perevireno": "2026-11-24T16:14:45+00:00",
+ "perevireno": "2026-12-09T05:50:55+00:00",
  "redaktsii": [
   {
    "ed": "19960628",
@@ -551,9 +551,9 @@
    "expected": 10
   },
   "all_texts_verified": false,
-  "doc_update_modified": "2026-02-13T23:50:09",
-  "sync_version": "4.1.7",
-  "checked_at": "2026-11-24T16:14:45+00:00",
+  "doc_update_modified": "2026-12-03T16:40:06",
+  "sync_version": "4.2.1",
+  "checked_at": "2026-12-09T05:50:55+00:00",
   "snapshot_only": false
  }
 }

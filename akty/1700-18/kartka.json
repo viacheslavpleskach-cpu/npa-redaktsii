@@ -18,10 +18,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "0221dbf6c005701ae688d74f74586d6dd005d7f4cb235d415610c47d21bb61f2",
+   "document_date": "20141014",
+   "text_source": "txt-api"
   },
   {
    "ed": "20150101",
@@ -39,10 +42,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "06cc642e4e19270a8079799e24ef9f14b88890bd9cacdbc266cfd2e5a08d4d8f",
+   "document_date": "20150101",
+   "text_source": "txt-api"
   },
   {
    "ed": "20150304",
@@ -60,10 +66,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "a8ddc6ae7d3ef77c45197e8eb54948ef4bf4efd59ac55bcd99436ef77814ae83",
+   "document_date": "20150304",
+   "text_source": "txt-api"
   },
   {
    "ed": "20150806",
@@ -81,10 +90,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "ef28b03aa23da73ffeff100b2a060ca312bd05043072755dbe97e51bd8ded4a8",
+   "document_date": "20150806",
+   "text_source": "txt-api"
   },
   {
    "ed": "20150808",
@@ -102,10 +114,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "46ff5a29a47a83efb70434f96b011b179b01f2033f21157248eddb53e16cabd8",
+   "document_date": "20150808",
+   "text_source": "txt-api"
   },
   {
    "ed": "20150809",
@@ -125,10 +140,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "3704ab89312d965820950bc28df50bc35db1ea695b6829b82663ad934bd66a54",
+   "document_date": "20150809",
+   "text_source": "txt-api"
   },
   {
    "ed": "20150930",
@@ -146,10 +164,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "a5c57e261fd9d9569e538eb7fa34e473e5f143cf6e6085121412023e1ef89a70",
+   "document_date": "20150930",
+   "text_source": "txt-api"
   },
   {
    "ed": "20151126",
@@ -167,10 +188,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "9d790b7ae710bbdcaff05798d1b1f241df8a3f5aa5af21df80fed056cc530f8d",
+   "document_date": "20151126",
+   "text_source": "txt-api"
   },
   {
    "ed": "20151209",
@@ -188,10 +212,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "48b0a4aa0fd69e692a83c136a8ee2c6687b81fcae14a1b66f877e54aa4076676",
+   "document_date": "20151209",
+   "text_source": "txt-api"
   },
   {
    "ed": "20160101",
@@ -209,10 +236,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "9833d67f5c5a027471015186254cc85e39349e745a83cddc09dced64b45d5a96",
+   "document_date": "20160101",
+   "text_source": "txt-api"
   },
   {
    "ed": "20160301",
@@ -230,10 +260,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "b2d3c59119cafe1974476fcb25114780f4aa327bde72313c560e403f4467d377",
+   "document_date": "20160301",
+   "text_source": "txt-api"
   },
   {
    "ed": "20160318",
@@ -251,10 +284,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "f9c0f05defa4beb1a0bd7a10e9d88cf649ef0e83a106abf9d661d6c9603a1168",
+   "document_date": "20160318",
+   "text_source": "txt-api"
   },
   {
    "ed": "20160501",
@@ -272,10 +308,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "59bde79b8e9cf577375c094c1b02e19bd9a5138a9b6f8785ff79f3c1490236f1",
+   "document_date": "20160501",
+   "text_source": "txt-api"
   },
   {
    "ed": "20160801",
@@ -293,10 +332,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "c4d5c04972edf8d92c337073b48d6ad9d1180bea415e2bcaadd7ee49e6ea9912",
+   "document_date": "20160801",
+   "text_source": "txt-api"
   },
   {
    "ed": "20161005",
@@ -314,10 +356,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "8c4f917106d8d158e2af3193167776f4dec3f3bf95d67459bdbe1150ad648b06",
+   "document_date": "20161005",
+   "text_source": "txt-api"
   },
   {
    "ed": "20161126",
@@ -335,10 +380,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "1d45b432b9794efb60b91d9d37d90ac99559b969d26f34d94480ff8d436facac",
+   "document_date": "20161126",
+   "text_source": "txt-api"
   },
   {
    "ed": "20170101",
@@ -356,10 +404,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "f1e50960e9ee9e69cf4262e65763586cab01a9a35a9d41188555a97779ee1a70",
+   "document_date": "20170101",
+   "text_source": "txt-api"
   },
   {
    "ed": "20170105",
@@ -377,10 +428,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "cd22dfe68da6512326c508a38697988035874668b003de905cc1784a4f643d6e",
+   "document_date": "20170105",
+   "text_source": "txt-api"
   },
   {
    "ed": "20170312",
@@ -398,10 +452,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "2115144d0c8e68f0196065dfd6e8a8e845c680ed025033f37ee273a350061f7e",
+   "document_date": "20170312",
+   "text_source": "txt-api"
   },
   {
    "ed": "20170330",
@@ -419,10 +476,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "be5972ee3056ce4b29820e55a7a4bf19a2f21cff07e9846c49fa27092f7a6531",
+   "document_date": "20170330",
+   "text_source": "txt-api"
   },
   {
    "ed": "20170803",
@@ -440,10 +500,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "343ce4c900bd33fbe714c3d7db23294e4edfe4a6481c064afb988c61606cd406",
+   "document_date": "20170803",
+   "text_source": "txt-api"
   },
   {
    "ed": "20180828",
@@ -461,10 +524,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "72528f3579c0bdce160754e390d4c72f5d2e3911fe307e64bc6ceb9dc1bafdfa",
+   "document_date": "20180828",
+   "text_source": "txt-api"
   },
   {
    "ed": "20180831",
@@ -482,10 +548,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "3957f058f81974f2014d608a4cdea533e778cc3f572dbe2e1cacb8a716332ec0",
+   "document_date": "20180831",
+   "text_source": "txt-api"
   },
   {
    "ed": "20190716",
@@ -503,10 +572,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "b5f97b01adee1fcd98e300a0a5903a9d88b20f374ca62e56b802e22d3b75f944",
+   "document_date": "20190716",
+   "text_source": "txt-api"
   },
   {
    "ed": "20190925",
@@ -524,10 +596,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "22c33285c12b5aa353ba718fcc46edc05fb02adfaf4c50e8ceba556bdb80a224",
+   "document_date": "20190925",
+   "text_source": "txt-api"
   },
   {
    "ed": "20191018",
@@ -545,10 +620,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "30d5001f7d69fb35c06e816bff0b49584cbd7666081f2f519d0bbb38924ecac6",
+   "document_date": "20191018",
+   "text_source": "txt-api"
   },
   {
    "ed": "20191128",
@@ -566,10 +644,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "aad9c659978bec69cf59b905c4367cf39ace4b0661a9fcc9818f412000fc1979",
+   "document_date": "20191128",
+   "text_source": "txt-api"
   },
   {
    "ed": "20191225",
@@ -587,10 +668,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "aad9fc71d9ec009a8f0b66bb647034a3fc61cfb84d4de1f7f195e94a1284d28b",
+   "document_date": "20191225",
+   "text_source": "txt-api"
   },
   {
    "ed": "20200101",
@@ -610,10 +694,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "03004938503dd2beda3183cbe093f7174b60fbb34d262efcad159bdff1ee8722",
+   "document_date": "20200101",
+   "text_source": "txt-api"
   },
   {
    "ed": "20200102",
@@ -631,10 +718,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "a0d9a18f30b42ff3b0c218a26cf25524a1ed9c2c329e2da0f1affa2399a24daa",
+   "document_date": "20200102",
+   "text_source": "txt-api"
   },
   {
    "ed": "20200213",
@@ -652,10 +742,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "6133a6b4ef0ff983485d4b085a29ff429cf9e3f21421b579dd47ff54f7b4fe77",
+   "document_date": "20200213",
+   "text_source": "txt-api"
   },
   {
    "ed": "20200317",
@@ -673,10 +766,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "69f792717a9b34605c38fda8e5717288ba9cf6d2880d242350cc4de81211ecbf",
+   "document_date": "20200317",
+   "text_source": "txt-api"
   },
   {
    "ed": "20200320",
@@ -694,10 +790,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "cc81015a915e12624277cee0b24585d38bcfd92751e33e84449065169a847212",
+   "document_date": "20200320",
+   "text_source": "txt-api"
   },
   {
    "ed": "20200402",
@@ -715,10 +814,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "c4f5715c100196e052c08a7541896af3d5f68ebc7894758d2857d866462b8224",
+   "document_date": "20200402",
+   "text_source": "txt-api"
   },
   {
    "ed": "20200419",
@@ -736,10 +838,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "de3a03f9d73550431a841c24fdada4e63cc094abb398cf952f21db515aab63fc",
+   "document_date": "20200419",
+   "text_source": "txt-api"
   },
   {
    "ed": "20200703",
@@ -757,10 +862,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "3537d846a2f156cf4b5635d783e7e8de53c9c253fc6276f2a6f75da177f0d449",
+   "document_date": "20200703",
+   "text_source": "txt-api"
   },
   {
    "ed": "20200723",
@@ -778,10 +886,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "83f363266710648bc2f73d182856eb167d342afc2fa746529592a0f35f97c1a4",
+   "document_date": "20200723",
+   "text_source": "txt-api"
   },
   {
    "ed": "20200924",
@@ -799,10 +910,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "187233ae0ad023acf6c7dccb6bd78ebf5e1e16d6a8a0213e8db05ab486bd8b8a",
+   "document_date": "20200924",
+   "text_source": "txt-api"
   },
   {
    "ed": "20201024",
@@ -820,10 +934,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "8c6c377ebebc38fecde451d03719eb7371711c69cf64f3660e1e8ebd87b744e4",
+   "document_date": "20201024",
+   "text_source": "txt-api"
   },
   {
    "ed": "20201230",
@@ -843,10 +960,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "33ebeca4e8319e01e6757d64cc46592987526fae9af4cfbd396f988c85e94eb7",
+   "document_date": "20201230",
+   "text_source": "txt-api"
   },
   {
    "ed": "20210304",
@@ -864,10 +984,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "a8953d3706fd2f7c6cf74275b1053cbf18ac1dd22744cd95ffdd5d421cedba55",
+   "document_date": "20210304",
+   "text_source": "txt-api"
   },
   {
    "ed": "20210411",
@@ -885,10 +1008,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "98e904bd9d3f264ef3a6aad05a2cc0e994fab54ada3a32175d798b3f29ade929",
+   "document_date": "20210411",
+   "text_source": "txt-api"
   },
   {
    "ed": "20210423",
@@ -906,10 +1032,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "f89c2e8335c04e9ed1cb48ddc95d728de41ec49d67e594bebacf640fab3e1d5d",
+   "document_date": "20210423",
+   "text_source": "txt-api"
   },
   {
    "ed": "20210602",
@@ -927,10 +1056,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "5024bb72b23ec772eb0200f60ddd7c473ca99a9dfe66a4fe74476a1b998a1783",
+   "document_date": "20210602",
+   "text_source": "txt-api"
   },
   {
    "ed": "20210626",
@@ -950,10 +1082,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "051d6715b7faed04da2a9d52779e7a02b4e57b7114084fb2dd6a2e1d82ac5e57",
+   "document_date": "20210626",
+   "text_source": "txt-api"
   },
   {
    "ed": "20210701",
@@ -971,10 +1106,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "aa0083abdcfd76a09faa9bcaa57e4bd8162a0e84b1033600e7a06825e9fe8a9e",
+   "document_date": "20210701",
+   "text_source": "txt-api"
   },
   {
    "ed": "20210721",
@@ -992,10 +1130,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "61a95cc52109e8d7d91cb31eefb369f073078e0d434492eea6beaae64ff079bd",
+   "document_date": "20210721",
+   "text_source": "txt-api"
   },
   {
    "ed": "20210801",
@@ -1013,10 +1154,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "34cb29319ada7e4f3b9e0556367c338f2f58e63f4cd79d732fbcb28bd2343838",
+   "document_date": "20210801",
+   "text_source": "txt-api"
   },
   {
    "ed": "20210805",
@@ -1034,10 +1178,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "17ff34371f57cdba322d2bf905cf3438f44c128b03442106a8394e58301cc258",
+   "document_date": "20210805",
+   "text_source": "txt-api"
   },
   {
    "ed": "20211110",
@@ -1055,10 +1202,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "dd0cc8713fd1d659a870cdd1b35ca1c2e59d7c0823b6c6dfd020616be091dda5",
+   "document_date": "20211110",
+   "text_source": "txt-api"
   },
   {
    "ed": "20211116",
@@ -1076,10 +1226,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "73e218359bf02d2929bf769bb0c20a0d363c8c8c6d8a269152824c369978ccf9",
+   "document_date": "20211116",
+   "text_source": "txt-api"
   },
   {
    "ed": "20211124",
@@ -1100,7 +1253,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-06T06:17:37+00:00",
+    "api_sha256": "ada45fc3a893505ddb1e42122a47834e07a6fbc2b062f949582ebd872f1b952a",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …ябезстроково.Стаття48.Стаття49.Стаття50.Стаття51.Стаття51-1.Контрольтаперевіркадекларацій1.Національ… / API: …ябезстроково.Стаття48.Стаття49.Стаття50./--/Стаття51.Стаття51-1.Контрольтаперевіркадекларацій1.Націо…"
+   }
   },
   {
    "ed": "20211209",
@@ -1121,7 +1282,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-06T06:17:46+00:00",
+    "api_sha256": "27092c306f0543a45bf86b2b4be424c3d376db0c24fa4d1b43e1bb56adab8f5a",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …ябезстроково.Стаття48.Стаття49.Стаття50.Стаття51.Стаття51-1.Контрольтаперевіркадекларацій1.Національ… / API: …ябезстроково.Стаття48.Стаття49.Стаття50./--/Стаття51.Стаття51-1.Контрольтаперевіркадекларацій1.Націо…"
+   }
   },
   {
    "ed": "20220213",
@@ -1142,7 +1311,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-06T06:17:56+00:00",
+    "api_sha256": "451b0c2bd78f9a43747c25600c876f09b3a2b762b3ca5f1e27c96f5184a86bab",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …ябезстроково.Стаття48.Стаття49.Стаття50.Стаття51.Стаття51-1.Контрольтаперевіркадекларацій1.Національ… / API: …ябезстроково.Стаття48.Стаття49.Стаття50./--/Стаття51.Стаття51-1.Контрольтаперевіркадекларацій1.Націо…"
+   }
   },
   {
    "ed": "20220507",
@@ -1163,7 +1340,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-06T06:18:04+00:00",
+    "api_sha256": "0b7e681c48d426b6e29e16767db8dd7d1e49a6647ce2863f1b1fb58c84786cb6",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …ябезстроково.Стаття48.Стаття49.Стаття50.Стаття51.Стаття51-1.Контрольтаперевіркадекларацій1.Національ… / API: …ябезстроково.Стаття48.Стаття49.Стаття50./--/Стаття51.Стаття51-1.Контрольтаперевіркадекларацій1.Націо…"
+   }
   },
   {
    "ed": "20220615",
@@ -1184,7 +1369,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-06T06:18:13+00:00",
+    "api_sha256": "44bce36ff7cbc561040e50863a20e6faeede4231749b0c82dc9e69b157aa9459",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …ябезстроково.Стаття48.Стаття49.Стаття50.Стаття51.Стаття51-1.Контрольтаперевіркадекларацій1.Національ… / API: …ябезстроково.Стаття48.Стаття49.Стаття50./--/Стаття51.Стаття51-1.Контрольтаперевіркадекларацій1.Націо…"
+   }
   },
   {
    "ed": "20220710",
@@ -1205,7 +1398,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-06T06:18:21+00:00",
+    "api_sha256": "40d818096a4387a8e11ce974c37e6f8fe9e65025614232fa7bd2062a2e2f5279",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …ябезстроково.Стаття48.Стаття49.Стаття50.Стаття51.Стаття51-1.Контрольтаперевіркадекларацій1.Національ… / API: …ябезстроково.Стаття48.Стаття49.Стаття50./--/Стаття51.Стаття51-1.Контрольтаперевіркадекларацій1.Націо…"
+   }
   },
   {
    "ed": "20220803",
@@ -1226,7 +1427,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-06T06:18:31+00:00",
+    "api_sha256": "ded32af0c7c0e1e55fba4bcb886c145281d16783dd2e5c4d31059e0cc856efb2",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …ябезстроково.Стаття48.Стаття49.Стаття50.Стаття51.Стаття51-1.Контрольтаперевіркадекларацій1.Національ… / API: …ябезстроково.Стаття48.Стаття49.Стаття50./--/Стаття51.Стаття51-1.Контрольтаперевіркадекларацій1.Націо…"
+   }
   },
   {
    "ed": "20221026",
@@ -1247,7 +1456,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-06T06:18:40+00:00",
+    "api_sha256": "0d383558e8d926ed1ba051afa35726ca55f7865c7ca0342fb7e5bd9dc92237d2",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …ябезстроково.Стаття48.Стаття49.Стаття50.Стаття51.Стаття51-1.Контрольтаперевіркадекларацій1.Національ… / API: …ябезстроково.Стаття48.Стаття49.Стаття50./--/Стаття51.Стаття51-1.Контрольтаперевіркадекларацій1.Націо…"
+   }
   },
   {
    "ed": "20221223",
@@ -1268,7 +1485,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-06T06:18:49+00:00",
+    "api_sha256": "204271f851fac8808d0b72a94dc127e937348ab0ab0a5ec5b9fd679a420df438",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …ябезстроково.Стаття48.Стаття49.Стаття50.Стаття51.Стаття51-1.Контрольтаперевіркадекларацій1.Національ… / API: …ябезстроково.Стаття48.Стаття49.Стаття50./--/Стаття51.Стаття51-1.Контрольтаперевіркадекларацій1.Націо…"
+   }
   },
   {
    "ed": "20230101",
@@ -1291,7 +1516,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-06T06:18:59+00:00",
+    "api_sha256": "2fabf90cd01dc36d098ffe94f8160fb33e453cbf3adac130e804bb796497767a",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …ябезстроково.Стаття48.Стаття49.Стаття50.Стаття51.Стаття51-1.Контрольтаперевіркадекларацій1.Національ… / API: …ябезстроково.Стаття48.Стаття49.Стаття50./--/Стаття51.Стаття51-1.Контрольтаперевіркадекларацій1.Націо…"
+   }
   },
   {
    "ed": "20230315",
@@ -1312,7 +1545,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-06T06:19:08+00:00",
+    "api_sha256": "2a7dee675e82d5a2473ec34394aa77933698ad5dd7c6c7176e872d11a621793e",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …ябезстроково.Стаття48.Стаття49.Стаття50.Стаття51.Стаття51-1.Контрольтаперевіркадекларацій1.Національ… / API: …ябезстроково.Стаття48.Стаття49.Стаття50./--/Стаття51.Стаття51-1.Контрольтаперевіркадекларацій1.Націо…"
+   }
   },
   {
    "ed": "20230331",
@@ -1333,7 +1574,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-06T06:19:18+00:00",
+    "api_sha256": "e25446f6a4aa72ddd8792fae5a59375a3bf9bd6ed0650cc214a9947af1e9b931",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …ябезстроково.Стаття48.Стаття49.Стаття50.Стаття51.Стаття51-1.Контрольтаперевіркадекларацій1.Національ… / API: …ябезстроково.Стаття48.Стаття49.Стаття50./--/Стаття51.Стаття51-1.Контрольтаперевіркадекларацій1.Націо…"
+   }
   },
   {
    "ed": "20230528",
@@ -1354,7 +1603,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-06T06:19:26+00:00",
+    "api_sha256": "9174bcc917f357a2759004a52d365fee60dd9c2a1101f92c11d7ae00b6a672b7",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …ябезстроково.Стаття48.Стаття49.Стаття50.Стаття51.Стаття51-1.Контрольтаперевіркадекларацій1.Національ… / API: …ябезстроково.Стаття48.Стаття49.Стаття50./--/Стаття51.Стаття51-1.Контрольтаперевіркадекларацій1.Націо…"
+   }
   },
   {
    "ed": "20230803",
@@ -1375,7 +1632,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-06T06:19:35+00:00",
+    "api_sha256": "dd94a4a43a383aa7ef08fae2ff2092de28d036b42d6885ef899b7112dc9cdb51",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …ябезстроково.Стаття48.Стаття49.Стаття50.Стаття51.Стаття51-1.Контрольтаперевіркадекларацій1.Національ… / API: …ябезстроково.Стаття48.Стаття49.Стаття50./--/Стаття51.Стаття51-1.Контрольтаперевіркадекларацій1.Націо…"
+   }
   },
   {
    "ed": "20231012",
@@ -1396,7 +1661,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-06T06:19:44+00:00",
+    "api_sha256": "ec6ba7ffce578fd640b84e163ec7c5204e66c92c02372d5445062ea6aa867846",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …ябезстроково.Стаття48.Стаття49.Стаття50.Стаття51.Стаття51-1.Контрольтаперевіркадекларацій1.Національ… / API: …ябезстроково.Стаття48.Стаття49.Стаття50./--/Стаття51.Стаття51-1.Контрольтаперевіркадекларацій1.Націо…"
+   }
   },
   {
    "ed": "20231019",
@@ -1417,7 +1690,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-06T06:19:52+00:00",
+    "api_sha256": "6114b583bb40ca34fda019c64049e086b45fe4658aa4debedb73aa662184d40b",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …ябезстроково.Стаття48.Стаття49.Стаття50.Стаття51.Стаття51-1.Контрольтаперевіркадекларацій1.Національ… / API: …ябезстроково.Стаття48.Стаття49.Стаття50./--/Стаття51.Стаття51-1.Контрольтаперевіркадекларацій1.Націо…"
+   }
   },
   {
    "ed": "20231210",
@@ -1438,7 +1719,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-06T06:20:01+00:00",
+    "api_sha256": "a471f21542ee4187a7ceaa178d032d72f35287ee164732796e57431c337e601a",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …ябезстроково.Стаття48.Стаття49.Стаття50.Стаття51.Стаття51-1.Контрольтаперевіркадекларацій1.Національ… / API: …ябезстроково.Стаття48.Стаття49.Стаття50./--/Стаття51.Стаття51-1.Контрольтаперевіркадекларацій1.Націо…"
+   }
   },
   {
    "ed": "20231230",
@@ -1459,7 +1748,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-06T06:20:09+00:00",
+    "api_sha256": "08eab7440dffe82347de0a47e5d9a0d9f553dd4f3e1a8699ce591e441fbad229",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …ябезстроково.Стаття48.Стаття49.Стаття50.Стаття51.Стаття51-1.Контрольтаперевіркадекларацій1.Національ… / API: …ябезстроково.Стаття48.Стаття49.Стаття50./--/Стаття51.Стаття51-1.Контрольтаперевіркадекларацій1.Націо…"
+   }
   },
   {
    "ed": "20240427",
@@ -1480,7 +1777,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-06T06:20:17+00:00",
+    "api_sha256": "0a1302add8f48a0b5f222f5bb7585976eeb14dd9f4c1ee152d6a23e0276c0792",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …ябезстроково.Стаття48.Стаття49.Стаття50.Стаття51.Стаття51-1.Контрольтаперевіркадекларацій1.Національ… / API: …ябезстроково.Стаття48.Стаття49.Стаття50./--/Стаття51.Стаття51-1.Контрольтаперевіркадекларацій1.Націо…"
+   }
   },
   {
    "ed": "20240504",
@@ -1501,7 +1806,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-06T06:20:26+00:00",
+    "api_sha256": "68263b66c9ce01054102695cbe5d359f8f5f0566409c84eb9114aa5503c61d47",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …ябезстроково.Стаття48.Стаття49.Стаття50.Стаття51.Стаття51-1.Контрольтаперевіркадекларацій1.Національ… / API: …ябезстроково.Стаття48.Стаття49.Стаття50./--/Стаття51.Стаття51-1.Контрольтаперевіркадекларацій1.Націо…"
+   }
   },
   {
    "ed": "20241011",
@@ -1522,7 +1835,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-06T06:20:34+00:00",
+    "api_sha256": "190ebc0c8b75895dd1f1b7dd0bea203969f45bbfb0bdc5e6217e912db3aa589a",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …,банківданих.Стаття48.Стаття49.Стаття50.Стаття51.Стаття51-1.Контрольтаперевіркадекларацій1.Національ… / API: …,банківданих.Стаття48.Стаття49.Стаття50./--/Стаття51.Стаття51-1.Контрольтаперевіркадекларацій1.Націо…"
+   }
   },
   {
    "ed": "20241108",
@@ -1543,7 +1864,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-06T06:20:42+00:00",
+    "api_sha256": "b21f923611616a95e9056dcac467a888d642a1766b54c65d90b20ec2ab80f065",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …,банківданих.Стаття48.Стаття49.Стаття50.Стаття51.Стаття51-1.Контрольтаперевіркадекларацій1.Національ… / API: …,банківданих.Стаття48.Стаття49.Стаття50./--/Стаття51.Стаття51-1.Контрольтаперевіркадекларацій1.Націо…"
+   }
   },
   {
    "ed": "20241219",
@@ -1564,7 +1893,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-06T06:20:51+00:00",
+    "api_sha256": "ca313cc883bf77ace5e43dab57a7f0f4fc0bf8b6a664aef7d454fd602374561d",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …,банківданих.Стаття48.Стаття49.Стаття50.Стаття51.Стаття51-1.Контрольтаперевіркадекларацій1.Національ… / API: …,банківданих.Стаття48.Стаття49.Стаття50./--/Стаття51.Стаття51-1.Контрольтаперевіркадекларацій1.Націо…"
+   }
   },
   {
    "ed": "20241226",
@@ -1585,7 +1922,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-06T06:21:01+00:00",
+    "api_sha256": "7e0f8a1d3656f36185603002d702da97e00bb2a5090c93f730f2ddfedcc27582",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …,банківданих.Стаття48.Стаття49.Стаття50.Стаття51.Стаття51-1.Контрольтаперевіркадекларацій1.Національ… / API: …,банківданих.Стаття48.Стаття49.Стаття50./--/Стаття51.Стаття51-1.Контрольтаперевіркадекларацій1.Націо…"
+   }
   },
   {
    "ed": "20250101",
@@ -1606,7 +1951,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-06T06:21:09+00:00",
+    "api_sha256": "8854738f49959057478348301886bfea3bc5880ecfd0dde2fa97142745beb835",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …,банківданих.Стаття48.Стаття49.Стаття50.Стаття51.Стаття51-1.Контрольтаперевіркадекларацій1.Національ… / API: …,банківданих.Стаття48.Стаття49.Стаття50./--/Стаття51.Стаття51-1.Контрольтаперевіркадекларацій1.Націо…"
+   }
   },
   {
    "ed": "20250404",
@@ -1627,7 +1980,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-06T06:21:18+00:00",
+    "api_sha256": "e678cecef3a7fe08ac6681b851d2941b5871ca0b33c6cda6de72ea4df12ad749",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …,банківданих.Стаття48.Стаття49.Стаття50.Стаття51.Стаття51-1.Контрольтаперевіркадекларацій1.Національ… / API: …,банківданих.Стаття48.Стаття49.Стаття50./--/Стаття51.Стаття51-1.Контрольтаперевіркадекларацій1.Націо…"
+   }
   },
   {
    "ed": "20250717",
@@ -1648,7 +2009,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-06T06:21:27+00:00",
+    "api_sha256": "4f4a54b0d5f4f6dbe3c56c0befef92626c9805e5d54b0a7666827f6adba9fcd1",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …,банківданих.Стаття48.Стаття49.Стаття50.Стаття51.Стаття51-1.Контрольтаперевіркадекларацій1.Національ… / API: …,банківданих.Стаття48.Стаття49.Стаття50./--/Стаття51.Стаття51-1.Контрольтаперевіркадекларацій1.Націо…"
+   }
   },
   {
    "ed": "20250828",
@@ -1669,7 +2038,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-06T06:21:36+00:00",
+    "api_sha256": "e20fad20f8cc230b4ac56a9128a4e86db19e80c655004bb7fe358d5677117329",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …,банківданих.Стаття48.Стаття49.Стаття50.Стаття51.Стаття51-1.Контрольтаперевіркадекларацій1.Національ… / API: …,банківданих.Стаття48.Стаття49.Стаття50./--/Стаття51.Стаття51-1.Контрольтаперевіркадекларацій1.Націо…"
+   }
   },
   {
    "ed": "20250901",
@@ -1690,7 +2067,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-06T06:21:45+00:00",
+    "api_sha256": "19488afa3e38a235bf96c105fe307a3914e8527c01993bdf9bfcb60470168af8",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …,банківданих.Стаття48.Стаття49.Стаття50.Стаття51.Стаття51-1.Контрольтаперевіркадекларацій1.Національ… / API: …,банківданих.Стаття48.Стаття49.Стаття50./--/Стаття51.Стаття51-1.Контрольтаперевіркадекларацій1.Націо…"
+   }
   },
   {
    "ed": "20250912",
@@ -1711,7 +2096,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-06T06:21:54+00:00",
+    "api_sha256": "8dad01222a63c2899aab67db05d22e89a96b131389cbe6d05b4aa2d09846c6f0",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …,банківданих.Стаття48.Стаття49.Стаття50.Стаття51.Стаття51-1.Контрольтаперевіркадекларацій1.Національ… / API: …,банківданих.Стаття48.Стаття49.Стаття50./--/Стаття51.Стаття51-1.Контрольтаперевіркадекларацій1.Націо…"
+   }
   },
   {
    "ed": "20260101",
@@ -1734,7 +2127,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-06T06:22:04+00:00",
+    "api_sha256": "52ad0cea6db2275f3d787e4d3fcde3079ebe337f94f66c3bdcfe5985ec597f12",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …,банківданих.Стаття48.Стаття49.Стаття50.Стаття51.Стаття51-1.Контрольтаперевіркадекларацій1.Національ… / API: …,банківданих.Стаття48.Стаття49.Стаття50./--/Стаття51.Стаття51-1.Контрольтаперевіркадекларацій1.Націо…"
+   }
   },
   {
    "ed": "20260124",
@@ -1755,7 +2156,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-06T06:22:12+00:00",
+    "api_sha256": "1281096bb3dd0497425ff867fc36e324d7574452f9be1f5a579c529717f37314",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …,банківданих.Стаття48.Стаття49.Стаття50.Стаття51.Стаття51-1.Контрольтаперевіркадекларацій1.Національ… / API: …,банківданих.Стаття48.Стаття49.Стаття50./--/Стаття51.Стаття51-1.Контрольтаперевіркадекларацій1.Націо…"
+   }
   },
   {
    "ed": "20260207",
@@ -1776,7 +2185,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-06T06:22:21+00:00",
+    "api_sha256": "3683157955f6220c9fabb71991a41d92b3a149673edb915eb3300d611a65a1dc",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …,банківданих.Стаття48.Стаття49.Стаття50.Стаття51.Стаття51-1.Контрольтаперевіркадекларацій1.Національ… / API: …,банківданих.Стаття48.Стаття49.Стаття50./--/Стаття51.Стаття51-1.Контрольтаперевіркадекларацій1.Націо…"
+   }
   },
   {
    "ed": "20260530",
@@ -1797,7 +2214,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-06T06:22:31+00:00",
+    "api_sha256": "df69a8ad94bbc4f7f709506e6626779e141a7c456373dbfdcdef6db052ac27bc",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …,банківданих.Стаття48.Стаття49.Стаття50.Стаття51.Стаття51-1.Контрольтаперевіркадекларацій1.Національ… / API: …,банківданих.Стаття48.Стаття49.Стаття50./--/Стаття51.Стаття51-1.Контрольтаперевіркадекларацій1.Націо…"
+   }
   },
   {
    "ed": "20261023",
@@ -1818,7 +2243,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-06T06:22:39+00:00",
+    "api_sha256": "c4ea89d1ab36cb7c114497bae22e86d776f70c914928cbf3d5641c585e7a48ea",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …,банківданих.Стаття48.Стаття49.Стаття50.Стаття51.Стаття51-1.Контрольтаперевіркадекларацій1.Національ… / API: …,банківданих.Стаття48.Стаття49.Стаття50./--/Стаття51.Стаття51-1.Контрольтаперевіркадекларацій1.Націо…"
+   }
   },
   {
    "ed": "20261128",
@@ -1881,7 +2314,15 @@
    "text_status": "legacy_unverified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-06T06:22:49+00:00",
+    "api_sha256": "55168ff73376744c5429b9f6543b52dc7183d5f3562d2529993388bd68bff6a3",
+    "zbih_zmistu": false,
+    "vtracheni_indeksy": [],
+    "rozbizhnist": "старий: …,банківданих.Стаття48.Стаття49.Стаття50.Стаття51.Стаття51-1.Контрольтаперевіркадекларацій1.Національ… / API: …,банківданих.Стаття48.Стаття49.Стаття50./--/Стаття51.Стаття51-1.Контрольтаперевіркадекларацій1.Націо…"
+   }
   },
   {
    "ed": "30000101",
