@@ -26,6 +26,13 @@
 * старі офіційні номери підстав зберігаються; нові номери беруться з картки акта-підстави,
   а не виводяться евристично із суфікса nreg.
 
+v4.2.2 (10.12.2026) додає:
+* відновлення верхніх індексів за HTML API: діапазони («статтями 43-1-43-10») і римські номери
+  («Розділ XII-1»); якщо TXT і HTML різняться лише в примітках у фігурних дужках (TXT API губить
+  посилання на ВВР у переліку змін), береться текст HTML з відновленими дефісами (api_text_fix.osnova «html»);
+* позначки про втрату індексів, поставлені попередніми версіями, verify --repair --include-legacy
+  (щоденна порція) і --api-text-issue перевіряють один раз; api_check.versiia — версія перевірки.
+
 v4.2.0 (29.11.2026) додає:
 * дата з HTTP-заголовка DocumentDate — за київським часом, а не за GMT: портал повертає дату редакції
   разом із поточним часом доби, і з 00:00 до ~03:00 за Києвом дата за GMT — попередній день (раніше
@@ -127,7 +134,7 @@ except ImportError as exc:  # pragma: no cover - runtime diagnostic
 
 DATA_HOST = "https://data.rada.gov.ua"
 PUBLIC_HOST = "https://zakon.rada.gov.ua"
-VERSION = "4.2.1"
+VERSION = "4.2.2"
 USER_AGENT = "OpenData"
 DOC_UPDATE_URL = f"{DATA_HOST}/ogd/zak/laws/data/csv/doc-update.txt"
 PODIA_URL = f"{DATA_HOST}/ogd/zak/laws/data/csv/podia.txt"
@@ -526,7 +533,9 @@ def legacy_matches_api(old_body: str, new_body: str) -> tuple[bool, str]:
 
 
 # v4.1.9: відновлення верхніх індексів за HTML API (.htm) тієї самої редакції.
-_HTML_SUP_RE = re.compile(r"(?<![\d.\-/])(\d{1,4}) - (\d{1,2})(?![\d\-])")
+# «15 - 1», «43 - 1-43 - 10» (діапазон), «V - 1», «XII - 1» (розділ з римським номером). Хибна позначка
+# безпечна: дефіс вставляється, лише якщо в TXT на цьому місці цифри злиті, а решта збігається символ у символ.
+_HTML_SUP_RE = re.compile(r"(?<=[0-9IVXLCІХ]) - (?=\d)")
 _HTML_TEXT_FROM_RE = re.compile(r"^Текст документа від (\d{2}\.\d{2}\.\d{4})")
 
 
@@ -555,28 +564,32 @@ def html_text_lines(doc: str) -> tuple[list[str], dict[str, str]]:
 
 
 def restore_superscripts_from_html(txt_body: str, html_doc: str, *, nreg: str | None = None,
-                                   ed: str | None = None) -> tuple[str | None, int, str]:
-    """Вставляє в текст TXT API дефіси верхніх індексів («151» → «15-1») за HTML API тієї самої редакції.
+                                   ed: str | None = None) -> tuple[str | None, int, str, str]:
+    """Відновлює дефіси верхніх індексів («151» → «15-1») за HTML API тієї самої редакції.
 
-    У HTML позначення з верхнім індексом записане як «15 - 1». Текст TXT лишається без інших змін
-    (рядки, пробіли, апострофи). Приймається лише тоді, коли без цих дефісів і пробілів HTML збігається
-    з TXT символ у символ. Повертає (відновлений текст | None, кількість вставлених дефісів, причина відмови)."""
+    У HTML позначення з верхнім індексом записане як «15 - 1» («43 - 1-43 - 10», «XII - 1»).
+    Основний спосіб (osnova «txt»): дефіси вставляються в текст TXT, інше в ньому не змінюється; приймається,
+    лише коли без цих дефісів і пробілів HTML збігається з TXT символ у символ.
+    v4.2.2 (osnova «html»): якщо HTML і TXT розходяться лише в примітках у фігурних дужках (TXT API губить
+    частину посилань на ВВР у переліку змін), береться текст HTML з відновленими дефісами.
+    Повертає (текст | None, кількість позначень, причина відмови, osnova)."""
     lines, meta = html_text_lines(html_doc)
     if not lines:
-        return None, 0, "у HTML немає рядка «Текст документа від …»"
+        return None, 0, "у HTML немає рядка «Текст документа від …»", ""
     if nreg and meta.get("nreg") and meta["nreg"] != nreg:
-        return None, 0, f"HTML належить іншому акту ({meta['nreg']})"
+        return None, 0, f"HTML належить іншому акту ({meta['nreg']})", ""
     if ed and not ed.startswith("3000"):
         want = date_display(edition_date(ed) or ed)
         if meta.get("tekst_vid") != want:
-            return None, 0, f"HTML містить текст від {meta.get('tekst_vid')}, а не {want}"
-    marked = _HTML_SUP_RE.sub("\\1\x00\\2", "\n".join(lines))
+            return None, 0, f"HTML містить текст від {meta.get('tekst_vid')}, а не {want}", ""
+    marked = _HTML_SUP_RE.sub("\x00", "\n".join(lines))
 
     def nc(c: str) -> str:
         return "'" if c in "’ʼ`´" else c
     fm = [nc(c) for c in marked if not c.isspace()]
     out: list[str] = []
     j = inserted = 0
+    why = ""
     for pos, c in enumerate(txt_body):
         if c.isspace():
             out.append(c)
@@ -590,14 +603,29 @@ def restore_superscripts_from_html(txt_body: str, html_doc: str, *, nreg: str | 
             inserted += 1
         if j >= len(fm) or fm[j] != nc(c):
             ctx = " ".join(txt_body[max(0, pos - 40):pos + 40].split())
-            return None, 0, f"зміст HTML відрізняється від TXT біля «{ctx}»"
+            why = f"зміст HTML відрізняється від TXT біля «{ctx}»"
+            break
         out.append(c)
         j += 1
-    if j != len(fm):
-        return None, 0, "HTML довший за TXT (зміст відрізняється в кінці)"
-    if not inserted:
-        return None, 0, "у HTML немає верхніх індексів, яких бракує в TXT"
-    return "".join(out), inserted, ""
+    else:
+        if j != len(fm):
+            why = "HTML довший за TXT (зміст відрізняється в кінці)"
+    if not why:
+        if not inserted:
+            return None, 0, "у HTML немає верхніх індексів, яких бракує в TXT", ""
+        return "".join(out), inserted, "", "txt"
+
+    def core(x: str) -> str:
+        return _flat_content(x, drop_notes=True).replace("-", "")
+    # Межі посилань <a> лишають пробіл перед розділовими знаками («08.04.99 }»): прибрати.
+    html_body = re.sub(r" +([,.;:)}\]])", r"\1", marked.replace("\x00", "-"))
+    html_body = re.sub(r"([({\[]) +", r"\1", html_body)
+    if core(html_body) != core(txt_body):
+        return None, 0, why + " (і поза примітками)", ""
+    n = marked.count("\x00")
+    if not n:
+        return None, 0, "у HTML немає верхніх індексів", ""
+    return html_body, n, "", "html"
 
 
 def html_superscript_fix(client: "RadaHTTP", nreg: str, ed: str | None, prefix: str, txt_body: str,
@@ -626,10 +654,11 @@ def html_superscript_fix(client: "RadaHTTP", nreg: str, ed: str | None, prefix: 
             report["blocked"] = client.blocked
         return None, report
     report["dzherelo"] = f"{DATA_HOST}/{hprefix}/show/{encode_nreg(nreg)}{'/ed' + ed if ed else ''}.htm"
-    fixed, n, why = restore_superscripts_from_html(txt_body, doc, nreg=nreg, ed=ed)
+    fixed, n, why, osnova = restore_superscripts_from_html(txt_body, doc, nreg=nreg, ed=ed)
     if fixed is None:
         report["problem"] = why
         return None, report
+    report["osnova"] = osnova  # txt — текст TXT з дефісами; html — текст HTML (TXT відрізнявся лише в примітках)
     still = superscript_loss(reference, fixed) if reference else []
     if still:
         report["problem"] = "і в HTML бракує верхніх індексів (" + ", ".join(still[:5]) + ")"
@@ -2166,7 +2195,7 @@ def sync_one(client: RadaHTTP, root: Path, row: dict[str, str],
                                               + " у попередній редакції записані через дефіс); номери з верхніми "
                                               "індексами звіряти із сайтом")
                     info["api_check"] = {"checked_at": fix.get("checked_at", ""), "api_sha256": digest,
-                                         "vtracheni_indeksy": lost[:10], "html": str(fix.get("problem", ""))[:300]}
+                                         "vtracheni_indeksy": lost[:10], "versiia": VERSION, "html": str(fix.get("problem", ""))[:300]}
                 else:
                     info.pop("api_text_issue", None)
                     info.pop("api_check", None)
@@ -2659,16 +2688,31 @@ def run_verify(args: argparse.Namespace) -> int:
     targets = [(n, it) for n, it in problems if it["state"] in ("corrupt", "date_mismatch", "missing")]
     if args.include_legacy:
         targets += [(r["nreg"], it) for r in report for it in r["items"] if it["state"] == "legacy_unverified"]
-    if getattr(args, "api_text_issue", False):
+    if getattr(args, "api_text_issue", False) or args.include_legacy:
+        # v4.2.2: і з --include-legacy — щоденна порція сама один раз перевіряє позначки попередніх версій.
         # v4.1.9: повторна перевірка редакцій з позначкою api_text_issue (старий текст залишено або
         # збережено текст API з втратою верхніх індексів) — з відновленням індексів за HTML API.
         seen = {(n, it["ed"]) for n, it in targets}
+        n_before = len(targets)
         for r in report:
             c = _load_old_card(root, r["nreg"]) or {}
-            flagged = {x.get("ed") for x in c.get("redaktsii", []) if x.get("api_text_issue")}
+            # v4.2.2: лише втрата верхніх індексів (розбіжність змісту HTML не виправляє) і лише ті, що цією
+            # версією ще не перевірялися — щоб після зупинки за бюджетом наступний запуск не починав спочатку.
+            flagged = {x.get("ed") for x in c.get("redaktsii", [])
+                       if "верхні індекси" in (x.get("api_text_issue") or "")
+                       and ((x.get("api_check") or {}).get("versiia") != VERSION or getattr(args, "force", False))}
             targets += [(r["nreg"], it) for it in r["items"]
                         if it["ed"] in flagged and it["state"] in ("legacy_unverified", "verified")
                         and (r["nreg"], it["ed"]) not in seen]
+        recheck = {(n, it["ed"]) for n, it in targets[n_before:]}
+        # Ті самі редакції, що вже потрапили до цілей через --include-legacy: перевірити повторно теж.
+        for r in report:
+            c = _load_old_card(root, r["nreg"]) or {}
+            recheck |= {(r["nreg"], x.get("ed")) for x in c.get("redaktsii", [])
+                        if "верхні індекси" in (x.get("api_text_issue") or "")
+                        and (x.get("api_check") or {}).get("versiia") != VERSION}
+    else:
+        recheck = set()
     if not targets:
         print("Відновлювати нічого.")
         return 1 if missing_cards else 0
@@ -2692,7 +2736,7 @@ def run_verify(args: argparse.Namespace) -> int:
                 skipped += 1
                 continue
             if (it["state"] == "legacy_unverified" and info is not None and info.get("api_text_issue")
-                    and not getattr(args, "force", False) and not getattr(args, "api_text_issue", False)):
+                    and not getattr(args, "force", False) and (nreg, it["ed"]) not in recheck):
                 print(f"{nreg} {it['ed']}: текст API раніше визнано неточним ({info['api_text_issue'][:80]}…); "
                       "пропущено (повторно — лише з --force)")
                 skipped += 1
@@ -2749,7 +2793,7 @@ def run_verify(args: argparse.Namespace) -> int:
                         info["api_text_issue"] = issue + "; залишено текст браузерного імпорту, звірити із сайтом"
                         info["api_check"] = {"checked_at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
                                              "api_sha256": digest, "zbih_zmistu": same,
-                                             "vtracheni_indeksy": lost[:10], "rozbizhnist": why[:400]}
+                                             "vtracheni_indeksy": lost[:10], "versiia": VERSION, "rozbizhnist": why[:400]}
                         if html_note:
                             info["api_check"]["html"] = html_note[2:][:300]
                         atomic_write(root / "akty" / slug(nreg) / "kartka.json",
@@ -2772,7 +2816,7 @@ def run_verify(args: argparse.Namespace) -> int:
                     info["api_text_issue"] = ("TXT API втрачає верхні індекси (" + ", ".join(lost[:5])
                                               + "); номери з верхніми індексами звіряти із сайтом")
                     info["api_check"] = {"checked_at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
-                                         "api_sha256": digest, "vtracheni_indeksy": lost[:10],
+                                         "api_sha256": digest, "vtracheni_indeksy": lost[:10], "versiia": VERSION,
                                          "html": str(fix.get("problem", ""))[:300]}
                     print(f"{nreg} {it['ed']}: [УВАГА] у тексті API втрачено верхні індекси ({', '.join(lost[:5])}); "
                           f"HTML API: {fix.get('problem', '')}")
@@ -3130,8 +3174,8 @@ def build_parser() -> argparse.ArgumentParser:
     ver.add_argument("--force", action="store_true",
                      help="з --repair --include-legacy: повторно перевірити редакції з позначкою api_text_issue")
     ver.add_argument("--api-text-issue", action="store_true",
-                     help="з --repair: повторно перевірити всі редакції з позначкою api_text_issue "
-                          "(верхні індекси — з HTML API тієї самої редакції)")
+                     help="з --repair: повторно перевірити редакції з позначкою про втрату верхніх індексів, "
+                          "ще не перевірені цією версією (індекси — з HTML API тієї самої редакції)")
     an = sub.add_parser("anomaly", help="перевірити некоректний ідентифікатор редакції через TXT API")
     an.add_argument("--nreg", required=True)
     an.add_argument("--raw", required=True, help="сирий ідентифікатор, напр. 201301186")

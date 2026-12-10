@@ -74,25 +74,34 @@ def card(root):
     return json.loads((root / "akty" / NREG / "kartka.json").read_text(encoding="utf-8"))
 
 
+def forget_version(root):
+    """Позначка, ніби поставлена попередньою версією (до 4.2.2 поля versiia не було)."""
+    c = card(root)
+    for e in c["redaktsii"]:
+        (e.get("api_check") or {}).pop("versiia", None)
+    (root / "akty" / NREG / "kartka.json").write_text(json.dumps(c, ensure_ascii=False), encoding="utf-8")
+
+
 def body_of(root, ed="20200101"):
     return S.split_text_file((root / "akty" / NREG / "red" / f"{ed}.txt").read_text(encoding="utf-8"))[1]
 
 
 class TestRestore(unittest.TestCase):
     def test_restores_only_superscripts(self):
-        fixed, n, why = S.restore_superscripts_from_html(LOST, html_page(SAME, "20200101"), nreg=NREG, ed="20200101")
+        fixed, n, why, osnova = S.restore_superscripts_from_html(LOST, html_page(SAME, "20200101"), nreg=NREG, ed="20200101")
+        self.assertEqual(osnova, "txt")
         self.assertEqual(why, "")
         self.assertEqual(n, 2)
         self.assertEqual(fixed, SAME)  # апостроф і рядки — як у TXT; діапазон 15-17 не зачеплено
 
     def test_txt_dash_already_present(self):
-        fixed, n, why = S.restore_superscripts_from_html(SAME, html_page(SAME, "20200101"))
+        fixed, n, why, _ = S.restore_superscripts_from_html(SAME, html_page(SAME, "20200101"))
         self.assertIsNone(fixed)
         self.assertIn("немає верхніх індексів", why)
 
     def test_content_difference_rejected(self):
         other = LOST.replace("Суддя", "Особа")
-        fixed, _, why = S.restore_superscripts_from_html(other, html_page(SAME, "20200101"))
+        fixed, _, why, _ = S.restore_superscripts_from_html(other, html_page(SAME, "20200101"))
         self.assertIsNone(fixed)
         self.assertIn("відрізняється", why)
 
@@ -146,6 +155,7 @@ class TestRepairWithHtml(unittest.TestCase):
                    headers={"DocumentDate": http_date_for("20200101")})
         rc, out = repair(root, client)  # без прапорця — пропущено
         self.assertIn("пропущено", out)
+        forget_version(root)
         rc, out = repair(root, client, api_text_issue=True, include_legacy=False)
         self.assertEqual(rc, 0, out)
         e = card(root)["redaktsii"][0]
@@ -174,6 +184,7 @@ class TestSyncNewEditionHtml(unittest.TestCase):
         self.assertIn("api_text_issue", next(x for x in card(root)["redaktsii"] if x["ed"] == "20210101"))
         sess.route(htm_url(NREG, "20210101"), body=html_page(SAME, "20210101"),
                    headers={"DocumentDate": http_date_for("20210101")})
+        forget_version(root)
         rc, out = repair(root, client, api_text_issue=True, include_legacy=False)
         e = next(x for x in card(root)["redaktsii"] if x["ed"] == "20210101")
         self.assertNotIn("api_text_issue", e, out)
