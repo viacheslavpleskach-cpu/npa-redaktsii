@@ -26,6 +26,13 @@
 * старі офіційні номери підстав зберігаються; нові номери беруться з картки акта-підстави,
   а не виводяться евристично із суфікса nreg.
 
+v4.2.3 (10.12.2026) додає:
+* порівняння старого тексту з TXT API (legacy_matches_api) не зважає на розмітку TXT API, якої немає на
+  сторінці сайту: межі «/-…-/», рамки таблиць «|», номери актів у посиланнях «( 254к/96-ВР )», HTML-сутності;
+* HTML-сутності в тексті TXT API («Зп&sdot;Кс») записуються символами (clean_plain_text);
+* щоденна порція один раз повторно перевіряє позначки api_text_issue (і втрата індексів, і розбіжність змісту),
+  поставлені версіями до 4.2.3 (API_ISSUE_RECHECK_FROM); позначку, записану власником вручну, не перезаписує.
+
 v4.2.2 (10.12.2026) додає:
 * відновлення верхніх індексів за HTML API: діапазони («статтями 43-1-43-10») і римські номери
   («Розділ XII-1»); якщо TXT і HTML різняться лише в примітках у фігурних дужках (TXT API губить
@@ -134,7 +141,7 @@ except ImportError as exc:  # pragma: no cover - runtime diagnostic
 
 DATA_HOST = "https://data.rada.gov.ua"
 PUBLIC_HOST = "https://zakon.rada.gov.ua"
-VERSION = "4.2.2"
+VERSION = "4.2.3"
 USER_AGENT = "OpenData"
 DOC_UPDATE_URL = f"{DATA_HOST}/ogd/zak/laws/data/csv/doc-update.txt"
 PODIA_URL = f"{DATA_HOST}/ogd/zak/laws/data/csv/podia.txt"
@@ -438,8 +445,13 @@ def decode_text(raw: bytes, *, preferred: str = "utf-8") -> str:
     return raw.decode("utf-8", errors="replace").replace("\ufeff", "")
 
 
+_ENTITY_RE = re.compile(r"&(?:[a-zA-Z]{2,8}|#\d{2,5});")
+
+
 def clean_plain_text(text: str) -> str:
     # Не нормалізуємо апострофи, пробіли чи юридичний текст; лише EOL/BOM.
+    # v4.2.3: HTML-сутності, які TXT API лишає в тексті («Зп&sdot;Кс»), — символами («Зп⋅Кс»).
+    text = _ENTITY_RE.sub(lambda m: html.unescape(m.group(0)), text)
     return text.replace("\r\n", "\n").replace("\r", "\n").strip()
 
 
@@ -482,9 +494,17 @@ def superscript_loss(reference: str, new: str, limit: int = 20) -> list[str]:
     return lost
 
 
+_NREG_REF_RE = re.compile(r"\( [^()\s]*\d[^()\s]* \)")
+
+
 def _flat_content(text: str, drop_notes: bool = True) -> str:
     t = re.sub(r"[’ʼ`´]", "'", text.replace("\r\n", "\n")).replace("\u00a0", " ")
     t = t.replace("/*", " ").replace("*/", " ")
+    # v4.2.3: розмітка TXT API, якої немає на сторінці сайту: межі «/-…-/» (текст чи примітка, зміни до яких
+    # внести неможливо), рамки таблиць «|», номери актів у посиланнях «( 254к/96-ВР )», HTML-сутності.
+    t = _ENTITY_RE.sub(lambda m: html.unescape(m.group(0)), t)
+    t = _NREG_REF_RE.sub(" ", t)
+    t = re.sub(r"(?<!\d)/-|-/(?!\d)", " ", t).replace("|", " ")
     lines = []
     for line in t.split("\n"):
         ln = " ".join(line.split())
@@ -665,6 +685,32 @@ def html_superscript_fix(client: "RadaHTTP", nreg: str, ed: str | None, prefix: 
         return None, report
     report["vidnovleno_indeksiv"] = n
     return fixed, report
+
+
+# v4.2.3: позначки api_text_issue, поставлені версіями до цієї, щоденна порція перевіряє повторно один раз.
+API_ISSUE_RECHECK_FROM = (4, 2, 3)
+
+
+def _version_tuple(v: str | None) -> tuple[int, ...]:
+    try:
+        return tuple(int(x) for x in (v or "0").split("."))
+    except ValueError:
+        return (0,)
+
+
+def needs_issue_recheck(entry: dict[str, Any]) -> bool:
+    """Чи перевірити редакцію з позначкою api_text_issue повторно: втрата верхніх індексів або розбіжність змісту,
+    позначка поставлена версією, старшою за API_ISSUE_RECHECK_FROM."""
+    issue = entry.get("api_text_issue") or ""
+    if "верхні індекси" not in issue and "зміст TXT API відрізняється" not in issue:
+        return False
+    return _version_tuple((entry.get("api_check") or {}).get("versiia")) < API_ISSUE_RECHECK_FROM
+
+
+def keep_issue_text(info: dict[str, Any], auto_text: str) -> str:
+    """Текст позначки: позначку, яку власник записав вручну (без api_check), не перезаписувати."""
+    prev = info.get("api_text_issue")
+    return prev if prev and not info.get("api_check") else auto_text
 
 
 def previous_text(root: Path, nreg: str, editions: list[dict[str, Any]], ed: str) -> str | None:
@@ -2699,8 +2745,8 @@ def run_verify(args: argparse.Namespace) -> int:
             # v4.2.2: лише втрата верхніх індексів (розбіжність змісту HTML не виправляє) і лише ті, що цією
             # версією ще не перевірялися — щоб після зупинки за бюджетом наступний запуск не починав спочатку.
             flagged = {x.get("ed") for x in c.get("redaktsii", [])
-                       if "верхні індекси" in (x.get("api_text_issue") or "")
-                       and ((x.get("api_check") or {}).get("versiia") != VERSION or getattr(args, "force", False))}
+                       if needs_issue_recheck(x)
+                       or ("верхні індекси" in (x.get("api_text_issue") or "") and getattr(args, "force", False))}
             targets += [(r["nreg"], it) for it in r["items"]
                         if it["ed"] in flagged and it["state"] in ("legacy_unverified", "verified")
                         and (r["nreg"], it["ed"]) not in seen]
@@ -2708,9 +2754,7 @@ def run_verify(args: argparse.Namespace) -> int:
         # Ті самі редакції, що вже потрапили до цілей через --include-legacy: перевірити повторно теж.
         for r in report:
             c = _load_old_card(root, r["nreg"]) or {}
-            recheck |= {(r["nreg"], x.get("ed")) for x in c.get("redaktsii", [])
-                        if "верхні індекси" in (x.get("api_text_issue") or "")
-                        and (x.get("api_check") or {}).get("versiia") != VERSION}
+            recheck |= {(r["nreg"], x.get("ed")) for x in c.get("redaktsii", []) if needs_issue_recheck(x)}
     else:
         recheck = set()
     if not targets:
@@ -2790,7 +2834,8 @@ def run_verify(args: argparse.Namespace) -> int:
                             "зміст TXT API відрізняється від тексту браузерного імпорту"
                     print(f"{nreg} {it['ed']}: залишено старий текст — {issue}{html_note}" + (f"; {why[:220]}" if why else ""))
                     if info is not None:
-                        info["api_text_issue"] = issue + "; залишено текст браузерного імпорту, звірити із сайтом"
+                        info["api_text_issue"] = keep_issue_text(
+                            info, issue + "; залишено текст браузерного імпорту, звірити із сайтом")
                         info["api_check"] = {"checked_at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
                                              "api_sha256": digest, "zbih_zmistu": same,
                                              "vtracheni_indeksy": lost[:10], "versiia": VERSION, "rozbizhnist": why[:400]}
@@ -2813,8 +2858,8 @@ def run_verify(args: argparse.Namespace) -> int:
                         body, source, lost, fix_report = fixed_body, source + "+html-api", [], fix
                         digest = hashlib.sha256(body.encode("utf-8")).hexdigest()
                 if lost:
-                    info["api_text_issue"] = ("TXT API втрачає верхні індекси (" + ", ".join(lost[:5])
-                                              + "); номери з верхніми індексами звіряти із сайтом")
+                    info["api_text_issue"] = keep_issue_text(info, ("TXT API втрачає верхні індекси (" + ", ".join(lost[:5])
+                                              + "); номери з верхніми індексами звіряти із сайтом"))
                     info["api_check"] = {"checked_at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
                                          "api_sha256": digest, "vtracheni_indeksy": lost[:10], "versiia": VERSION,
                                          "html": str(fix.get("problem", ""))[:300]}
