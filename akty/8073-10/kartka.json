@@ -2864,29 +2864,19 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "TXT API втрачає верхні індекси (14-1, 14-2, 14-3, 24-1, 27-1); залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-11-30T05:57:47+00:00",
-    "api_sha256": "ca0d0971af6b391934e34a7d0af88ebdc98d533408846978726d41e91bac979d",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [
-     "14-1",
-     "14-2",
-     "14-3",
-     "24-1",
-     "27-1",
-     "30-1",
-     "31-1",
-     "32-1",
-     "39-1",
-     "40-1"
-    ],
-    "rozbizhnist": "старий: …вуютьсязаходивпливу,передбаченістаттею24-1цьогоКодексу.Уразівчиненняособамивікомвідшістнадцятидовісі… / API: …вуютьсязаходивпливу,передбаченістаттею241цьогоКодексу.Уразівчиненняособамивікомвідшістнадцятидовісім…",
-    "html": "HTML API: зміст HTML відрізняється від TXT біля «ідеозапису), встановлюються статтями 2791-2798 цього Кодексу. {Стаття 33 із змін»"
+   "sha256": "deaa8f3285b88fa265280fa2f82be9c30e9563c72e659d3d5beaed1ccad093d1",
+   "document_date": "20261115",
+   "text_source": "txt-api+html-api",
+   "api_text_fix": {
+    "checked_at": "2026-12-11T06:04:29+00:00",
+    "txt_sha256": "ca0d0971af6b391934e34a7d0af88ebdc98d533408846978726d41e91bac979d",
+    "dzherelo": "https://data.rada.gov.ua/laws/show/8073-10/ed20261115.htm",
+    "osnova": "html",
+    "vidnovleno_indeksiv": 1850
    }
   },
   {

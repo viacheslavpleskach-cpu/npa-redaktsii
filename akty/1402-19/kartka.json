@@ -884,11 +884,20 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "TXT API втрачає верхні індекси (напр. «Стаття 151» замість «Стаття 15-1»); залишено текст браузерного імпорту (24.11.2026)"
+   "sha256": "2ece42c9c2ab761ae32fc521c90fbf3945f20daf48cd2a00bae6e5b13f6a736c",
+   "document_date": "20260625",
+   "text_source": "txt-api+html-api",
+   "api_text_fix": {
+    "checked_at": "2026-12-11T05:54:29+00:00",
+    "txt_sha256": "ff24e44edaad919beacd0e38295188740b17cc9367a370f6668e58334892ab03",
+    "dzherelo": "https://data.rada.gov.ua/laws/show/1402-19/ed20260625.htm",
+    "osnova": "txt",
+    "vidnovleno_indeksiv": 88
+   }
   }
  ],
  "podii": [

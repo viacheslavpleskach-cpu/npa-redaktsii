@@ -1036,28 +1036,19 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "TXT API втрачає верхні індекси (11-1, 27-1, 105-1, 158-1, 303-1); залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-11-26T06:42:25+00:00",
-    "api_sha256": "525a9ff965828e5abe93022c30ac47c383bdd080f219e758842caeb62d79058a",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [
-     "11-1",
-     "27-1",
-     "105-1",
-     "158-1",
-     "303-1",
-     "304-1",
-     "309-1",
-     "330-1",
-     "360-1",
-     "360-2"
-    ],
-    "rozbizhnist": "старий: …нтересамособи,якувінпредставляє.Стаття11-1.Автоматизованасистемадокументообігусуду1.Усудіфункціонуєа… / API: …нтересамособи,якувінпредставляє.Стаття111.Автоматизованасистемадокументообігусуду1.Усудіфункціонуєав…"
+   "sha256": "14e7cb31eec614ac69cca35ce083068f73f70c83607fa8441978c1c34b260a98",
+   "document_date": "20130811",
+   "text_source": "txt-api+html-api",
+   "api_text_fix": {
+    "checked_at": "2026-12-11T05:57:57+00:00",
+    "txt_sha256": "525a9ff965828e5abe93022c30ac47c383bdd080f219e758842caeb62d79058a",
+    "dzherelo": "https://data.rada.gov.ua/laws/show/1618-15/ed20130811.htm",
+    "osnova": "html",
+    "vidnovleno_indeksiv": 78
    }
   },
   {
@@ -1076,28 +1067,19 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "TXT API втрачає верхні індекси (11-1, 27-1, 105-1, 158-1, 303-1); залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-11-26T06:42:35+00:00",
-    "api_sha256": "9f731f3c4f8fa09ad9017330dcc554bda9b52fae4ece89e28ba12af969311e93",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [
-     "11-1",
-     "27-1",
-     "105-1",
-     "158-1",
-     "303-1",
-     "304-1",
-     "309-1",
-     "330-1",
-     "360-1",
-     "360-2"
-    ],
-    "rozbizhnist": "старий: …нтересамособи,якувінпредставляє.Стаття11-1.Автоматизованасистемадокументообігусуду1.Усудіфункціонуєа… / API: …нтересамособи,якувінпредставляє.Стаття111.Автоматизованасистемадокументообігусуду1.Усудіфункціонуєав…"
+   "sha256": "916b07924a0cc1f1bbd6ae157eae536fcea2fdd38e5df00bd8bf90102ed86269",
+   "document_date": "20140122",
+   "text_source": "txt-api+html-api",
+   "api_text_fix": {
+    "checked_at": "2026-12-11T05:58:16+00:00",
+    "txt_sha256": "9f731f3c4f8fa09ad9017330dcc554bda9b52fae4ece89e28ba12af969311e93",
+    "dzherelo": "https://data.rada.gov.ua/laws/show/1618-15/ed20140122.htm",
+    "osnova": "html",
+    "vidnovleno_indeksiv": 78
    }
   },
   {
@@ -1116,28 +1098,19 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "TXT API втрачає верхні індекси (11-1, 27-1, 105-1, 158-1, 303-1); залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-11-26T06:42:43+00:00",
-    "api_sha256": "8549bd06269dae600bba64545fb45441c84444dd2edb53ef6e15d85c0202b5b6",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [
-     "11-1",
-     "27-1",
-     "105-1",
-     "158-1",
-     "303-1",
-     "304-1",
-     "309-1",
-     "330-1",
-     "360-1",
-     "360-2"
-    ],
-    "rozbizhnist": "старий: …нтересамособи,якувінпредставляє.Стаття11-1.Автоматизованасистемадокументообігусуду1.Усудіфункціонуєа… / API: …нтересамособи,якувінпредставляє.Стаття111.Автоматизованасистемадокументообігусуду1.Усудіфункціонуєав…"
+   "sha256": "72579c6680538efbdc0086db2eb49c12b586b9a9ff2378013e0d7588f1931600",
+   "document_date": "20140202",
+   "text_source": "txt-api+html-api",
+   "api_text_fix": {
+    "checked_at": "2026-12-11T05:58:35+00:00",
+    "txt_sha256": "8549bd06269dae600bba64545fb45441c84444dd2edb53ef6e15d85c0202b5b6",
+    "dzherelo": "https://data.rada.gov.ua/laws/show/1618-15/ed20140202.htm",
+    "osnova": "html",
+    "vidnovleno_indeksiv": 78
    }
   },
   {
@@ -2998,10 +2971,11 @@
    "snapshot_only": false,
    "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
    "api_check": {
-    "checked_at": "2026-11-26T06:53:50+00:00",
+    "checked_at": "2026-12-11T05:58:55+00:00",
     "api_sha256": "e00735bb9bd3b22f241410a6bb912630b971f80132d76c05a799347775c49e45",
     "zbih_zmistu": false,
     "vtracheni_indeksy": [],
+    "versiia": "4.2.3",
     "rozbizhnist": "старий: …ливостісамостійногоотриманняцьогодоказу.3.Уразізадоволенняклопотаннясудсвоєюухвалоювитребовуєвідпові… / API: …ливостісамостійногоотриманняцьогодоказу.Клопотанняпровитребуваннясудомдоказівнеможестосуватисявитреб…"
    }
   }

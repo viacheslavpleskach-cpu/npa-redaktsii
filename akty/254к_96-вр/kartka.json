@@ -230,11 +230,20 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "TXT API втрачає верхні індекси (напр. «Стаття 151» замість «Стаття 15-1»); залишено текст браузерного імпорту (24.11.2026)"
+   "sha256": "685328a370c21430217b022aa5eea1b987e3428822a31b038d0f7d9d3ad969ee",
+   "document_date": "20200101",
+   "text_source": "txt-api+html-api",
+   "api_text_fix": {
+    "checked_at": "2026-12-11T05:54:06+00:00",
+    "txt_sha256": "a47ee5651ab63c76961c4bd2c1152fccf0a583a106523fb9f40e136aedcb6d83",
+    "dzherelo": "https://data.rada.gov.ua/laws/show/254%D0%BA/96-%D0%B2%D1%80/ed20200101.htm",
+    "osnova": "txt",
+    "vidnovleno_indeksiv": 28
+   }
   }
  ],
  "podii": [
