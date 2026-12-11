@@ -33,7 +33,7 @@ class TestMarkup(unittest.TestCase):
         self.assertTrue(S.needs_issue_recheck({"api_text_issue": "TXT API втрачає верхні індекси (1-1)",
                                                "api_check": {"versiia": "4.2.2"}}))
         self.assertFalse(S.needs_issue_recheck({"api_text_issue": "TXT API втрачає верхні індекси (1-1)",
-                                                "api_check": {"versiia": "4.2.3"}}))
+                                                "api_check": {"versiia": ".".join(map(str, S.API_ISSUE_RECHECK_FROM))}}))
         self.assertFalse(S.needs_issue_recheck({"api_text_issue": "TXT API містить главу 41-1"}))
 
 

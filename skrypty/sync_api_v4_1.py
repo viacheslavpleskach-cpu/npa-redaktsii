@@ -26,6 +26,18 @@
 * старі офіційні номери підстав зберігаються; нові номери беруться з картки акта-підстави,
   а не виводяться евристично із суфікса nreg.
 
+v4.2.4 (11.12.2026) додає:
+* якщо TXT API відрізняється від старого тексту (зміст або втрачені верхні індекси), а текст HTML API тієї самої
+  редакції (той самий DocumentDate) збігається зі старим текстом без втрати індексів, зберігається текст HTML API
+  (text_source «html-api», api_text_fix.osnova «html-zbih-zi-starym»). Діагностика 11.12.2026: у КАС 2747-15,
+  КУпАП 80731-10, КПК 4651-17, КК 2341-14 (2012–2014) TXT API містить текст іншої редакції окремих статей або зайві
+  лапки, а HTML API постатейно збігається з текстом сайту;
+* verify --repair --include-legacy --nreg … --ed … --pryiniaty-api --prychyna «…»: прийняти текст API для однієї
+  редакції за рішенням власника (після звірки із сайтом), без порівняння зі старим текстом; рішення записується
+  в картку (pryiniato_vlasnykom);
+* позначки api_text_issue, поставлені версіями до 4.2.4, щоденна порція перевіряє повторно один раз;
+* HTML-відповідь редакції в межах одного запуску завантажується один раз.
+
 v4.2.3 (10.12.2026) додає:
 * порівняння старого тексту з TXT API (legacy_matches_api) не зважає на розмітку TXT API, якої немає на
   сторінці сайту: межі «/-…-/», рамки таблиць «|», номери актів у посиланнях «( 254к/96-ВР )», HTML-сутності;
@@ -141,7 +153,7 @@ except ImportError as exc:  # pragma: no cover - runtime diagnostic
 
 DATA_HOST = "https://data.rada.gov.ua"
 PUBLIC_HOST = "https://zakon.rada.gov.ua"
-VERSION = "4.2.3"
+VERSION = "4.2.4"
 USER_AGENT = "OpenData"
 DOC_UPDATE_URL = f"{DATA_HOST}/ogd/zak/laws/data/csv/doc-update.txt"
 PODIA_URL = f"{DATA_HOST}/ogd/zak/laws/data/csv/podia.txt"
@@ -687,8 +699,85 @@ def html_superscript_fix(client: "RadaHTTP", nreg: str, ed: str | None, prefix: 
     return fixed, report
 
 
+def html_edition_body(html_doc: str, *, nreg: str | None = None,
+                      ed: str | None = None) -> tuple[str | None, int, str]:
+    """v4.2.4: текст редакції з HTML API (з дефісами верхніх індексів). Повертає (текст | None, індексів, причина)."""
+    lines, meta = html_text_lines(html_doc)
+    if not lines:
+        return None, 0, "у HTML немає рядка «Текст документа від …»"
+    if nreg and meta.get("nreg") and meta["nreg"] != nreg:
+        return None, 0, f"HTML належить іншому акту ({meta['nreg']})"
+    if ed and not ed.startswith("3000"):
+        want = date_display(edition_date(ed) or ed)
+        if meta.get("tekst_vid") != want:
+            return None, 0, f"HTML містить текст від {meta.get('tekst_vid')}, а не {want}"
+    marked = _HTML_SUP_RE.sub("\x00", "\n".join(lines))
+    body = re.sub(r" +([,.;:)}\]])", r"\1", marked.replace("\x00", "-"))
+    body = re.sub(r"([({\[]) +", r"\1", body)
+    return body, marked.count("\x00"), ""
+
+
+def load_pryiniaty_api(root: Path) -> dict[tuple[str, str], str]:
+    """v4.2.4: dani/pryiniaty_api.json — редакції, для яких власник після звірки із сайтом прийняв текст API.
+
+    Формат: {"<nreg>": {"<ed>": "що звірено і коли"}}. Діє лише для редакцій зі старим текстом
+    (legacy_unverified); пошкоджений файл ігнорується з попередженням (нічого не приймається)."""
+    path = root / "dani" / "pryiniaty_api.json"
+    if not path.exists():
+        return {}
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+        out = {(str(n), str(ed)): str(why).strip() for n, eds in data.items() for ed, why in eds.items()}
+    except (ValueError, AttributeError, OSError) as exc:
+        print(f"⚠ dani/pryiniaty_api.json не прочитано ({exc}); рішення власника не застосовано")
+        return {}
+    return {k: v for k, v in out.items() if v}
+
+
+def html_text_for_legacy(client: "RadaHTTP", nreg: str, ed: str | None, prefix: str, old_body: str, *,
+                         expected_current_ed: str | None = None, allow_unversioned_current: bool = False,
+                         allow_conditional: bool = False) -> tuple[str | None, dict[str, Any]]:
+    """v4.2.4: текст HTML API тієї самої редакції замість неточного TXT API.
+
+    Приймається, лише якщо DocumentDate HTML-відповіді — та сама редакція, текст HTML збігається зі старим
+    текстом (legacy_matches_api) і відносно нього не втрачено верхніх індексів. Тобто два незалежні джерела
+    (старий текст сайту й HTML API) дають той самий зміст."""
+    report: dict[str, Any] = {"checked_at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
+                              "osnova": "html-zbih-zi-starym"}
+    try:
+        doc, hprefix, headers = client.fetch_edition_html(nreg, ed, prefix)
+        validate_document_date(headers, requested_ed=ed, expected_current_ed=expected_current_ed,
+                               allow_unversioned_current=allow_unversioned_current,
+                               allow_conditional=allow_conditional)
+    except BudgetExceeded as exc:
+        report["problem"] = f"бюджет трафіку: {exc}"
+        report["budget"] = True
+        return None, report
+    except SyncError as exc:
+        report["problem"] = f"{exc}"
+        if client.blocked:
+            report["blocked"] = client.blocked
+        return None, report
+    report["dzherelo"] = f"{DATA_HOST}/{hprefix}/show/{encode_nreg(nreg)}{'/ed' + ed if ed else ''}.htm"
+    body, n, why = html_edition_body(doc, nreg=nreg, ed=ed)
+    if body is None:
+        report["problem"] = why
+        return None, report
+    same, why = legacy_matches_api(old_body, body)
+    if not same:
+        report["problem"] = "зміст HTML теж відрізняється від старого тексту; " + why[:240]
+        return None, report
+    lost = superscript_loss(old_body, body)
+    if lost:
+        report["problem"] = "у HTML бракує верхніх індексів (" + ", ".join(lost[:5]) + ")"
+        return None, report
+    report["vidnovleno_indeksiv"] = n
+    return body, report
+
+
 # v4.2.3: позначки api_text_issue, поставлені версіями до цієї, щоденна порція перевіряє повторно один раз.
-API_ISSUE_RECHECK_FROM = (4, 2, 3)
+# v4.2.4: поріг піднято — новий спосіб (текст HTML API за збігу зі старим) перевіряє всі позначки ще раз.
+API_ISSUE_RECHECK_FROM = (4, 2, 4)
 
 
 def _version_tuple(v: str | None) -> tuple[int, ...]:
@@ -1503,7 +1592,16 @@ class RadaHTTP:
 
     def fetch_edition_html(self, nreg: str, ed: str | None,
                            preferred_prefix: str = "laws") -> tuple[str, str, dict[str, str]]:
-        """v4.1.9: HTML API (.htm) редакції — лише для відновлення верхніх індексів у тексті TXT."""
+        """v4.1.9: HTML API (.htm) редакції — для відновлення верхніх індексів у тексті TXT і (v4.2.4) як
+        текст редакції, коли TXT API неточний. v4.2.4: у межах запуску відповідь завантажується один раз."""
+        cache = self.__dict__.setdefault("_html_cache", {})
+        key = (nreg, ed, preferred_prefix)
+        if key not in cache:
+            cache[key] = self._fetch_edition_html(nreg, ed, preferred_prefix)
+        return cache[key]
+
+    def _fetch_edition_html(self, nreg: str, ed: str | None,
+                            preferred_prefix: str = "laws") -> tuple[str, str, dict[str, str]]:
         encoded = encode_nreg(nreg)
         suffix = f"/ed{ed}" if ed else ""
         prefixes = [preferred_prefix] + [p for p in ("laws", "rada") if p != preferred_prefix]
@@ -2731,10 +2829,31 @@ def run_verify(args: argparse.Namespace) -> int:
               + ". Спершу sync --nreg <номер>; інші цілі відновлюються як звичайно.")
 
     # --repair: лише явний запит; завантаження з перевіркою DocumentDate, атомарний запис.
-    targets = [(n, it) for n, it in problems if it["state"] in ("corrupt", "date_mismatch", "missing")]
-    if args.include_legacy:
+    accept = None
+    if getattr(args, "pryiniaty_api", False):
+        # v4.2.4: прийняти текст API для однієї редакції за рішенням власника.
+        if not (args.include_legacy and args.nreg and getattr(args, "ed", None) and getattr(args, "prychyna", None)):
+            print("--pryiniaty-api потребує --repair --include-legacy --nreg НОМЕР --ed РЕДАКЦІЯ --prychyna «…»")
+            return 2
+        want = str(args.ed).strip()
+        targets = [(r["nreg"], it) for r in report for it in r["items"]
+                   if it["ed"] == want and it["state"] == "legacy_unverified"]
+        if len(targets) != 1:
+            print(f"{args.nreg} {want}: редакції зі старим текстом (legacy_unverified) не знайдено — нічого не змінено")
+            return 2
+        accept = (targets[0][0], want)
+    else:
+        targets = [(n, it) for n, it in problems if it["state"] in ("corrupt", "date_mismatch", "missing")]
+    # v4.2.4: рішення власника «прийняти текст API» — з командного рядка або з dani/pryiniaty_api.json
+    # ({"<nreg>": {"<ed>": "що звірено і коли"}}), щоб щоденна порція NAS застосувала їх сама.
+    prychyny: dict[tuple[str, str], str] = {}
+    if accept is not None:
+        prychyny[accept] = str(args.prychyna)
+    elif args.include_legacy:
+        prychyny = load_pryiniaty_api(root)
+    if accept is None and args.include_legacy:
         targets += [(r["nreg"], it) for r in report for it in r["items"] if it["state"] == "legacy_unverified"]
-    if getattr(args, "api_text_issue", False) or args.include_legacy:
+    if accept is None and (getattr(args, "api_text_issue", False) or args.include_legacy):
         # v4.2.2: і з --include-legacy — щоденна порція сама один раз перевіряє позначки попередніх версій.
         # v4.1.9: повторна перевірка редакцій з позначкою api_text_issue (старий текст залишено або
         # збережено текст API з втратою верхніх індексів) — з відновленням індексів за HTML API.
@@ -2779,8 +2898,10 @@ def run_verify(args: argparse.Namespace) -> int:
                 print(f"{nreg} {ed}: умовна редакція — потрібен --include-conditional; пропущено")
                 skipped += 1
                 continue
+            accepted = (nreg, it["ed"]) in prychyny and it["state"] == "legacy_unverified"
+            prychyna = prychyny.get((nreg, it["ed"]), "")
             if (it["state"] == "legacy_unverified" and info is not None and info.get("api_text_issue")
-                    and not getattr(args, "force", False) and (nreg, it["ed"]) not in recheck):
+                    and not getattr(args, "force", False) and (nreg, it["ed"]) not in recheck and not accepted):
                 print(f"{nreg} {it['ed']}: текст API раніше визнано неточним ({info['api_text_issue'][:80]}…); "
                       "пропущено (повторно — лише з --force)")
                 skipped += 1
@@ -2806,7 +2927,32 @@ def run_verify(args: argparse.Namespace) -> int:
                 continue
             digest = hashlib.sha256(body.encode("utf-8")).hexdigest()
             text_path = root / "akty" / slug(nreg) / "red" / f"{it['ed']}.txt"
-            if it["state"] == "legacy_unverified" and text_path.exists():
+            if accepted:
+                # v4.2.4: власник звірив редакцію із сайтом і прийняв текст API; зміст зі старим не порівнюється.
+                old_body = split_text_file(text_path.read_bytes().decode("utf-8"))[1] if text_path.exists() else ""
+                lost = superscript_loss(old_body, body) if old_body else []
+                if lost:
+                    fixed_body, fix = html_superscript_fix(client, nreg, ed, prefix, body, None, **fetch_kw)
+                    if fix.get("budget") or fix.get("blocked"):
+                        print(f"ЗУПИНКА: {fix['problem']}")
+                        stopped = "бюджет трафіку" if fix.get("budget") else fix["blocked"]
+                        break
+                    if fixed_body is not None:
+                        body, source, fix_report = fixed_body, source + "+html-api", fix
+                        digest = hashlib.sha256(body.encode("utf-8")).hexdigest()
+                        lost = superscript_loss(old_body, body)
+                if info is not None:
+                    info["pryiniato_vlasnykom"] = {"data": dt.date.today().isoformat(), "prychyna": prychyna,
+                                                   "versiia": VERSION}
+                    if lost:
+                        info["api_text_issue"] = ("TXT API втрачає верхні індекси (" + ", ".join(lost[:5])
+                                                  + "); текст API прийнято власником — номери з верхніми індексами "
+                                                    "звіряти із сайтом")
+                        info["api_check"] = {"checked_at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
+                                             "api_sha256": digest, "vtracheni_indeksy": lost[:10], "versiia": VERSION,
+                                             "html": str(fix.get("problem", ""))[:300]}
+                print(f"{nreg} {it['ed']}: текст API прийнято за рішенням власника ({prychyna[:120]})")
+            elif it["state"] == "legacy_unverified" and text_path.exists():
                 # v4.1.8: старий текст замінюється лише за збігу змісту і без втрати верхніх індексів.
                 old_body = split_text_file(text_path.read_bytes().decode("utf-8"))[1]
                 same, why = legacy_matches_api(old_body, body)
@@ -2829,6 +2975,24 @@ def run_verify(args: argparse.Namespace) -> int:
                             why = why2 or why
                     else:
                         html_note = f"; HTML API: {fix.get('problem', '')}"
+                if lost or not same:
+                    # v4.2.4: TXT API неточний — текст HTML API тієї самої редакції, якщо він збігається зі старим.
+                    hbody, hrep = html_text_for_legacy(client, nreg, ed, prefix, old_body, **fetch_kw)
+                    if hrep.get("budget") or hrep.get("blocked"):
+                        print(f"ЗУПИНКА: {hrep['problem']}")
+                        stopped = "бюджет трафіку" if hrep.get("budget") else hrep["blocked"]
+                        break
+                    if hbody is not None:
+                        txt_issue = "; ".join(x for x in (
+                            ("втрачено верхні індекси (" + ", ".join(lost[:5]) + ")") if lost else "",
+                            ("зміст відрізняється: " + why) if (not same and why) else "") if x)
+                        hrep["txt_api"] = {"sha256": digest, "problema": txt_issue[:300]}
+                        body, source, same, why, lost, fix_report = hbody, "html-api", True, "", [], hrep
+                        digest = hashlib.sha256(body.encode("utf-8")).hexdigest()
+                        print(f"{nreg} {it['ed']}: TXT API неточний ({txt_issue[:100]}) — збережено текст HTML API, "
+                              "що збігся зі старим текстом")
+                    else:
+                        html_note = f"; HTML API: {hrep.get('problem', '')}"
                 if lost or not same:
                     issue = ("TXT API втрачає верхні індекси (" + ", ".join(lost[:5]) + ")") if lost else \
                             "зміст TXT API відрізняється від тексту браузерного імпорту"
@@ -2876,8 +3040,9 @@ def run_verify(args: argparse.Namespace) -> int:
                     info.pop("api_text_fix", None)
                 else:
                     info["api_text_fix"] = fix_report
-                    print(f"{nreg} {it['ed']}: верхні індекси відновлено за HTML API "
-                          f"({fix_report['vidnovleno_indeksiv']})")
+                    if fix_report.get("osnova") != "html-zbih-zi-starym":
+                        print(f"{nreg} {it['ed']}: верхні індекси відновлено за HTML API "
+                              f"({fix_report['vidnovleno_indeksiv']})")
                 atomic_write(root / "akty" / slug(nreg) / "kartka.json",
                              (json.dumps(card, ensure_ascii=False, indent=1) + "\n").encode("utf-8"))
             fixed += 1
@@ -3221,6 +3386,11 @@ def build_parser() -> argparse.ArgumentParser:
     ver.add_argument("--api-text-issue", action="store_true",
                      help="з --repair: повторно перевірити редакції з позначкою про втрату верхніх індексів, "
                           "ще не перевірені цією версією (індекси — з HTML API тієї самої редакції)")
+    ver.add_argument("--ed", help="з --pryiniaty-api: ідентифікатор редакції, напр. 20280101")
+    ver.add_argument("--pryiniaty-api", action="store_true",
+                     help="з --repair --include-legacy --nreg --ed: прийняти текст API однієї редакції за рішенням "
+                          "власника після звірки із сайтом (без порівняння зі старим текстом)")
+    ver.add_argument("--prychyna", help="з --pryiniaty-api: що звірено і коли, напр. «звірено із сайтом 11.12.2026»")
     an = sub.add_parser("anomaly", help="перевірити некоректний ідентифікатор редакції через TXT API")
     an.add_argument("--nreg", required=True)
     an.add_argument("--raw", required=True, help="сирий ідентифікатор, напр. 201301186")
