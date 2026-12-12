@@ -2832,18 +2832,22 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-11T05:59:01+00:00",
-    "api_sha256": "f786bd20b0fabb33be07bb142cc7ad5e849e6149092436dc7797291b2ffa5f5b",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "versiia": "4.2.3",
-    "rozbizhnist": "старий: …вноюдіяльністюнастроквіддвохдотрьохроків.Стаття322.Незаконнаорганізаціяабоутриманнямісцьдлявживанняо… / API: …вноюдіяльністюнастроквіддвохдотрьохроків\".Стаття322.Незаконнаорганізаціяабоутриманнямісцьдлявживання…"
+   "sha256": "545e38b823aa655c9dd2a5eb06caae3a177d2a61d065cd01eadcbf66e396fced",
+   "document_date": "20141023",
+   "text_source": "html-api",
+   "api_text_fix": {
+    "checked_at": "2026-12-12T05:56:39+00:00",
+    "osnova": "html-zbih-zi-starym",
+    "dzherelo": "https://data.rada.gov.ua/laws/show/2341-14/ed20141023.htm",
+    "vidnovleno_indeksiv": 203,
+    "txt_api": {
+     "sha256": "f786bd20b0fabb33be07bb142cc7ad5e849e6149092436dc7797291b2ffa5f5b",
+     "problema": "зміст відрізняється: старий: …вноюдіяльністюнастроквіддвохдотрьохроків.Стаття322.Незаконнаорганізаціяабоутриманнямісцьдлявживанняо… / API: …вноюдіяльністюнастроквіддвохдотрьохроків\".Стаття322.Незаконнаорганізаціяабоутриманнямісцьдлявживання…"
+    }
    }
   },
   {
@@ -2862,18 +2866,22 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-11T05:59:10+00:00",
-    "api_sha256": "991a69716f9e9b4bb83b1789af72d83e9127ab6ef27ef2f45556e47b2ba4ad00",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "versiia": "4.2.3",
-    "rozbizhnist": "старий: …сязатяжкітаособливотяжкікорисливізлочини,атакожзазлочинипротиосновнаціональноїбезпекиУкраїнитагромад… / API: …сязатяжкітаособливотяжкікорисливізлочиниіможебутипризначеналишеувипадках,спеціальнопередбаченихвОсоб…"
+   "sha256": "28b5afb3cc93680e66cfa96645533088de80740dcdbc0c795ca81af693a3b4fa",
+   "document_date": "20141031",
+   "text_source": "html-api",
+   "api_text_fix": {
+    "checked_at": "2026-12-12T05:57:00+00:00",
+    "osnova": "html-zbih-zi-starym",
+    "dzherelo": "https://data.rada.gov.ua/laws/show/2341-14/ed20141031.htm",
+    "vidnovleno_indeksiv": 203,
+    "txt_api": {
+     "sha256": "991a69716f9e9b4bb83b1789af72d83e9127ab6ef27ef2f45556e47b2ba4ad00",
+     "problema": "зміст відрізняється: старий: …сязатяжкітаособливотяжкікорисливізлочини,атакожзазлочинипротиосновнаціональноїбезпекиУкраїнитагромад… / API: …сязатяжкітаособливотяжкікорисливізлочиниіможебутипризначеналишеувипадках,спеціальнопередбаченихвОсоб…"
+    }
    }
   },
   {
