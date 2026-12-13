@@ -26,6 +26,11 @@
 * старі офіційні номери підстав зберігаються; нові номери беруться з картки акта-підстави,
   а не виводяться евристично із суфікса nreg.
 
+v4.2.8 (13.12.2026) додає:
+* текст ручного джерела поза zakon.rada.gov.ua / data.rada.gov.ua (Регламент ВРП — PDF сайту ВРП) verify більше не вважає
+  date_mismatch через «джерело без /ed…»: він перевіряється за SHA-256 тексту, записаним у картці (verified або corrupt;
+  без запису в картці — legacy_unverified).
+
 v4.2.7 (13.12.2026) додає (звірка в Chrome 13.12.2026 нових актів 3460-20 ed20240921 і 4495-17 ed20261023):
 * відновлення верхніх індексів за HTML API приймає дві відомі вади, які раніше зупиняли звірку TXT з HTML:
   - TXT API віддає символи шрифту Symbol як cp1251: «≥» → «і» (0xB3), «≤» → «Ј» (0xA3), «⋅» → «Ч» (0xD7) тощо;
@@ -185,7 +190,7 @@ except ImportError as exc:  # pragma: no cover - runtime diagnostic
 
 DATA_HOST = "https://data.rada.gov.ua"
 PUBLIC_HOST = "https://zakon.rada.gov.ua"
-VERSION = "4.2.7"
+VERSION = "4.2.8"
 USER_AGENT = "OpenData"
 DOC_UPDATE_URL = f"{DATA_HOST}/ogd/zak/laws/data/csv/doc-update.txt"
 PODIA_URL = f"{DATA_HOST}/ogd/zak/laws/data/csv/podia.txt"
@@ -2155,7 +2160,11 @@ def split_text_file(data: str) -> tuple[list[str], str]:
     return lines[:k], "\n".join(rest)
 
 
-def classify_text_file(path: Path, ed: str | None, nreg: str | None = None) -> tuple[str, str]:
+_RADA_HOSTS = ("zakon.rada.gov.ua", "data.rada.gov.ua")
+
+
+def classify_text_file(path: Path, ed: str | None, nreg: str | None = None,
+                       expected_sha: str | None = None) -> tuple[str, str]:
     """Перевіряє цілісність і походження наявного файла редакції. Нічого не змінює.
 
     verified — шапка v4/v4.1 з SHA-256, хеш тіла збігається, DocumentDate і джерело
@@ -2163,6 +2172,8 @@ def classify_text_file(path: Path, ed: str | None, nreg: str | None = None) -> t
     походження — сукупність endpoint (джерело в шапці), DocumentDate і журналу.
     legacy_unverified — старий файл (браузерний імпорт) без SHA/DocumentDate; дата
     в шапці не суперечить імені. corrupt / date_mismatch / missing — див. ТЗ v4.1, розд. 5.
+    v4.2.8: текст ручного джерела (у шапці — не zakon/data.rada.gov.ua, напр. PDF сайту ВРП) звіряється з SHA-256
+    із картки (expected_sha): збіг — verified, розбіжність — corrupt, без запису — legacy_unverified.
     """
     if not path.exists():
         return "missing", "файла немає"
@@ -2182,6 +2193,13 @@ def classify_text_file(path: Path, ed: str | None, nreg: str | None = None) -> t
         return "corrupt", "тіло схоже на HTML"
     src = _SOURCE_RE.search(header)
     src_url = src.group(1) if src else ""
+    if src_url and (urlparse(src_url).hostname or "") not in _RADA_HOSTS and not _SHA_RE.search(header):
+        if not expected_sha:
+            return "legacy_unverified", f"текст ручного джерела ({urlparse(src_url).hostname}) без SHA-256 у картці"
+        digests = {hashlib.sha256(x.encode("utf-8")).hexdigest() for x in (body, body + "\n")}
+        if expected_sha in digests:
+            return "verified", f"SHA-256 збігається із записаним у картці (ручне джерело: {urlparse(src_url).hostname})"
+        return "corrupt", "SHA-256 тексту ручного джерела не збігається із записаним у картці"
     if ed and src_url:
         if not src_url.rstrip("/").endswith(f"/ed{ed}"):
             return "date_mismatch", f"джерело в шапці {src_url} не відповідає редакції {ed}"
@@ -3003,7 +3021,8 @@ def audit_act(root: Path, row: dict[str, str]) -> dict[str, Any]:
     items: list[dict[str, str]] = []
     for ed in sorted(files | set(expected)):
         e = None if ed == "bez_redaktsii" else ed
-        state, detail = classify_text_file(red_dir / f"{ed}.txt", e, nreg)
+        entry = next((x for x in editions if (x.get("ed") or "bez_redaktsii") == ed), None) or {}
+        state, detail = classify_text_file(red_dir / f"{ed}.txt", e, nreg, expected_sha=entry.get("sha256"))
         items.append({"ed": ed, "state": state, "detail": detail, "expected": ed in expected})
     counts = {state: sum(1 for x in items if x["state"] == state) for state in TEXT_STATES}
     return {"nreg": nreg, "mode": mode, "items": items, "counts": counts, "card": bool(card),
