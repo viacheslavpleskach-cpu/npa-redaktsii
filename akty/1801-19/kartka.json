@@ -1,0 +1,221 @@
+{
+ "nreg": "1801-19",
+ "nazva": "Про Державний бюджет України на 2017 рік",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/1801-19",
+ "perevireno": "2026-12-13T07:42:48+00:00",
+ "redaktsii": [
+  {
+   "ed": "20161221",
+   "data": "21.12.2016",
+   "umovna": false,
+   "data_na_saiti": "21.12.2016",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "c8909e59cfea0527cec0412daf1456410c38ad9f8d207eca6e6f3bd33ad03c3d",
+   "document_date": "20161221",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20170319",
+   "data": "19.03.2017",
+   "umovna": false,
+   "data_na_saiti": "19.03.2017",
+   "opys": "Редакція, підстава - 1860-VIII",
+   "podid": "0",
+   "pidstava": [
+    "1860-VIII"
+   ],
+   "pidstava_nreg": [
+    "1860-19"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "0f20cfcec32c3e02d7fb2727d996926caa946273e42d7937af0b9461d72df975",
+   "document_date": "20170319",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20170421",
+   "data": "21.04.2017",
+   "umovna": false,
+   "data_na_saiti": "21.04.2017",
+   "opys": "Редакція, підстава - 1979-VIII",
+   "podid": "0",
+   "pidstava": [
+    "1979-VIII"
+   ],
+   "pidstava_nreg": [
+    "1979-19"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "a995c880a1b113765045808439e6e17713fab12eb989048b15d9572bb2aca855",
+   "document_date": "20170421",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20170712",
+   "data": "12.07.2017",
+   "umovna": false,
+   "data_na_saiti": "12.07.2017",
+   "opys": "Редакція, підстава - 2079-VIII",
+   "podid": "0",
+   "pidstava": [
+    "2079-VIII"
+   ],
+   "pidstava_nreg": [
+    "2079-19"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "d722eef75077b1f21fb0c4d8965814b650db5f6aa47e61b714d1862465a7e5f4",
+   "document_date": "20170712",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20170803",
+   "data": "03.08.2017",
+   "umovna": false,
+   "data_na_saiti": "03.08.2017",
+   "opys": "Редакція, підстава - 2137-VIII",
+   "podid": "0",
+   "pidstava": [
+    "2137-VIII"
+   ],
+   "pidstava_nreg": [
+    "2137-19"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "ca30229cb1c9370c852e7f79ce9b851e5c31a2f8cc27b83e302c609e7c6bcb1e",
+   "document_date": "20170803",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20171202",
+   "data": "02.12.2017",
+   "umovna": false,
+   "data_na_saiti": "02.12.2017",
+   "opys": "Редакція, підстава - 2191-VIII",
+   "podid": "0",
+   "pidstava": [
+    "2191-VIII"
+   ],
+   "pidstava_nreg": [
+    "2191-19"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "80cd55e63727f8226f290c2d077b92842c819d6d32bb5e2ec9f105f92b8bec2c",
+   "document_date": "20171202",
+   "text_source": "txt-api+html-api",
+   "api_text_fix": {
+    "checked_at": "2026-12-13T07:43:41+00:00",
+    "txt_sha256": "d73592e5425c8fc1b3712e625d0c08d0948f2aaf7439ccac701cd7218540b0c7",
+    "dzherelo": "https://data.rada.gov.ua/laws/show/1801-19/ed20171202.htm",
+    "osnova": "txt",
+    "vidnovleno_indeksiv": 5
+   }
+  }
+ ],
+ "podii": [
+  {
+   "data": "21.12.2016",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "01.01.2017",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20171202",
+  "edcnt": 6,
+  "orgdat": "20161221",
+  "orgnum": "1801-VIII",
+  "poddat": "20171202",
+  "status_id": "5",
+  "pidstava_nreg": [
+   "2191-19"
+  ],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 6 з edcnt=6",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 6,
+   "json_valid_dates": 6,
+   "doc_update_added": [],
+   "datred": "20171202",
+   "editions_total": 6,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 6,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 6
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2017-12-22T09:55:04",
+  "sync_version": "4.2.4",
+  "checked_at": "2026-12-13T07:42:48+00:00",
+  "snapshot_only": false,
+  "pidstavy_offline": {
+   "data": "2026-12-13",
+   "dzherelo": "автори комітів lexifina/ukraine-law (з карток Ради); NNN/РР-вр — верхній регістр",
+   "lyshylos_syrykh": []
+  }
+ }
+}

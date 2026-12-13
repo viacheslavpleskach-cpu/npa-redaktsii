@@ -1,0 +1,87 @@
+{
+ "nreg": "460-20",
+ "nazva": "Про внесення змін до Господарського процесуального кодексу України, Цивільного процесуального кодексу України, Кодексу адміністративного судочинства України щодо вдосконалення порядку розгляду судових справ",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/460-20",
+ "perevireno": "2026-12-12T22:19:24+00:00",
+ "redaktsii": [
+  {
+   "ed": "20200115",
+   "data": "15.01.2020",
+   "umovna": false,
+   "data_na_saiti": "15.01.2020",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "49f79feac58cb123062699eae28be600c24b20e24598fe26c086bf327df55508",
+   "document_date": "20200115",
+   "text_source": "txt-api"
+  }
+ ],
+ "podii": [
+  {
+   "data": "15.01.2020",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "08.02.2020",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20200115",
+  "edcnt": 1,
+  "orgdat": "20200115",
+  "orgnum": "460-IX",
+  "poddat": "20200115",
+  "status_id": "5",
+  "pidstava_nreg": [],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 1 з edcnt=1",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 1,
+   "json_valid_dates": 1,
+   "doc_update_added": [],
+   "datred": "20200115",
+   "editions_total": 1,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 1,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 1
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2020-09-02T16:40:10",
+  "sync_version": "4.2.4",
+  "checked_at": "2026-12-12T22:19:24+00:00",
+  "snapshot_only": false
+ }
+}

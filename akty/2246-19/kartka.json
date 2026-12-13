@@ -1,0 +1,197 @@
+{
+ "nreg": "2246-19",
+ "nazva": "Про Державний бюджет України на 2018 рік",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/2246-19",
+ "perevireno": "2026-12-13T07:55:56+00:00",
+ "redaktsii": [
+  {
+   "ed": "20171207",
+   "data": "07.12.2017",
+   "umovna": false,
+   "data_na_saiti": "07.12.2017",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "1f304a57bf59129c376f992d3f51a336c7c7407fa3e8b9cf2ef2dd2666edc812",
+   "document_date": "20171207",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20180822",
+   "data": "22.08.2018",
+   "umovna": false,
+   "data_na_saiti": "22.08.2018",
+   "opys": "Редакція, підстава - 2513-VIII",
+   "podid": "0",
+   "pidstava": [
+    "2513-VIII"
+   ],
+   "pidstava_nreg": [
+    "2513-19"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "5978ec33144c7a3abdf9eb087e0c9c5cf885999ea9c6c122cca15fd0903bc68c",
+   "document_date": "20180822",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20181013",
+   "data": "13.10.2018",
+   "umovna": false,
+   "data_na_saiti": "13.10.2018",
+   "opys": "Редакція, підстава - 2573-VIII",
+   "podid": "0",
+   "pidstava": [
+    "2573-VIII"
+   ],
+   "pidstava_nreg": [
+    "2573-19"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "5f7ede139fa2574e2a4c8fe72e81b3cca9c6ca49f71ed46796715c78367739a7",
+   "document_date": "20181013",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20181212",
+   "data": "12.12.2018",
+   "umovna": false,
+   "data_na_saiti": "12.12.2018",
+   "opys": "Редакція, підстава - 2619-VIII",
+   "podid": "0",
+   "pidstava": [
+    "2619-VIII"
+   ],
+   "pidstava_nreg": [
+    "2619-19"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "c4b0d14a72246adc9642aa5214b0e8883eae5bf1a86b013d1b5f4a4e9cc50ec0",
+   "document_date": "20181212",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20181213",
+   "data": "13.12.2018",
+   "umovna": false,
+   "data_na_saiti": "13.12.2018",
+   "opys": "Редакція, підстава - 2648-VIII",
+   "podid": "0",
+   "pidstava": [
+    "2648-VIII"
+   ],
+   "pidstava_nreg": [
+    "2648-19"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "e5daea24f99c5ebaa27079f010c097d526a8252b8ff299adf7b5e567bdf515d7",
+   "document_date": "20181213",
+   "text_source": "txt-api+html-api",
+   "api_text_fix": {
+    "checked_at": "2026-12-13T07:56:41+00:00",
+    "txt_sha256": "bf9feff1c0945563f1b00f6841e555ff0cedcfe11a61dc7f17b2213cbfe37a6f",
+    "dzherelo": "https://data.rada.gov.ua/laws/show/2246-19/ed20181213.htm",
+    "osnova": "txt",
+    "vidnovleno_indeksiv": 9
+   }
+  }
+ ],
+ "podii": [
+  {
+   "data": "07.12.2017",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "01.01.2018",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20181213",
+  "edcnt": 5,
+  "orgdat": "20171207",
+  "orgnum": "2246-VIII",
+  "poddat": "20181213",
+  "status_id": "5",
+  "pidstava_nreg": [
+   "2648-19"
+  ],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 5 з edcnt=5",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 5,
+   "json_valid_dates": 5,
+   "doc_update_added": [],
+   "datred": "20181213",
+   "editions_total": 5,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 5,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 5
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2019-04-26T12:55:07",
+  "sync_version": "4.2.4",
+  "checked_at": "2026-12-13T07:55:56+00:00",
+  "snapshot_only": false,
+  "pidstavy_offline": {
+   "data": "2026-12-13",
+   "dzherelo": "автори комітів lexifina/ukraine-law (з карток Ради); NNN/РР-вр — верхній регістр",
+   "lyshylos_syrykh": []
+  }
+ }
+}

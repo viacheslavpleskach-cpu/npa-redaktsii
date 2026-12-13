@@ -1,0 +1,173 @@
+{
+ "nreg": "4059-20",
+ "nazva": "Про Державний бюджет України на 2025 рік",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/4059-20",
+ "perevireno": "2026-12-13T07:57:00+00:00",
+ "redaktsii": [
+  {
+   "ed": "20241119",
+   "data": "19.11.2024",
+   "umovna": false,
+   "data_na_saiti": "19.11.2024",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "c3e41912808332411820ad1b79855af36998efd2950872c93d1a15a63ef2e136",
+   "document_date": "20241119",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20250801",
+   "data": "01.08.2025",
+   "umovna": false,
+   "data_na_saiti": "01.08.2025",
+   "opys": "Редакція, підстава - 4561-IX",
+   "podid": "0",
+   "pidstava": [
+    "4561-IX"
+   ],
+   "pidstava_nreg": [
+    "4561-20"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "267dc3a4beaed5397fa1853003e71bddfaf144d94073e8c042952a209d1c2ebf",
+   "document_date": "20250801",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20250913",
+   "data": "13.09.2025",
+   "umovna": false,
+   "data_na_saiti": "13.09.2025",
+   "opys": "Редакція, підстава - 4571-IX",
+   "podid": "0",
+   "pidstava": [
+    "4571-IX"
+   ],
+   "pidstava_nreg": [
+    "4571-20"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "80909e9d039f1eb9b077a15a7487ffa9b560d59cb2a06ec452ea913242233339",
+   "document_date": "20250913",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20251023",
+   "data": "23.10.2025",
+   "umovna": false,
+   "data_na_saiti": "23.10.2025",
+   "opys": "Редакція, підстава - 4648-IX",
+   "podid": "0",
+   "pidstava": [
+    "4648-IX"
+   ],
+   "pidstava_nreg": [
+    "4648-20"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "752c3284426bd9adef4d03b345a00d2f7c8d2a1da028131b104d35f7e6a4d640",
+   "document_date": "20251023",
+   "text_source": "txt-api+html-api",
+   "api_text_fix": {
+    "checked_at": "2026-12-13T07:57:40+00:00",
+    "txt_sha256": "20af6cb350cfa4b80ee9460c02fa2f9ddd74286bdba9ca4e1548898d19532a8b",
+    "dzherelo": "https://data.rada.gov.ua/laws/show/4059-20/ed20251023.htm",
+    "osnova": "txt",
+    "vidnovleno_indeksiv": 51
+   }
+  }
+ ],
+ "podii": [
+  {
+   "data": "19.11.2024",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "01.01.2025",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20251023",
+  "edcnt": 4,
+  "orgdat": "20241119",
+  "orgnum": "4059-IX",
+  "poddat": "20251023",
+  "status_id": "5",
+  "pidstava_nreg": [
+   "4648-20"
+  ],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 4 з edcnt=4",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 4,
+   "json_valid_dates": 4,
+   "doc_update_added": [],
+   "datred": "20251023",
+   "editions_total": 4,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 4,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 4
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2025-11-11T10:50:05",
+  "sync_version": "4.2.4",
+  "checked_at": "2026-12-13T07:57:00+00:00",
+  "snapshot_only": false,
+  "pidstavy_offline": {
+   "data": "2026-12-13",
+   "dzherelo": "автори комітів lexifina/ukraine-law (з карток Ради); NNN/РР-вр — верхній регістр",
+   "lyshylos_syrykh": []
+  }
+ }
+}

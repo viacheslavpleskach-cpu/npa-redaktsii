@@ -1,0 +1,185 @@
+{
+ "nreg": "2147-19",
+ "nazva": "Про внесення змін до Господарського процесуального кодексу України, Цивільного процесуального кодексу України, Кодексу адміністративного судочинства України та інших законодавчих актів (Розділи 1-3)",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/2147-19",
+ "perevireno": "2026-12-12T22:17:00+00:00",
+ "redaktsii": [
+  {
+   "ed": "20171003",
+   "data": "03.10.2017",
+   "umovna": false,
+   "data_na_saiti": "03.10.2017",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "a771aa2921e8473dae01c49cbcf51d17ca70fe376f552a0bf609c8b7ba39c27b",
+   "document_date": "20171003",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20191021",
+   "data": "21.10.2019",
+   "umovna": false,
+   "data_na_saiti": "21.10.2019",
+   "opys": "Редакція, підстава - 2597-19",
+   "podid": "0",
+   "pidstava": [
+    "2597-19"
+   ],
+   "pidstava_nreg": [
+    "2597-19"
+   ],
+   "basis_unresolved": [
+    "2597-19"
+   ],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "03c418c87821670d2154058f016dc1d0778a12f182597e090cb45aab3950766a",
+   "document_date": "20191021",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20210526",
+   "data": "26.05.2021",
+   "umovna": false,
+   "data_na_saiti": "26.05.2021",
+   "opys": "Редакція, підстава - 1416-IX",
+   "podid": "0",
+   "pidstava": [
+    "1416-IX"
+   ],
+   "pidstava_nreg": [
+    "1416-20"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "9e314fae95d14fb49977b933a41ac6a15040f0ee6858099a8842ae93780a31b7",
+   "document_date": "20210526",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20231018",
+   "data": "18.10.2023",
+   "umovna": false,
+   "data_na_saiti": "18.10.2023",
+   "opys": "Редакція, підстава - 3200-IX",
+   "podid": "0",
+   "pidstava": [
+    "3200-IX"
+   ],
+   "pidstava_nreg": [
+    "3200-20"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "f8951b654493d13cb6f70066e3c4f1f7681de1b02837566d628058bee1135847",
+   "document_date": "20231018",
+   "text_source": "txt-api+html-api",
+   "api_text_fix": {
+    "checked_at": "2026-12-12T22:18:38+00:00",
+    "txt_sha256": "ec7ba11a66db637a481696dddd5e966733b4222c42b94df13a8921ac4ace7719",
+    "dzherelo": "https://data.rada.gov.ua/laws/show/2147-19/ed20231018.htm",
+    "osnova": "txt",
+    "vidnovleno_indeksiv": 3
+   }
+  }
+ ],
+ "podii": [
+  {
+   "data": "03.10.2017",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "29.11.2017",
+   "opys": "Набрання чинності окремими положеннями",
+   "podid": "30",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "15.12.2017",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20231018",
+  "edcnt": 4,
+  "orgdat": "20171003",
+  "orgnum": "2147-VIII",
+  "poddat": "20231018",
+  "status_id": "5",
+  "pidstava_nreg": [
+   "3200-20"
+  ],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 4 з edcnt=4",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 4,
+   "json_valid_dates": 4,
+   "doc_update_added": [],
+   "datred": "20231018",
+   "editions_total": 4,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 4,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 4
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2023-10-18T02:05:05",
+  "sync_version": "4.2.4",
+  "checked_at": "2026-12-12T22:17:00+00:00",
+  "snapshot_only": false,
+  "pidstavy_offline": {
+   "data": "2026-12-13",
+   "dzherelo": "автори комітів lexifina/ukraine-law (з карток Ради); NNN/РР-вр — верхній регістр",
+   "lyshylos_syrykh": [
+    "2597-19"
+   ]
+  }
+ }
+}

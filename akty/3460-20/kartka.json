@@ -1,0 +1,127 @@
+{
+ "nreg": "3460-20",
+ "nazva": "Про Державний бюджет України на 2024 рік",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/3460-20",
+ "perevireno": "2026-12-13T07:43:58+00:00",
+ "redaktsii": [
+  {
+   "ed": "20231109",
+   "data": "09.11.2023",
+   "umovna": false,
+   "data_na_saiti": "09.11.2023",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "dc48814811db230131ab50c0af9a0dbfa4a3852ff636ab8997b75ca99768c769",
+   "document_date": "20231109",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20240921",
+   "data": "21.09.2024",
+   "umovna": false,
+   "data_na_saiti": "21.09.2024",
+   "opys": "Редакція, підстава - 3978-IX",
+   "podid": "0",
+   "pidstava": [
+    "3978-IX"
+   ],
+   "pidstava_nreg": [
+    "3978-20"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "325469aec986f9c996fb39b8c586eee9dce3561bbe7d33ef8f37a08af199994e",
+   "document_date": "20240921",
+   "text_source": "txt-api+html-api",
+   "api_text_fix": {
+    "checked_at": "2026-12-13T09:24:26+00:00",
+    "txt_sha256": "f1a9dce304019d94101f7c4e07715c72982923bab0b5be4d37d2abf400d781ee",
+    "dzherelo": "https://data.rada.gov.ua/laws/show/3460-20/ed20240921.htm",
+    "osnova": "txt",
+    "vidnovleno_indeksiv": 43,
+    "z_txt_zamist_posylan": 1,
+    "pryntka": "застосовано sync_api 4.2.7 до HTML API, завантаженого 13.12.2026 з дозволу власника; звірено з сайтом у Chrome постатейно"
+   }
+  }
+ ],
+ "podii": [
+  {
+   "data": "09.11.2023",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "01.01.2024",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20240921",
+  "edcnt": 2,
+  "orgdat": "20231109",
+  "orgnum": "3460-IX",
+  "poddat": "20240921",
+  "status_id": "5",
+  "pidstava_nreg": [
+   "3978-20"
+  ],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 2 з edcnt=2",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 2,
+   "json_valid_dates": 2,
+   "doc_update_added": [],
+   "datred": "20240921",
+   "editions_total": 2,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 2,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 2
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2024-10-17T11:05:04",
+  "sync_version": "4.2.4",
+  "checked_at": "2026-12-13T07:43:58+00:00",
+  "snapshot_only": false,
+  "pidstavy_offline": {
+   "data": "2026-12-13",
+   "dzherelo": "автори комітів lexifina/ukraine-law (з карток Ради); NNN/РР-вр — верхній регістр",
+   "lyshylos_syrykh": []
+  }
+ }
+}

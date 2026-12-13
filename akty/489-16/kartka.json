@@ -1,0 +1,220 @@
+{
+ "nreg": "489-16",
+ "nazva": "Про Державний бюджет України на 2007 рік",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/489-16",
+ "perevireno": "2026-12-13T07:44:30+00:00",
+ "redaktsii": [
+  {
+   "ed": "20061219",
+   "data": "19.12.2006",
+   "umovna": false,
+   "data_na_saiti": "19.12.2006",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "8eeaabeee281abfda7997d196edce0c19c93255606935b4eb375871fbf712a5e",
+   "document_date": "20061219",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20070328",
+   "data": "28.03.2007",
+   "umovna": false,
+   "data_na_saiti": "28.03.2007",
+   "opys": "Редакція, підстава - 749-V",
+   "podid": "0",
+   "pidstava": [
+    "749-V"
+   ],
+   "pidstava_nreg": [
+    "749-16"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "d6caef8b7224ebfa6db00933ab9415e820ba8513501bc8177365fdd76f344c01",
+   "document_date": "20070328",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20070530",
+   "data": "30.05.2007",
+   "umovna": false,
+   "data_na_saiti": "30.05.2007",
+   "opys": "Редакція, підстава - 899-V, 900-V, 1004-V",
+   "podid": "0",
+   "pidstava": [
+    "899-V",
+    "900-V",
+    "1004-V"
+   ],
+   "pidstava_nreg": [
+    "899-16",
+    "900-16",
+    "1004-16"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "ceb80b1af189aefe42d855f7226848dfdb268aaca43c5c19d58b0f22d0422aa4",
+   "document_date": "20070530",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20070614",
+   "data": "14.06.2007",
+   "umovna": false,
+   "data_na_saiti": "14.06.2007",
+   "opys": "Редакція, підстава - 1119-V",
+   "podid": "0",
+   "pidstava": [
+    "1119-V"
+   ],
+   "pidstava_nreg": [
+    "1119-16"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "aafe2b5416c12acb579c97d94787c502b06652aab0fa6fdf7a6a3c92c60b41eb",
+   "document_date": "20070614",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20070709",
+   "data": "09.07.2007",
+   "umovna": false,
+   "data_na_saiti": "09.07.2007",
+   "opys": "Визнання неконституційними окремих положень, підстава - 6-рп/2007",
+   "podid": "26",
+   "pidstava": [
+    "6-рп/2007"
+   ],
+   "pidstava_nreg": [
+    "v0a6p710-07"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "e24b3db45ed71d8795cc548edcb3c1df2b552cc69c6c1a0c212d1a16c75cef9a",
+   "document_date": "20070709",
+   "text_source": "txt-api"
+  }
+ ],
+ "podii": [
+  {
+   "data": "19.12.2006",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "01.01.2007",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "18.06.2007",
+   "opys": "Визнання неконституційними окремих положень, підстава - v004p710-07",
+   "podid": "26",
+   "pidstava": [
+    "v004p710-07"
+   ],
+   "pidstava_nreg": [
+    "v004p710-07"
+   ],
+   "basis_unresolved": [
+    "v004p710-07"
+   ]
+  },
+  {
+   "data": "09.07.2007",
+   "opys": "Визнання неконституційними окремих положень, підстава - 6-рп/2007",
+   "podid": "26",
+   "pidstava": [
+    "6-рп/2007"
+   ],
+   "pidstava_nreg": [
+    "v0a6p710-07"
+   ],
+   "basis_unresolved": []
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20070709",
+  "edcnt": 5,
+  "orgdat": "20061219",
+  "orgnum": "489-V",
+  "poddat": "20070709",
+  "status_id": "5",
+  "pidstava_nreg": [
+   "v0a6p710-07"
+  ],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 5 з edcnt=5",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 5,
+   "json_valid_dates": 5,
+   "doc_update_added": [],
+   "datred": "20070709",
+   "editions_total": 5,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 5,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 5
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2016-01-01T02:15:09",
+  "sync_version": "4.2.4",
+  "checked_at": "2026-12-13T07:44:30+00:00",
+  "snapshot_only": false,
+  "pidstavy_offline": {
+   "data": "2026-12-13",
+   "dzherelo": "автори комітів lexifina/ukraine-law (з карток Ради); NNN/РР-вр — верхній регістр",
+   "lyshylos_syrykh": []
+  }
+ }
+}
