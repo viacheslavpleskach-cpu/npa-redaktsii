@@ -26,6 +26,21 @@
 * старі офіційні номери підстав зберігаються; нові номери беруться з картки акта-підстави,
   а не виводяться евристично із суфікса nreg.
 
+v4.2.6 (13.12.2026) додає (за першими запусками на додаткових комп'ютерах 12–13.12.2026):
+* локальний денний бюджет переходить на новий день і посеред запуску: запуск, що триває після 00:00, рахує
+  трафік уже нової доби з нуля (раніше весь трафік записувався на нову добу, і наступного дня бюджет був
+  вичерпаний ще до першого запиту);
+* журнал запитів (--request-log) дописується після кожного запиту: якщо вікно закрито посеред запуску,
+  журнал не втрачається;
+* метадані тексту (SHA-256, DocumentDate, джерело, позначки про верхні індекси) зберігаються в
+  .npa_cache/tekst_meta одразу після запису файла; якщо запуск перервано до запису картки (бюджет, закрите
+  вікно), наступний запуск бере їх звідти. Для текстів, збережених перерваним запуском попередніх версій,
+  SHA-256 і DocumentDate беруться з шапки файла, а втрату верхніх індексів перевіряє офлайн порівняння з
+  попередньою редакцією (позначка api_text_issue з приміткою «HTML не перевірявся»);
+* у підсумку — акт, на якому запуск зупинився за бюджетом, і скільки його текстів уже збережено;
+* sync --doc-update-max-age-days N: повторно використовувати кеш doc-update.txt (≈17 MiB), якщо його
+  отримано не раніше ніж N днів тому (для первинного завантаження нових актів; не для --changed).
+
 v4.2.5 (13.12.2026) додає:
 * порівняння старого тексту з API (legacy_matches_api) не зважає і на номер акта в посиланні без пробілів у
   дужках — «(448/96-ВР)», «(4038-12)» (лише форма номера на сайті; звичайні дужки «(2)», «(1-3)» порівнюються);
@@ -159,7 +174,7 @@ except ImportError as exc:  # pragma: no cover - runtime diagnostic
 
 DATA_HOST = "https://data.rada.gov.ua"
 PUBLIC_HOST = "https://zakon.rada.gov.ua"
-VERSION = "4.2.5"
+VERSION = "4.2.6"
 USER_AGENT = "OpenData"
 DOC_UPDATE_URL = f"{DATA_HOST}/ogd/zak/laws/data/csv/doc-update.txt"
 PODIA_URL = f"{DATA_HOST}/ogd/zak/laws/data/csv/podia.txt"
@@ -837,6 +852,69 @@ def previous_text(root: Path, nreg: str, editions: list[dict[str, Any]], ed: str
     return None
 
 
+# v4.2.6: метадані щойно записаного тексту — поза карткою, щоб перерваний запуск (бюджет, закрите вікно) їх не губив.
+TEKST_META_KEYS = ("sha256", "document_date", "text_source", "api_text_issue", "api_check", "api_text_fix")
+
+
+def _tekst_meta_path(root: Path, nreg: str, key: str) -> Path:
+    return root / ".npa_cache" / "tekst_meta" / slug(nreg) / f"{key}.json"
+
+
+def save_tekst_meta(root: Path, nreg: str, key: str, info: dict[str, Any]) -> None:
+    data = {k: info[k] for k in TEKST_META_KEYS if info.get(k)}
+    try:
+        atomic_write(_tekst_meta_path(root, nreg, key),
+                     (json.dumps(data, ensure_ascii=False, indent=1) + "\n").encode("utf-8"))
+    except OSError:
+        pass
+
+
+def restore_tekst_meta(root: Path, nreg: str, editions: list[dict[str, Any]], ed: str | None, key: str,
+                       target: Path, info: dict[str, Any]) -> str:
+    """Метадані наявного перевіреного тексту, якого немає в картці (картку не записано: запуск перервано).
+
+    Спершу — .npa_cache/tekst_meta (v4.2.6+), якщо SHA-256 збігається з шапкою файла. Інакше (текст збережено
+    попередньою версією): SHA-256 і DocumentDate — з шапки, втрата верхніх індексів — офлайн порівнянням з
+    попередньою редакцією. Повертає інформаційне повідомлення або порожній рядок."""
+    try:
+        header_lines, body = split_text_file(target.read_bytes().decode("utf-8").replace("\r\n", "\n"))
+    except (OSError, UnicodeDecodeError):
+        return ""
+    header = "\n".join(header_lines)
+    sha = _SHA_RE.search(header)
+    if not sha:
+        return ""
+    meta_path = _tekst_meta_path(root, nreg, key)
+    if meta_path.exists():
+        try:
+            meta = json.loads(meta_path.read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            meta = {}
+        if meta.get("sha256") == sha.group(1):
+            info.update({k: meta[k] for k in TEKST_META_KEYS if meta.get(k)})
+            return ""
+    info["sha256"] = sha.group(1)
+    dd = _DOCDATE_RE.search(header)
+    if ed and ed.startswith("3000"):
+        info["document_date"] = ed
+    elif dd and parse_yyyymmdd(dd.group(1).strip()):
+        info["document_date"] = parse_yyyymmdd(dd.group(1).strip())
+    if not ed or ed.startswith("3000"):
+        return ""
+    prev = previous_text(root, nreg, editions, ed)
+    lost = superscript_loss(prev, body) if prev else []
+    if not lost:
+        return ""
+    info["api_text_issue"] = ("TXT API втрачає верхні індекси (" + ", ".join(lost[:5])
+                              + " у попередній редакції записані через дефіс); номери з верхніми "
+                              "індексами звіряти із сайтом")
+    info["api_check"] = {"checked_at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
+                         "api_sha256": sha.group(1), "vtracheni_indeksy": lost[:10], "versiia": VERSION,
+                         "html": "HTML не перевірявся: текст збережено перерваним запуском до v4.2.6"}
+    return (f"{key}: [УВАГА] у наявному тексті втрачено верхні індекси ({', '.join(lost[:5])}) — текст збережено "
+            "перерваним запуском, позначку api_text_issue відновлено офлайн; звірити із сайтом")
+
+
 _HTML_TAG_RE = re.compile(
     r"<\s*/?\s*(?:html|head|body|title|meta|link|script|style|div|span|table|tbody|tr|td|th|p|br|a|"
     r"form|input|iframe|noscript|header|footer|nav|ul|ol|li|h[1-6]|img|section|article|main|aside|"
@@ -1263,6 +1341,8 @@ class RadaHTTP:
         self.stats = {"requests": 0, "bytes_downloaded": 0, "responses_304": 0,
                       "cache_hits": 0, "interrupted": 0, "failed": 0}
         self.request_log: list[dict[str, Any]] = []
+        # v4.2.6: якщо задано, кожен запис журналу дописується у файл одразу (save_request_log тоді нічого не робить).
+        self.request_log_path: Path | None = None
         self._podia: dict[str, str] | None = None
         self.manual_evidence: dict[str, dict[str, Any]] = {}
         self._load_usage()
@@ -1279,6 +1359,13 @@ class RadaHTTP:
             "location": header_value(headers, "Location") or "",
             "note": note,
         })
+        if self.request_log_path is not None:
+            try:
+                self.request_log_path.parent.mkdir(parents=True, exist_ok=True)
+                with self.request_log_path.open("a", encoding="utf-8") as f:
+                    f.write(json.dumps(self.request_log[-1], ensure_ascii=False) + "\n")
+            except OSError:
+                pass
 
     def _load_usage(self) -> None:
         self.cache_dir.mkdir(parents=True, exist_ok=True)
@@ -1295,12 +1382,21 @@ class RadaHTTP:
         self.state = state
         self.bytes_today = int(state.get("bytes_today") or 0)
 
+    def _roll_day(self) -> None:
+        """v4.2.6: якщо посеред запуску настала нова доба — облік бюджету нової доби починається з нуля."""
+        today = dt.date.today().isoformat()
+        if self.state.get("usage_date") != today:
+            self.state["usage_date"] = today
+            self.state["bytes_today"] = 0
+            self.bytes_today = 0
+
     def _save_state(self) -> None:
         atomic_write(self.state_path, (json.dumps(self.state, ensure_ascii=False, indent=2) + "\n").encode("utf-8"))
 
     def _account_bytes(self, amount: int, url: str) -> None:
         if amount <= 0:
             return
+        self._roll_day()
         updated = self.bytes_today + amount
         if updated > self.daily_budget:
             raise BudgetExceeded(
@@ -1318,6 +1414,7 @@ class RadaHTTP:
             allow_redirects: bool = False) -> requests.Response | None:
         if self.blocked:
             raise SyncError(f"Мережеві запити зупинено після {self.blocked}; {url} не запитано.")
+        self._roll_day()
         host = urlparse(url).hostname or ""
         if host != "data.rada.gov.ua":
             raise SyncError(f"Дозволено лише офіційний API data.rada.gov.ua; запит до {host} не виконано.")
@@ -1656,9 +1753,26 @@ class RadaHTTP:
         )
         return body, prefix, headers, actual, source
 
-    def fetch_doc_update(self, *, force: bool = False) -> tuple[dict[str, set[str]], dict[str, Any]]:
-        """Завантажує/перевіряє кеш повного doc-update.txt через Last-Modified."""
+    def fetch_doc_update(self, *, force: bool = False,
+                         max_age_days: int = 0) -> tuple[dict[str, set[str]], dict[str, Any]]:
+        """Завантажує/перевіряє кеш повного doc-update.txt через Last-Modified.
+
+        v4.2.6: max_age_days > 0 — кеш, отриманий (або підтверджений 304) не раніше ніж max_age_days днів тому,
+        використовується без запиту (≈17 MiB щодня для первинного завантаження нових актів)."""
         cache_path = self.cache_dir / "doc-update.txt"
+        fetched_on = str(self.state.get("doc_update_fetched_on") or "")
+        if max_age_days > 0 and not force and cache_path.exists() and fetched_on:
+            try:
+                age = (dt.date.today() - dt.date.fromisoformat(fetched_on)).days
+            except ValueError:
+                age = None
+            if age is not None and 0 <= age < max_age_days:
+                raw = cache_path.read_bytes()
+                self.stats["cache_hits"] += 1
+                mapping, stats = parse_doc_update(raw)
+                stats.update({"last_modified": self.state.get("doc_update_last_modified", ""),
+                              "used_cache": True, "bytes": len(raw), "cache_age_days": age})
+                return mapping, stats
         last_modified = "" if force else str(self.state.get("doc_update_last_modified") or "")
         headers = {"If-Modified-Since": last_modified} if last_modified and cache_path.exists() else {}
         response = self.get(DOC_UPDATE_URL, headers=headers, allow_404=True, allow_304=True)
@@ -1681,8 +1795,9 @@ class RadaHTTP:
             lm = header_value(response.headers, "Last-Modified") or ""
             if lm:
                 self.state["doc_update_last_modified"] = lm
-                self._save_state()
             used_cache = False
+        self.state["doc_update_fetched_on"] = dt.date.today().isoformat()
+        self._save_state()
         mapping, stats = parse_doc_update(raw)
         stats.update({
             "last_modified": self.state.get("doc_update_last_modified", ""),
@@ -1737,6 +1852,8 @@ class RadaHTTP:
         return parsed
 
     def save_request_log(self, path: Path) -> None:
+        if self.request_log_path is not None and Path(path) == self.request_log_path:
+            return  # v4.2.6: уже дописано після кожного запиту
         path.parent.mkdir(parents=True, exist_ok=True)
         with path.open("a", encoding="utf-8") as f:
             for rec in self.request_log:
@@ -2307,6 +2424,10 @@ def sync_one(client: RadaHTTP, root: Path, row: dict[str, str],
             if info is not None:
                 info["tekst"] = True
                 info["text_status"] = state
+                if state == "verified" and not info.get("sha256"):
+                    msg = restore_tekst_meta(root, nreg, editions, ed, key, target, info)
+                    if msg:
+                        info_messages.append(msg)
             if state in ("corrupt", "date_mismatch"):
                 detail = classify_text_file(target, ed, nreg)[1]
                 info_messages.append(f"{key}: наявний текст {state} ({detail}); не перезаписано — "
@@ -2367,6 +2488,7 @@ def sync_one(client: RadaHTTP, root: Path, row: dict[str, str],
                     info["api_text_fix"] = fix_report
                 else:
                     info.pop("api_text_fix", None)
+                save_tekst_meta(root, nreg, key, info)
             if lost:
                 info_messages.append(f"{key}: [УВАГА] у тексті API втрачено верхні індекси ({', '.join(lost[:5])}) — "
                                      f"HTML API: {fix.get('problem', '')}; збережено з позначкою api_text_issue; "
@@ -2622,8 +2744,11 @@ def _is_row_changed(root: Path, row: dict[str, str], bulk_dates: set[str],
 
 
 def make_client(args: argparse.Namespace, root: Path) -> RadaHTTP:
-    return RadaHTTP(root, pause_min=args.pause_min, pause_max=args.pause_max,
-                    timeout=args.timeout, daily_budget=int(args.daily_budget_mb * 1024 * 1024))
+    client = RadaHTTP(root, pause_min=args.pause_min, pause_max=args.pause_max,
+                      timeout=args.timeout, daily_budget=int(args.daily_budget_mb * 1024 * 1024))
+    if getattr(args, "request_log", None):
+        client.request_log_path = Path(args.request_log)
+    return client
 
 
 def print_traffic(client: RadaHTTP, budget_mb: float) -> None:
@@ -2657,14 +2782,17 @@ def _run_sync(args: argparse.Namespace, root: Path, rows: list[dict[str, str]], 
     modified_map: dict[str, str] = {}
     modified_unparsed: dict[str, list[str]] = {}
     try:
-        bulk_map, bulk_stats = client.fetch_doc_update(force=args.refresh_doc_update)
+        max_age = 0 if args.changed else int(getattr(args, "doc_update_max_age_days", 0) or 0)
+        bulk_map, bulk_stats = client.fetch_doc_update(force=args.refresh_doc_update, max_age_days=max_age)
         bulk_invalid_map = bulk_stats.get("invalid_by_nreg", {})
         modified_map = bulk_stats.get("modified_by_nreg", {})
         modified_unparsed = bulk_stats.get("modified_unparsed", {})
         print(f"doc-update: {bulk_stats['documents']:,} документів, {bulk_stats['rows']:,} рядків, "
               f"{bulk_stats['invalid_rows']:,} некоректних ed, {bulk_stats.get('invalid_modified', 0):,} нерозібраних modified; "
               f"Last-Modified файла={bulk_stats['last_modified'] or 'не надано'}; "
-              f"кеш={'так' if bulk_stats['used_cache'] else 'ні'}.")
+              f"кеш={'так' if bulk_stats['used_cache'] else 'ні'}"
+              + (f" (отримано {bulk_stats['cache_age_days']} дн. тому; --doc-update-max-age-days)"
+                 if "cache_age_days" in bulk_stats else "") + ".")
         if bulk_stats.get("modified_samples"):
             print("  зразки modified: " + " | ".join(bulk_stats["modified_samples"][:3]))
     except BudgetExceeded:
@@ -2753,6 +2881,10 @@ def _run_sync(args: argparse.Namespace, root: Path, rows: list[dict[str, str]], 
                 save_manual_only(root, manual_reg)
         except BudgetExceeded as exc:
             print(f"ЗУПИНКА ЗА БЮДЖЕТОМ ТРАФІКУ: {exc}", file=sys.stderr)
+            red = root / "akty" / slug(nreg) / "red"
+            n_red = len(list(red.glob("*.txt"))) if red.is_dir() else 0
+            print(f"{nreg}: зупинено за бюджетом — у теці акта {n_red} текстів; картку буде записано, коли "
+                  "завантажено всі тексти (наступний запуск продовжить з цього акта)")
             stopped = True
             break
         except SyncError as exc:
@@ -3394,6 +3526,9 @@ def build_parser() -> argparse.ArgumentParser:
     sync.add_argument("--force", action="store_true", help="перезаписати вже наявний текст після валідації")
     sync.add_argument("--dry-run", action="store_true", help="показати план без запису")
     sync.add_argument("--refresh-doc-update", action="store_true", help="оновити повний кеш doc-update")
+    sync.add_argument("--doc-update-max-age-days", type=int, default=0,
+                      help="v4.2.6: не запитувати doc-update, якщо кеш отримано менш ніж N днів тому "
+                           "(первинне завантаження нових актів; для --changed не діє)")
     sync.add_argument("--include-conditional", action="store_true", help="дозволити умовні редакції 3000xxxx з перевіркою штучного DocumentDate")
     ver = sub.add_parser("verify", help="аудит цілісності наявних текстів (без змін; --repair — відновити)")
     ver.add_argument("--nreg", help="один акт")
@@ -3435,6 +3570,12 @@ def build_parser() -> argparse.ArgumentParser:
 
 def main(argv: list[str] | None = None) -> int:
     args = build_parser().parse_args(argv)
+    # v4.2.6: вивід у файл — порядково, щоб журнал не губився, якщо вікно закрито посеред запуску.
+    for stream in (sys.stdout, sys.stderr):
+        try:
+            stream.reconfigure(line_buffering=True)
+        except (AttributeError, ValueError, OSError):
+            pass
     if args.pause_min < 0 or args.pause_max < args.pause_min:
         raise SystemExit("Некоректні --pause-min / --pause-max")
     if args.daily_budget_mb <= 0:
