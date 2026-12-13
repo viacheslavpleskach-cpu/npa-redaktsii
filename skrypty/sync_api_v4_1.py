@@ -26,6 +26,17 @@
 * старі офіційні номери підстав зберігаються; нові номери беруться з картки акта-підстави,
   а не виводяться евристично із суфікса nreg.
 
+v4.2.7 (13.12.2026) додає (звірка в Chrome 13.12.2026 нових актів 3460-20 ed20240921 і 4495-17 ed20261023):
+* відновлення верхніх індексів за HTML API приймає дві відомі вади, які раніше зупиняли звірку TXT з HTML:
+  - TXT API віддає символи шрифту Symbol як cp1251: «≥» → «і» (0xB3), «≤» → «Ј» (0xA3), «⋅» → «Ч» (0xD7) тощо;
+    якщо на місці символу HTML стоїть символ, якого немає в cp1251, а в TXT — один інший символ, береться символ HTML;
+  - HTML API подекуди замість тексту посилання подає його адресу зі значком («<a href="/go/2456-17">/go/2456-17
+    <i class="fa fa-external-link"…></a>» замість «1»): такий фрагмент береться з TXT (до 12 символів без пробілів,
+    найкоротший, після якого текст далі збігається);
+  інші розбіжності TXT і HTML, як і раніше, лишають позначку;
+* позначки «втрачено верхні індекси» з описом «зміст HTML відрізняється від TXT», поставлені версіями до 4.2.7,
+  щоденна порція (verify --repair --include-legacy) і --api-text-issue перевіряють ще раз (SYMBOL_RECHECK_FROM).
+
 v4.2.6 (13.12.2026) додає (за першими запусками на додаткових комп'ютерах 12–13.12.2026):
 * локальний денний бюджет переходить на новий день і посеред запуску: запуск, що триває після 00:00, рахує
   трафік уже нової доби з нуля (раніше весь трафік записувався на нову добу, і наступного дня бюджет був
@@ -174,7 +185,7 @@ except ImportError as exc:  # pragma: no cover - runtime diagnostic
 
 DATA_HOST = "https://data.rada.gov.ua"
 PUBLIC_HOST = "https://zakon.rada.gov.ua"
-VERSION = "4.2.6"
+VERSION = "4.2.7"
 USER_AGENT = "OpenData"
 DOC_UPDATE_URL = f"{DATA_HOST}/ogd/zak/laws/data/csv/doc-update.txt"
 PODIA_URL = f"{DATA_HOST}/ogd/zak/laws/data/csv/podia.txt"
@@ -593,8 +604,21 @@ def legacy_matches_api(old_body: str, new_body: str) -> tuple[bool, str]:
 # v4.1.9: відновлення верхніх індексів за HTML API (.htm) тієї самої редакції.
 # «15 - 1», «43 - 1-43 - 10» (діапазон), «V - 1», «XII - 1» (розділ з римським номером). Хибна позначка
 # безпечна: дефіс вставляється, лише якщо в TXT на цьому місці цифри злиті, а решта збігається символ у символ.
-_HTML_SUP_RE = re.compile(r"(?<=[0-9IVXLCІХ]) - (?=\d)")
+_HTML_SUP_RE = re.compile(r"(?<=[0-9IVXLCІХ\x01]) - (?=\d)")  # v4.2.7: і після посилання-адреси (\x01)
 _HTML_TEXT_FROM_RE = re.compile(r"^Текст документа від (\d{2}\.\d{2}\.\d{4})")
+
+
+_HTML_LINK_AS_URL_RE = re.compile(
+    r'<a\s+href="([^"<>]+)"\s*>\s*\1\s*<i\s+class="fa fa-external-link[^"]*"[^>]*>\s*</i>\s*</a>', re.I)
+_LINK_WILDCARD_MAX = 12
+
+
+def _not_cp1251(ch: str) -> bool:
+    try:
+        ch.encode("cp1251")
+        return False
+    except UnicodeEncodeError:
+        return True
 
 
 def html_text_lines(doc: str) -> tuple[list[str], dict[str, str]]:
@@ -609,6 +633,8 @@ def html_text_lines(doc: str) -> tuple[list[str], dict[str, str]]:
     i = doc.lower().find("<body")
     body = doc[i:] if i >= 0 else doc
     body = re.sub(r"(?is)<(script|style|head)\b.*?</\1\s*>", "", body)
+    # v4.2.7: посилання, текст якого HTML API замінив адресою зі значком — текст береться з TXT (позначка \x01).
+    body = _HTML_LINK_AS_URL_RE.sub("\x01", body)
     body = re.sub(r"(?i)<br\s*/?>", "\n", body)
     body = re.sub(r"(?i)</(p|h\d|tr|div|li|table)\s*>", "\n", body)
     text = html.unescape(re.sub(r"<[^>]+>", "", body)).replace("\u00a0", " ")
@@ -619,6 +645,10 @@ def html_text_lines(doc: str) -> tuple[list[str], dict[str, str]]:
     meta["tekst_vid"] = _HTML_TEXT_FROM_RE.match(lines[start]).group(1)
     end = max((k for k, ln in enumerate(lines) if ln.startswith("© Офіційний вебпортал")), default=len(lines))
     return [ln for ln in lines[start + 1:end] if ln != "[ image ]"], meta
+
+
+# v4.2.7: подробиці останнього прийнятого відновлення (заміни символів, фрагменти з TXT) — для звіту в картці.
+_LAST_HTML_FIX: dict[str, Any] = {}
 
 
 def restore_superscripts_from_html(txt_body: str, html_doc: str, *, nreg: str | None = None,
@@ -648,9 +678,31 @@ def restore_superscripts_from_html(txt_body: str, html_doc: str, *, nreg: str | 
     out: list[str] = []
     j = inserted = 0
     why = ""
+    symvoly: dict[str, int] = {}   # v4.2.7: «і→≥» — символ TXT замінено символом HTML поза cp1251
+    wild = 0                       # v4.2.7: фрагментів, узятих з TXT замість посилання-адреси в HTML
+    take = 0                       # скільки ще символів TXT узяти на місці позначки \x01
     for pos, c in enumerate(txt_body):
         if c.isspace():
             out.append(c)
+            continue
+        if take:
+            out.append(c)
+            take -= 1
+            continue
+        if j < len(fm) and fm[j] == "\x01":
+            # найкоротший фрагмент TXT (1–12 символів без пробілів), після якого TXT далі збігається з HTML
+            rest = [(k, x) for k, x in enumerate(txt_body[pos:pos + 4 * _LINK_WILDCARD_MAX], pos) if not x.isspace()]
+            nxt = next((x for x in fm[j + 1:j + 3] if x != "\x00"), None)
+            n_take = next((n for n in range(1, min(_LINK_WILDCARD_MAX, len(rest) - 1) + 1)
+                           if nxt is not None and nc(rest[n][1]) in (nxt, "-")), 0)
+            if not n_take:
+                ctx = " ".join(txt_body[max(0, pos - 40):pos + 40].split())
+                why = f"зміст HTML відрізняється від TXT біля «{ctx}» (посилання-адреса в HTML)"
+                break
+            j += 1
+            wild += 1
+            out.append(c)
+            take = n_take - 1
             continue
         if j < len(fm) and fm[j] == "\x00":
             j += 1
@@ -659,6 +711,13 @@ def restore_superscripts_from_html(txt_body: str, html_doc: str, *, nreg: str | 
                 continue
             out.append("-")
             inserted += 1
+        if j < len(fm) and fm[j] != nc(c) and fm[j] not in ("\x00", "\x01") and _not_cp1251(fm[j]) \
+                and not _not_cp1251(c):
+            key = f"{c}→{fm[j]}"
+            symvoly[key] = symvoly.get(key, 0) + 1
+            out.append(fm[j])
+            j += 1
+            continue
         if j >= len(fm) or fm[j] != nc(c):
             ctx = " ".join(txt_body[max(0, pos - 40):pos + 40].split())
             why = f"зміст HTML відрізняється від TXT біля «{ctx}»"
@@ -671,7 +730,11 @@ def restore_superscripts_from_html(txt_body: str, html_doc: str, *, nreg: str | 
     if not why:
         if not inserted:
             return None, 0, "у HTML немає верхніх індексів, яких бракує в TXT", ""
+        _LAST_HTML_FIX.clear()
+        _LAST_HTML_FIX.update({"symvoly": symvoly, "z_txt_zamist_posylan": wild})
         return "".join(out), inserted, "", "txt"
+    if "\x01" in marked:
+        return None, 0, why + " (і поза примітками)", ""
 
     def core(x: str) -> str:
         return _flat_content(x, drop_notes=True).replace("-", "")
@@ -722,6 +785,11 @@ def html_superscript_fix(client: "RadaHTTP", nreg: str, ed: str | None, prefix: 
         report["problem"] = "і в HTML бракує верхніх індексів (" + ", ".join(still[:5]) + ")"
         return None, report
     report["vidnovleno_indeksiv"] = n
+    if osnova == "txt":
+        if _LAST_HTML_FIX.get("symvoly"):
+            report["zamineno_symvoliv"] = dict(_LAST_HTML_FIX["symvoly"])
+        if _LAST_HTML_FIX.get("z_txt_zamist_posylan"):
+            report["z_txt_zamist_posylan"] = _LAST_HTML_FIX["z_txt_zamist_posylan"]
     return fixed, report
 
 
@@ -807,6 +875,8 @@ API_ISSUE_RECHECK_FROM = (4, 2, 4)
 # v4.2.5: вибірково — лише позначки «зміст відрізняється», у збереженому описі розбіжності яких є посилання на
 # номер акта в дужках без пробілів (його 4.2.4 не пропускала); решту позначок 4.2.4 не перевіряти вдруге.
 NREG_REF_RECHECK_FROM = (4, 2, 5)
+# v4.2.7: позначки про втрату індексів, де HTML розійшовся з TXT (символи Symbol, посилання-адреси в HTML), — один раз.
+SYMBOL_RECHECK_FROM = (4, 2, 7)
 
 
 def _version_tuple(v: str | None) -> tuple[int, ...]:
@@ -827,7 +897,10 @@ def needs_issue_recheck(entry: dict[str, Any]) -> bool:
     if ver < API_ISSUE_RECHECK_FROM:
         return True
     if "зміст TXT API відрізняється" in issue and ver < NREG_REF_RECHECK_FROM:
-        return bool(_NREG_REF_TIGHT_RE.search(f"{ac.get('rozbizhnist') or ''} {ac.get('html') or ''}"))
+        if _NREG_REF_TIGHT_RE.search(f"{ac.get('rozbizhnist') or ''} {ac.get('html') or ''}"):
+            return True
+    if "верхні індекси" in issue and ver < SYMBOL_RECHECK_FROM:
+        return "зміст HTML відрізняється від TXT" in (ac.get("html") or "")
     return False
 
 
