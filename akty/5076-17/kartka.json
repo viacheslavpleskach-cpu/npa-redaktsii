@@ -384,10 +384,16 @@
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "sha256": "912dd96841b42df9e150c62ca4eff425ea0aab5461ce70933830c4911f92e6a2",
+   "sha256": "e87dff46fef0ea8907cb73ee4a3f9b3e5881dbc2fce185540dca81094ebdc718",
    "document_date": "20250910",
-   "text_source": "txt-api",
-   "api_text_issue": "TXT API втрачає верхні індекси («пунктом 91» замість «пунктом 9-1»); іншого тексту в архіві немає — номери з верхніми індексами звіряти із сайтом (24.11.2026)"
+   "text_source": "txt-api+html-api",
+   "api_text_fix": {
+    "checked_at": "2026-12-13T06:03:28+00:00",
+    "txt_sha256": "912dd96841b42df9e150c62ca4eff425ea0aab5461ce70933830c4911f92e6a2",
+    "dzherelo": "https://data.rada.gov.ua/laws/show/5076-17/ed20250910.htm",
+    "osnova": "txt",
+    "vidnovleno_indeksiv": 8
+   }
   }
  ],
  "podii": [

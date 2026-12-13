@@ -1834,29 +1834,19 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "TXT API втрачає верхні індекси (37-1, 39-1, 53-1, 62-1, 64-1); залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-07T05:58:52+00:00",
-    "api_sha256": "9a2696cfcb09378bbb46cd52e57ab4351681abfed16261e3356ebd6d887637fd",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [
-     "37-1",
-     "39-1",
-     "53-1",
-     "62-1",
-     "64-1",
-     "188-13",
-     "244-21",
-     "121-2",
-     "121-3",
-     "121-4"
-    ],
-    "rozbizhnist": "старий: …хзакономабоміжнароднимдоговоромУкраїни;1-1)судовінакази;2)ухвал,постановсудівуцивільних,господарськи… / API: …хзакономабоміжнароднимдоговоромУкраїни;11)судовінакази;2)ухвал,постановсудівуцивільних,господарських…",
-    "html": "HTML API: зміст HTML відрізняється від TXT біля «ня органів, зазначених у статтях 222-24421 цього Кодексу, протоколи про правопор»"
+   "sha256": "35d110268430caae70d3739e0a1fa3a310ead4286fcc5b925cd65aac53a6e75e",
+   "document_date": "20261115",
+   "text_source": "txt-api+html-api",
+   "api_text_fix": {
+    "checked_at": "2026-12-13T06:09:46+00:00",
+    "txt_sha256": "9a2696cfcb09378bbb46cd52e57ab4351681abfed16261e3356ebd6d887637fd",
+    "dzherelo": "https://data.rada.gov.ua/laws/show/1404-19/ed20261115.htm",
+    "osnova": "txt",
+    "vidnovleno_indeksiv": 107
    }
   },
   {

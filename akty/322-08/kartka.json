@@ -1206,29 +1206,22 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "TXT API втрачає верхні індекси (2-1, 5-1, 8-1, 9-1, 24-1); залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-05T06:29:22+00:00",
-    "api_sha256": "a5ddec316fb7a5764e38978842063066a9af3ec3e780f3981e690c56d649ca40",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [
-     "2-1",
-     "5-1",
-     "8-1",
-     "9-1",
-     "24-1",
-     "25-1",
-     "39-1",
-     "42-1",
-     "43-1",
-     "49-1"
-    ],
-    "rozbizhnist": "старий: …іправа,встановленізаконодавством.Стаття2-1.РівністьтрудовихправгромадянУкраїниУкраїназабезпечуєрівні… / API: …іправа,встановленізаконодавством.Стаття21.РівністьтрудовихправгромадянУкраїниУкраїназабезпечуєрівніс…",
-    "html": "HTML API: зміст HTML відрізняється від TXT біля «едньому підпорядкуванні у близької особи; Власник або уповноважений ним орган з»"
+   "sha256": "fa89305064a141dd40acab89d549b9f87ad9d8205ba8bd902e6d4f5c5f23cfd5",
+   "document_date": "20120613",
+   "text_source": "html-api",
+   "api_text_fix": {
+    "checked_at": "2026-12-13T05:59:44+00:00",
+    "osnova": "html-zbih-zi-starym",
+    "dzherelo": "https://data.rada.gov.ua/laws/show/322-08/ed20120613.htm",
+    "vidnovleno_indeksiv": 71,
+    "txt_api": {
+     "sha256": "a5ddec316fb7a5764e38978842063066a9af3ec3e780f3981e690c56d649ca40",
+     "problema": "втрачено верхні індекси (2-1, 5-1, 8-1, 9-1, 24-1); зміст відрізняється: старий: …іправа,встановленізаконодавством.Стаття2-1.РівністьтрудовихправгромадянУкраїниУкраїназабезпечуєрівні… / API: …іправа,встановленізаконодавством.Стаття21.РівністьтрудовихправгромадянУкраїниУкраїназабезпечуєрівніс…"
+    }
    }
   },
   {
@@ -1247,29 +1240,22 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "TXT API втрачає верхні індекси (2-1, 5-1, 8-1, 9-1, 24-1); залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-05T06:29:38+00:00",
-    "api_sha256": "9ad5ff326baeaf8f11cada30bf9159aed3cae716655624633564c5a6e13ce74b",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [
-     "2-1",
-     "5-1",
-     "8-1",
-     "9-1",
-     "24-1",
-     "25-1",
-     "39-1",
-     "42-1",
-     "43-1",
-     "49-1"
-    ],
-    "rozbizhnist": "старий: …іправа,встановленізаконодавством.Стаття2-1.РівністьтрудовихправгромадянУкраїниУкраїназабезпечуєрівні… / API: …іправа,встановленізаконодавством.Стаття21.РівністьтрудовихправгромадянУкраїниУкраїназабезпечуєрівніс…",
-    "html": "HTML API: зміст HTML відрізняється від TXT біля «едньому підпорядкуванні у близької особи; Власник або уповноважений ним орган з»"
+   "sha256": "23ca86a8c1cb75e18ea7e1bfe497af20fcec4973c1aa491d17e0f31064701852",
+   "document_date": "20121209",
+   "text_source": "html-api",
+   "api_text_fix": {
+    "checked_at": "2026-12-13T06:00:10+00:00",
+    "osnova": "html-zbih-zi-starym",
+    "dzherelo": "https://data.rada.gov.ua/laws/show/322-08/ed20121209.htm",
+    "vidnovleno_indeksiv": 71,
+    "txt_api": {
+     "sha256": "9ad5ff326baeaf8f11cada30bf9159aed3cae716655624633564c5a6e13ce74b",
+     "problema": "втрачено верхні індекси (2-1, 5-1, 8-1, 9-1, 24-1); зміст відрізняється: старий: …іправа,встановленізаконодавством.Стаття2-1.РівністьтрудовихправгромадянУкраїниУкраїназабезпечуєрівні… / API: …іправа,встановленізаконодавством.Стаття21.РівністьтрудовихправгромадянУкраїниУкраїназабезпечуєрівніс…"
+    }
    }
   },
   {
@@ -1288,29 +1274,22 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "TXT API втрачає верхні індекси (2-1, 5-1, 8-1, 9-1, 24-1); залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-05T06:29:55+00:00",
-    "api_sha256": "69da018ee4741bbe9ac4cf48e9f2f4e96198b1866a280e7f9ab6dfea658e41cf",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [
-     "2-1",
-     "5-1",
-     "8-1",
-     "9-1",
-     "24-1",
-     "25-1",
-     "39-1",
-     "42-1",
-     "43-1",
-     "49-1"
-    ],
-    "rozbizhnist": "старий: …іправа,встановленізаконодавством.Стаття2-1.РівністьтрудовихправгромадянУкраїниУкраїназабезпечуєрівні… / API: …іправа,встановленізаконодавством.Стаття21.РівністьтрудовихправгромадянУкраїниУкраїназабезпечуєрівніс…",
-    "html": "HTML API: зміст HTML відрізняється від TXT біля «4, № 6-7, ст.80 № 224-VII від 14.05.2013} {Офіційне тлумачення до Кодексу див. в»"
+   "sha256": "64945503fc38e1f5a1bab5611df69c5cc6c8f6848490ed65245baf84615490b1",
+   "document_date": "20130609",
+   "text_source": "html-api",
+   "api_text_fix": {
+    "checked_at": "2026-12-13T06:00:36+00:00",
+    "osnova": "html-zbih-zi-starym",
+    "dzherelo": "https://data.rada.gov.ua/laws/show/322-08/ed20130609.htm",
+    "vidnovleno_indeksiv": 71,
+    "txt_api": {
+     "sha256": "69da018ee4741bbe9ac4cf48e9f2f4e96198b1866a280e7f9ab6dfea658e41cf",
+     "problema": "втрачено верхні індекси (2-1, 5-1, 8-1, 9-1, 24-1); зміст відрізняється: старий: …іправа,встановленізаконодавством.Стаття2-1.РівністьтрудовихправгромадянУкраїниУкраїназабезпечуєрівні… / API: …іправа,встановленізаконодавством.Стаття21.РівністьтрудовихправгромадянУкраїниУкраїназабезпечуєрівніс…"
+    }
    }
   },
   {
@@ -1329,29 +1308,22 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "TXT API втрачає верхні індекси (2-1, 5-1, 8-1, 9-1, 24-1); залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-05T06:30:15+00:00",
-    "api_sha256": "c637ac519f0cad7ccafc4b26f7030109f43c3ddb7944bef45ca968d5bd862525",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [
-     "2-1",
-     "5-1",
-     "8-1",
-     "9-1",
-     "24-1",
-     "25-1",
-     "39-1",
-     "42-1",
-     "43-1",
-     "49-1"
-    ],
-    "rozbizhnist": "старий: …іправа,встановленізаконодавством.Стаття2-1.РівністьтрудовихправгромадянУкраїниУкраїназабезпечуєрівні… / API: …іправа,встановленізаконодавством.Стаття21.РівністьтрудовихправгромадянУкраїниУкраїназабезпечуєрівніс…",
-    "html": "HTML API: зміст HTML відрізняється від TXT біля «, № 6-7, ст.80 № 224-VII від 14.05.2013 № 239-VII від 15.05.2013} {Офіційне тлум»"
+   "sha256": "4a2cdc02a503814f3e96aa3051c565a93af7dcda30b0d9e538bf5031e89bfbdd",
+   "document_date": "20130612",
+   "text_source": "html-api",
+   "api_text_fix": {
+    "checked_at": "2026-12-13T06:00:56+00:00",
+    "osnova": "html-zbih-zi-starym",
+    "dzherelo": "https://data.rada.gov.ua/laws/show/322-08/ed20130612.htm",
+    "vidnovleno_indeksiv": 71,
+    "txt_api": {
+     "sha256": "c637ac519f0cad7ccafc4b26f7030109f43c3ddb7944bef45ca968d5bd862525",
+     "problema": "втрачено верхні індекси (2-1, 5-1, 8-1, 9-1, 24-1); зміст відрізняється: старий: …іправа,встановленізаконодавством.Стаття2-1.РівністьтрудовихправгромадянУкраїниУкраїназабезпечуєрівні… / API: …іправа,встановленізаконодавством.Стаття21.РівністьтрудовихправгромадянУкраїниУкраїназабезпечуєрівніс…"
+    }
    }
   },
   {
@@ -1370,29 +1342,22 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "TXT API втрачає верхні індекси (2-1, 5-1, 8-1, 9-1, 24-1); залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-05T06:30:31+00:00",
-    "api_sha256": "dc90d14f8b6e60a6663fa0c53c750be532553d6f759d8ed81e4321cda971130f",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [
-     "2-1",
-     "5-1",
-     "8-1",
-     "9-1",
-     "24-1",
-     "25-1",
-     "39-1",
-     "42-1",
-     "43-1",
-     "49-1"
-    ],
-    "rozbizhnist": "старий: …іправа,встановленізаконодавством.Стаття2-1.РівністьтрудовихправгромадянУкраїниУкраїназабезпечуєрівні… / API: …іправа,встановленізаконодавством.Стаття21.РівністьтрудовихправгромадянУкраїниУкраїназабезпечуєрівніс…",
-    "html": "HTML API: зміст HTML відрізняється від TXT біля «, № 6-7, ст.80 № 224-VII від 14.05.2013 № 239-VII від 15.05.2013 № 379-VII від 0»"
+   "sha256": "fe27a2a40ccb7bbf46cb62896716ebb13f23d696b59c2847a2f7d73ed28376b3",
+   "document_date": "20130724",
+   "text_source": "html-api",
+   "api_text_fix": {
+    "checked_at": "2026-12-13T06:01:15+00:00",
+    "osnova": "html-zbih-zi-starym",
+    "dzherelo": "https://data.rada.gov.ua/laws/show/322-08/ed20130724.htm",
+    "vidnovleno_indeksiv": 71,
+    "txt_api": {
+     "sha256": "dc90d14f8b6e60a6663fa0c53c750be532553d6f759d8ed81e4321cda971130f",
+     "problema": "втрачено верхні індекси (2-1, 5-1, 8-1, 9-1, 24-1); зміст відрізняється: старий: …іправа,встановленізаконодавством.Стаття2-1.РівністьтрудовихправгромадянУкраїниУкраїназабезпечуєрівні… / API: …іправа,встановленізаконодавством.Стаття21.РівністьтрудовихправгромадянУкраїниУкраїназабезпечуєрівніс…"
+    }
    }
   },
   {
@@ -1411,29 +1376,22 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "TXT API втрачає верхні індекси (2-1, 5-1, 8-1, 9-1, 24-1); залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-05T06:30:48+00:00",
-    "api_sha256": "7851e23e13bb5bf74e61eb8c78367d372a02b8494f64e9bd8bd5612c3d061b2c",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [
-     "2-1",
-     "5-1",
-     "8-1",
-     "9-1",
-     "24-1",
-     "25-1",
-     "39-1",
-     "42-1",
-     "43-1",
-     "49-1"
-    ],
-    "rozbizhnist": "старий: …іправа,встановленізаконодавством.Стаття2-1.РівністьтрудовихправгромадянУкраїниУкраїназабезпечуєрівні… / API: …іправа,встановленізаконодавством.Стаття21.РівністьтрудовихправгромадянУкраїниУкраїназабезпечуєрівніс…",
-    "html": "HTML API: зміст HTML відрізняється від TXT біля «, № 6-7, ст.80 № 224-VII від 14.05.2013 № 239-VII від 15.05.2013 № 379-VII від 0»"
+   "sha256": "1e834ed2d423f1a4455890a9350381c3e4fe93d4df52a0627e52cdb7fa02c9f8",
+   "document_date": "20130811",
+   "text_source": "html-api",
+   "api_text_fix": {
+    "checked_at": "2026-12-13T06:01:32+00:00",
+    "osnova": "html-zbih-zi-starym",
+    "dzherelo": "https://data.rada.gov.ua/laws/show/322-08/ed20130811.htm",
+    "vidnovleno_indeksiv": 71,
+    "txt_api": {
+     "sha256": "7851e23e13bb5bf74e61eb8c78367d372a02b8494f64e9bd8bd5612c3d061b2c",
+     "problema": "втрачено верхні індекси (2-1, 5-1, 8-1, 9-1, 24-1); зміст відрізняється: старий: …іправа,встановленізаконодавством.Стаття2-1.РівністьтрудовихправгромадянУкраїниУкраїназабезпечуєрівні… / API: …іправа,встановленізаконодавством.Стаття21.РівністьтрудовихправгромадянУкраїниУкраїназабезпечуєрівніс…"
+    }
    }
   },
   {
@@ -3378,18 +3336,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-06T05:54:27+00:00",
-    "api_sha256": "c6c66054a6bfc660a4b7b42d07c63744055d6a4520e5ca3dd6de4e6ef2885e62",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …їорганізації(профспілковогопредставника)Розірваннятрудовогодоговорузпідстав,передбаченихпунктами1(кр… / API: …їорганізації(профспілковогопредставника)/-Розірваннятрудовогодоговорузпідстав,передбаченихпунктами1(…"
-   }
+   "sha256": "c6c66054a6bfc660a4b7b42d07c63744055d6a4520e5ca3dd6de4e6ef2885e62",
+   "document_date": "20240927",
+   "text_source": "txt-api"
   },
   {
    "ed": "20250101",
@@ -3407,18 +3360,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-06T05:54:36+00:00",
-    "api_sha256": "391a1e8b2ff62c1e7b1e9f40801e66f618cba0d748cbb96d7df1634611dc243d",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …їорганізації(профспілковогопредставника)Розірваннятрудовогодоговорузпідстав,передбаченихпунктами1(кр… / API: …їорганізації(профспілковогопредставника)/-Розірваннятрудовогодоговорузпідстав,передбаченихпунктами1(…"
-   }
+   "sha256": "391a1e8b2ff62c1e7b1e9f40801e66f618cba0d748cbb96d7df1634611dc243d",
+   "document_date": "20250101",
+   "text_source": "txt-api"
   },
   {
    "ed": "20250502",
@@ -3438,18 +3386,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-06T05:54:45+00:00",
-    "api_sha256": "76d33cb22e13ebf5fa2cade08dfed6b02d63bd6dd5f2763db7e975c861af8eaf",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …їорганізації(профспілковогопредставника)Розірваннятрудовогодоговорузпідстав,передбаченихпунктами1(кр… / API: …їорганізації(профспілковогопредставника)/-Розірваннятрудовогодоговорузпідстав,передбаченихпунктами1(…"
-   }
+   "sha256": "76d33cb22e13ebf5fa2cade08dfed6b02d63bd6dd5f2763db7e975c861af8eaf",
+   "document_date": "20250502",
+   "text_source": "txt-api"
   },
   {
    "ed": "20250912",
@@ -3467,18 +3410,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-06T05:54:55+00:00",
-    "api_sha256": "797c367d3e6d07a1bba05aed40513cd205c0dee779c85d6710f0a0f271067ad3",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …їорганізації(профспілковогопредставника)Розірваннятрудовогодоговорузпідстав,передбаченихпунктами1(кр… / API: …їорганізації(профспілковогопредставника)/-Розірваннятрудовогодоговорузпідстав,передбаченихпунктами1(…"
-   }
+   "sha256": "797c367d3e6d07a1bba05aed40513cd205c0dee779c85d6710f0a0f271067ad3",
+   "document_date": "20250912",
+   "text_source": "txt-api"
   },
   {
    "ed": "20250927",
@@ -3496,18 +3434,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-06T05:55:06+00:00",
-    "api_sha256": "dceaff333131a67a81f3e0ef45544a1b2612dda241751ddb25c2d2d756e41134",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …їорганізації(профспілковогопредставника)Розірваннятрудовогодоговорузпідстав,передбаченихпунктами1(кр… / API: …їорганізації(профспілковогопредставника)/-Розірваннятрудовогодоговорузпідстав,передбаченихпунктами1(…"
-   }
+   "sha256": "dceaff333131a67a81f3e0ef45544a1b2612dda241751ddb25c2d2d756e41134",
+   "document_date": "20250927",
+   "text_source": "txt-api"
   },
   {
    "ed": "20251012",
@@ -3525,18 +3458,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-06T05:55:15+00:00",
-    "api_sha256": "daef5298210d71ccf06e3697be47d8aac2f4448443acbec267f670de6ca4d402",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …їорганізації(профспілковогопредставника)Розірваннятрудовогодоговорузпідстав,передбаченихпунктами1(кр… / API: …їорганізації(профспілковогопредставника)/-Розірваннятрудовогодоговорузпідстав,передбаченихпунктами1(…"
-   }
+   "sha256": "daef5298210d71ccf06e3697be47d8aac2f4448443acbec267f670de6ca4d402",
+   "document_date": "20251012",
+   "text_source": "txt-api"
   },
   {
    "ed": "20260101",
@@ -3554,18 +3482,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-06T05:55:23+00:00",
-    "api_sha256": "efa7ff5379491a7af2fc4ae8eab87073ee34bba7d93c95a48e7c8ac819826323",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …їорганізації(профспілковогопредставника)Розірваннятрудовогодоговорузпідстав,передбаченихпунктами1(кр… / API: …їорганізації(профспілковогопредставника)/-Розірваннятрудовогодоговорузпідстав,передбаченихпунктами1(…"
-   }
+   "sha256": "efa7ff5379491a7af2fc4ae8eab87073ee34bba7d93c95a48e7c8ac819826323",
+   "document_date": "20260101",
+   "text_source": "txt-api"
   },
   {
    "ed": "20260731",
@@ -3583,18 +3506,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-06T05:55:33+00:00",
-    "api_sha256": "22458aa9a499ce7facf05e3b73cb9fb0773cce40662770557dbb4539168e726b",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …їорганізації(профспілковогопредставника)Розірваннятрудовогодоговорузпідстав,передбаченихпунктами1(кр… / API: …їорганізації(профспілковогопредставника)/-Розірваннятрудовогодоговорузпідстав,передбаченихпунктами1(…"
-   }
+   "sha256": "22458aa9a499ce7facf05e3b73cb9fb0773cce40662770557dbb4539168e726b",
+   "document_date": "20260731",
+   "text_source": "txt-api"
   },
   {
    "ed": "20261023",
@@ -3612,18 +3530,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-06T05:55:41+00:00",
-    "api_sha256": "fa51dca679e699e6ba6267931678baf00b73866041aea43d642c9687f3bb4af9",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …їорганізації(профспілковогопредставника)Розірваннятрудовогодоговорузпідстав,передбаченихпунктами1(кр… / API: …їорганізації(профспілковогопредставника)/-Розірваннятрудовогодоговорузпідстав,передбаченихпунктами1(…"
-   }
+   "sha256": "fa51dca679e699e6ba6267931678baf00b73866041aea43d642c9687f3bb4af9",
+   "document_date": "20261023",
+   "text_source": "txt-api"
   },
   {
    "ed": "20261104",
@@ -3641,29 +3554,19 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "TXT API втрачає верхні індекси (2-1, 2-2, 4-1, 4-2, 5-1); залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-06T05:55:59+00:00",
-    "api_sha256": "6a88d18b4c07e744220ed9326be8aa447d171f25b4edff42e33b86da58a91a27",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [
-     "2-1",
-     "2-2",
-     "4-1",
-     "4-2",
-     "5-1",
-     "8-1",
-     "9-1",
-     "21-1",
-     "24-1",
-     "25-1"
-    ],
-    "rozbizhnist": "старий: …їорганізації(профспілковогопредставника)Розірваннятрудовогодоговорузпідстав,передбаченихпунктами1(кр… / API: …їорганізації(профспілковогопредставника)/-Розірваннятрудовогодоговорузпідстав,передбаченихпунктами1(…",
-    "html": "HTML API: зміст після відновлення індексів не збігся зі старим текстом"
+   "sha256": "28fb1289528c4237f811adae0ae39d3faa36ed76f0cd4c13977b9b4673d92a75",
+   "document_date": "20261104",
+   "text_source": "txt-api+html-api",
+   "api_text_fix": {
+    "checked_at": "2026-12-13T06:03:06+00:00",
+    "txt_sha256": "6a88d18b4c07e744220ed9326be8aa447d171f25b4edff42e33b86da58a91a27",
+    "dzherelo": "https://data.rada.gov.ua/laws/show/322-08/ed20261104.htm",
+    "osnova": "txt",
+    "vidnovleno_indeksiv": 139
    }
   },
   {
@@ -3682,18 +3585,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-06T05:56:08+00:00",
-    "api_sha256": "1fe789ba0052dfcbdc7566f79813292416430a416deba7a395477839fd38113b",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …їорганізації(профспілковогопредставника)Розірваннятрудовогодоговорузпідстав,передбаченихпунктами1(кр… / API: …їорганізації(профспілковогопредставника)/-Розірваннятрудовогодоговорузпідстав,передбаченихпунктами1(…"
-   }
+   "sha256": "1fe789ba0052dfcbdc7566f79813292416430a416deba7a395477839fd38113b",
+   "document_date": "20280101",
+   "text_source": "txt-api"
   },
   {
    "ed": "30000101",

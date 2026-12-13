@@ -1294,29 +1294,19 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "TXT API втрачає верхні індекси (2-1, 4-1, 4-2, 4-3, 4-4); залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-05T06:01:19+00:00",
-    "api_sha256": "560647bb87c3bdb555467eab18030c2e9a51de6524b4154bd7bdbc067b99ebf5",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [
-     "2-1",
-     "4-1",
-     "4-2",
-     "4-3",
-     "4-4",
-     "4-5",
-     "4-6",
-     "4-7",
-     "43-1",
-     "43-2"
-    ],
-    "rozbizhnist": "старий: …ЗаконуУкраїни\"Протретейськісуди\".Стаття2-1.АвтоматизованасистемадокументообігусудуУгосподарськихсуда… / API: …ЗаконуУкраїни\"Протретейськісуди\".Стаття21.АвтоматизованасистемадокументообігусудуУгосподарськихсудах…",
-    "html": "HTML API: зміст HTML відрізняється від TXT біля «хід у порядку, встановленому статтями 431-4310 цього Кодексу. Господарський суд»"
+   "sha256": "325dd18ca37dfafc2c31b35ad445a02337ead8553ea460934fda97c40b0f77b3",
+   "document_date": "20130118",
+   "text_source": "txt-api+html-api",
+   "api_text_fix": {
+    "checked_at": "2026-12-13T05:55:07+00:00",
+    "txt_sha256": "560647bb87c3bdb555467eab18030c2e9a51de6524b4154bd7bdbc067b99ebf5",
+    "dzherelo": "https://data.rada.gov.ua/laws/show/1798-12/ed20130118.htm",
+    "osnova": "txt",
+    "vidnovleno_indeksiv": 159
    }
   },
   {
@@ -1335,29 +1325,19 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "TXT API втрачає верхні індекси (2-1, 4-1, 4-2, 4-3, 4-4); залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-05T06:01:35+00:00",
-    "api_sha256": "371e8b62f501fa2de8191e198eff6c7bfd6a2798f38b3b47ecd591757dd6eccb",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [
-     "2-1",
-     "4-1",
-     "4-2",
-     "4-3",
-     "4-4",
-     "4-5",
-     "4-6",
-     "4-7",
-     "43-1",
-     "43-2"
-    ],
-    "rozbizhnist": "старий: …ЗаконуУкраїни\"Протретейськісуди\".Стаття2-1.АвтоматизованасистемадокументообігусудуУгосподарськихсуда… / API: …ЗаконуУкраїни\"Протретейськісуди\".Стаття21.АвтоматизованасистемадокументообігусудуУгосподарськихсудах…",
-    "html": "HTML API: зміст HTML відрізняється від TXT біля «014, № 8, ст.90 № 245-VII від 16.05.2013} {У тексті Кодексу слова \"арбітр\", \"арб»"
+   "sha256": "9900eb800a2cb52490a910992e9286b8777ebfcb5e4ccd91caa51d7522ff2c09",
+   "document_date": "20130609",
+   "text_source": "txt-api+html-api",
+   "api_text_fix": {
+    "checked_at": "2026-12-13T05:55:25+00:00",
+    "txt_sha256": "371e8b62f501fa2de8191e198eff6c7bfd6a2798f38b3b47ecd591757dd6eccb",
+    "dzherelo": "https://data.rada.gov.ua/laws/show/1798-12/ed20130609.htm",
+    "osnova": "html",
+    "vidnovleno_indeksiv": 159
    }
   },
   {
@@ -1376,29 +1356,19 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "TXT API втрачає верхні індекси (2-1, 4-1, 4-2, 4-3, 4-4); залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-05T06:01:52+00:00",
-    "api_sha256": "1741f2a9a88de04f8f354864bd35a7097317e4980780c01d017cbe3472008f9d",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [
-     "2-1",
-     "4-1",
-     "4-2",
-     "4-3",
-     "4-4",
-     "4-5",
-     "4-6",
-     "4-7",
-     "43-1",
-     "43-2"
-    ],
-    "rozbizhnist": "старий: …ЗаконуУкраїни\"Протретейськісуди\".Стаття2-1.АвтоматизованасистемадокументообігусудуУгосподарськихсуда… / API: …ЗаконуУкраїни\"Протретейськісуди\".Стаття21.АвтоматизованасистемадокументообігусудуУгосподарськихсудах…",
-    "html": "HTML API: зміст HTML відрізняється від TXT біля «14, № 8, ст.90 № 245-VII від 16.05.2013 № 406-VII від 04.07.2013} {Офіційне тлум»"
+   "sha256": "18a827353116e700b24421073ddd91f46824f8ff1dec97ac8fa2577451812aee",
+   "document_date": "20130811",
+   "text_source": "txt-api+html-api",
+   "api_text_fix": {
+    "checked_at": "2026-12-13T05:55:42+00:00",
+    "txt_sha256": "1741f2a9a88de04f8f354864bd35a7097317e4980780c01d017cbe3472008f9d",
+    "dzherelo": "https://data.rada.gov.ua/laws/show/1798-12/ed20130811.htm",
+    "osnova": "html",
+    "vidnovleno_indeksiv": 159
    }
   },
   {
@@ -1417,29 +1387,19 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "TXT API втрачає верхні індекси (2-1, 4-1, 4-2, 4-3, 4-4); залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-05T06:02:08+00:00",
-    "api_sha256": "e1393818ff99fd46c8b76f7b23e0a2051b8e78a42a5e6d4c3a51fecc25e58ee6",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [
-     "2-1",
-     "4-1",
-     "4-2",
-     "4-3",
-     "4-4",
-     "4-5",
-     "4-6",
-     "4-7",
-     "43-1",
-     "43-2"
-    ],
-    "rozbizhnist": "старий: …ЗаконуУкраїни\"Протретейськісуди\".Стаття2-1.АвтоматизованасистемадокументообігусудуУгосподарськихсуда… / API: …ЗаконуУкраїни\"Протретейськісуди\".Стаття21.АвтоматизованасистемадокументообігусудуУгосподарськихсудах…",
-    "html": "HTML API: зміст HTML відрізняється від TXT біля «14, № 8, ст.90 № 245-VII від 16.05.2013 № 406-VII від 04.07.2013 № 721-VII від 1»"
+   "sha256": "948b86d49b110504043a73e5fe3a4b941262020059f8487f3e7e403d71da1272",
+   "document_date": "20140122",
+   "text_source": "txt-api+html-api",
+   "api_text_fix": {
+    "checked_at": "2026-12-13T05:56:01+00:00",
+    "txt_sha256": "e1393818ff99fd46c8b76f7b23e0a2051b8e78a42a5e6d4c3a51fecc25e58ee6",
+    "dzherelo": "https://data.rada.gov.ua/laws/show/1798-12/ed20140122.htm",
+    "osnova": "html",
+    "vidnovleno_indeksiv": 159
    }
   },
   {
@@ -1458,29 +1418,19 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "TXT API втрачає верхні індекси (2-1, 4-1, 4-2, 4-3, 4-4); залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-05T06:02:25+00:00",
-    "api_sha256": "1ad2059de17c0a368060b13ce6187717422c1351b410d8bfd776a42614016aee",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [
-     "2-1",
-     "4-1",
-     "4-2",
-     "4-3",
-     "4-4",
-     "4-5",
-     "4-6",
-     "4-7",
-     "43-1",
-     "43-2"
-    ],
-    "rozbizhnist": "старий: …ЗаконуУкраїни\"Протретейськісуди\".Стаття2-1.АвтоматизованасистемадокументообігусудуУгосподарськихсуда… / API: …ЗаконуУкраїни\"Протретейськісуди\".Стаття21.АвтоматизованасистемадокументообігусудуУгосподарськихсудах…",
-    "html": "HTML API: зміст HTML відрізняється від TXT біля «14, № 8, ст.90 № 245-VII від 16.05.2013 № 406-VII від 04.07.2013 № 721-VII від 1»"
+   "sha256": "a3516d59f6674eb6ded5fea4cf99eeac04bfd0f9a39cb2df719ae11aa9534401",
+   "document_date": "20140202",
+   "text_source": "txt-api+html-api",
+   "api_text_fix": {
+    "checked_at": "2026-12-13T05:56:21+00:00",
+    "txt_sha256": "1ad2059de17c0a368060b13ce6187717422c1351b410d8bfd776a42614016aee",
+    "dzherelo": "https://data.rada.gov.ua/laws/show/1798-12/ed20140202.htm",
+    "osnova": "html",
+    "vidnovleno_indeksiv": 159
    }
   },
   {
@@ -1499,29 +1449,22 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "TXT API втрачає верхні індекси (2-1, 4-1, 4-2, 4-3, 4-4); залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-05T06:02:44+00:00",
-    "api_sha256": "1515950a9823d636e86b771efcb6c2e8d15594e683bb6f76dc5c66a85fc12316",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [
-     "2-1",
-     "4-1",
-     "4-2",
-     "4-3",
-     "4-4",
-     "4-5",
-     "4-6",
-     "4-7",
-     "43-1",
-     "43-2"
-    ],
-    "rozbizhnist": "старий: …ЗаконуУкраїни\"Протретейськісуди\".Стаття2-1.АвтоматизованасистемадокументообігусудуУгосподарськихсуда… / API: …ЗаконуУкраїни\"Протретейськісуди\".Стаття21.АвтоматизованасистемадокументообігусудуУгосподарськихсудах…",
-    "html": "HTML API: зміст HTML відрізняється від TXT біля «14, № 8, ст.90 № 245-VII від 16.05.2013 № 406-VII від 04.07.2013 № 642-VII від 1»"
+   "sha256": "91940d332a7c5ebca709ad3cc539a9073f36f1f6b5796c4fb6c59cb1940faa6e",
+   "document_date": "20140302",
+   "text_source": "html-api",
+   "api_text_fix": {
+    "checked_at": "2026-12-13T05:56:51+00:00",
+    "osnova": "html-zbih-zi-starym",
+    "dzherelo": "https://data.rada.gov.ua/laws/show/1798-12/ed20140302.htm",
+    "vidnovleno_indeksiv": 159,
+    "txt_api": {
+     "sha256": "1515950a9823d636e86b771efcb6c2e8d15594e683bb6f76dc5c66a85fc12316",
+     "problema": "втрачено верхні індекси (2-1, 4-1, 4-2, 4-3, 4-4); зміст відрізняється: старий: …ЗаконуУкраїни\"Протретейськісуди\".Стаття2-1.АвтоматизованасистемадокументообігусудуУгосподарськихсуда… / API: …ЗаконуУкраїни\"Протретейськісуди\".Стаття21.АвтоматизованасистемадокументообігусудуУгосподарськихсудах…"
+    }
    }
   },
   {

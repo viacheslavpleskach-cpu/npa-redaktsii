@@ -668,18 +668,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-07T06:32:23+00:00",
-    "api_sha256": "8f8016388a0ed58765f90aae2825333f1d1f74ee08edfc7826e473050dbc2741",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …----------------------------------------Армійські|Корабельні----------------------------------------… / API: …----------------------------------------|Армійські|Корабельні||-------------------------------------…"
-   }
+   "sha256": "8f8016388a0ed58765f90aae2825333f1d1f74ee08edfc7826e473050dbc2741",
+   "document_date": "20060510",
+   "text_source": "txt-api"
   },
   {
    "ed": "20070101",
@@ -697,18 +692,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-07T06:32:31+00:00",
-    "api_sha256": "b5177229147f5f6de99835e483c8a66df755f1d938a4bc4144fe7fa311363c0d",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …----------------------------------------Армійські|Корабельні----------------------------------------… / API: …----------------------------------------|Армійські|Корабельні||-------------------------------------…"
-   }
+   "sha256": "b5177229147f5f6de99835e483c8a66df755f1d938a4bc4144fe7fa311363c0d",
+   "document_date": "20070101",
+   "text_source": "txt-api"
   },
   {
    "ed": "20070620",
@@ -726,18 +716,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-07T06:32:38+00:00",
-    "api_sha256": "69c6c60f52a9ec4b914342e978960e27f57ab42d02a7cd6113656545ac076643",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …----------------------------------------Армійські|Корабельні----------------------------------------… / API: …----------------------------------------|Армійські|Корабельні||-------------------------------------…"
-   }
+   "sha256": "69c6c60f52a9ec4b914342e978960e27f57ab42d02a7cd6113656545ac076643",
+   "document_date": "20070620",
+   "text_source": "txt-api"
   },
   {
    "ed": "20080101",
@@ -755,18 +740,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-07T06:32:46+00:00",
-    "api_sha256": "d5bb5993c23d14fe0cf7ea04328560d4467ff71f7f87c12a8c52f4d1c0756031",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …----------------------------------------Армійські|Корабельні----------------------------------------… / API: …----------------------------------------|Армійські|Корабельні||-------------------------------------…"
-   }
+   "sha256": "d5bb5993c23d14fe0cf7ea04328560d4467ff71f7f87c12a8c52f4d1c0756031",
+   "document_date": "20080101",
+   "text_source": "txt-api"
   },
   {
    "ed": "20080425",
@@ -784,18 +764,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-07T06:32:54+00:00",
-    "api_sha256": "da3ca396a7de943f724a974a7b80f4cbf8900a3cf94c991b9917a0483e89abb3",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …----------------------------------------Армійські|Корабельні----------------------------------------… / API: …----------------------------------------|Армійські|Корабельні||-------------------------------------…"
-   }
+   "sha256": "da3ca396a7de943f724a974a7b80f4cbf8900a3cf94c991b9917a0483e89abb3",
+   "document_date": "20080425",
+   "text_source": "txt-api"
   },
   {
    "ed": "20080604",
@@ -813,18 +788,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-07T06:33:02+00:00",
-    "api_sha256": "d25592565f702db610e83ba599d8a096bc2cddb760aed5ae3b53297f06a37238",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …----------------------------------------Армійські|Корабельні----------------------------------------… / API: …----------------------------------------|Армійські|Корабельні||-------------------------------------…"
-   }
+   "sha256": "d25592565f702db610e83ba599d8a096bc2cddb760aed5ae3b53297f06a37238",
+   "document_date": "20080604",
+   "text_source": "txt-api"
   },
   {
    "ed": "20090324",
@@ -842,18 +812,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-07T06:33:10+00:00",
-    "api_sha256": "0ddf06fa9853db205b7d2b0079390cf2d8f32cde13c275d10c3e7c61e367ee5e",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …----------------------------------------Армійські|Корабельні----------------------------------------… / API: …----------------------------------------|Армійські|Корабельні||-------------------------------------…"
-   }
+   "sha256": "0ddf06fa9853db205b7d2b0079390cf2d8f32cde13c275d10c3e7c61e367ee5e",
+   "document_date": "20090324",
+   "text_source": "txt-api"
   },
   {
    "ed": "20090507",
@@ -873,18 +838,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-07T06:33:19+00:00",
-    "api_sha256": "e546f9856ab73011bc3ab4992da67e2cac9f94a0acf9d2ca366097e6bf455a0c",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …----------------------------------------Армійські|Корабельні----------------------------------------… / API: …----------------------------------------|Армійські|Корабельні||-------------------------------------…"
-   }
+   "sha256": "e546f9856ab73011bc3ab4992da67e2cac9f94a0acf9d2ca366097e6bf455a0c",
+   "document_date": "20090507",
+   "text_source": "txt-api"
   },
   {
    "ed": "20090611",
@@ -902,18 +862,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-07T06:33:26+00:00",
-    "api_sha256": "10dd488140bcc38c7bf9ce9c388e510dea848bc35c71247f73aa82e2f14b5bad",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …----------------------------------------Армійські|Корабельні----------------------------------------… / API: …----------------------------------------|Армійські|Корабельні||-------------------------------------…"
-   }
+   "sha256": "10dd488140bcc38c7bf9ce9c388e510dea848bc35c71247f73aa82e2f14b5bad",
+   "document_date": "20090611",
+   "text_source": "txt-api"
   },
   {
    "ed": "20100210",
@@ -933,18 +888,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-07T06:33:34+00:00",
-    "api_sha256": "70decd6ecb88e25f9e1ab7f273a9b090aa90b1cfc9d42e46e4e86ce319bfd27d",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …----------------------------------------Армійські|Корабельні----------------------------------------… / API: …----------------------------------------|Армійські|Корабельні||-------------------------------------…"
-   }
+   "sha256": "70decd6ecb88e25f9e1ab7f273a9b090aa90b1cfc9d42e46e4e86ce319bfd27d",
+   "document_date": "20100210",
+   "text_source": "txt-api"
   },
   {
    "ed": "20110205",
@@ -962,18 +912,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-07T06:33:42+00:00",
-    "api_sha256": "4c10a415589f9234abd319e1549ca9c5b581c7ab834f1ec6fff510f32c74163d",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …----------------------------------------Армійські|Корабельні----------------------------------------… / API: …----------------------------------------|Армійські|Корабельні||-------------------------------------…"
-   }
+   "sha256": "4c10a415589f9234abd319e1549ca9c5b581c7ab834f1ec6fff510f32c74163d",
+   "document_date": "20110205",
+   "text_source": "txt-api"
   },
   {
    "ed": "20110611",
@@ -991,18 +936,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-07T06:33:50+00:00",
-    "api_sha256": "ce46d699295cc84eab7c15d43211f8ee5dae293dbd5f38e0d5f510cfc58483d2",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …----------------------------------------Армійські|Корабельні----------------------------------------… / API: …----------------------------------------|Армійські|Корабельні||-------------------------------------…"
-   }
+   "sha256": "ce46d699295cc84eab7c15d43211f8ee5dae293dbd5f38e0d5f510cfc58483d2",
+   "document_date": "20110611",
+   "text_source": "txt-api"
   },
   {
    "ed": "20110615",
@@ -1020,18 +960,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-07T06:33:58+00:00",
-    "api_sha256": "49e4d6ff476a123fb740f64fec2986d4a2442ddea0e0e1a07b9047496cf5cb63",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …----------------------------------------Армійські|Корабельні----------------------------------------… / API: …----------------------------------------|Армійські|Корабельні||-------------------------------------…"
-   }
+   "sha256": "49e4d6ff476a123fb740f64fec2986d4a2442ddea0e0e1a07b9047496cf5cb63",
+   "document_date": "20110615",
+   "text_source": "txt-api"
   },
   {
    "ed": "20111112",
@@ -1049,18 +984,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-07T06:34:07+00:00",
-    "api_sha256": "52515369fe20570b8e96ae375e30a0e5c362b93167361bf07cfe1c8ecd41627f",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …----------------------------------------Армійські|Корабельні----------------------------------------… / API: …----------------------------------------|Армійські|Корабельні||-------------------------------------…"
-   }
+   "sha256": "52515369fe20570b8e96ae375e30a0e5c362b93167361bf07cfe1c8ecd41627f",
+   "document_date": "20111112",
+   "text_source": "txt-api"
   },
   {
    "ed": "20120128",
@@ -1078,18 +1008,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-07T06:34:16+00:00",
-    "api_sha256": "cf97a0e57422228f95baa0b7750eeae592c1191e13680360722c938693a93aed",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …----------------------------------------Армійські|Корабельні----------------------------------------… / API: …----------------------------------------|Армійські|Корабельні||-------------------------------------…"
-   }
+   "sha256": "cf97a0e57422228f95baa0b7750eeae592c1191e13680360722c938693a93aed",
+   "document_date": "20120128",
+   "text_source": "txt-api"
   },
   {
    "ed": "20120302",
@@ -1107,18 +1032,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-07T06:34:25+00:00",
-    "api_sha256": "b3d123b7ff9d9e0b15622a5c3adfaae6b10b038128b536dd3a3a7a51e0cdab57",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …----------------------------------------Армійські|Корабельні----------------------------------------… / API: …----------------------------------------|Армійські|Корабельні||-------------------------------------…"
-   }
+   "sha256": "b3d123b7ff9d9e0b15622a5c3adfaae6b10b038128b536dd3a3a7a51e0cdab57",
+   "document_date": "20120302",
+   "text_source": "txt-api"
   },
   {
    "ed": "20120613",
@@ -1136,18 +1056,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-07T06:34:33+00:00",
-    "api_sha256": "4faca5f05aa6bee6127ef9fa71ee593f15d3ba4ef7b80853989ba1692b138098",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …----------------------------------------Армійські|Корабельні----------------------------------------… / API: …----------------------------------------|Армійські|Корабельні||-------------------------------------…"
-   }
+   "sha256": "4faca5f05aa6bee6127ef9fa71ee593f15d3ba4ef7b80853989ba1692b138098",
+   "document_date": "20120613",
+   "text_source": "txt-api"
   },
   {
    "ed": "20120805",
@@ -1165,18 +1080,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-07T06:34:42+00:00",
-    "api_sha256": "7d7ff11220a0f4570dc0687e845e2d6df077e4c083321c12f6c5f93471f70803",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …----------------------------------------Армійські|Корабельні----------------------------------------… / API: …----------------------------------------|Армійські|Корабельні||-------------------------------------…"
-   }
+   "sha256": "7d7ff11220a0f4570dc0687e845e2d6df077e4c083321c12f6c5f93471f70803",
+   "document_date": "20120805",
+   "text_source": "txt-api"
   },
   {
    "ed": "20121013",
@@ -1194,18 +1104,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-07T06:34:49+00:00",
-    "api_sha256": "45ba1d3e393cf95263cbeb2386bb50ce3787121ab9f9d9764b61a77e33f9d70a",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …----------------------------------------Армійські|Корабельні----------------------------------------… / API: …----------------------------------------|Армійські|Корабельні||-------------------------------------…"
-   }
+   "sha256": "45ba1d3e393cf95263cbeb2386bb50ce3787121ab9f9d9764b61a77e33f9d70a",
+   "document_date": "20121013",
+   "text_source": "txt-api"
   },
   {
    "ed": "20121119",
@@ -1223,18 +1128,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-07T06:34:58+00:00",
-    "api_sha256": "e4aa64e57e08507e7388615394d0e9f2123bb0078b172dc686008f0d1f2811ad",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …----------------------------------------Армійські|Корабельні----------------------------------------… / API: …----------------------------------------|Армійські|Корабельні||-------------------------------------…"
-   }
+   "sha256": "e4aa64e57e08507e7388615394d0e9f2123bb0078b172dc686008f0d1f2811ad",
+   "document_date": "20121119",
+   "text_source": "txt-api"
   },
   {
    "ed": "20121201",
@@ -1252,18 +1152,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-07T06:35:07+00:00",
-    "api_sha256": "48de47230520ca05dcbb9cfb9e1d421246b8b0869b773759e7675c710c3ef2fb",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …----------------------------------------Армійські|Корабельні----------------------------------------… / API: …----------------------------------------|Армійські|Корабельні||-------------------------------------…"
-   }
+   "sha256": "48de47230520ca05dcbb9cfb9e1d421246b8b0869b773759e7675c710c3ef2fb",
+   "document_date": "20121201",
+   "text_source": "txt-api"
   },
   {
    "ed": "20121205",
@@ -1281,18 +1176,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-07T06:35:15+00:00",
-    "api_sha256": "97265e94b9ba326b30e2da613e685fb7ea9e346357cf67d8a89ed4a4b357bfd6",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …----------------------------------------Армійські|Корабельні----------------------------------------… / API: …----------------------------------------|Армійські|Корабельні||-------------------------------------…"
-   }
+   "sha256": "97265e94b9ba326b30e2da613e685fb7ea9e346357cf67d8a89ed4a4b357bfd6",
+   "document_date": "20121205",
+   "text_source": "txt-api"
   },
   {
    "ed": "20130609",
@@ -1310,18 +1200,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-07T06:35:24+00:00",
-    "api_sha256": "fa5d20525d54f4b812e4d5dd57e35817b534f41ac211fcda669cae87d44c5fcc",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …----------------------------------------Армійські|Корабельні----------------------------------------… / API: …----------------------------------------|Армійські|Корабельні||-------------------------------------…"
-   }
+   "sha256": "fa5d20525d54f4b812e4d5dd57e35817b534f41ac211fcda669cae87d44c5fcc",
+   "document_date": "20130609",
+   "text_source": "txt-api"
   },
   {
    "ed": "20130701",
@@ -1339,18 +1224,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-07T06:35:32+00:00",
-    "api_sha256": "f1932f77141a98d6b419141eacbc13e104eb58de23c8a061f99126f1f8c5bf07",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …----------------------------------------Армійські|Корабельні----------------------------------------… / API: …----------------------------------------|Армійські|Корабельні||-------------------------------------…"
-   }
+   "sha256": "f1932f77141a98d6b419141eacbc13e104eb58de23c8a061f99126f1f8c5bf07",
+   "document_date": "20130701",
+   "text_source": "txt-api"
   },
   {
    "ed": "20130811",
@@ -1368,18 +1248,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-07T06:35:40+00:00",
-    "api_sha256": "353b866f8a921aede27026d271e6b7c25b426d70afd7c18c325fba4ff11d1784",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …----------------------------------------Армійські|Корабельні----------------------------------------… / API: …----------------------------------------|Армійські|Корабельні||-------------------------------------…"
-   }
+   "sha256": "353b866f8a921aede27026d271e6b7c25b426d70afd7c18c325fba4ff11d1784",
+   "document_date": "20130811",
+   "text_source": "txt-api"
   },
   {
    "ed": "20140101",
@@ -1397,18 +1272,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-07T06:35:49+00:00",
-    "api_sha256": "677fc72dadff915699475d5a14f97488b271302750753cf7ea983ea6e388b79f",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …----------------------------------------Армійські|Корабельні----------------------------------------… / API: …----------------------------------------|Армійські|Корабельні||-------------------------------------…"
-   }
+   "sha256": "677fc72dadff915699475d5a14f97488b271302750753cf7ea983ea6e388b79f",
+   "document_date": "20140101",
+   "text_source": "txt-api"
   },
   {
    "ed": "20140321",
@@ -1426,18 +1296,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-07T06:35:58+00:00",
-    "api_sha256": "5400c8f1dca54ffec43a54bd27b2ec306ea2cf36cbe2da52110225f32a761d70",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …----------------------------------------Армійські|Корабельні----------------------------------------… / API: …----------------------------------------|Армійські|Корабельні||-------------------------------------…"
-   }
+   "sha256": "5400c8f1dca54ffec43a54bd27b2ec306ea2cf36cbe2da52110225f32a761d70",
+   "document_date": "20140321",
+   "text_source": "txt-api"
   },
   {
    "ed": "20140325",
@@ -1455,18 +1320,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-07T06:36:05+00:00",
-    "api_sha256": "1b54a115c40bc405280cb9bc7f443e16846fcebcf4911da92ed96e02c6902f1a",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …----------------------------------------Армійські|Корабельні----------------------------------------… / API: …----------------------------------------|Армійські|Корабельні||-------------------------------------…"
-   }
+   "sha256": "1b54a115c40bc405280cb9bc7f443e16846fcebcf4911da92ed96e02c6902f1a",
+   "document_date": "20140325",
+   "text_source": "txt-api"
   },
   {
    "ed": "20140401",
@@ -1484,18 +1344,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-07T06:36:14+00:00",
-    "api_sha256": "db79bae328e4cce7540b175825a868a137c457d75e0ff54d6b860411342014fc",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …----------------------------------------Армійські|Корабельні----------------------------------------… / API: …----------------------------------------|Армійські|Корабельні||-------------------------------------…"
-   }
+   "sha256": "db79bae328e4cce7540b175825a868a137c457d75e0ff54d6b860411342014fc",
+   "document_date": "20140401",
+   "text_source": "txt-api"
   },
   {
    "ed": "20140415",
@@ -1513,18 +1368,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-07T06:36:22+00:00",
-    "api_sha256": "9f3b91ae82fac29e73e89f50f3a032728361404e45525f1a476689315bbd7b3b",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …----------------------------------------Армійські|Корабельні----------------------------------------… / API: …----------------------------------------|Армійські|Корабельні||-------------------------------------…"
-   }
+   "sha256": "9f3b91ae82fac29e73e89f50f3a032728361404e45525f1a476689315bbd7b3b",
+   "document_date": "20140415",
+   "text_source": "txt-api"
   },
   {
    "ed": "20140508",
@@ -1542,18 +1392,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-07T06:36:31+00:00",
-    "api_sha256": "8e14adfff246f3e8a55064ca8f525f2b32ff7a381429ded69b7ee034198761ad",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …----------------------------------------Армійські|Корабельні----------------------------------------… / API: …----------------------------------------|Армійські|Корабельні||-------------------------------------…"
-   }
+   "sha256": "8e14adfff246f3e8a55064ca8f525f2b32ff7a381429ded69b7ee034198761ad",
+   "document_date": "20140508",
+   "text_source": "txt-api"
   },
   {
    "ed": "20140517",
@@ -1571,18 +1416,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-07T06:36:39+00:00",
-    "api_sha256": "d4dcbc390b0d069f21b69ab935679a3d8d2b3c2bc44fd88e1bf325eae59074ee",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …----------------------------------------Армійські|Корабельні----------------------------------------… / API: …----------------------------------------|Армійські|Корабельні||-------------------------------------…"
-   }
+   "sha256": "d4dcbc390b0d069f21b69ab935679a3d8d2b3c2bc44fd88e1bf325eae59074ee",
+   "document_date": "20140517",
+   "text_source": "txt-api"
   },
   {
    "ed": "20140608",
@@ -1600,18 +1440,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-07T06:36:46+00:00",
-    "api_sha256": "7520d869de2d83e0cef7307ce2e8660bf735589f3997e5b00fdf3d4004d299c5",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …----------------------------------------Армійські|Корабельні----------------------------------------… / API: …----------------------------------------|Армійські|Корабельні||-------------------------------------…"
-   }
+   "sha256": "7520d869de2d83e0cef7307ce2e8660bf735589f3997e5b00fdf3d4004d299c5",
+   "document_date": "20140608",
+   "text_source": "txt-api"
   },
   {
    "ed": "20140724",
@@ -1629,18 +1464,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-07T06:36:55+00:00",
-    "api_sha256": "a2fa2514d24ee1c4dbf86a3819879cb75d85c2af20ca60eda1941870f4c64d0e",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …----------------------------------------Армійські|Корабельні----------------------------------------… / API: …----------------------------------------|Армійські|Корабельні||-------------------------------------…"
-   }
+   "sha256": "a2fa2514d24ee1c4dbf86a3819879cb75d85c2af20ca60eda1941870f4c64d0e",
+   "document_date": "20140724",
+   "text_source": "txt-api"
   },
   {
    "ed": "20140813",
@@ -1658,18 +1488,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-07T06:37:02+00:00",
-    "api_sha256": "22da42d95b21587a0fde295424c5d53b0f3ee98186479d9c7049f9510f1d4a75",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …----------------------------------------Армійські|Корабельні----------------------------------------… / API: …----------------------------------------|Армійські|Корабельні||-------------------------------------…"
-   }
+   "sha256": "22da42d95b21587a0fde295424c5d53b0f3ee98186479d9c7049f9510f1d4a75",
+   "document_date": "20140813",
+   "text_source": "txt-api"
   },
   {
    "ed": "20140815",
@@ -1687,18 +1512,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-07T06:37:11+00:00",
-    "api_sha256": "8ff8c77a803a6d5c10167b81bfba06eba4a740d355e24dd56ddf41d716c19b98",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …----------------------------------------Армійські|Корабельні----------------------------------------… / API: …----------------------------------------|Армійські|Корабельні||-------------------------------------…"
-   }
+   "sha256": "8ff8c77a803a6d5c10167b81bfba06eba4a740d355e24dd56ddf41d716c19b98",
+   "document_date": "20140815",
+   "text_source": "txt-api"
   },
   {
    "ed": "20140904",
@@ -1716,18 +1536,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-07T06:37:19+00:00",
-    "api_sha256": "1497bc5f7e6d4db48f2674989110866666afbbfa4ddd751d3539ce11ab352799",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …----------------------------------------Армійські|Корабельні----------------------------------------… / API: …----------------------------------------|Армійські|Корабельні||-------------------------------------…"
-   }
+   "sha256": "1497bc5f7e6d4db48f2674989110866666afbbfa4ddd751d3539ce11ab352799",
+   "document_date": "20140904",
+   "text_source": "txt-api"
   },
   {
    "ed": "20150208",
@@ -3775,29 +3590,19 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "TXT API втрачає верхні індекси (10-1, 18-1, 20-1, 20-2, 21-1); залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-07T06:49:21+00:00",
-    "api_sha256": "e4fdcaf02439c20c08ebf07423db110befdc53b7bfe79b7e806e3d4a5a84ef31",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [
-     "10-1",
-     "18-1",
-     "20-1",
-     "20-2",
-     "21-1",
-     "21-2",
-     "21-3",
-     "21-4",
-     "21-5",
-     "21-6"
-    ],
-    "rozbizhnist": "старий: …равопорушень,передбаченихстаттями152-156-1,258-258-6,частиноючетвертоюстатті286-1,статтею348Кримінал… / API: …равопорушень,передбаченихстаттями152-1561,258-2586,частиноючетвертоюстатті2861,статтею348Кримінально…",
-    "html": "HTML API: зміст HTML відрізняється від TXT біля «опорушень, передбачених статтями 152-1561, 258-2586, частиною четвертою статті 2»"
+   "sha256": "b1717dd2f939984edff750ec561176d34c3070ea9c7d83bc5ef1fe2c6d7f5630",
+   "document_date": "20260806",
+   "text_source": "txt-api+html-api",
+   "api_text_fix": {
+    "checked_at": "2026-12-13T06:17:11+00:00",
+    "txt_sha256": "e4fdcaf02439c20c08ebf07423db110befdc53b7bfe79b7e806e3d4a5a84ef31",
+    "dzherelo": "https://data.rada.gov.ua/laws/show/2232-12/ed20260806.htm",
+    "osnova": "txt",
+    "vidnovleno_indeksiv": 106
    }
   },
   {

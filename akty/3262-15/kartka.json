@@ -306,17 +306,22 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-05T06:14:08+00:00",
-    "api_sha256": "f2cc4829fab614cf8ef44a49dc72029b3acef68763b1319d8a1565fae329ca19",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …иків,військовозобов'язанихтарезервістів\",відомостей,необхіднихдлязабезпеченняведеннявійськовогооблік… / API: …иків,військовозобов'язанихтарезервістів\"(1951-19),відомостей,необхіднихдлязабезпеченняведеннявійсько…"
+   "sha256": "be9f4d6d48ee3a42c673e2da1c910274558532082fab593e387d13423b63aa16",
+   "document_date": "20230331",
+   "text_source": "html-api",
+   "api_text_fix": {
+    "checked_at": "2026-12-13T05:56:56+00:00",
+    "osnova": "html-zbih-zi-starym",
+    "dzherelo": "https://data.rada.gov.ua/laws/show/3262-15/ed20230331.htm",
+    "vidnovleno_indeksiv": 1,
+    "txt_api": {
+     "sha256": "f2cc4829fab614cf8ef44a49dc72029b3acef68763b1319d8a1565fae329ca19",
+     "problema": "зміст відрізняється: старий: …лічерезоприлюдненнявдрукованихвиданнях,умедіа,створенняелектроннихбазданихсудовихрішень.2.Будь-якере… / API: …лічерезоприлюдненнявдрукованихвиданнях,узасобахмасовоїінформації,створенняелектроннихбазданихсудових…"
+    }
    }
   },
   {
@@ -335,17 +340,22 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-05T06:14:16+00:00",
-    "api_sha256": "aaa5d4eb01920673160f66659c5bbf860e0d9e31ebdee18fd8101aea360e4865",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …ейтадокументівукримінальнихпровадженнях,ухвалгосподарськогосудупронаданнядозволуорганамАнтимонопольн… / API: …ейтадокументівукримінальнихпровадженнях,якіпідлягаютьоприлюдненнюнеранішедняїхзверненнядовиконання.С…"
+   "sha256": "fc3c18dd938f01e0386f27d91c3d9063291caadfcfd32b5321167d3c2b21334e",
+   "document_date": "20240101",
+   "text_source": "html-api",
+   "api_text_fix": {
+    "checked_at": "2026-12-13T05:57:15+00:00",
+    "osnova": "html-zbih-zi-starym",
+    "dzherelo": "https://data.rada.gov.ua/laws/show/3262-15/ed20240101.htm",
+    "vidnovleno_indeksiv": 1,
+    "txt_api": {
+     "sha256": "aaa5d4eb01920673160f66659c5bbf860e0d9e31ebdee18fd8101aea360e4865",
+     "problema": "зміст відрізняється: старий: …ейтадокументівукримінальнихпровадженнях,ухвалгосподарськогосудупронаданнядозволуорганамАнтимонопольн… / API: …ейтадокументівукримінальнихпровадженнях,якіпідлягаютьоприлюдненнюнеранішедняїхзверненнядовиконання.С…"
+    }
    }
   },
   {

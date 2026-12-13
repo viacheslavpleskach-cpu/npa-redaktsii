@@ -18,18 +18,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-05T06:14:37+00:00",
-    "api_sha256": "26ed0f674b7e2ef29e77124e24ba72bd5f8eb44629efbbc18d664bc5e91249aa",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …----------------------------------------Найменуваннядокументаідії,|Ставкасудовогозборузаякусправляєт… / API: …----------------------------------------|Найменуваннядокументаідії,|Ставкасудовогозбору||заякусправл…"
-   }
+   "sha256": "26ed0f674b7e2ef29e77124e24ba72bd5f8eb44629efbbc18d664bc5e91249aa",
+   "document_date": "20110708",
+   "text_source": "txt-api"
   },
   {
    "ed": "20111029",
@@ -47,18 +42,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-05T06:14:46+00:00",
-    "api_sha256": "cd579e144350566c346bb17bb3ffc07492d022fbe5930c0df3e7be8cd2acd1b5",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …----------------------------------------Найменуваннядокументаідії,|Ставкасудовогозборузаякусправляєт… / API: …----------------------------------------|Найменуваннядокументаідії,|Ставкасудовогозбору||заякусправл…"
-   }
+   "sha256": "cd579e144350566c346bb17bb3ffc07492d022fbe5930c0df3e7be8cd2acd1b5",
+   "document_date": "20111029",
+   "text_source": "txt-api"
   },
   {
    "ed": "20120112",
@@ -76,18 +66,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-05T06:14:55+00:00",
-    "api_sha256": "b5d667fca76245d51964f7a8b836616d4f91d79cd5e07739c79928f507c526f1",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …----------------------------------------Найменуваннядокументаідії,|Ставкасудовогозборузаякусправляєт… / API: …----------------------------------------|Найменуваннядокументаідії,|Ставкасудовогозбору||заякусправл…"
-   }
+   "sha256": "b5d667fca76245d51964f7a8b836616d4f91d79cd5e07739c79928f507c526f1",
+   "document_date": "20120112",
+   "text_source": "txt-api"
   },
   {
    "ed": "20120119",
@@ -105,18 +90,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-05T06:15:03+00:00",
-    "api_sha256": "d80d28235c60ad81ec2d037f29ca638a8b9b2567378ced4fc50f7536fcafedf4",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …----------------------------------------Найменуваннядокументаідії,|Ставкасудовогозборузаякусправляєт… / API: …----------------------------------------|Найменуваннядокументаідії,|Ставкасудовогозбору||заякусправл…"
-   }
+   "sha256": "d80d28235c60ad81ec2d037f29ca638a8b9b2567378ced4fc50f7536fcafedf4",
+   "document_date": "20120119",
+   "text_source": "txt-api"
   },
   {
    "ed": "20120921",
@@ -134,18 +114,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-05T06:15:11+00:00",
-    "api_sha256": "4dab2a904551dccc84741a375f8f0f076dc357b54d680512efe20be657df31c7",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …----------------------------------------Найменуваннядокументаідії,|Ставкасудовогозборузаякусправляєт… / API: …----------------------------------------|Найменуваннядокументаідії,|Ставкасудовогозбору||заякусправл…"
-   }
+   "sha256": "4dab2a904551dccc84741a375f8f0f076dc357b54d680512efe20be657df31c7",
+   "document_date": "20120921",
+   "text_source": "txt-api"
   },
   {
    "ed": "20121004",
@@ -163,18 +138,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-05T06:15:19+00:00",
-    "api_sha256": "f4d70b38dc967e4662b85b53df84dc436e8716c5c5ffd023007f85157d2f9b4a",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …----------------------------------------Найменуваннядокументаідії,|Ставкасудовогозборузаякусправляєт… / API: …----------------------------------------|Найменуваннядокументаідії,|Ставкасудовогозбору||заякусправл…"
-   }
+   "sha256": "f4d70b38dc967e4662b85b53df84dc436e8716c5c5ffd023007f85157d2f9b4a",
+   "document_date": "20121004",
+   "text_source": "txt-api"
   },
   {
    "ed": "20121018",
@@ -192,18 +162,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-05T06:15:28+00:00",
-    "api_sha256": "a6c1b69a47485cc41dcbb9c41b60b95c0d593b2cbc60869e5b1509f5c19189d9",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …----------------------------------------Найменуваннядокументаідії,|Ставкасудовогозборузаякусправляєт… / API: …----------------------------------------|Найменуваннядокументаідії,|Ставкасудовогозбору||заякусправл…"
-   }
+   "sha256": "a6c1b69a47485cc41dcbb9c41b60b95c0d593b2cbc60869e5b1509f5c19189d9",
+   "document_date": "20121018",
+   "text_source": "txt-api"
   },
   {
    "ed": "20121201",
@@ -221,18 +186,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-05T06:15:37+00:00",
-    "api_sha256": "79fba60179922667409dc15d89cc3ea96ec25b7bd615f156886ce834ed155829",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …----------------------------------------Найменуваннядокументаідії,|Ставкасудовогозборузаякусправляєт… / API: …----------------------------------------|Найменуваннядокументаідії,|Ставкасудовогозбору||заякусправл…"
-   }
+   "sha256": "79fba60179922667409dc15d89cc3ea96ec25b7bd615f156886ce834ed155829",
+   "document_date": "20121201",
+   "text_source": "txt-api"
   },
   {
    "ed": "20130105",
@@ -250,18 +210,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-05T06:15:46+00:00",
-    "api_sha256": "e81d26ce21c3e286571a96b5b271397c4b12679cfcb6a2d527be068a5366ff03",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …----------------------------------------Найменуваннядокументаідії,|Ставкасудовогозборузаякусправляєт… / API: …----------------------------------------|Найменуваннядокументаідії,|Ставкасудовогозбору||заякусправл…"
-   }
+   "sha256": "e81d26ce21c3e286571a96b5b271397c4b12679cfcb6a2d527be068a5366ff03",
+   "document_date": "20130105",
+   "text_source": "txt-api"
   },
   {
    "ed": "20130609",
@@ -279,18 +234,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-05T06:15:55+00:00",
-    "api_sha256": "4f02c32029d4197973cf5132e997f8f54a2da751ac51ed107f532829967ab599",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …----------------------------------------Найменуваннядокументаідії,|Ставкасудовогозборузаякусправляєт… / API: …----------------------------------------|Найменуваннядокументаідії,|Ставкасудовогозбору||заякусправл…"
-   }
+   "sha256": "4f02c32029d4197973cf5132e997f8f54a2da751ac51ed107f532829967ab599",
+   "document_date": "20130609",
+   "text_source": "txt-api"
   },
   {
    "ed": "20130811",
@@ -308,29 +258,19 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "TXT API втрачає верхні індекси (6-1, 12-1, 47-1, 3-1, 81-1); залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-05T06:16:10+00:00",
-    "api_sha256": "7d05b70afed5a55e5d7a23ee523d271110ae29c68360d2949f6d409a2a3ba669",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [
-     "6-1",
-     "12-1",
-     "47-1",
-     "3-1",
-     "81-1",
-     "111-19",
-     "111-16",
-     "122-2",
-     "122-8",
-     "389-2"
-    ],
-    "rozbizhnist": "старий: …доквчиненнякримінальногоправопорушення;6-1)позивачі-заподанняпозовівщодоспорів,пов'язанихіздискримін… / API: …доквчиненнякримінальногоправопорушення;61)позивачі-заподанняпозовівщодоспорів,пов'язанихіздискриміна…",
-    "html": "HTML API: зміст HTML відрізняється від TXT біля «014, № 1, ст.4 № 245-VII від 16.05.2013 № 406-VII від 04.07.2013} Цей Закон визн»"
+   "sha256": "0642f0b8f33c0b9a1673d1fe1ca5c02671c539c0c04fe9898ff2c87d2b421b52",
+   "document_date": "20130811",
+   "text_source": "txt-api+html-api",
+   "api_text_fix": {
+    "checked_at": "2026-12-13T05:59:04+00:00",
+    "txt_sha256": "7d05b70afed5a55e5d7a23ee523d271110ae29c68360d2949f6d409a2a3ba669",
+    "dzherelo": "https://data.rada.gov.ua/laws/show/3674-17/ed20130811.htm",
+    "osnova": "html",
+    "vidnovleno_indeksiv": 13
    }
   },
   {
@@ -349,29 +289,19 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "TXT API втрачає верхні індекси (6-1, 12-1, 47-1, 3-1, 81-1); залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-05T06:16:27+00:00",
-    "api_sha256": "109ea5e3052faedd87fbb0815c1bc5e8410d09ec81e1d6704f0da9568711831a",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [
-     "6-1",
-     "12-1",
-     "47-1",
-     "3-1",
-     "81-1",
-     "111-19",
-     "111-16",
-     "122-2",
-     "122-8",
-     "389-2"
-    ],
-    "rozbizhnist": "старий: …доквчиненнякримінальногоправопорушення;6-1)позивачі-заподанняпозовівщодоспорів,пов'язанихіздискримін… / API: …доквчиненнякримінальногоправопорушення;61)позивачі-заподанняпозовівщодоспорів,пов'язанихіздискриміна…",
-    "html": "HTML API: зміст HTML відрізняється від TXT біля «014, № 1, ст.4 № 245-VII від 16.05.2013 № 406-VII від 04.07.2013 № 590-VII від 1»"
+   "sha256": "c0a2c441286fbd9728d1b593b0ca588ed0418b1eeae73bd445e9579f5c8aca22",
+   "document_date": "20131023",
+   "text_source": "txt-api+html-api",
+   "api_text_fix": {
+    "checked_at": "2026-12-13T05:59:21+00:00",
+    "txt_sha256": "109ea5e3052faedd87fbb0815c1bc5e8410d09ec81e1d6704f0da9568711831a",
+    "dzherelo": "https://data.rada.gov.ua/laws/show/3674-17/ed20131023.htm",
+    "osnova": "html",
+    "vidnovleno_indeksiv": 13
    }
   },
   {

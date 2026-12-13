@@ -4328,18 +4328,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-05T05:51:56+00:00",
-    "api_sha256": "9f1a31713f212f37d0e2d02bf5c6bdff08e92c7d196aca15a7622ea5b7444f67",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …кїхобігувстановлюютьсязаконом.Стаття196.Стаття197.Праванаціннийпапіртаправазаціннимпапером1.Доособи,… / API: …кїхобігувстановлюютьсязаконом.Стаття196./--/Стаття197.Праванаціннийпапіртаправазаціннимпапером1.Доос…"
-   }
+   "sha256": "9f1a31713f212f37d0e2d02bf5c6bdff08e92c7d196aca15a7622ea5b7444f67",
+   "document_date": "20251005",
+   "text_source": "txt-api"
   },
   {
    "ed": "20251118",
@@ -4357,18 +4352,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-05T05:52:06+00:00",
-    "api_sha256": "2eab9aed60a6696a2aadeb039cb5224891842b3bb65be4b659b3582a82d2064a",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …кїхобігувстановлюютьсязаконом.Стаття196.Стаття197.Праванаціннийпапіртаправазаціннимпапером1.Доособи,… / API: …кїхобігувстановлюютьсязаконом.Стаття196./--/Стаття197.Праванаціннийпапіртаправазаціннимпапером1.Доос…"
-   }
+   "sha256": "2eab9aed60a6696a2aadeb039cb5224891842b3bb65be4b659b3582a82d2064a",
+   "document_date": "20251118",
+   "text_source": "txt-api"
   },
   {
    "ed": "20260201",
@@ -4386,18 +4376,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-05T05:52:17+00:00",
-    "api_sha256": "68fb0e1c81ca1f0e6c90557a2fea3b02a0643453b70ca15cea51375f99084e3f",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …кїхобігувстановлюютьсязаконом.Стаття196.Стаття197.Праванаціннийпапіртаправазаціннимпапером1.Доособи,… / API: …кїхобігувстановлюютьсязаконом.Стаття196./--/Стаття197.Праванаціннийпапіртаправазаціннимпапером1.Доос…"
-   }
+   "sha256": "68fb0e1c81ca1f0e6c90557a2fea3b02a0643453b70ca15cea51375f99084e3f",
+   "document_date": "20260201",
+   "text_source": "txt-api"
   },
   {
    "ed": "20260525",
@@ -4415,18 +4400,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-05T05:52:27+00:00",
-    "api_sha256": "089d29ca075e5ff1c0057ffbf9579f60f3ffad0280916106640610f6f52d20f6",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …кїхобігувстановлюютьсязаконом.Стаття196.Стаття197.Праванаціннийпапіртаправазаціннимпапером1.Доособи,… / API: …кїхобігувстановлюютьсязаконом.Стаття196./--/Стаття197.Праванаціннийпапіртаправазаціннимпапером1.Доос…"
-   }
+   "sha256": "089d29ca075e5ff1c0057ffbf9579f60f3ffad0280916106640610f6f52d20f6",
+   "document_date": "20260525",
+   "text_source": "txt-api"
   },
   {
    "ed": "20260730",
@@ -4444,18 +4424,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-05T05:52:37+00:00",
-    "api_sha256": "3a4fb97d26b40a653c7c72da708cf98b0686afc015d7afa5eaf59631f111794b",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …кїхобігувстановлюютьсязаконом.Стаття196.Стаття197.Праванаціннийпапіртаправазаціннимпапером1.Доособи,… / API: …кїхобігувстановлюютьсязаконом.Стаття196./--/Стаття197.Праванаціннийпапіртаправазаціннимпапером1.Доос…"
-   }
+   "sha256": "3a4fb97d26b40a653c7c72da708cf98b0686afc015d7afa5eaf59631f111794b",
+   "document_date": "20260730",
+   "text_source": "txt-api"
   },
   {
    "ed": "20260805",
@@ -4473,29 +4448,19 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "TXT API втрачає верхні індекси (48-1, 50-1, 96-1, 99-1, 105-1); залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-05T05:52:57+00:00",
-    "api_sha256": "87e0e0eade77efde74cd243c2eeace32b11cf2e446f47ae552bb32b3601c9823",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [
-     "48-1",
-     "50-1",
-     "96-1",
-     "99-1",
-     "105-1",
-     "110-1",
-     "179-1",
-     "597-1",
-     "597-2",
-     "597-3"
-    ],
-    "rozbizhnist": "старий: …кїхобігувстановлюютьсязаконом.Стаття196.Стаття197.Праванаціннийпапіртаправазаціннимпапером1.Доособи,… / API: …кїхобігувстановлюютьсязаконом.Стаття196./--/Стаття197.Праванаціннийпапіртаправазаціннимпапером1.Доос…",
-    "html": "HTML API: зміст після відновлення індексів не збігся зі старим текстом"
+   "sha256": "ac610adb1871c285a25d6b41c7b31e9cd0bb8f0987859f038e0c08b50f534122",
+   "document_date": "20260805",
+   "text_source": "txt-api+html-api",
+   "api_text_fix": {
+    "checked_at": "2026-12-13T05:54:50+00:00",
+    "txt_sha256": "87e0e0eade77efde74cd243c2eeace32b11cf2e446f47ae552bb32b3601c9823",
+    "dzherelo": "https://data.rada.gov.ua/laws/show/435-15/ed20260805.htm",
+    "osnova": "txt",
+    "vidnovleno_indeksiv": 93
    }
   },
   {
