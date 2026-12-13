@@ -26,6 +26,12 @@
 * старі офіційні номери підстав зберігаються; нові номери беруться з картки акта-підстави,
   а не виводяться евристично із суфікса nreg.
 
+v4.2.5 (13.12.2026) додає:
+* порівняння старого тексту з API (legacy_matches_api) не зважає і на номер акта в посиланні без пробілів у
+  дужках — «(448/96-ВР)», «(4038-12)» (лише форма номера на сайті; звичайні дужки «(2)», «(1-3)» порівнюються);
+* позначки «зміст відрізняється» версії 4.2.4, у описі розбіжності яких є такий номер, щоденна порція один раз
+  перевіряє повторно (NREG_REF_RECHECK_FROM); решту позначок 4.2.4 вдруге не перевіряє.
+
 v4.2.4 (11.12.2026) додає:
 * якщо TXT API відрізняється від старого тексту (зміст або втрачені верхні індекси), а текст HTML API тієї самої
   редакції (той самий DocumentDate) збігається зі старим текстом без втрати індексів, зберігається текст HTML API
@@ -153,7 +159,7 @@ except ImportError as exc:  # pragma: no cover - runtime diagnostic
 
 DATA_HOST = "https://data.rada.gov.ua"
 PUBLIC_HOST = "https://zakon.rada.gov.ua"
-VERSION = "4.2.4"
+VERSION = "4.2.5"
 USER_AGENT = "OpenData"
 DOC_UPDATE_URL = f"{DATA_HOST}/ogd/zak/laws/data/csv/doc-update.txt"
 PODIA_URL = f"{DATA_HOST}/ogd/zak/laws/data/csv/podia.txt"
@@ -507,6 +513,10 @@ def superscript_loss(reference: str, new: str, limit: int = 20) -> list[str]:
 
 
 _NREG_REF_RE = re.compile(r"\( [^()\s]*\d[^()\s]* \)")
+# v4.2.5: той самий номер акта в посиланні без пробілів у дужках — «(448/96-ВР)» у TXT/HTML API, «(4038-12)» у
+# старому тексті браузерного імпорту. Лише форма номера на сайті (≥2 цифри, «/РР-ВР» або «-РР»), щоб не
+# зачепити звичайні дужки на кшталт «(2)» чи «(1-3)».
+_NREG_REF_TIGHT_RE = re.compile(r"\(\s?\d{2,5}[а-яіїєґ]?(?:/\d{2}-(?:ВР|вр)|-\d{2})\s?\)")
 
 
 def _flat_content(text: str, drop_notes: bool = True) -> str:
@@ -516,6 +526,7 @@ def _flat_content(text: str, drop_notes: bool = True) -> str:
     # внести неможливо), рамки таблиць «|», номери актів у посиланнях «( 254к/96-ВР )», HTML-сутності.
     t = _ENTITY_RE.sub(lambda m: html.unescape(m.group(0)), t)
     t = _NREG_REF_RE.sub(" ", t)
+    t = _NREG_REF_TIGHT_RE.sub(" ", t)
     t = re.sub(r"(?<!\d)/-|-/(?!\d)", " ", t).replace("|", " ")
     lines = []
     for line in t.split("\n"):
@@ -778,6 +789,9 @@ def html_text_for_legacy(client: "RadaHTTP", nreg: str, ed: str | None, prefix: 
 # v4.2.3: позначки api_text_issue, поставлені версіями до цієї, щоденна порція перевіряє повторно один раз.
 # v4.2.4: поріг піднято — новий спосіб (текст HTML API за збігу зі старим) перевіряє всі позначки ще раз.
 API_ISSUE_RECHECK_FROM = (4, 2, 4)
+# v4.2.5: вибірково — лише позначки «зміст відрізняється», у збереженому описі розбіжності яких є посилання на
+# номер акта в дужках без пробілів (його 4.2.4 не пропускала); решту позначок 4.2.4 не перевіряти вдруге.
+NREG_REF_RECHECK_FROM = (4, 2, 5)
 
 
 def _version_tuple(v: str | None) -> tuple[int, ...]:
@@ -793,7 +807,13 @@ def needs_issue_recheck(entry: dict[str, Any]) -> bool:
     issue = entry.get("api_text_issue") or ""
     if "верхні індекси" not in issue and "зміст TXT API відрізняється" not in issue:
         return False
-    return _version_tuple((entry.get("api_check") or {}).get("versiia")) < API_ISSUE_RECHECK_FROM
+    ac = entry.get("api_check") or {}
+    ver = _version_tuple(ac.get("versiia"))
+    if ver < API_ISSUE_RECHECK_FROM:
+        return True
+    if "зміст TXT API відрізняється" in issue and ver < NREG_REF_RECHECK_FROM:
+        return bool(_NREG_REF_TIGHT_RE.search(f"{ac.get('rozbizhnist') or ''} {ac.get('html') or ''}"))
+    return False
 
 
 def keep_issue_text(info: dict[str, Any], auto_text: str) -> str:

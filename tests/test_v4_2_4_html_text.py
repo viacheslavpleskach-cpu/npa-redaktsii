@@ -108,7 +108,6 @@ class TestAcceptApi(unittest.TestCase):
 
 class TestRecheckThreshold(unittest.TestCase):
     def test_flags_of_4_2_3_rechecked(self):
-        self.assertEqual(S.VERSION, "4.2.4")
         self.assertTrue(S.needs_issue_recheck({"api_text_issue": "зміст TXT API відрізняється …",
                                                "api_check": {"versiia": "4.2.3"}}))
         self.assertFalse(S.needs_issue_recheck({"api_text_issue": "зміст TXT API відрізняється …",
