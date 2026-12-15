@@ -47,12 +47,13 @@ class TestSymbolFont(unittest.TestCase):
         self.assertIsNone(fixed)
         self.assertIn("зміст HTML відрізняється", why)
 
-    def test_symbols_without_lost_indices_not_accepted(self):
+    def test_symbols_without_lost_indices_accepted_since_4_2_9(self):
+        # до 4.2.9 — відмова («немає верхніх індексів»); з 4.2.9 відновлення символів приймається й без індексів
         txt = "Стаття 1. Умови\n(Кпокр) і 0,2.\n"
         html = page(["Стаття 1. Умови", "(Кпокр) ≥ 0,2."])
-        fixed, _n, why, _o = S.restore_superscripts_from_html(txt, html, nreg="a-1", ed=ED)
-        self.assertIsNone(fixed)
-        self.assertIn("немає верхніх індексів", why)
+        fixed, n, why, _o = S.restore_superscripts_from_html(txt, html, nreg="a-1", ed=ED)
+        self.assertEqual((why, n), ("", 0))
+        self.assertIn("(Кпокр) ≥ 0,2.", fixed)
 
 
 class TestLinkAsUrl(unittest.TestCase):
@@ -88,7 +89,9 @@ class TestRecheck(unittest.TestCase):
     def test_html_mismatch_rechecked_once(self):
         h = "зміст HTML відрізняється від TXT біля «(Кпокр) і 0,2» (і поза примітками)"
         self.assertTrue(S.needs_issue_recheck(self.entry("4.2.6", h)))
-        self.assertFalse(S.needs_issue_recheck(self.entry("4.2.7", h)))
+        # 4.2.9 (виноски після слова) — ще одна повторна перевірка; позначка 4.2.9 — ні
+        self.assertTrue(S.needs_issue_recheck(self.entry("4.2.7", h)))
+        self.assertFalse(S.needs_issue_recheck(self.entry("4.2.9", h)))
 
     def test_other_reasons_not_rechecked(self):
         self.assertFalse(S.needs_issue_recheck(self.entry("4.2.6", "у HTML немає верхніх індексів, яких бракує в TXT")))
