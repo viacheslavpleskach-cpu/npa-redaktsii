@@ -1,0 +1,166 @@
+{
+ "nreg": "475/97-вр",
+ "nazva": "Про ратифікацію Конвенції про захист прав людини і основоположних свобод 1950 року, Першого протоколу та протоколів N 2, 4, 7 та 11 до Конвенції",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/475/97-вр",
+ "perevireno": "2026-12-15T05:56:46+00:00",
+ "redaktsii": [
+  {
+   "ed": "19970717",
+   "data": "17.07.1997",
+   "umovna": false,
+   "data_na_saiti": "17.07.1997",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "f0e18a6a9d75a665d71f3df884f6be94c6e6a2ec7d6fb63ebd554ec1611a0b54",
+   "document_date": "19970717",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "19990324",
+   "data": "24.03.1999",
+   "umovna": false,
+   "data_na_saiti": "24.03.1999",
+   "opys": "Редакція, підстава - 551-XIV",
+   "podid": "0",
+   "pidstava": [
+    "551-XIV"
+   ],
+   "pidstava_nreg": [
+    "551-14"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "1b3c45dbac6567acca475987a0698f3d219e1b630f9ed99bc928fd87a59ea73b",
+   "document_date": "19990324",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20040303",
+   "data": "03.03.2004",
+   "umovna": false,
+   "data_na_saiti": "03.03.2004",
+   "opys": "Редакція, підстава - 1420-IV",
+   "podid": "0",
+   "pidstava": [
+    "1420-IV"
+   ],
+   "pidstava_nreg": [
+    "1420-15"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "070871b076ea0ecd8b5501b280670e341f4c1d5923c948d58a3d5a25ec70ae53",
+   "document_date": "20040303",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20060313",
+   "data": "13.03.2006",
+   "umovna": false,
+   "data_na_saiti": "13.03.2006",
+   "opys": "Редакція, підстава - 3436-IV",
+   "podid": "0",
+   "pidstava": [
+    "3436-IV"
+   ],
+   "pidstava_nreg": [
+    "3436-15"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "1caf3554413d81b4fab26c17b653373710431031643fe0067948ef0de7a52e6d",
+   "document_date": "20060313",
+   "text_source": "txt-api"
+  }
+ ],
+ "podii": [
+  {
+   "data": "17.07.1997",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "03.08.1997",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20060313",
+  "edcnt": 4,
+  "orgdat": "19970717",
+  "orgnum": "475/97-ВР",
+  "poddat": "20060313",
+  "status_id": "5",
+  "pidstava_nreg": [
+   "3436-15"
+  ],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 4 з edcnt=4",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 4,
+   "json_valid_dates": 4,
+   "doc_update_added": [],
+   "datred": "20060313",
+   "editions_total": 4,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 4,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 4
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2010-07-10T20:55:27",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-15T05:56:46+00:00",
+  "snapshot_only": false,
+  "pidstavy_offline": {
+   "data": "2026-12-15",
+   "dzherelo": "автори комітів lexifina/ukraine-law (з карток Ради); NNN/РР-вр — верхній регістр",
+   "lyshylos_syrykh": []
+  }
+ }
+}

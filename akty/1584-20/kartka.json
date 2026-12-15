@@ -1,0 +1,95 @@
+{
+ "nreg": "1584-20",
+ "nazva": "Про внесення змін до Закону України \"Про статус і соціальний захист громадян, які постраждали внаслідок Чорнобильської катастрофи\" щодо підвищення рівня пенсійного забезпечення окремих категорій осіб",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/1584-20",
+ "perevireno": "2026-12-14T05:09:40+00:00",
+ "redaktsii": [
+  {
+   "ed": "20210629",
+   "data": "29.06.2021",
+   "umovna": false,
+   "data_na_saiti": "29.06.2021",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "40ad6797dc806b1cca9ac165c9aa9ee7c64803da3fbfea9d59fad5c03be19eb7",
+   "document_date": "20210629",
+   "text_source": "txt-api"
+  }
+ ],
+ "podii": [
+  {
+   "data": "29.06.2021",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "01.07.2021",
+   "opys": "Набрання чинності окремими положеннями",
+   "podid": "30",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "01.01.2022",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20210629",
+  "edcnt": 1,
+  "orgdat": "20210629",
+  "orgnum": "1584-IX",
+  "poddat": "20210629",
+  "status_id": "5",
+  "pidstava_nreg": [],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 1 з edcnt=1",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 1,
+   "json_valid_dates": 1,
+   "doc_update_added": [],
+   "datred": "20210629",
+   "editions_total": 1,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 1,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 1
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2021-09-07T17:05:08",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-14T05:09:40+00:00",
+  "snapshot_only": false
+ }
+}

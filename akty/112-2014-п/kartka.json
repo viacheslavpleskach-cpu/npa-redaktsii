@@ -1,0 +1,162 @@
+{
+ "nreg": "112-2014-п",
+ "nazva": "Про внесення змін до деяких постанов Кабінету Міністрів України з питань пенсійного забезпечення",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/112-2014-п",
+ "perevireno": "2026-12-15T06:01:46+00:00",
+ "redaktsii": [
+  {
+   "ed": "20140325",
+   "data": "25.03.2014",
+   "umovna": false,
+   "data_na_saiti": "25.03.2014",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "136311ab4184f7eb0a000dcf1a99bbe21fb7cb1f0004ff5385a13bd6d1ef09db",
+   "document_date": "20140325",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20160806",
+   "data": "06.08.2016",
+   "umovna": false,
+   "data_na_saiti": "06.08.2016",
+   "opys": "Редакція, підстава - 465-2016-п",
+   "podid": "0",
+   "pidstava": [
+    "465-2016-п"
+   ],
+   "pidstava_nreg": [
+    "465-2016-п"
+   ],
+   "basis_unresolved": [
+    "465-2016-п"
+   ],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "21ce72abef643177fd9f56a4c6c60688b16d67cab916195bd4e5db674aea3341",
+   "document_date": "20160806",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20160923",
+   "data": "23.09.2016",
+   "umovna": false,
+   "data_na_saiti": "23.09.2016",
+   "opys": "Редакція, підстава - 622-2016-п",
+   "podid": "0",
+   "pidstava": [
+    "622-2016-п"
+   ],
+   "pidstava_nreg": [
+    "622-2016-п"
+   ],
+   "basis_unresolved": [
+    "622-2016-п"
+   ],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "e32c956431c4870cb4103a921dd6b2438ecc81f7bb15bde0cecd34138b537a4e",
+   "document_date": "20160923",
+   "text_source": "txt-api+html-api",
+   "api_text_fix": {
+    "checked_at": "2026-12-15T06:02:11+00:00",
+    "txt_sha256": "d697366a8aed3144cc6b7c2abe5771d3e788150dfef754fe1fe8d6ce350cbbbb",
+    "dzherelo": "https://data.rada.gov.ua/laws/show/112-2014-%D0%BF/ed20160923.htm",
+    "osnova": "txt",
+    "vidnovleno_indeksiv": 2
+   }
+  }
+ ],
+ "podii": [
+  {
+   "data": "25.03.2014",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "24.04.2014",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "03.11.2014",
+   "opys": "Ухвалення судового рішення, підстава - v1013805-14",
+   "podid": "35",
+   "pidstava": [
+    "v1013805-14"
+   ],
+   "pidstava_nreg": [
+    "v1013805-14"
+   ],
+   "basis_unresolved": [
+    "v1013805-14"
+   ]
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20160923",
+  "edcnt": 3,
+  "orgdat": "20140325",
+  "orgnum": "112",
+  "poddat": "20160923",
+  "status_id": "5",
+  "pidstava_nreg": [
+   "622-2016-п"
+  ],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 3 з edcnt=3",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 3,
+   "json_valid_dates": 3,
+   "doc_update_added": [],
+   "datred": "20160923",
+   "editions_total": 3,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 3,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 3
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2016-09-27T12:55:04",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-15T06:01:46+00:00",
+  "snapshot_only": false
+ }
+}

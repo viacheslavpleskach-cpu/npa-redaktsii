@@ -1,0 +1,118 @@
+{
+ "nreg": "137-16",
+ "nazva": "Про ратифікацію Європейської соціальної хартії (переглянутої)",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/137-16",
+ "perevireno": "2026-12-15T06:31:06+00:00",
+ "redaktsii": [
+  {
+   "ed": "20060914",
+   "data": "14.09.2006",
+   "umovna": false,
+   "data_na_saiti": "14.09.2006",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "2279aa12e1841a9883ccc4d7e7ce699f484a2fc3270b8f3a5cfd92da927fd81f",
+   "document_date": "20060914",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20170608",
+   "data": "08.06.2017",
+   "umovna": false,
+   "data_na_saiti": "08.06.2017",
+   "opys": "Редакція, підстава - 2034-VIII",
+   "podid": "0",
+   "pidstava": [
+    "2034-VIII"
+   ],
+   "pidstava_nreg": [
+    "2034-19"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "5bc6a76f0eecc7057a5747a842e86ae60978f583d4555bb824490655b53b2e2d",
+   "document_date": "20170608",
+   "text_source": "txt-api"
+  }
+ ],
+ "podii": [
+  {
+   "data": "14.09.2006",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "21.10.2006",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20170608",
+  "edcnt": 2,
+  "orgdat": "20060914",
+  "orgnum": "137-V",
+  "poddat": "20170608",
+  "status_id": "5",
+  "pidstava_nreg": [
+   "2034-19"
+  ],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 2 з edcnt=2",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 2,
+   "json_valid_dates": 2,
+   "doc_update_added": [],
+   "datred": "20170608",
+   "editions_total": 2,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 2,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 2
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2017-06-29T12:25:04",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-15T06:31:06+00:00",
+  "snapshot_only": false,
+  "pidstavy_offline": {
+   "data": "2026-12-15",
+   "dzherelo": "автори комітів lexifina/ukraine-law (з карток Ради); NNN/РР-вр — верхній регістр",
+   "lyshylos_syrykh": []
+  }
+ }
+}

@@ -1,0 +1,87 @@
+{
+ "nreg": "185-2024-п",
+ "nazva": "Про індексацію пенсійних і страхових виплат та додаткових заходів щодо підвищення рівня соціального захисту найбільш вразливих верств населення у 2024 році",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/185-2024-п",
+ "perevireno": "2026-12-15T06:07:29+00:00",
+ "redaktsii": [
+  {
+   "ed": "20240223",
+   "data": "23.02.2024",
+   "umovna": false,
+   "data_na_saiti": "23.02.2024",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "69443af077b89340b412472034affbfc74d610cfcff7e80ce3953df014e8cfc5",
+   "document_date": "20240223",
+   "text_source": "txt-api"
+  }
+ ],
+ "podii": [
+  {
+   "data": "23.02.2024",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "01.03.2024",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20240223",
+  "edcnt": 1,
+  "orgdat": "20240223",
+  "orgnum": "185",
+  "poddat": "20240223",
+  "status_id": "5",
+  "pidstava_nreg": [],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 1 з edcnt=1",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 1,
+   "json_valid_dates": 1,
+   "doc_update_added": [],
+   "datred": "20240223",
+   "editions_total": 1,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 1,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 1
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2024-02-27T16:50:06",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-15T06:07:29+00:00",
+  "snapshot_only": false
+ }
+}

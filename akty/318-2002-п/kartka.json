@@ -1,0 +1,159 @@
+{
+ "nreg": "318-2002-п",
+ "nazva": "Про затвердження Порядку визначення меж та режимів використання історичних ареалів населених місць, обмеження господарської діяльності на території історичних ареалів населених місць",
+ "stan": "",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/318-2002-п",
+ "perevireno": "2026-12-15T06:10:18+00:00",
+ "redaktsii": [
+  {
+   "ed": "20020313",
+   "data": "13.03.2002",
+   "umovna": false,
+   "data_na_saiti": "13.03.2002",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "05226eb857aae4ab1b3d1978db3a542be16c2ab721630247625e0d5ea6dd5d11",
+   "document_date": "20020313",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20111223",
+   "data": "23.12.2011",
+   "umovna": false,
+   "data_na_saiti": "23.12.2011",
+   "opys": "Редакція, підстава - 1293-2011-п",
+   "podid": "0",
+   "pidstava": [
+    "1293-2011-п"
+   ],
+   "pidstava_nreg": [
+    "1293-2011-п"
+   ],
+   "basis_unresolved": [
+    "1293-2011-п"
+   ],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "f3c8d530a5540fdd19242294a341de29e94dc187ee60c2b42472bca824afe790",
+   "document_date": "20111223",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20180228",
+   "data": "28.02.2018",
+   "umovna": false,
+   "data_na_saiti": "28.02.2018",
+   "opys": "Редакція, підстава - 92-2018-п",
+   "podid": "0",
+   "pidstava": [
+    "92-2018-п"
+   ],
+   "pidstava_nreg": [
+    "92-2018-п"
+   ],
+   "basis_unresolved": [
+    "92-2018-п"
+   ],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "44b9629d98611248c1420079605baaa991d9244c0273d579b37350f6329ed74e",
+   "document_date": "20180228",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20241205",
+   "data": "05.12.2024",
+   "umovna": false,
+   "data_na_saiti": "05.12.2024",
+   "opys": "Редакція, підстава - 1367-2024-п",
+   "podid": "0",
+   "pidstava": [
+    "1367-2024-п"
+   ],
+   "pidstava_nreg": [
+    "1367-2024-п"
+   ],
+   "basis_unresolved": [
+    "1367-2024-п"
+   ],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "454bc6430b25bf6aa4ae7532d9e8c6fe66d9119d3ccac7c82f33a80a42dbc960",
+   "document_date": "20241205",
+   "text_source": "txt-api"
+  }
+ ],
+ "podii": [
+  {
+   "data": "13.03.2002",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20241205",
+  "edcnt": 4,
+  "orgdat": "20020313",
+  "orgnum": "318",
+  "poddat": "20241205",
+  "status_id": "0",
+  "pidstava_nreg": [
+   "1367-2024-п"
+  ],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 4 з edcnt=4",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 4,
+   "json_valid_dates": 4,
+   "doc_update_added": [],
+   "datred": "20241205",
+   "editions_total": 4,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 4,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 4
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2025-02-20T17:05:05",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-15T06:10:18+00:00",
+  "snapshot_only": false
+ }
+}

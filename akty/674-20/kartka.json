@@ -1,0 +1,158 @@
+{
+ "nreg": "674-20",
+ "nazva": "Про Митний тариф України",
+ "stan": "Втратив чинність",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/674-20",
+ "perevireno": "2026-12-15T05:57:28+00:00",
+ "redaktsii": [
+  {
+   "ed": "20200604",
+   "data": "04.06.2020",
+   "umovna": false,
+   "data_na_saiti": "04.06.2020",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "8565caca43fdfcdae0384691e3acd0a9c91592e303cc09b9d4f93a9ef9d470f2",
+   "document_date": "20200604",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20210701",
+   "data": "01.07.2021",
+   "umovna": false,
+   "data_na_saiti": "01.07.2021",
+   "opys": "Редакція, підстава - 1261-20",
+   "podid": "0",
+   "pidstava": [
+    "1261-20"
+   ],
+   "pidstava_nreg": [
+    "1261-20"
+   ],
+   "basis_unresolved": [
+    "1261-20"
+   ],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "c235cdb76775050d9363fbab04ab4588629f24fb10907ced4b5b2b47378d13eb",
+   "document_date": "20210701",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20230101",
+   "data": "01.01.2023",
+   "umovna": false,
+   "data_na_saiti": "01.01.2023",
+   "opys": "Втрата чинності, підстава - 2697-IX",
+   "podid": "3",
+   "pidstava": [
+    "2697-IX"
+   ],
+   "pidstava_nreg": [
+    "2697-20"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "9e23f021c48b3b13c71dc15094db4790aa7e57ebb9032af2b06d329b2a6a5ed8",
+   "document_date": "20230101",
+   "text_source": "txt-api"
+  }
+ ],
+ "podii": [
+  {
+   "data": "04.06.2020",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "02.07.2020",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "01.01.2023",
+   "opys": "Втрата чинності, підстава - 2697-IX",
+   "podid": "3",
+   "pidstava": [
+    "2697-IX"
+   ],
+   "pidstava_nreg": [
+    "2697-20"
+   ],
+   "basis_unresolved": []
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20230101",
+  "edcnt": 3,
+  "orgdat": "20200604",
+  "orgnum": "674-IX",
+  "poddat": "20230101",
+  "status_id": "1",
+  "pidstava_nreg": [
+   "2697-20"
+  ],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 3 з edcnt=3",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 3,
+   "json_valid_dates": 3,
+   "doc_update_added": [],
+   "datred": "20230101",
+   "editions_total": 3,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 3,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 3
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2023-01-01T05:05:25",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-15T05:57:28+00:00",
+  "snapshot_only": false,
+  "pidstavy_offline": {
+   "data": "2026-12-15",
+   "dzherelo": "автори комітів lexifina/ukraine-law (з карток Ради); NNN/РР-вр — верхній регістр",
+   "lyshylos_syrykh": [
+    "1261-20"
+   ]
+  }
+ }
+}

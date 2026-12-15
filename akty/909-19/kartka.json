@@ -1,0 +1,87 @@
+{
+ "nreg": "909-19",
+ "nazva": "Про внесення змін до Податкового кодексу України та деяких законодавчих актів України щодо забезпечення збалансованості бюджетних надходжень у 2016 році",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/909-19",
+ "perevireno": "2026-12-15T05:58:03+00:00",
+ "redaktsii": [
+  {
+   "ed": "20151224",
+   "data": "24.12.2015",
+   "umovna": false,
+   "data_na_saiti": "24.12.2015",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "761f7d450248843047fd260d0f927b6803137567ce776f952caa342369eadf4d",
+   "document_date": "20151224",
+   "text_source": "txt-api"
+  }
+ ],
+ "podii": [
+  {
+   "data": "24.12.2015",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "01.01.2016",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20151224",
+  "edcnt": 1,
+  "orgdat": "20151224",
+  "orgnum": "909-VIII",
+  "poddat": "20151224",
+  "status_id": "5",
+  "pidstava_nreg": [],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 1 з edcnt=1",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 1,
+   "json_valid_dates": 1,
+   "doc_update_added": [],
+   "datred": "20151224",
+   "editions_total": 1,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 1,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 1
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2016-02-02T17:25:05",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-15T05:58:03+00:00",
+  "snapshot_only": false
+ }
+}

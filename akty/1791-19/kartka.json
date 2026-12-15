@@ -1,0 +1,141 @@
+{
+ "nreg": "1791-19",
+ "nazva": "Про внесення змін до Податкового кодексу України та деяких законодавчих актів України щодо забезпечення збалансованості бюджетних надходжень у 2017 році",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/1791-19",
+ "perevireno": "2026-12-15T05:00:31+00:00",
+ "redaktsii": [
+  {
+   "ed": "20161220",
+   "data": "20.12.2016",
+   "umovna": false,
+   "data_na_saiti": "20.12.2016",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "11cc5e765f08830ab9a28436d46424fd5ae9b69249070e3282ad0362e7d80bea",
+   "document_date": "20161220",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20250101",
+   "data": "01.01.2025",
+   "umovna": false,
+   "data_na_saiti": "01.01.2025",
+   "opys": "Редакція, підстава - 3817-20",
+   "podid": "0",
+   "pidstava": [
+    "3817-20"
+   ],
+   "pidstava_nreg": [
+    "3817-20"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "318564447e6c01af101dfebaf077b797b132ea50cb1888a0aa8d8d2609ece52a",
+   "document_date": "20250101",
+   "text_source": "txt-api+html-api",
+   "api_text_fix": {
+    "checked_at": "2026-12-14T04:56:16+00:00",
+    "txt_sha256": "f7e1518031431f49f46ae1fc785e06adfcf86fdb006200bcf5097db4fec3af23",
+    "dzherelo": "https://data.rada.gov.ua/laws/show/1791-19/ed20250101.htm",
+    "osnova": "html",
+    "vidnovleno_indeksiv": 58
+   }
+  },
+  {
+   "ed": "30000101",
+   "data": null,
+   "umovna": true,
+   "data_na_saiti": "з дня припинення чи скасування воєнного стану",
+   "opys": "Редакція, підстава - 3153-20",
+   "podid": "0",
+   "pidstava": [
+    "3153-20"
+   ],
+   "pidstava_nreg": [
+    "3153-20"
+   ],
+   "basis_unresolved": [],
+   "comment": "з дня припинення чи скасування воєнного стану",
+   "tekst": false,
+   "text_status": "missing",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false
+  }
+ ],
+ "podii": [
+  {
+   "data": "20.12.2016",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "01.01.2017",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20250101",
+  "edcnt": 3,
+  "orgdat": "20161220",
+  "orgnum": "1791-VIII",
+  "poddat": "20250101",
+  "status_id": "5",
+  "pidstava_nreg": [
+   "3817-20"
+  ],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 3 з edcnt=3",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 3,
+   "json_valid_dates": 3,
+   "doc_update_added": [],
+   "datred": "20250101",
+   "editions_total": 3,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 2,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 2
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2026-02-16T08:00:44",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-15T05:00:31+00:00",
+  "snapshot_only": false
+ }
+}

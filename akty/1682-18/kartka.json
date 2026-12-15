@@ -1,0 +1,264 @@
+{
+ "nreg": "1682-18",
+ "nazva": "Про очищення влади",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/1682-18",
+ "perevireno": "2026-12-15T05:00:54+00:00",
+ "redaktsii": [
+  {
+   "ed": "20140916",
+   "data": "16.09.2014",
+   "umovna": false,
+   "data_na_saiti": "16.09.2014",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "29d6f66b4b2ce37de771882f26904cbb92e168c899d2cdb6b83f7324dc1da286",
+   "document_date": "20140916",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20150201",
+   "data": "01.02.2015",
+   "umovna": false,
+   "data_na_saiti": "01.02.2015",
+   "opys": "Редакція, підстава - 132-19",
+   "podid": "0",
+   "pidstava": [
+    "132-19"
+   ],
+   "pidstava_nreg": [
+    "132-19"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "2aed815f6fbb857ab9c0385852a97f8cd32f266c9682765fd777a496e376c9a6",
+   "document_date": "20150201",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20150426",
+   "data": "26.04.2015",
+   "umovna": false,
+   "data_na_saiti": "26.04.2015",
+   "opys": "Редакція, підстава - 1700-18",
+   "podid": "0",
+   "pidstava": [
+    "1700-18"
+   ],
+   "pidstava_nreg": [
+    "1700-18"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "56c191446a635ed8df81e9708d48c547e554c1bc7f9aeddb1f6d0e995bbadbdd",
+   "document_date": "20150426",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20170105",
+   "data": "05.01.2017",
+   "umovna": false,
+   "data_na_saiti": "05.01.2017",
+   "opys": "Редакція, підстава - 1798-19",
+   "podid": "0",
+   "pidstava": [
+    "1798-19"
+   ],
+   "pidstava_nreg": [
+    "1798-19"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "11936bdce21c939efa8e1f9aa6ff801bd1f130fb80dde50517e75c644645f147",
+   "document_date": "20170105",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20180831",
+   "data": "31.08.2018",
+   "umovna": false,
+   "data_na_saiti": "31.08.2018",
+   "opys": "Редакція, підстава - 2462-19",
+   "podid": "0",
+   "pidstava": [
+    "2462-19"
+   ],
+   "pidstava_nreg": [
+    "2462-19"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "40eb9c13d93b04a5f642d6a2ed9145ff5269c7f629982777787d8c7744b3df54",
+   "document_date": "20180831",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20190925",
+   "data": "25.09.2019",
+   "umovna": false,
+   "data_na_saiti": "25.09.2019",
+   "opys": "Редакція, підстава - 117-20",
+   "podid": "0",
+   "pidstava": [
+    "117-20"
+   ],
+   "pidstava_nreg": [
+    "117-20"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "be94c1b037abd393a877b6d61fc1bd1e909ce932ece44bac0bcf9ce0fd1c4184",
+   "document_date": "20190925",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20200320",
+   "data": "20.03.2020",
+   "umovna": false,
+   "data_na_saiti": "20.03.2020",
+   "opys": "Редакція, підстава - 524-20",
+   "podid": "0",
+   "pidstava": [
+    "524-20"
+   ],
+   "pidstava_nreg": [
+    "524-20"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "44de6f9ca64964f4e406145e3393768da87df2686a069e1ef7dac4c99688772b",
+   "document_date": "20200320",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20230331",
+   "data": "31.03.2023",
+   "umovna": false,
+   "data_na_saiti": "31.03.2023",
+   "opys": "Редакція, підстава - 2849-20",
+   "podid": "0",
+   "pidstava": [
+    "2849-20"
+   ],
+   "pidstava_nreg": [
+    "2849-20"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "b037feb8c51c520490f28afe79d8e1d2d6a46b372e8bb710eebddce082fd06e4",
+   "document_date": "20230331",
+   "text_source": "txt-api+html-api",
+   "api_text_fix": {
+    "checked_at": "2026-12-14T05:04:42+00:00",
+    "txt_sha256": "738ccfda147ad6c72ad8f1c8dc7535b03682ed9d5123e79194f6abe1e1e6f323",
+    "dzherelo": "https://data.rada.gov.ua/laws/show/1682-18/ed20230331.htm",
+    "osnova": "txt",
+    "vidnovleno_indeksiv": 3
+   }
+  }
+ ],
+ "podii": [
+  {
+   "data": "16.09.2014",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "16.10.2014",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20230331",
+  "edcnt": 8,
+  "orgdat": "20140916",
+  "orgnum": "1682-VII",
+  "poddat": "20230331",
+  "status_id": "5",
+  "pidstava_nreg": [
+   "2849-20"
+  ],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 8 з edcnt=8",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 8,
+   "json_valid_dates": 8,
+   "doc_update_added": [],
+   "datred": "20230331",
+   "editions_total": 8,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 8,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 8
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2023-04-20T11:05:04",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-15T05:00:54+00:00",
+  "snapshot_only": false
+ }
+}

@@ -1,0 +1,87 @@
+{
+ "nreg": "2260-20",
+ "nazva": "Про внесення змін до Податкового кодексу України та інших законів України щодо особливостей податкового адміністрування податків, зборів та єдиного внеску під час дії воєнного, надзвичайного стану",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/2260-20",
+ "perevireno": "2026-12-15T05:43:34+00:00",
+ "redaktsii": [
+  {
+   "ed": "20220512",
+   "data": "12.05.2022",
+   "umovna": false,
+   "data_na_saiti": "12.05.2022",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "30820b957a9a0f699139369369c2742bdc4ea294d05a85fc20724fe420a34ed6",
+   "document_date": "20220512",
+   "text_source": "txt-api"
+  }
+ ],
+ "podii": [
+  {
+   "data": "12.05.2022",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "27.05.2022",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20220512",
+  "edcnt": 1,
+  "orgdat": "20220512",
+  "orgnum": "2260-IX",
+  "poddat": "20220512",
+  "status_id": "5",
+  "pidstava_nreg": [],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 1 з edcnt=1",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 1,
+   "json_valid_dates": 1,
+   "doc_update_added": [],
+   "datred": "20220512",
+   "editions_total": 1,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 1,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 1
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2022-05-26T10:45:04",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-15T05:43:34+00:00",
+  "snapshot_only": false
+ }
+}

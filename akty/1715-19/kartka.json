@@ -1,0 +1,130 @@
+{
+ "nreg": "1715-19",
+ "nazva": "Про внесення змін до Закону України \"Про телебачення і радіомовлення\"",
+ "stan": "Втратив чинність",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/1715-19",
+ "perevireno": "2026-12-15T06:48:06+00:00",
+ "redaktsii": [
+  {
+   "ed": "20161101",
+   "data": "01.11.2016",
+   "umovna": false,
+   "data_na_saiti": "01.11.2016",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "5005fb8dfb6924f83c9b01b77d14db1e02cde82b8e7696098492808261b6e3a1",
+   "document_date": "20161101",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20230331",
+   "data": "31.03.2023",
+   "umovna": false,
+   "data_na_saiti": "31.03.2023",
+   "opys": "Втрата чинності, підстава - 2849-IX",
+   "podid": "3",
+   "pidstava": [
+    "2849-IX"
+   ],
+   "pidstava_nreg": [
+    "2849-20"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "0401bee351841a9f01c1a53513dfe176238b9d199d0e2ec944a0d36c1d89fdb5",
+   "document_date": "20230331",
+   "text_source": "txt-api"
+  }
+ ],
+ "podii": [
+  {
+   "data": "01.11.2016",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "30.11.2016",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "31.03.2023",
+   "opys": "Втрата чинності, підстава - 2849-IX",
+   "podid": "3",
+   "pidstava": [
+    "2849-IX"
+   ],
+   "pidstava_nreg": [
+    "2849-20"
+   ],
+   "basis_unresolved": []
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20230331",
+  "edcnt": 2,
+  "orgdat": "20161101",
+  "orgnum": "1715-VIII",
+  "poddat": "20230331",
+  "status_id": "1",
+  "pidstava_nreg": [
+   "2849-20"
+  ],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 2 з edcnt=2",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 2,
+   "json_valid_dates": 2,
+   "doc_update_added": [],
+   "datred": "20230331",
+   "editions_total": 2,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 2,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 2
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2023-03-31T08:05:12",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-15T06:48:06+00:00",
+  "snapshot_only": false,
+  "pidstavy_offline": {
+   "data": "2026-12-15",
+   "dzherelo": "автори комітів lexifina/ukraine-law (з карток Ради); NNN/РР-вр — верхній регістр",
+   "lyshylos_syrykh": []
+  }
+ }
+}

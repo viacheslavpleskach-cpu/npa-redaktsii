@@ -1,0 +1,177 @@
+{
+ "nreg": "2245-19",
+ "nazva": "Про внесення змін до Податкового кодексу України та деяких законодавчих актів України щодо забезпечення збалансованості бюджетних надходжень у 2018 році",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/2245-19",
+ "perevireno": "2026-12-15T05:01:44+00:00",
+ "redaktsii": [
+  {
+   "ed": "20171207",
+   "data": "07.12.2017",
+   "umovna": false,
+   "data_na_saiti": "07.12.2017",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "729c810ab54aa1c50410ee3ca388d4bff02b5b5dffdcdc9f26ab6924688980e0",
+   "document_date": "20171207",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20190101",
+   "data": "01.01.2019",
+   "umovna": false,
+   "data_na_saiti": "01.01.2019",
+   "opys": "Редакція, підстава - 2628-19",
+   "podid": "0",
+   "pidstava": [
+    "2628-19"
+   ],
+   "pidstava_nreg": [
+    "2628-19"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "c2d9c6fe227c3fd865c5ad4efd5b889ecd16706a08504d254a25b9f9eed57985",
+   "document_date": "20190101",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20250101",
+   "data": "01.01.2025",
+   "umovna": false,
+   "data_na_saiti": "01.01.2025",
+   "opys": "Редакція, підстава - 3817-20",
+   "podid": "0",
+   "pidstava": [
+    "3817-20"
+   ],
+   "pidstava_nreg": [
+    "3817-20"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "f15d6ae22d68e7fd8778f890f221889d83c88c778c86b69becc66198d058438e",
+   "document_date": "20250101",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20260101",
+   "data": "01.01.2026",
+   "umovna": false,
+   "data_na_saiti": "01.01.2026",
+   "opys": "Редакція, підстава - 3928-20",
+   "podid": "0",
+   "pidstava": [
+    "3928-20"
+   ],
+   "pidstava_nreg": [
+    "3928-20"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "48941c3d84209ae0d5a9cbe60c7fd83e2cfc327a7b08d2521fc1ddabb91b187e",
+   "document_date": "20260101",
+   "text_source": "txt-api",
+   "api_text_issue": "TXT API втрачає верхні індекси (128-1, 200-1, 26-1, 16-1, 57-1 у попередній редакції записані через дефіс); номери з верхніми індексами звіряти із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-14T05:10:35+00:00",
+    "api_sha256": "48941c3d84209ae0d5a9cbe60c7fd83e2cfc327a7b08d2521fc1ddabb91b187e",
+    "vtracheni_indeksy": [
+     "128-1",
+     "200-1",
+     "26-1",
+     "16-1",
+     "57-1",
+     "9-1",
+     "234-2"
+    ],
+    "versiia": "4.2.7",
+    "html": "зміст HTML відрізняється від TXT біля «; доповнити приміткою 3 такого змісту: \"3) В умовах дії угоди про розподіл проду» (і поза примітками)"
+   }
+  }
+ ],
+ "podii": [
+  {
+   "data": "07.12.2017",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "01.01.2018",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20260101",
+  "edcnt": 4,
+  "orgdat": "20171207",
+  "orgnum": "2245-VIII",
+  "poddat": "20260101",
+  "status_id": "5",
+  "pidstava_nreg": [
+   "3928-20"
+  ],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 4 з edcnt=4",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 4,
+   "json_valid_dates": 4,
+   "doc_update_added": [],
+   "datred": "20260101",
+   "editions_total": 4,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 4,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 4
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2026-02-15T13:05:11",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-15T05:01:44+00:00",
+  "snapshot_only": false
+ }
+}

@@ -1,0 +1,161 @@
+{
+ "nreg": "850-2015-п",
+ "nazva": "Про затвердження Порядку та умов призначення і виплати одноразової грошової допомоги у разі загибелі (смерті), інвалідності або часткової втрати працездатності без установлення інвалідності працівника міліції",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/850-2015-п",
+ "perevireno": "2026-12-15T05:02:26+00:00",
+ "redaktsii": [
+  {
+   "ed": "20151021",
+   "data": "21.10.2015",
+   "umovna": false,
+   "data_na_saiti": "21.10.2015",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "84fecb86625480a51b5e146a589f76543ad2394b6c3eaaf246b1405fc2742e32",
+   "document_date": "20151021",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20220915",
+   "data": "15.09.2022",
+   "umovna": false,
+   "data_na_saiti": "15.09.2022",
+   "opys": "Редакція, підстава - 1007-2022-п",
+   "podid": "0",
+   "pidstava": [
+    "1007-2022-п"
+   ],
+   "pidstava_nreg": [
+    "1007-2022-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "6a61253e9766a1711f9de536392221659f867dc2476c30978a86145bcc6c68bf",
+   "document_date": "20220915",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20250101",
+   "data": "01.01.2025",
+   "umovna": false,
+   "data_na_saiti": "01.01.2025",
+   "opys": "Редакція, підстава - 1542",
+   "podid": "0",
+   "pidstava": [
+    "1542"
+   ],
+   "pidstava_nreg": [
+    "1542-2024-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "a761eafa572f3ac6cd8bacd4cd96306fcd6440e36edd49df24b78822b56d932a",
+   "document_date": "20250101",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20261103",
+   "data": "03.11.2026",
+   "umovna": false,
+   "data_na_saiti": "03.11.2026",
+   "opys": "Редакція, підстава - 1362-2026-п",
+   "podid": "0",
+   "pidstava": [
+    "1362-2026-п"
+   ],
+   "pidstava_nreg": [
+    "1362-2026-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "69b49fcb9f47a3b2179bc52d5db7089e5ca0a85eee191b5b21d2f1376c093538",
+   "document_date": "20261103",
+   "text_source": "txt-api"
+  }
+ ],
+ "podii": [
+  {
+   "data": "21.10.2015",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "31.10.2015",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20261103",
+  "edcnt": 4,
+  "orgdat": "20151021",
+  "orgnum": "850",
+  "poddat": "20261103",
+  "status_id": "5",
+  "pidstava_nreg": [
+   "1362-2026-п"
+  ],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 4 з edcnt=4",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 4,
+   "json_valid_dates": 4,
+   "doc_update_added": [],
+   "datred": "20261103",
+   "editions_total": 4,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 4,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 4
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2026-11-10T16:55:06",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-15T05:02:26+00:00",
+  "snapshot_only": false
+ }
+}

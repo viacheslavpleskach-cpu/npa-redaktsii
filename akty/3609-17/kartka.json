@@ -1,0 +1,172 @@
+{
+ "nreg": "3609-17",
+ "nazva": "Про внесення змін до Податкового кодексу України та деяких інших законодавчих актів України щодо вдосконалення окремих норм Податкового кодексу України",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/3609-17",
+ "perevireno": "2026-12-15T06:10:57+00:00",
+ "redaktsii": [
+  {
+   "ed": "20110707",
+   "data": "07.07.2011",
+   "umovna": false,
+   "data_na_saiti": "07.07.2011",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "e9af2199ca1afe3e8e3fff40fc2329ed0279d6ba76f55e8aa5362c8c5fc40330",
+   "document_date": "20110707",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20120101",
+   "data": "01.01.2012",
+   "umovna": false,
+   "data_na_saiti": "01.01.2012",
+   "opys": "Редакція, підстава - 4014-VI, 4235-VI",
+   "podid": "0",
+   "pidstava": [
+    "4014-VI",
+    "4235-VI"
+   ],
+   "pidstava_nreg": [
+    "4014-17",
+    "4235-17"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "ddfe6beb2725f434c25d6062b52d2c3e055179ca4d9b3a3ed69fb8f9d3bff9a7",
+   "document_date": "20120101",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20120812",
+   "data": "12.08.2012",
+   "umovna": false,
+   "data_na_saiti": "12.08.2012",
+   "opys": "Редакція, підстава - 5083-VI",
+   "podid": "0",
+   "pidstava": [
+    "5083-VI"
+   ],
+   "pidstava_nreg": [
+    "5083-17"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "2ae88f6cbd0b8a59c93a65ecf175215e3698415d45a1e6381de2db1dd67e5a13",
+   "document_date": "20120812",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20130101",
+   "data": "01.01.2013",
+   "umovna": false,
+   "data_na_saiti": "01.01.2013",
+   "opys": "Редакція, підстава - 2755-17",
+   "podid": "0",
+   "pidstava": [
+    "2755-17"
+   ],
+   "pidstava_nreg": [
+    "2755-17"
+   ],
+   "basis_unresolved": [
+    "2755-17"
+   ],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "ad097c040a4e5cd26d1d09cd589fd5a30fe34d003a466418700548b35cc2deab",
+   "document_date": "20130101",
+   "text_source": "txt-api"
+  }
+ ],
+ "podii": [
+  {
+   "data": "07.07.2011",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "06.08.2011",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20130101",
+  "edcnt": 4,
+  "orgdat": "20110707",
+  "orgnum": "3609-VI",
+  "poddat": "20130101",
+  "status_id": "5",
+  "pidstava_nreg": [
+   "2755-17"
+  ],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 4 з edcnt=4",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 4,
+   "json_valid_dates": 4,
+   "doc_update_added": [],
+   "datred": "20130101",
+   "editions_total": 4,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 4,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 4
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2026-02-12T14:35:04",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-15T06:10:57+00:00",
+  "snapshot_only": false,
+  "pidstavy_offline": {
+   "data": "2026-12-15",
+   "dzherelo": "автори комітів lexifina/ukraine-law (з карток Ради); NNN/РР-вр — верхній регістр",
+   "lyshylos_syrykh": [
+    "2755-17"
+   ]
+  }
+ }
+}

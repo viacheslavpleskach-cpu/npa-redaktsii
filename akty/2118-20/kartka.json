@@ -1,0 +1,125 @@
+{
+ "nreg": "2118-20",
+ "nazva": "Про внесення змін до Податкового кодексу України та інших законодавчих актів України щодо особливостей оподаткування та подання звітності у період дії воєнного стану",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/2118-20",
+ "perevireno": "2026-12-15T06:07:46+00:00",
+ "redaktsii": [
+  {
+   "ed": "20220303",
+   "data": "03.03.2022",
+   "umovna": false,
+   "data_na_saiti": "03.03.2022",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "11d8b4615e3f3f0d57f7338ec48b9f8088799b7607b389a74c1ed72b1f402321",
+   "document_date": "20220303",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20221125",
+   "data": "25.11.2022",
+   "umovna": false,
+   "data_na_saiti": "25.11.2022",
+   "opys": "Редакція, підстава - 2719-IX",
+   "podid": "0",
+   "pidstava": [
+    "2719-IX"
+   ],
+   "pidstava_nreg": [
+    "2719-20"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "d02d844ed0366dd2919349144be6537bb89a55cdc694317bba451ba52c266046",
+   "document_date": "20221125",
+   "text_source": "txt-api+html-api",
+   "api_text_fix": {
+    "checked_at": "2026-12-15T06:08:05+00:00",
+    "txt_sha256": "ccbc3536f2098b69dd9e4a7c1118fced778004948db6f45f0bfd9df17235685b",
+    "dzherelo": "https://data.rada.gov.ua/laws/show/2118-20/ed20221125.htm",
+    "osnova": "txt",
+    "vidnovleno_indeksiv": 7
+   }
+  }
+ ],
+ "podii": [
+  {
+   "data": "03.03.2022",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "07.03.2022",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20221125",
+  "edcnt": 2,
+  "orgdat": "20220303",
+  "orgnum": "2118-IX",
+  "poddat": "20221125",
+  "status_id": "5",
+  "pidstava_nreg": [
+   "2719-20"
+  ],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 2 з edcnt=2",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 2,
+   "json_valid_dates": 2,
+   "doc_update_added": [],
+   "datred": "20221125",
+   "editions_total": 2,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 2,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 2
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2022-11-25T15:05:06",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-15T06:07:46+00:00",
+  "snapshot_only": false,
+  "pidstavy_offline": {
+   "data": "2026-12-15",
+   "dzherelo": "автори комітів lexifina/ukraine-law (з карток Ради); NNN/РР-вр — верхній регістр",
+   "lyshylos_syrykh": []
+  }
+ }
+}

@@ -1,0 +1,141 @@
+{
+ "nreg": "428-2012-п",
+ "nazva": "Про затвердження Порядку ведення Української класифікації товарів зовнішньоекономічної діяльності та визнання такими, що втратили чинність, деяких постанов Кабінету Міністрів України",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/428-2012-п",
+ "perevireno": "2026-12-15T06:12:59+00:00",
+ "redaktsii": [
+  {
+   "ed": "20120521",
+   "data": "21.05.2012",
+   "umovna": false,
+   "data_na_saiti": "21.05.2012",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "c41351e7b6925f5065874505b0537ff6b3708d1f1a1dbb9acd8f25d6c38f4c46",
+   "document_date": "20120521",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20191114",
+   "data": "14.11.2019",
+   "umovna": false,
+   "data_na_saiti": "14.11.2019",
+   "opys": "Редакція, підстава - 916-2019-п",
+   "podid": "0",
+   "pidstava": [
+    "916-2019-п"
+   ],
+   "pidstava_nreg": [
+    "916-2019-п"
+   ],
+   "basis_unresolved": [
+    "916-2019-п"
+   ],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "f692bdb024f229bd5f30e85c75cb18fbe5c38a75c739b253c78924f56945556a",
+   "document_date": "20191114",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20231025",
+   "data": "25.10.2023",
+   "umovna": false,
+   "data_na_saiti": "25.10.2023",
+   "opys": "Редакція, підстава - 633-2023-п",
+   "podid": "0",
+   "pidstava": [
+    "633-2023-п"
+   ],
+   "pidstava_nreg": [
+    "633-2023-п"
+   ],
+   "basis_unresolved": [
+    "633-2023-п"
+   ],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "a41422e8b82c0f36caea1f1ac9a9afe3fe8b44d5bb208ee6f36acb720f0b1180",
+   "document_date": "20231025",
+   "text_source": "txt-api"
+  }
+ ],
+ "podii": [
+  {
+   "data": "21.05.2012",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "01.06.2012",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20231025",
+  "edcnt": 3,
+  "orgdat": "20120521",
+  "orgnum": "428",
+  "poddat": "20231025",
+  "status_id": "5",
+  "pidstava_nreg": [
+   "633-2023-п"
+  ],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 3 з edcnt=3",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 3,
+   "json_valid_dates": 3,
+   "doc_update_added": [],
+   "datred": "20231025",
+   "editions_total": 3,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 3,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 3
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2023-12-07T11:00:06",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-15T06:12:59+00:00",
+  "snapshot_only": false
+ }
+}

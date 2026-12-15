@@ -1,0 +1,107 @@
+{
+ "nreg": "878-2001-п",
+ "nazva": "Про затвердження Списку історичних населених місць України",
+ "stan": "",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/878-2001-п",
+ "perevireno": "2026-12-15T06:20:06+00:00",
+ "redaktsii": [
+  {
+   "ed": "20010726",
+   "data": "26.07.2001",
+   "umovna": false,
+   "data_na_saiti": "26.07.2001",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "8db881c14f4bd9c6e72097a8406ecd8444155c64e9f44ccaef4d2a8f1d8b0712",
+   "document_date": "20010726",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20260401",
+   "data": "01.04.2026",
+   "umovna": false,
+   "data_na_saiti": "01.04.2026",
+   "opys": "Редакція, підстава - 380-2026-п",
+   "podid": "0",
+   "pidstava": [
+    "380-2026-п"
+   ],
+   "pidstava_nreg": [
+    "380-2026-п"
+   ],
+   "basis_unresolved": [
+    "380-2026-п"
+   ],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "b625ed5f57e7451f37bafa4d298bab3a498d45ec960680eb4d34533519f85363",
+   "document_date": "20260401",
+   "text_source": "txt-api"
+  }
+ ],
+ "podii": [
+  {
+   "data": "26.07.2001",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20260401",
+  "edcnt": 2,
+  "orgdat": "20010726",
+  "orgnum": "878",
+  "poddat": "20260401",
+  "status_id": "0",
+  "pidstava_nreg": [
+   "380-2026-п"
+  ],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 2 з edcnt=2",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 2,
+   "json_valid_dates": 2,
+   "doc_update_added": [],
+   "datred": "20260401",
+   "editions_total": 2,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 2,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 2
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2026-04-02T11:05:07",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-15T06:20:06+00:00",
+  "snapshot_only": false
+ }
+}

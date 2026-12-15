@@ -1,0 +1,180 @@
+{
+ "nreg": "71-19",
+ "nazva": "Про внесення змін до Податкового кодексу України та деяких законодавчих актів України щодо податкової реформи",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/71-19",
+ "perevireno": "2026-12-15T05:02:16+00:00",
+ "redaktsii": [
+  {
+   "ed": "20141228",
+   "data": "28.12.2014",
+   "umovna": false,
+   "data_na_saiti": "28.12.2014",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "8af08ea86c9d80fc3d9cf3f99c1fa9ef75157fae0e91484dc4d6e6c0037fd54d",
+   "document_date": "20141228",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20170101",
+   "data": "01.01.2017",
+   "umovna": false,
+   "data_na_saiti": "01.01.2017",
+   "opys": "Редакція, підстава - 1728-19",
+   "podid": "0",
+   "pidstava": [
+    "1728-19"
+   ],
+   "pidstava_nreg": [
+    "1728-19"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "47be4063037e2525ffa6ece870642c3e1eef610e9c3016027fbd4bff12c2fe83",
+   "document_date": "20170101",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20220101",
+   "data": "01.01.2022",
+   "umovna": false,
+   "data_na_saiti": "01.01.2022",
+   "opys": "Редакція, підстава - 1089-20",
+   "podid": "0",
+   "pidstava": [
+    "1089-20"
+   ],
+   "pidstava_nreg": [
+    "1089-20"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "f6efef64161988cda84a3fc906f3a187917916cd2e1765f306c55ac96a6eb499",
+   "document_date": "20220101",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20250101",
+   "data": "01.01.2025",
+   "umovna": false,
+   "data_na_saiti": "01.01.2025",
+   "opys": "Редакція, підстава - 3817-20",
+   "podid": "0",
+   "pidstava": [
+    "3817-20"
+   ],
+   "pidstava_nreg": [
+    "3817-20"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "0212c4d8bbce1030430e0eb2c7acd32b7c7e1df1ff852f73fab2a643d200e645",
+   "document_date": "20250101",
+   "text_source": "txt-api",
+   "api_text_issue": "TXT API втрачає верхні індекси (120-1, 123-1, 128-1, 200-1, 215-1 у попередній редакції записані через дефіс); номери з верхніми індексами звіряти із сайтом",
+   "api_check": {
+    "checked_at": "2026-12-14T05:12:42+00:00",
+    "api_sha256": "0212c4d8bbce1030430e0eb2c7acd32b7c7e1df1ff852f73fab2a643d200e645",
+    "vtracheni_indeksy": [
+     "120-1",
+     "123-1",
+     "128-1",
+     "200-1",
+     "215-1",
+     "256-1",
+     "268-1",
+     "292-1",
+     "15-2",
+     "9-1"
+    ],
+    "versiia": "4.2.7",
+    "html": "зміст HTML відрізняється від TXT біля «та легувальних металів 5,00 залізна руда1) 8,00 урановмісні (в технологічному ро» (і поза примітками)"
+   }
+  }
+ ],
+ "podii": [
+  {
+   "data": "28.12.2014",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "01.01.2015",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20250101",
+  "edcnt": 4,
+  "orgdat": "20141228",
+  "orgnum": "71-VIII",
+  "poddat": "20250101",
+  "status_id": "5",
+  "pidstava_nreg": [
+   "3817-20"
+  ],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 4 з edcnt=4",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 4,
+   "json_valid_dates": 4,
+   "doc_update_added": [],
+   "datred": "20250101",
+   "editions_total": 4,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 4,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 4
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2025-02-21T15:35:05",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-15T05:02:16+00:00",
+  "snapshot_only": false
+ }
+}

@@ -1,0 +1,153 @@
+{
+ "nreg": "1621-18",
+ "nazva": "Про внесення змін до Податкового кодексу України та деяких інших законодавчих актів України",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/1621-18",
+ "perevireno": "2026-12-15T06:42:53+00:00",
+ "redaktsii": [
+  {
+   "ed": "20140731",
+   "data": "31.07.2014",
+   "umovna": false,
+   "data_na_saiti": "31.07.2014",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "19019d61093c6d8afd3cea18981274ce64c147fee02217e9fa91d73f232a7a01",
+   "document_date": "20140731",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20150101",
+   "data": "01.01.2015",
+   "umovna": false,
+   "data_na_saiti": "01.01.2015",
+   "opys": "Редакція, підстава - 1690-VII, 71-VIII, 77-VIII",
+   "podid": "0",
+   "pidstava": [
+    "1690-VII",
+    "71-VIII",
+    "77-VIII"
+   ],
+   "pidstava_nreg": [
+    "1690-18",
+    "71-19",
+    "77-19"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "eca01bc5c9c8ed3c03f29bcadbb9ea3cb1de0d80caf626fce658b168abdcb3bf",
+   "document_date": "20150101",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20250101",
+   "data": "01.01.2025",
+   "umovna": false,
+   "data_na_saiti": "01.01.2025",
+   "opys": "Редакція, підстава - 3817-IX",
+   "podid": "0",
+   "pidstava": [
+    "3817-IX"
+   ],
+   "pidstava_nreg": [
+    "3817-20"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "3b1e5aee78fed8f1a7766aa07eefd090af8e93f28344c7dcc6d9f70cf6c91d7e",
+   "document_date": "20250101",
+   "text_source": "txt-api+html-api",
+   "api_text_fix": {
+    "checked_at": "2026-12-15T06:43:20+00:00",
+    "txt_sha256": "d107e1967a054676d0dcc632036091e0c3640ed0bd2ccdebb3ecbe30de59ce7e",
+    "dzherelo": "https://data.rada.gov.ua/laws/show/1621-18/ed20250101.htm",
+    "osnova": "html",
+    "vidnovleno_indeksiv": 11
+   }
+  }
+ ],
+ "podii": [
+  {
+   "data": "31.07.2014",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "03.08.2014",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20250101",
+  "edcnt": 3,
+  "orgdat": "20140731",
+  "orgnum": "1621-VII",
+  "poddat": "20250101",
+  "status_id": "5",
+  "pidstava_nreg": [
+   "3817-20"
+  ],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 3 з edcnt=3",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 3,
+   "json_valid_dates": 3,
+   "doc_update_added": [],
+   "datred": "20250101",
+   "editions_total": 3,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 3,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 3
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2025-02-20T17:05:05",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-15T06:42:53+00:00",
+  "snapshot_only": false,
+  "pidstavy_offline": {
+   "data": "2026-12-15",
+   "dzherelo": "автори комітів lexifina/ukraine-law (з карток Ради); NNN/РР-вр — верхній регістр",
+   "lyshylos_syrykh": []
+  }
+ }
+}

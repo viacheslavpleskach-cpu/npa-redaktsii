@@ -1,0 +1,122 @@
+{
+ "nreg": "230/96-вр",
+ "nazva": "Про внесення змін і доповнень до Закону України \"Про статус і соціальний захист громадян, які постраждали внаслідок Чорнобильської катастрофи\"",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/230/96-вр",
+ "perevireno": "2026-12-15T05:01:53+00:00",
+ "redaktsii": [
+  {
+   "ed": "19960606",
+   "data": "06.06.1996",
+   "umovna": false,
+   "data_na_saiti": "06.06.1996",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "2a1fc4981a51742d3d3c3aaddc3215ee410aa944c93cdb585722e641d87ecf09",
+   "document_date": "19960606",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "19960620",
+   "data": "20.06.1996",
+   "umovna": false,
+   "data_na_saiti": "20.06.1996",
+   "opys": "Введення в дію, підстава - 242/96-вр",
+   "podid": "20",
+   "pidstava": [
+    "242/96-вр"
+   ],
+   "pidstava_nreg": [
+    "242/96-вр"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "8747c01ab19234345dd741390cf03316c022f9506144e64e042cb9d91d798e5a",
+   "document_date": "19960620",
+   "text_source": "txt-api"
+  }
+ ],
+ "podii": [
+  {
+   "data": "06.06.1996",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "20.06.1996",
+   "opys": "Введення в дію, підстава - 242/96-ВР",
+   "podid": "20",
+   "pidstava": [
+    "242/96-ВР"
+   ],
+   "pidstava_nreg": [
+    "242/96-вр"
+   ],
+   "basis_unresolved": []
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "19960620",
+  "edcnt": 2,
+  "orgdat": "19960606",
+  "orgnum": "230/96-ВР",
+  "poddat": "19960620",
+  "status_id": "5",
+  "pidstava_nreg": [
+   "242/96-вр"
+  ],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 2 з edcnt=2",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 2,
+   "json_valid_dates": 2,
+   "doc_update_added": [],
+   "datred": "19960620",
+   "editions_total": 2,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 2,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 2
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2010-07-10T20:57:12",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-15T05:01:53+00:00",
+  "snapshot_only": false,
+  "pidstavy_offline": {
+   "data": "2026-12-15",
+   "dzherelo": "автори комітів lexifina/ukraine-law (з карток Ради); NNN/РР-вр — верхній регістр",
+   "lyshylos_syrykh": []
+  }
+ }
+}

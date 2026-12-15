@@ -1,0 +1,171 @@
+{
+ "nreg": "1797-19",
+ "nazva": "Про внесення змін до Податкового кодексу України щодо покращення інвестиційного клімату в Україні",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/1797-19",
+ "perevireno": "2026-12-14T04:15:04+00:00",
+ "redaktsii": [
+  {
+   "ed": "20161221",
+   "data": "21.12.2016",
+   "umovna": false,
+   "data_na_saiti": "21.12.2016",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "91268fdd968d9823fe0e94830ce3b2a72d11c5f30d6498d69790b269ec093451",
+   "document_date": "20161221",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20170415",
+   "data": "15.04.2017",
+   "umovna": false,
+   "data_na_saiti": "15.04.2017",
+   "opys": "Редакція, підстава - 1989-VIII",
+   "podid": "0",
+   "pidstava": [
+    "1989-VIII"
+   ],
+   "pidstava_nreg": [
+    "1989-19"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "b5ca7df0b70c119c1e34db3999b7933e4326d8fd8d4d99a2eed6e9dd3ed21ac7",
+   "document_date": "20170415",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20210304",
+   "data": "04.03.2021",
+   "umovna": false,
+   "data_na_saiti": "04.03.2021",
+   "opys": "Редакція, підстава - 1156-IX",
+   "podid": "0",
+   "pidstava": [
+    "1156-IX"
+   ],
+   "pidstava_nreg": [
+    "1156-20"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "75989fa468adf46b5ca484e8325f3683efc6cd0d076faa6f128f3811c6d2f053",
+   "document_date": "20210304",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20211009",
+   "data": "09.10.2021",
+   "umovna": false,
+   "data_na_saiti": "09.10.2021",
+   "opys": "Редакція, підстава - 1774-IX",
+   "podid": "0",
+   "pidstava": [
+    "1774-IX"
+   ],
+   "pidstava_nreg": [
+    "1774-20"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "2eaa23cb7d2f40f69e16e024b2748ea494f55769cc151617ed5a82378c6da4d4",
+   "document_date": "20211009",
+   "text_source": "txt-api+html-api",
+   "api_text_fix": {
+    "checked_at": "2026-12-14T04:15:40+00:00",
+    "txt_sha256": "461ae0230ef0cdc9b53e2ff762de97c2d53098fac91605736639fcc137e11ae4",
+    "dzherelo": "https://data.rada.gov.ua/laws/show/1797-19/ed20211009.htm",
+    "osnova": "txt",
+    "vidnovleno_indeksiv": 150,
+    "zamineno_symvoliv": {
+     "е→∑": 11
+    }
+   }
+  }
+ ],
+ "podii": [
+  {
+   "data": "21.12.2016",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "01.01.2017",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20211009",
+  "edcnt": 4,
+  "orgdat": "20161221",
+  "orgnum": "1797-VIII",
+  "poddat": "20211009",
+  "status_id": "5",
+  "pidstava_nreg": [
+   "1774-20"
+  ],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 4 з edcnt=4",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 4,
+   "json_valid_dates": 4,
+   "doc_update_added": [],
+   "datred": "20211009",
+   "editions_total": 4,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 4,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 4
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2022-01-12T17:35:07",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-14T04:15:04+00:00",
+  "snapshot_only": false
+ }
+}
