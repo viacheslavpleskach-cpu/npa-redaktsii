@@ -725,6 +725,29 @@
    "text_source": "txt-api"
   },
   {
+   "ed": "201601010",
+   "data": "01.01.2016",
+   "umovna": false,
+   "data_na_saiti": "01.01.2016",
+   "opys": "Редакція, підстава - 1709-VII",
+   "podid": "",
+   "pidstava": [
+    "1709-VII"
+   ],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "окрема редакція того самого дня; ідентифікатор порталу 201601010; перед ed20160101 за карткою сайту",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api-separate",
+   "snapshot_only": false,
+   "poriadok_u_dni": -1,
+   "sha256": "7536cd2a692689a12b165eafa5f7e8397013cb9df5cb247759c8871ae0e0afd3",
+   "document_date": "20160101",
+   "text_source": "https://data.rada.gov.ua/laws/show/1952-15/ed201601010.txt"
+  },
+  {
    "ed": "20160101",
    "data": "01.01.2016",
    "umovna": false,
@@ -2250,12 +2273,10 @@
    "5020-20"
   ],
   "source": "json-card",
-  "history_complete": false,
-  "history_reason": "невирішені некоректні ідентифікатори редакцій: 201601010 (коректних 91 з edcnt=92)",
-  "edition_catalog_complete": false,
-  "unresolved_edition_ids": [
-   "201601010"
-  ],
+  "history_complete": true,
+  "history_reason": "знайдено 92 з edcnt=92; вирішені аномалії: 201601010",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
   "invalid_source_records": [
    {
     "raw": "201601010",
@@ -2265,7 +2286,29 @@
    }
   ],
   "resolved_edition_ids": [],
-  "separate_edition_ids": [],
+  "separate_edition_ids": [
+   {
+    "raw": "201601010",
+    "checked_at": "2026-12-15T19:18:31+00:00",
+    "in_json_eds": false,
+    "edcnt": 92,
+    "datred": "20261027",
+    "http": 200,
+    "document_date": "20160101",
+    "sha256": "7536cd2a692689a12b165eafa5f7e8397013cb9df5cb247759c8871ae0e0afd3",
+    "chars": 77483,
+    "reference_ed": "20160101",
+    "reference_document_date": "20160101",
+    "reference_sha256": "0369ec37c4ea63f2b8c38183efa76a46d1c5ebfb3333fab3b7e7975185bff5b6",
+    "verdict": "separate_same_day:20160101",
+    "why": "тексти ed201601010 і ed20160101 відрізняються",
+    "order": "before",
+    "opys": "Редакція",
+    "pidstava": [
+     "1709-VII"
+    ]
+   }
+  ],
   "counts": {
    "edcnt": 92,
    "json_valid_dates": 91,

@@ -729,6 +729,29 @@
    "text_source": "txt-api"
   },
   {
+   "ed": "201503286",
+   "data": "28.03.2015",
+   "umovna": false,
+   "data_na_saiti": "28.03.2015",
+   "opys": "Нова редакція, підстава - 192-VIII",
+   "podid": "",
+   "pidstava": [
+    "192-VIII"
+   ],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "окрема редакція того самого дня; ідентифікатор порталу 201503286; перед ed20150328 за карткою сайту",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api-separate",
+   "snapshot_only": false,
+   "poriadok_u_dni": -1,
+   "sha256": "7b628c6cc1ae7913c2883ce6fb50d2bf19e4480f4ca1eda9b5ad31de8083b69c",
+   "document_date": "20150328",
+   "text_source": "https://data.rada.gov.ua/laws/show/2453-17/ed201503286.txt"
+  },
+  {
    "ed": "20150328",
    "data": "28.03.2015",
    "umovna": false,
@@ -1146,12 +1169,10 @@
    "1402-19"
   ],
   "source": "json-card",
-  "history_complete": false,
-  "history_reason": "невирішені некоректні ідентифікатори редакцій: 201503286 (коректних 40 з edcnt=41)",
-  "edition_catalog_complete": false,
-  "unresolved_edition_ids": [
-   "201503286"
-  ],
+  "history_complete": true,
+  "history_reason": "знайдено 41 з edcnt=41; вирішені аномалії: 201503286",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
   "invalid_source_records": [
    {
     "raw": "201503286",
@@ -1161,7 +1182,29 @@
    }
   ],
   "resolved_edition_ids": [],
-  "separate_edition_ids": [],
+  "separate_edition_ids": [
+   {
+    "raw": "201503286",
+    "checked_at": "2026-12-15T19:21:17+00:00",
+    "in_json_eds": false,
+    "edcnt": 41,
+    "datred": "20231227",
+    "http": 200,
+    "document_date": "20150328",
+    "sha256": "7b628c6cc1ae7913c2883ce6fb50d2bf19e4480f4ca1eda9b5ad31de8083b69c",
+    "chars": 231163,
+    "reference_ed": "20150328",
+    "reference_document_date": "20150328",
+    "reference_sha256": "24dc99189009cb86913299a26a98265098c02944688af507e26da120f0311633",
+    "verdict": "separate_same_day:20150328",
+    "why": "тексти ed201503286 і ed20150328 відрізняються",
+    "order": "before",
+    "opys": "Нова редакція",
+    "pidstava": [
+     "192-VIII"
+    ]
+   }
+  ],
   "counts": {
    "edcnt": 41,
    "json_valid_dates": 40,
