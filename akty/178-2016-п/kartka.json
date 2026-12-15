@@ -1,0 +1,120 @@
+{
+ "nreg": "178-2016-п",
+ "nazva": "Про затвердження Порядку виплати військовослужбовцям Збройних Сил, Національної гвардії, Служби безпеки, Служби зовнішньої розвідки, Державної прикордонної служби, Державної спеціальної служби транспорту, Державної служби спеціального зв'язку та захисту інформації і Управління державної охорони грошової компенсації вартості за неотримане речове майно",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/178-2016-п",
+ "perevireno": "2026-12-15T03:44:22+00:00",
+ "redaktsii": [
+  {
+   "ed": "20160316",
+   "data": "16.03.2016",
+   "umovna": false,
+   "data_na_saiti": "16.03.2016",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "03c6220f2c2fc3ac8382110e15b7d8c2f0937587d32566198db4862a6de74c51",
+   "document_date": "20160316",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20220105",
+   "data": "05.01.2022",
+   "umovna": false,
+   "data_na_saiti": "05.01.2022",
+   "opys": "Редакція, підстава - 1420-2021-п",
+   "podid": "0",
+   "pidstava": [
+    "1420-2021-п"
+   ],
+   "pidstava_nreg": [
+    "1420-2021-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "2cd3b400c92f706876f33e3b23ec30fbbd88346ab1e0b588c5767728ab36765b",
+   "document_date": "20220105",
+   "text_source": "txt-api+html-api",
+   "api_text_fix": {
+    "checked_at": "2026-12-14T18:08:08+00:00",
+    "txt_sha256": "4f999fc3023373f2c1348132397c72f06e3e9c15f17657b70a4f5499da23e1ac",
+    "dzherelo": "https://data.rada.gov.ua/laws/show/178-2016-%D0%BF/ed20220105.htm",
+    "osnova": "txt",
+    "vidnovleno_indeksiv": 1
+   }
+  }
+ ],
+ "podii": [
+  {
+   "data": "16.03.2016",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "22.03.2016",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20220105",
+  "edcnt": 2,
+  "orgdat": "20160316",
+  "orgnum": "178",
+  "poddat": "20220105",
+  "status_id": "5",
+  "pidstava_nreg": [
+   "1420-2021-п"
+  ],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 2 з edcnt=2",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 2,
+   "json_valid_dates": 2,
+   "doc_update_added": [],
+   "datred": "20220105",
+   "editions_total": 2,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 2,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 2
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2022-01-06T11:35:06",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-15T03:44:22+00:00",
+  "snapshot_only": false
+ }
+}

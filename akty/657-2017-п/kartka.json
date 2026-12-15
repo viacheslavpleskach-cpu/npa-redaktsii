@@ -1,0 +1,120 @@
+{
+ "nreg": "657-2017-п",
+ "nazva": "Про внесення змін до деяких постанов Кабінету Міністрів України щодо оплати праці працівників прокуратури",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/657-2017-п",
+ "perevireno": "2026-12-14T17:01:15+00:00",
+ "redaktsii": [
+  {
+   "ed": "20170830",
+   "data": "30.08.2017",
+   "umovna": false,
+   "data_na_saiti": "30.08.2017",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "bf2230f220b741119ce1937a7f7e49445c74a043b9f07f8d18e6f7911d4cde74",
+   "document_date": "20170830",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20250501",
+   "data": "01.05.2025",
+   "umovna": false,
+   "data_na_saiti": "01.05.2025",
+   "opys": "Редакція, підстава - 483",
+   "podid": "0",
+   "pidstava": [
+    "483"
+   ],
+   "pidstava_nreg": [
+    "483-2025-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "de69dec0dbdf2e887ad81907c73bcddb98773598af82741157593dd3a9667b7c",
+   "document_date": "20250501",
+   "text_source": "txt-api+html-api",
+   "api_text_fix": {
+    "checked_at": "2026-12-14T17:01:24+00:00",
+    "txt_sha256": "01645a98aeacaa52c7bb8867166f092bbc764356138cedc25ed7623b6f09eead",
+    "dzherelo": "https://data.rada.gov.ua/laws/show/657-2017-%D0%BF/ed20250501.htm",
+    "osnova": "txt",
+    "vidnovleno_indeksiv": 1
+   }
+  }
+ ],
+ "podii": [
+  {
+   "data": "30.08.2017",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "06.09.2017",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20250501",
+  "edcnt": 2,
+  "orgdat": "20170830",
+  "orgnum": "657",
+  "poddat": "20250501",
+  "status_id": "5",
+  "pidstava_nreg": [
+   "483-2025-п"
+  ],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 2 з edcnt=2",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 2,
+   "json_valid_dates": 2,
+   "doc_update_added": [],
+   "datred": "20250501",
+   "editions_total": 2,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 2,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 2
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2025-05-05T11:20:06",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-14T17:01:15+00:00",
+  "snapshot_only": false
+ }
+}

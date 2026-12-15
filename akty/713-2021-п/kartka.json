@@ -1,0 +1,185 @@
+{
+ "nreg": "713-2021-п",
+ "nazva": "Про додатковий соціальний захист окремих категорій осіб",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/713-2021-п",
+ "perevireno": "2026-12-15T03:41:25+00:00",
+ "redaktsii": [
+  {
+   "ed": "20210714",
+   "data": "14.07.2021",
+   "umovna": false,
+   "data_na_saiti": "14.07.2021",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "8a7e83f9ea3e70db077e466401c8843e46b1d0360b4dcb1ff9a4c66fe746eb2d",
+   "document_date": "20210714",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20220518",
+   "data": "18.05.2022",
+   "umovna": false,
+   "data_na_saiti": "18.05.2022",
+   "opys": "Редакція, підстава - 578-2022-п",
+   "podid": "0",
+   "pidstava": [
+    "578-2022-п"
+   ],
+   "pidstava_nreg": [
+    "578-2022-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "37746fe94f4436ddfa5eb4b760d6233bb427e76e4ffaaab3ff80b88dbd48d764",
+   "document_date": "20220518",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20240301",
+   "data": "01.03.2024",
+   "umovna": false,
+   "data_na_saiti": "01.03.2024",
+   "opys": "Редакція, підстава - 185",
+   "podid": "0",
+   "pidstava": [
+    "185"
+   ],
+   "pidstava_nreg": [
+    "185-2024-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "39d0b70b1c81879aa8c0838d2a6a4016cbd0dac9d796a945324c358bb49ea3a2",
+   "document_date": "20240301",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20250301",
+   "data": "01.03.2025",
+   "umovna": false,
+   "data_na_saiti": "01.03.2025",
+   "opys": "Редакція, підстава - 209",
+   "podid": "0",
+   "pidstava": [
+    "209"
+   ],
+   "pidstava_nreg": [
+    "209-2025-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "813f8f53353e5cfc533b164dcb5ebcd27a3e9e306105ebe0356f96b321a0dd46",
+   "document_date": "20250301",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20260301",
+   "data": "01.03.2026",
+   "umovna": false,
+   "data_na_saiti": "01.03.2026",
+   "opys": "Редакція, підстава - 236",
+   "podid": "0",
+   "pidstava": [
+    "236"
+   ],
+   "pidstava_nreg": [
+    "236-2026-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "0c38417c26e6562ae50915a4a1a6080cc5880d4308f74ecfca27d5f5a8d43ee5",
+   "document_date": "20260301",
+   "text_source": "txt-api"
+  }
+ ],
+ "podii": [
+  {
+   "data": "14.07.2021",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "16.07.2021",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20260301",
+  "edcnt": 5,
+  "orgdat": "20210714",
+  "orgnum": "713",
+  "poddat": "20260301",
+  "status_id": "5",
+  "pidstava_nreg": [
+   "236-2026-п"
+  ],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 5 з edcnt=5",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 5,
+   "json_valid_dates": 5,
+   "doc_update_added": [],
+   "datred": "20260301",
+   "editions_total": 5,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 5,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 5
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2026-03-02T16:55:07",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-15T03:41:25+00:00",
+  "snapshot_only": false
+ }
+}

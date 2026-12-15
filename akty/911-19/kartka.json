@@ -1,0 +1,237 @@
+{
+ "nreg": "911-19",
+ "nazva": "Про внесення змін до деяких законодавчих актів України",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/911-19",
+ "perevireno": "2026-12-14T16:59:08+00:00",
+ "redaktsii": [
+  {
+   "ed": "20151224",
+   "data": "24.12.2015",
+   "umovna": false,
+   "data_na_saiti": "24.12.2015",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "17c6042f22bbf64790b3593cdfd72e0ed585ca5c8109d4d88fe28aeb5b046607",
+   "document_date": "20151224",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20160116",
+   "data": "16.01.2016",
+   "umovna": false,
+   "data_na_saiti": "16.01.2016",
+   "opys": "Редакція, підстава - 848-19",
+   "podid": "0",
+   "pidstava": [
+    "848-19"
+   ],
+   "pidstava_nreg": [
+    "848-19"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "f35a887cb23875a51bf42cf2edd2697cb09072c57a59af35d9c577e72419c810",
+   "document_date": "20160116",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20170101",
+   "data": "01.01.2017",
+   "umovna": false,
+   "data_na_saiti": "01.01.2017",
+   "opys": "Редакція, підстава - 1741-19",
+   "podid": "0",
+   "pidstava": [
+    "1741-19"
+   ],
+   "pidstava_nreg": [
+    "1741-19"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "b9731bc4e7f01d1e6b1a88d4820b07032d9bd9b6f26bbf5b45a043ca945c0aa1",
+   "document_date": "20170101",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20181219",
+   "data": "19.12.2018",
+   "umovna": false,
+   "data_na_saiti": "19.12.2018",
+   "opys": "Редакція, підстава - 2449-19",
+   "podid": "0",
+   "pidstava": [
+    "2449-19"
+   ],
+   "pidstava_nreg": [
+    "2449-19"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "2cc8e47c77add631aaa21985e5ef5e41c3e149894f8d945d9c7ef340ca47e980",
+   "document_date": "20181219",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20200318",
+   "data": "18.03.2020",
+   "umovna": false,
+   "data_na_saiti": "18.03.2020",
+   "opys": "Редакція, підстава - 463-20",
+   "podid": "0",
+   "pidstava": [
+    "463-20"
+   ],
+   "pidstava_nreg": [
+    "463-20"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "70eb2036a36b303a199c6a684b407dcd2aad72a1f0b5f843f2c4c1f307ad32ba",
+   "document_date": "20200318",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20250101",
+   "data": "01.01.2025",
+   "umovna": false,
+   "data_na_saiti": "01.01.2025",
+   "opys": "Редакція, підстава - 3788-20",
+   "podid": "0",
+   "pidstava": [
+    "3788-20"
+   ],
+   "pidstava_nreg": [
+    "3788-20"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "107879df8b9d4845ffb30bae8d9d43a7bddc8a76c50278d4684654add7a7e5f0",
+   "document_date": "20250101",
+   "text_source": "txt-api+html-api",
+   "api_text_fix": {
+    "checked_at": "2026-12-14T07:01:37+00:00",
+    "txt_sha256": "4520a0a66a94b07ba4cdc5ca468654a800d6d708861348a193c0c540d98e3b52",
+    "dzherelo": "https://data.rada.gov.ua/laws/show/911-19/ed20250101.htm",
+    "osnova": "txt",
+    "vidnovleno_indeksiv": 1
+   }
+  },
+  {
+   "ed": "30000101",
+   "data": null,
+   "umovna": true,
+   "data_na_saiti": "не раніше ніж через шість місяців з дня припинення або скасування воєнного стану в Україні",
+   "opys": "Редакція, підстава - 3077-20",
+   "podid": "0",
+   "pidstava": [
+    "3077-20"
+   ],
+   "pidstava_nreg": [
+    "3077-20"
+   ],
+   "basis_unresolved": [],
+   "comment": "не раніше ніж через шість місяців з дня припинення або скасування воєнного стану в Україні",
+   "tekst": false,
+   "text_status": "missing",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false
+  }
+ ],
+ "podii": [
+  {
+   "data": "24.12.2015",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "01.01.2016",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20250101",
+  "edcnt": 7,
+  "orgdat": "20151224",
+  "orgnum": "911-VIII",
+  "poddat": "20250101",
+  "status_id": "5",
+  "pidstava_nreg": [
+   "3788-20"
+  ],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 7 з edcnt=7",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 7,
+   "json_valid_dates": 7,
+   "doc_update_added": [],
+   "datred": "20250101",
+   "editions_total": 7,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 6,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 6
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2026-09-25T15:50:07",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-14T16:59:08+00:00",
+  "snapshot_only": false
+ }
+}

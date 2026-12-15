@@ -1,0 +1,357 @@
+{
+ "nreg": "124-2019-п",
+ "nazva": "Питання проведення щорічної індексації пенсій",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/124-2019-п",
+ "perevireno": "2026-12-14T17:03:04+00:00",
+ "redaktsii": [
+  {
+   "ed": "20190220",
+   "data": "20.02.2019",
+   "umovna": false,
+   "data_na_saiti": "20.02.2019",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "30248b909a1c82455c4dc44029b2b63ce556502ddbdbc2b9f4155e6e98180b76",
+   "document_date": "20190220",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20190701",
+   "data": "01.07.2019",
+   "umovna": false,
+   "data_na_saiti": "01.07.2019",
+   "opys": "Редакція, підстава - 543",
+   "podid": "0",
+   "pidstava": [
+    "543"
+   ],
+   "pidstava_nreg": [
+    "543-2019-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "2c570327993cc388a01c81cd2bede53e75d8e803c8c6efa27b4f588bd3d1109f",
+   "document_date": "20190701",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20200403",
+   "data": "03.04.2020",
+   "umovna": false,
+   "data_na_saiti": "03.04.2020",
+   "opys": "Редакція, підстава - 251",
+   "podid": "0",
+   "pidstava": [
+    "251"
+   ],
+   "pidstava_nreg": [
+    "251-2020-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "a8336d58e42a055dd79587bcbdaae1888a9b65d94af884b91574d0e449ce29e5",
+   "document_date": "20200403",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20200501",
+   "data": "01.05.2020",
+   "umovna": false,
+   "data_na_saiti": "01.05.2020",
+   "opys": "Редакція, підстава - 251",
+   "podid": "0",
+   "pidstava": [
+    "251"
+   ],
+   "pidstava_nreg": [
+    "251-2020-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "8c02ce85fea2be80c629ab3ec986259affdc55e3e9bdffa4451ccc5cbff47691",
+   "document_date": "20200501",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20200919",
+   "data": "19.09.2020",
+   "umovna": false,
+   "data_na_saiti": "19.09.2020",
+   "opys": "Редакція, підстава - 849",
+   "podid": "0",
+   "pidstava": [
+    "849"
+   ],
+   "pidstava_nreg": [
+    "849-2020-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "44d5a61ddac400aa1315c065b5c6109c4ea3ddd0d03c9f85d93382b0fcfc6e1e",
+   "document_date": "20200919",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20210223",
+   "data": "23.02.2021",
+   "umovna": false,
+   "data_na_saiti": "23.02.2021",
+   "opys": "Редакція, підстава - 127",
+   "podid": "0",
+   "pidstava": [
+    "127"
+   ],
+   "pidstava_nreg": [
+    "127-2021-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "13f03cb85dd697073f0d1c035d2d2f6ab320bf2f1c6dc538664446b11f70b27e",
+   "document_date": "20210223",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20220301",
+   "data": "01.03.2022",
+   "umovna": false,
+   "data_na_saiti": "01.03.2022",
+   "opys": "Редакція, підстава - 118",
+   "podid": "0",
+   "pidstava": [
+    "118"
+   ],
+   "pidstava_nreg": [
+    "118-2022-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "137103b84c212a55df9d1996ad3b022e274dc3eb001d93571b7719bf03a8e66e",
+   "document_date": "20220301",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20230301",
+   "data": "01.03.2023",
+   "umovna": false,
+   "data_na_saiti": "01.03.2023",
+   "opys": "Редакція, підстава - 168",
+   "podid": "0",
+   "pidstava": [
+    "168"
+   ],
+   "pidstava_nreg": [
+    "168-2023-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "bd642c828b3e87eaa14a32da8e987b49f6dad83984f6710d522d6d794deb294d",
+   "document_date": "20230301",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20240301",
+   "data": "01.03.2024",
+   "umovna": false,
+   "data_na_saiti": "01.03.2024",
+   "opys": "Редакція, підстава - 185",
+   "podid": "0",
+   "pidstava": [
+    "185"
+   ],
+   "pidstava_nreg": [
+    "185-2024-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "08e15687d3e7ce99729001258d6757a1aed69eddc687e8e6e7c36dd3d816bf3e",
+   "document_date": "20240301",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20250301",
+   "data": "01.03.2025",
+   "umovna": false,
+   "data_na_saiti": "01.03.2025",
+   "opys": "Редакція, підстава - 209",
+   "podid": "0",
+   "pidstava": [
+    "209"
+   ],
+   "pidstava_nreg": [
+    "209-2025-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "2baf0e5e630820e879d1083efd7f888849ddc371b2b24bbdf983ddb8423195a8",
+   "document_date": "20250301",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20260301",
+   "data": "01.03.2026",
+   "umovna": false,
+   "data_na_saiti": "01.03.2026",
+   "opys": "Редакція, підстава - 236",
+   "podid": "0",
+   "pidstava": [
+    "236"
+   ],
+   "pidstava_nreg": [
+    "236-2026-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "f6e0b8a4e8c56c7fca6c479b7920b576281ee3daf97401e7b895075d39627bf9",
+   "document_date": "20260301",
+   "text_source": "txt-api+html-api",
+   "api_text_fix": {
+    "checked_at": "2026-12-14T17:04:46+00:00",
+    "txt_sha256": "4907a665832e62a12109c3cdcdbe5962d4e5f252095cfb96727458dd52048ca5",
+    "dzherelo": "https://data.rada.gov.ua/laws/show/124-2019-%D0%BF/ed20260301.htm",
+    "osnova": "txt",
+    "vidnovleno_indeksiv": 3
+   }
+  },
+  {
+   "ed": "30000101",
+   "data": null,
+   "umovna": true,
+   "data_na_saiti": "з першого числа місяця, що настає за місяцем припинення або скасування воєнного стану",
+   "opys": "Редакція, підстава - 727",
+   "podid": "0",
+   "pidstava": [
+    "727"
+   ],
+   "pidstava_nreg": [
+    "727-2022-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "з першого числа місяця, що настає за місяцем припинення або скасування воєнного стану",
+   "tekst": false,
+   "text_status": "missing",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false
+  }
+ ],
+ "podii": [
+  {
+   "data": "20.02.2019",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "26.02.2019",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20260301",
+  "edcnt": 12,
+  "orgdat": "20190220",
+  "orgnum": "124",
+  "poddat": "20260301",
+  "status_id": "5",
+  "pidstava_nreg": [
+   "236-2026-п"
+  ],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 12 з edcnt=12",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 12,
+   "json_valid_dates": 12,
+   "doc_update_added": [],
+   "datred": "20260301",
+   "editions_total": 12,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 11,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 11
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2026-03-02T16:55:07",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-14T17:03:04+00:00",
+  "snapshot_only": false
+ }
+}

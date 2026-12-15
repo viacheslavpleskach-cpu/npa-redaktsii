@@ -1,0 +1,87 @@
+{
+ "nreg": "713-2005-п",
+ "nazva": "Про внесення зміни до пункту 7 Порядку призначення і виплати пенсій за вислугу років працівникам льотно-випробного складу цивільної авіації",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/713-2005-п",
+ "perevireno": "2026-12-15T03:59:51+00:00",
+ "redaktsii": [
+  {
+   "ed": "20050809",
+   "data": "09.08.2005",
+   "umovna": false,
+   "data_na_saiti": "09.08.2005",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "03af87b00c456c235dae1f6f33c7cf2bd4081356f74c61da93d749cb2be9334a",
+   "document_date": "20050809",
+   "text_source": "txt-api"
+  }
+ ],
+ "podii": [
+  {
+   "data": "09.08.2005",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "09.08.2005",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20050809",
+  "edcnt": 1,
+  "orgdat": "20050809",
+  "orgnum": "713",
+  "poddat": "20050809",
+  "status_id": "5",
+  "pidstava_nreg": [],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 1 з edcnt=1",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 1,
+   "json_valid_dates": 1,
+   "doc_update_added": [],
+   "datred": "20050809",
+   "editions_total": 1,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 1,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 1
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2010-06-21T19:06:02",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-15T03:59:51+00:00",
+  "snapshot_only": false
+ }
+}

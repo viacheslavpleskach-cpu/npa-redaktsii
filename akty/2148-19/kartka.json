@@ -1,0 +1,141 @@
+{
+ "nreg": "2148-19",
+ "nazva": "Про внесення змін до деяких законодавчих актів України щодо підвищення пенсій",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/2148-19",
+ "perevireno": "2026-12-14T16:59:17+00:00",
+ "redaktsii": [
+  {
+   "ed": "20171003",
+   "data": "03.10.2017",
+   "umovna": false,
+   "data_na_saiti": "03.10.2017",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "67ee6618f675c268040d786151b41effda90d5d68b3d8224ba8003d77ab18ab5",
+   "document_date": "20171003",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20181219",
+   "data": "19.12.2018",
+   "umovna": false,
+   "data_na_saiti": "19.12.2018",
+   "opys": "Редакція, підстава - 2449-19",
+   "podid": "0",
+   "pidstava": [
+    "2449-19"
+   ],
+   "pidstava_nreg": [
+    "2449-19"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "58c5ab45f09c981fc0911cd38e13839196190264809afe199a34858b67443005",
+   "document_date": "20181219",
+   "text_source": "txt-api+html-api",
+   "api_text_fix": {
+    "checked_at": "2026-12-14T07:02:11+00:00",
+    "txt_sha256": "665d6c1a0c93573382ade1074a86b7f9d6c90aa7568f14e1a2c6410575b4f301",
+    "dzherelo": "https://data.rada.gov.ua/laws/show/2148-19/ed20181219.htm",
+    "osnova": "txt",
+    "vidnovleno_indeksiv": 43
+   }
+  },
+  {
+   "ed": "30000101",
+   "data": null,
+   "umovna": true,
+   "data_na_saiti": "не раніше ніж через шість місяців з дня припинення або скасування воєнного стану в Україні",
+   "opys": "Редакція, підстава - 3077-20",
+   "podid": "0",
+   "pidstava": [
+    "3077-20"
+   ],
+   "pidstava_nreg": [
+    "3077-20"
+   ],
+   "basis_unresolved": [],
+   "comment": "не раніше ніж через шість місяців з дня припинення або скасування воєнного стану в Україні",
+   "tekst": false,
+   "text_status": "missing",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false
+  }
+ ],
+ "podii": [
+  {
+   "data": "03.10.2017",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "11.10.2017",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20181219",
+  "edcnt": 3,
+  "orgdat": "20171003",
+  "orgnum": "2148-VIII",
+  "poddat": "20181219",
+  "status_id": "5",
+  "pidstava_nreg": [
+   "2449-19"
+  ],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 3 з edcnt=3",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 3,
+   "json_valid_dates": 3,
+   "doc_update_added": [],
+   "datred": "20181219",
+   "editions_total": 3,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 2,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 2
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2025-05-30T11:25:06",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-14T16:59:17+00:00",
+  "snapshot_only": false
+ }
+}

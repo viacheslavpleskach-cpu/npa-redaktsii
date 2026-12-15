@@ -1,0 +1,87 @@
+{
+ "nreg": "92-2018-п",
+ "nazva": "Про внесення змін до Порядку визначення меж та режимів використання історичних ареалів населених місць, обмеження господарської діяльності на території історичних ареалів населених місць",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/92-2018-п",
+ "perevireno": "2026-12-15T04:28:08+00:00",
+ "redaktsii": [
+  {
+   "ed": "20180221",
+   "data": "21.02.2018",
+   "umovna": false,
+   "data_na_saiti": "21.02.2018",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "b87983ca0a9e23948dd189d759dffb7e5bbf533f8b4d7a027f49d5a298d5abd8",
+   "document_date": "20180221",
+   "text_source": "txt-api"
+  }
+ ],
+ "podii": [
+  {
+   "data": "21.02.2018",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "28.02.2018",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20180221",
+  "edcnt": 1,
+  "orgdat": "20180221",
+  "orgnum": "92",
+  "poddat": "20180221",
+  "status_id": "5",
+  "pidstava_nreg": [],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 1 з edcnt=1",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 1,
+   "json_valid_dates": 1,
+   "doc_update_added": [],
+   "datred": "20180221",
+   "editions_total": 1,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 1,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 1
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2018-02-27T17:25:09",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-15T04:28:08+00:00",
+  "snapshot_only": false
+ }
+}

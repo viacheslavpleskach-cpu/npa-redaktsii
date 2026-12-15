@@ -1,0 +1,185 @@
+{
+ "nreg": "4220-17",
+ "nazva": "Про внесення змін до деяких законодавчих актів України щодо посилення відповідальності та вдосконалення державного регулювання у сфері містобудівної діяльності",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/4220-17",
+ "perevireno": "2026-12-15T03:49:08+00:00",
+ "redaktsii": [
+  {
+   "ed": "20111222",
+   "data": "22.12.2011",
+   "umovna": false,
+   "data_na_saiti": "22.12.2011",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "f783bc68510d33429110295e4647e0b000e6a18c6920c72e7210ab5966eb69df",
+   "document_date": "20111222",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20130105",
+   "data": "05.01.2013",
+   "umovna": false,
+   "data_na_saiti": "05.01.2013",
+   "opys": "Редакція, підстава - 5496-17",
+   "podid": "0",
+   "pidstava": [
+    "5496-17"
+   ],
+   "pidstava_nreg": [
+    "5496-17"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "fcddeb3ff45a7c4d9ae0cab9ec03d497c4ad721115901008ccc7a4d3a48ede31",
+   "document_date": "20130105",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20140420",
+   "data": "20.04.2014",
+   "umovna": false,
+   "data_na_saiti": "20.04.2014",
+   "opys": "Редакція, підстава - 1197-18",
+   "podid": "0",
+   "pidstava": [
+    "1197-18"
+   ],
+   "pidstava_nreg": [
+    "1197-18"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "a15aaddbea45052da3e09cfcd0d9c2276af0e515a2f5d59981810d674a8293a2",
+   "document_date": "20140420",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20190701",
+   "data": "01.07.2019",
+   "umovna": false,
+   "data_na_saiti": "01.07.2019",
+   "opys": "Редакція, підстава - 2019-19",
+   "podid": "0",
+   "pidstava": [
+    "2019-19"
+   ],
+   "pidstava_nreg": [
+    "2019-19"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "275d02b23a7b843926a1aaa1df483f8f2ab7de84f8f877bc8ffb9343f5f5585c",
+   "document_date": "20190701",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20250828",
+   "data": "28.08.2025",
+   "umovna": false,
+   "data_na_saiti": "28.08.2025",
+   "opys": "Редакція, підстава - 4196-20",
+   "podid": "0",
+   "pidstava": [
+    "4196-20"
+   ],
+   "pidstava_nreg": [
+    "4196-20"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "581503a11ff54c9a90d567512c0fc8488076c8397ebcc7da739b79bc42931cf4",
+   "document_date": "20250828",
+   "text_source": "txt-api"
+  }
+ ],
+ "podii": [
+  {
+   "data": "22.12.2011",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "19.01.2012",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20250828",
+  "edcnt": 5,
+  "orgdat": "20111222",
+  "orgnum": "4220-VI",
+  "poddat": "20250828",
+  "status_id": "5",
+  "pidstava_nreg": [
+   "4196-20"
+  ],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 5 з edcnt=5",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 5,
+   "json_valid_dates": 5,
+   "doc_update_added": [],
+   "datred": "20250828",
+   "editions_total": 5,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 5,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 5
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2026-02-16T08:00:39",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-15T03:49:08+00:00",
+  "snapshot_only": false
+ }
+}

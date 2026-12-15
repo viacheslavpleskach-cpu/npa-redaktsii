@@ -1,0 +1,120 @@
+{
+ "nreg": "3633-20",
+ "nazva": "Про внесення змін до деяких законодавчих актів України щодо окремих питань проходження військової служби, мобілізації та військового обліку",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/3633-20",
+ "perevireno": "2026-12-15T03:48:26+00:00",
+ "redaktsii": [
+  {
+   "ed": "20240411",
+   "data": "11.04.2024",
+   "umovna": false,
+   "data_na_saiti": "11.04.2024",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "3be47e8bc4910c643a81f56e9b690f166d832047b9fec0fb34340500b2684cea",
+   "document_date": "20240411",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20260412",
+   "data": "12.04.2026",
+   "umovna": false,
+   "data_na_saiti": "12.04.2026",
+   "opys": "Редакція, підстава - 4826-20",
+   "podid": "0",
+   "pidstava": [
+    "4826-20"
+   ],
+   "pidstava_nreg": [
+    "4826-20"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "4a7b70f26d2aaf74c195a056da5988e1749c70c041e359725bcb7969302c7e8d",
+   "document_date": "20260412",
+   "text_source": "txt-api+html-api",
+   "api_text_fix": {
+    "checked_at": "2026-12-14T18:54:58+00:00",
+    "txt_sha256": "3f0b7b33f30dc72cb62ab27e2ea0e7d777b28e41b4d2298f38faf816be05de4a",
+    "dzherelo": "https://data.rada.gov.ua/laws/show/3633-20/ed20260412.htm",
+    "osnova": "txt",
+    "vidnovleno_indeksiv": 53
+   }
+  }
+ ],
+ "podii": [
+  {
+   "data": "11.04.2024",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "18.05.2024",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20260412",
+  "edcnt": 2,
+  "orgdat": "20240411",
+  "orgnum": "3633-IX",
+  "poddat": "20260412",
+  "status_id": "5",
+  "pidstava_nreg": [
+   "4826-20"
+  ],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 2 з edcnt=2",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 2,
+   "json_valid_dates": 2,
+   "doc_update_added": [],
+   "datred": "20260412",
+   "editions_total": 2,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 2,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 2
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2026-04-14T17:05:06",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-15T03:48:26+00:00",
+  "snapshot_only": false
+ }
+}

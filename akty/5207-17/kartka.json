@@ -1,0 +1,141 @@
+{
+ "nreg": "5207-17",
+ "nazva": "Про засади запобігання та протидії дискримінації в Україні",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/5207-17",
+ "perevireno": "2026-12-14T16:50:32+00:00",
+ "redaktsii": [
+  {
+   "ed": "20120906",
+   "data": "06.09.2012",
+   "umovna": false,
+   "data_na_saiti": "06.09.2012",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "bed4e79c1799fc55b1192d9a8cb9e4ad4884327101e68b2365b58684d44f5312",
+   "document_date": "20120906",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20140530",
+   "data": "30.05.2014",
+   "umovna": false,
+   "data_na_saiti": "30.05.2014",
+   "opys": "Редакція, підстава - 1263-18",
+   "podid": "0",
+   "pidstava": [
+    "1263-18"
+   ],
+   "pidstava_nreg": [
+    "1263-18"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "15c27b9598bb15f5401d88f1f6f302eb32ef87e060da93bf42510a03018c2392",
+   "document_date": "20140530",
+   "text_source": "txt-api+html-api",
+   "api_text_fix": {
+    "checked_at": "2026-12-14T06:14:00+00:00",
+    "txt_sha256": "1a137004b495a455f980dfd35216f113ceba1547d9bf0491be9edb21a010d948",
+    "dzherelo": "https://data.rada.gov.ua/laws/show/5207-17/ed20140530.htm",
+    "osnova": "txt",
+    "vidnovleno_indeksiv": 4
+   }
+  },
+  {
+   "ed": "30000101",
+   "data": null,
+   "umovna": true,
+   "data_na_saiti": "через шість місяців з дня припинення чи скасування воєнного стану",
+   "opys": "Редакція, підстава - 2937-20",
+   "podid": "0",
+   "pidstava": [
+    "2937-20"
+   ],
+   "pidstava_nreg": [
+    "2937-20"
+   ],
+   "basis_unresolved": [],
+   "comment": "через шість місяців з дня припинення чи скасування воєнного стану",
+   "tekst": false,
+   "text_status": "missing",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false
+  }
+ ],
+ "podii": [
+  {
+   "data": "06.09.2012",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "04.10.2012",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20140530",
+  "edcnt": 3,
+  "orgdat": "20120906",
+  "orgnum": "5207-VI",
+  "poddat": "20140530",
+  "status_id": "5",
+  "pidstava_nreg": [
+   "1263-18"
+  ],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 3 з edcnt=3",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 3,
+   "json_valid_dates": 3,
+   "doc_update_added": [],
+   "datred": "20140530",
+   "editions_total": 3,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 2,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 2
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2025-05-30T11:25:06",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-14T16:50:32+00:00",
+  "snapshot_only": false
+ }
+}

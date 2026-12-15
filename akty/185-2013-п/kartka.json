@@ -1,0 +1,127 @@
+{
+ "nreg": "185-2013-п",
+ "nazva": "Деякі питання виконання Закону України “Про Єдиний державний демографічний реєстр та документи, що підтверджують громадянство України, посвідчують особу чи її спеціальний статус”",
+ "stan": "Дію зупинено",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/185-2013-п",
+ "perevireno": "2026-12-15T03:43:27+00:00",
+ "redaktsii": [
+  {
+   "ed": "20130313",
+   "data": "13.03.2013",
+   "umovna": false,
+   "data_na_saiti": "13.03.2013",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "2680fff22f888e8d3053ebb2bfda418f1d7b5d83adb8fb28d3e749e8de29eb47",
+   "document_date": "20130313",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20130615",
+   "data": "15.06.2013",
+   "umovna": false,
+   "data_na_saiti": "15.06.2013",
+   "opys": "Зупинення дії, підстава - 415-2013-п",
+   "podid": "2",
+   "pidstava": [
+    "415-2013-п"
+   ],
+   "pidstava_nreg": [
+    "415-2013-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "de429c5d7954ec9140f62b561f6294957fcbd3bde524e57655f323fab53f9674",
+   "document_date": "20130615",
+   "text_source": "txt-api"
+  }
+ ],
+ "podii": [
+  {
+   "data": "13.03.2013",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "28.03.2013",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "15.06.2013",
+   "opys": "Зупинення дії, підстава - 415-2013-п",
+   "podid": "2",
+   "pidstava": [
+    "415-2013-п"
+   ],
+   "pidstava_nreg": [
+    "415-2013-п"
+   ],
+   "basis_unresolved": [
+    "415-2013-п"
+   ]
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20130615",
+  "edcnt": 2,
+  "orgdat": "20130313",
+  "orgnum": "185",
+  "poddat": "20130615",
+  "status_id": "3",
+  "pidstava_nreg": [
+   "415-2013-п"
+  ],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 2 з edcnt=2",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 2,
+   "json_valid_dates": 2,
+   "doc_update_added": [],
+   "datred": "20130615",
+   "editions_total": 2,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 2,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 2
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2013-07-10T18:05:05",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-15T03:43:27+00:00",
+  "snapshot_only": false
+ }
+}

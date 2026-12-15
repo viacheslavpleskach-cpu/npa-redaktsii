@@ -1,0 +1,113 @@
+{
+ "nreg": "889-98-п",
+ "nazva": "Про внесення змін і доповнень до постанови Кабінету Міністрів України від 28 вересня 1993 р. N 819",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/889-98-п",
+ "perevireno": "2026-12-15T04:23:17+00:00",
+ "redaktsii": [
+  {
+   "ed": "19980616",
+   "data": "16.06.1998",
+   "umovna": false,
+   "data_na_saiti": "16.06.1998",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "2e6f1f63424457e4a2c4e4180b5f0c4f2dd10a418de2732d9d280251697b49c7",
+   "document_date": "19980616",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20000329",
+   "data": "29.03.2000",
+   "umovna": false,
+   "data_na_saiti": "29.03.2000",
+   "opys": "Редакція, підстава - 573",
+   "podid": "0",
+   "pidstava": [
+    "573"
+   ],
+   "pidstava_nreg": [
+    "573-2000-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "2e6f1f63424457e4a2c4e4180b5f0c4f2dd10a418de2732d9d280251697b49c7",
+   "document_date": "20000329",
+   "text_source": "txt-api"
+  }
+ ],
+ "podii": [
+  {
+   "data": "16.06.1998",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "01.09.1998",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20000329",
+  "edcnt": 2,
+  "orgdat": "19980616",
+  "orgnum": "889",
+  "poddat": "20000329",
+  "status_id": "5",
+  "pidstava_nreg": [
+   "573-2000-п"
+  ],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 2 з edcnt=2",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 2,
+   "json_valid_dates": 2,
+   "doc_update_added": [],
+   "datred": "20000329",
+   "editions_total": 2,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 2,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 2
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2010-07-10T20:56:33",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-15T04:23:17+00:00",
+  "snapshot_only": false
+ }
+}

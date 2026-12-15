@@ -1,0 +1,240 @@
+{
+ "nreg": "698-2015-п",
+ "nazva": "Про затвердження Порядку здійснення державного архітектурно-будівельного нагляду",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/698-2015-п",
+ "perevireno": "2026-12-15T03:58:29+00:00",
+ "redaktsii": [
+  {
+   "ed": "20150819",
+   "data": "19.08.2015",
+   "umovna": false,
+   "data_na_saiti": "19.08.2015",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "eb0aa52345a418d51c002e34009ccc8c60bd035b810e531740ccbd6b4bed2678",
+   "document_date": "20150819",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20170610",
+   "data": "10.06.2017",
+   "umovna": false,
+   "data_na_saiti": "10.06.2017",
+   "opys": "Редакція, підстава - 405",
+   "podid": "0",
+   "pidstava": [
+    "405"
+   ],
+   "pidstava_nreg": [
+    "405-2017-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "1520fd9190f3e2388f2c337ae69155eaee12854db64a250b2a039cf5e2037501",
+   "document_date": "20170610",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20200318",
+   "data": "18.03.2020",
+   "umovna": false,
+   "data_na_saiti": "18.03.2020",
+   "opys": "Редакція, підстава - 219",
+   "podid": "0",
+   "pidstava": [
+    "219"
+   ],
+   "pidstava_nreg": [
+    "219-2020-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "6a8e01674aed699e5067a375dd0b5346e5a3246eb51503e58b14a07ab06d7504",
+   "document_date": "20200318",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20210406",
+   "data": "06.04.2021",
+   "umovna": false,
+   "data_na_saiti": "06.04.2021",
+   "opys": "Редакція, підстава - 303",
+   "podid": "0",
+   "pidstava": [
+    "303"
+   ],
+   "pidstava_nreg": [
+    "303-2021-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "5559022bb8828a577ba6b19d8f6763299faa78c514368eefa67e4149dd009979",
+   "document_date": "20210406",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20210702",
+   "data": "02.07.2021",
+   "umovna": false,
+   "data_na_saiti": "02.07.2021",
+   "opys": "Редакція, підстава - 681",
+   "podid": "0",
+   "pidstava": [
+    "681"
+   ],
+   "pidstava_nreg": [
+    "681-2021-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "608904e25a23aad2db21d23b0562e30fdec395ed285d4f5b499e23613461990f",
+   "document_date": "20210702",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20230503",
+   "data": "03.05.2023",
+   "umovna": false,
+   "data_na_saiti": "03.05.2023",
+   "opys": "Редакція, підстава - 416",
+   "podid": "0",
+   "pidstava": [
+    "416"
+   ],
+   "pidstava_nreg": [
+    "416-2023-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "0d295bf9182e5186970a33135a70f0b11788957c2746f75d58ca5659a884c675",
+   "document_date": "20230503",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20250313",
+   "data": "13.03.2025",
+   "umovna": false,
+   "data_na_saiti": "13.03.2025",
+   "opys": "Редакція, підстава - 272",
+   "podid": "0",
+   "pidstava": [
+    "272"
+   ],
+   "pidstava_nreg": [
+    "272-2025-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "a9352fd41031b860711257b3a236bd0c2a5fe4d8b41a19867dda74e2dc014075",
+   "document_date": "20250313",
+   "text_source": "txt-api+html-api",
+   "api_text_fix": {
+    "checked_at": "2026-12-15T03:59:33+00:00",
+    "txt_sha256": "beb510e2c48d600d333427f0ef616ce52ca51527e8dca6c902b269b1351a16b6",
+    "dzherelo": "https://data.rada.gov.ua/laws/show/698-2015-%D0%BF/ed20250313.htm",
+    "osnova": "txt",
+    "vidnovleno_indeksiv": 5
+   }
+  }
+ ],
+ "podii": [
+  {
+   "data": "19.08.2015",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "16.09.2015",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20250313",
+  "edcnt": 7,
+  "orgdat": "20150819",
+  "orgnum": "698",
+  "poddat": "20250313",
+  "status_id": "5",
+  "pidstava_nreg": [
+   "272-2025-п"
+  ],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 7 з edcnt=7",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 7,
+   "json_valid_dates": 7,
+   "doc_update_added": [],
+   "datred": "20250313",
+   "editions_total": 7,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 7,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 7
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2025-03-25T16:45:06",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-15T03:58:29+00:00",
+  "snapshot_only": false
+ }
+}

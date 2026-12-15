@@ -1,0 +1,161 @@
+{
+ "nreg": "520-2014-п",
+ "nazva": "Про затвердження Положення про Державну авіаційну службу України",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/520-2014-п",
+ "perevireno": "2026-12-15T03:50:58+00:00",
+ "redaktsii": [
+  {
+   "ed": "20141008",
+   "data": "08.10.2014",
+   "umovna": false,
+   "data_na_saiti": "08.10.2014",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "21c6e3099610565f945e48089d3a3d8fd03cd8355ab8c881ab11b958fcacad09",
+   "document_date": "20141008",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20230503",
+   "data": "03.05.2023",
+   "umovna": false,
+   "data_na_saiti": "03.05.2023",
+   "opys": "Редакція, підстава - 416-2023-п",
+   "podid": "0",
+   "pidstava": [
+    "416-2023-п"
+   ],
+   "pidstava_nreg": [
+    "416-2023-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "fc684ddf858567dc27418bfb63a41d4fc55c6b620e55c345fcff1db2d28f0d17",
+   "document_date": "20230503",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20250313",
+   "data": "13.03.2025",
+   "umovna": false,
+   "data_na_saiti": "13.03.2025",
+   "opys": "Редакція, підстава - 272-2025-п",
+   "podid": "0",
+   "pidstava": [
+    "272-2025-п"
+   ],
+   "pidstava_nreg": [
+    "272-2025-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "ca4c4fb8c2e0867bba766f7f919931da777a8bbe23d2b39e4128e8e475b9adc3",
+   "document_date": "20250313",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20250916",
+   "data": "16.09.2025",
+   "umovna": false,
+   "data_na_saiti": "16.09.2025",
+   "opys": "Редакція, підстава - 1133-2025-п",
+   "podid": "0",
+   "pidstava": [
+    "1133-2025-п"
+   ],
+   "pidstava_nreg": [
+    "1133-2025-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "1ce85ae491c2aee834777a15a3c4a8de30377ecbc7925efd6eb29f34c1362c6f",
+   "document_date": "20250916",
+   "text_source": "txt-api"
+  }
+ ],
+ "podii": [
+  {
+   "data": "08.10.2014",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "21.10.2014",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20250916",
+  "edcnt": 4,
+  "orgdat": "20141008",
+  "orgnum": "520",
+  "poddat": "20250916",
+  "status_id": "5",
+  "pidstava_nreg": [
+   "1133-2025-п"
+  ],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 4 з edcnt=4",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 4,
+   "json_valid_dates": 4,
+   "doc_update_added": [],
+   "datred": "20250916",
+   "editions_total": 4,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 4,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 4
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2025-09-18T17:05:06",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-15T03:50:58+00:00",
+  "snapshot_only": false
+ }
+}

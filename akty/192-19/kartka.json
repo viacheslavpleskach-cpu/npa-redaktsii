@@ -1,0 +1,224 @@
+{
+ "nreg": "192-19",
+ "nazva": "Про забезпечення права на справедливий суд",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/192-19",
+ "perevireno": "2026-12-14T16:50:25+00:00",
+ "redaktsii": [
+  {
+   "ed": "20150212",
+   "data": "12.02.2015",
+   "umovna": false,
+   "data_na_saiti": "12.02.2015",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "bb78a43904396a043aa787dfe2b88a0b155ef779b8e698e75421c6183046a693",
+   "document_date": "20150212",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20150425",
+   "data": "25.04.2015",
+   "umovna": false,
+   "data_na_saiti": "25.04.2015",
+   "opys": "Редакція, підстава - 336-19",
+   "podid": "0",
+   "pidstava": [
+    "336-19"
+   ],
+   "pidstava_nreg": [
+    "336-19"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "79246cad423d493b5b1b4bab4b4cc77510f8b90fd896ed2c262d2ef3eabb65de",
+   "document_date": "20150425",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20150604",
+   "data": "04.06.2015",
+   "umovna": false,
+   "data_na_saiti": "04.06.2015",
+   "opys": "Редакція, підстава - 469-19",
+   "podid": "0",
+   "pidstava": [
+    "469-19"
+   ],
+   "pidstava_nreg": [
+    "469-19"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "2344c9f5b8c6d8f60044dbdba5f458cbb783b1bd3291e2f17c10b1c772be7b0c",
+   "document_date": "20150604",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20160930",
+   "data": "30.09.2016",
+   "umovna": false,
+   "data_na_saiti": "30.09.2016",
+   "opys": "Редакція, підстава - 1402-19",
+   "podid": "0",
+   "pidstava": [
+    "1402-19"
+   ],
+   "pidstava_nreg": [
+    "1402-19"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "4d1ecb9e74fcb5a4cd54f1b54f9d6377a741882a0f99eaaf20b4a51ae02e67b2",
+   "document_date": "20160930",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20170105",
+   "data": "05.01.2017",
+   "umovna": false,
+   "data_na_saiti": "05.01.2017",
+   "opys": "Редакція, підстава - 1798-19",
+   "podid": "0",
+   "pidstava": [
+    "1798-19"
+   ],
+   "pidstava_nreg": [
+    "1798-19"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "137be53e1cc330ea78a82a179e9ea422bd0b4c9e72ca5d35fb862f6708b930d0",
+   "document_date": "20170105",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20231230",
+   "data": "30.12.2023",
+   "umovna": false,
+   "data_na_saiti": "30.12.2023",
+   "opys": "Редакція, підстава - 3511-20",
+   "podid": "0",
+   "pidstava": [
+    "3511-20"
+   ],
+   "pidstava_nreg": [
+    "3511-20"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "2151cbf9f917589beaf139229e4902a01f0b8270f3ee3dea28762fb1cb6f63b9",
+   "document_date": "20231230",
+   "text_source": "txt-api+html-api",
+   "api_text_fix": {
+    "checked_at": "2026-12-14T06:13:27+00:00",
+    "txt_sha256": "dd75651ed1ce907447961e6ee07f3ed2df23429aef04b852c0e92de883bb8a19",
+    "dzherelo": "https://data.rada.gov.ua/laws/show/192-19/ed20231230.htm",
+    "osnova": "txt",
+    "vidnovleno_indeksiv": 87
+   }
+  }
+ ],
+ "podii": [
+  {
+   "data": "12.02.2015",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "27.02.2015",
+   "opys": "Набрання чинності окремими положеннями",
+   "podid": "30",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "28.03.2015",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20231230",
+  "edcnt": 6,
+  "orgdat": "20150212",
+  "orgnum": "192-VIII",
+  "poddat": "20231230",
+  "status_id": "5",
+  "pidstava_nreg": [
+   "3511-20"
+  ],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 6 з edcnt=6",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 6,
+   "json_valid_dates": 6,
+   "doc_update_added": [],
+   "datred": "20231230",
+   "editions_total": 6,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 6,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 6
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2026-02-15T10:16:13",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-14T16:50:25+00:00",
+  "snapshot_only": false
+ }
+}

@@ -1,0 +1,128 @@
+{
+ "nreg": "320-19",
+ "nazva": "Про внесення змін до деяких законодавчих актів України щодо децентралізації повноважень у сфері архітектурно-будівельного контролю та удосконалення містобудівного законодавства",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/320-19",
+ "perevireno": "2026-12-15T03:47:41+00:00",
+ "redaktsii": [
+  {
+   "ed": "20150409",
+   "data": "09.04.2015",
+   "umovna": false,
+   "data_na_saiti": "09.04.2015",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "5092a96499e33ab40c1a9e25a1f4186c4ed951fb5de2ce1f0fb701702f2406a4",
+   "document_date": "20150409",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20230709",
+   "data": "09.07.2023",
+   "umovna": false,
+   "data_na_saiti": "09.07.2023",
+   "opys": "Редакція, підстава - 2320-20",
+   "podid": "0",
+   "pidstava": [
+    "2320-20"
+   ],
+   "pidstava_nreg": [
+    "2320-20"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "32f1e8af5027d9a48e66adf2deee9c82172cb7dc4c5da51719b757807b369437",
+   "document_date": "20230709",
+   "text_source": "txt-api+html-api",
+   "api_text_fix": {
+    "checked_at": "2026-12-14T18:52:31+00:00",
+    "txt_sha256": "1a1145e91003d5f836e12f3e68265e7c2d3d540a6ddb21b61804d1a1675ec5bb",
+    "dzherelo": "https://data.rada.gov.ua/laws/show/320-19/ed20230709.htm",
+    "osnova": "txt",
+    "vidnovleno_indeksiv": 25
+   }
+  }
+ ],
+ "podii": [
+  {
+   "data": "09.04.2015",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "16.05.2015",
+   "opys": "Набрання чинності окремими положеннями",
+   "podid": "30",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "01.09.2015",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20230709",
+  "edcnt": 2,
+  "orgdat": "20150409",
+  "orgnum": "320-VIII",
+  "poddat": "20230709",
+  "status_id": "5",
+  "pidstava_nreg": [
+   "2320-20"
+  ],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 2 з edcnt=2",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 2,
+   "json_valid_dates": 2,
+   "doc_update_added": [],
+   "datred": "20230709",
+   "editions_total": 2,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 2,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 2
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2026-02-16T08:00:42",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-15T03:47:41+00:00",
+  "snapshot_only": false
+ }
+}

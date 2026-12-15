@@ -1,0 +1,127 @@
+{
+ "nreg": "804-2019-п",
+ "nazva": "Деякі питання соціального захисту окремих категорій громадян",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/804-2019-п",
+ "perevireno": "2026-12-15T03:42:31+00:00",
+ "redaktsii": [
+  {
+   "ed": "20190814",
+   "data": "14.08.2019",
+   "umovna": false,
+   "data_na_saiti": "14.08.2019",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "f38c8671b259e067bfc51cc95ad3e468e7f37db3e2c0dbe46f77500fe977ab14",
+   "document_date": "20190814",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20200123",
+   "data": "23.01.2020",
+   "umovna": false,
+   "data_na_saiti": "23.01.2020",
+   "opys": "Ухвалення судового рішення, підстава - v9133805-20",
+   "podid": "35",
+   "pidstava": [
+    "v9133805-20"
+   ],
+   "pidstava_nreg": [
+    "v9133805-20"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "3fa6c8a72136729a6d19e187b0e9c2ea5092aac5fa16bca86760aaa282afa939",
+   "document_date": "20200123",
+   "text_source": "txt-api"
+  }
+ ],
+ "podii": [
+  {
+   "data": "14.08.2019",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "04.09.2019",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "23.01.2020",
+   "opys": "Ухвалення судового рішення, підстава - v9133805-20",
+   "podid": "35",
+   "pidstava": [
+    "v9133805-20"
+   ],
+   "pidstava_nreg": [
+    "v9133805-20"
+   ],
+   "basis_unresolved": [
+    "v9133805-20"
+   ]
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20200123",
+  "edcnt": 2,
+  "orgdat": "20190814",
+  "orgnum": "804",
+  "poddat": "20200123",
+  "status_id": "5",
+  "pidstava_nreg": [
+   "v9133805-20"
+  ],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 2 з edcnt=2",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 2,
+   "json_valid_dates": 2,
+   "doc_update_added": [],
+   "datred": "20200123",
+   "editions_total": 2,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 2,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 2
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2020-04-24T12:40:19",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-15T03:42:31+00:00",
+  "snapshot_only": false
+ }
+}

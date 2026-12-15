@@ -1,0 +1,87 @@
+{
+ "nreg": "3379-20",
+ "nazva": "Про внесення змін до деяких законодавчих актів України щодо посилення соціального захисту військовослужбовців, поліцейських та деяких інших осіб",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/3379-20",
+ "perevireno": "2026-12-14T18:54:24+00:00",
+ "redaktsii": [
+  {
+   "ed": "20230906",
+   "data": "06.09.2023",
+   "umovna": false,
+   "data_na_saiti": "06.09.2023",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "637d3b64af0bbd17f86eb3c656adcc27803b9171a143d3394e7fa7d6edead2d3",
+   "document_date": "20230906",
+   "text_source": "txt-api"
+  }
+ ],
+ "podii": [
+  {
+   "data": "06.09.2023",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "05.10.2023",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20230906",
+  "edcnt": 1,
+  "orgdat": "20230906",
+  "orgnum": "3379-IX",
+  "poddat": "20230906",
+  "status_id": "5",
+  "pidstava_nreg": [],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 1 з edcnt=1",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 1,
+   "json_valid_dates": 1,
+   "doc_update_added": [],
+   "datred": "20230906",
+   "editions_total": 1,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 1,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 1
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2024-05-01T17:20:06",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-14T18:54:24+00:00",
+  "snapshot_only": false
+ }
+}

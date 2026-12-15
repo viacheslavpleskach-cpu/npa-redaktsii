@@ -1,0 +1,120 @@
+{
+ "nreg": "127-2021-п",
+ "nazva": "Про додаткові заходи соціального захисту пенсіонерів у 2021 році",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/127-2021-п",
+ "perevireno": "2026-12-15T03:41:40+00:00",
+ "redaktsii": [
+  {
+   "ed": "20210222",
+   "data": "22.02.2021",
+   "umovna": false,
+   "data_na_saiti": "22.02.2021",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "05f9641a02edc3a5b0649cd68295abd4f83ec6ceebf47a19bcde197fca00d5d5",
+   "document_date": "20210222",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20210723",
+   "data": "23.07.2021",
+   "umovna": false,
+   "data_na_saiti": "23.07.2021",
+   "opys": "Редакція, підстава - 748-2021-п",
+   "podid": "0",
+   "pidstava": [
+    "748-2021-п"
+   ],
+   "pidstava_nreg": [
+    "748-2021-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "ea1226075ea447931f4ae479d9545f075092de1df207a158577c0e01a7e318af",
+   "document_date": "20210723",
+   "text_source": "txt-api+html-api",
+   "api_text_fix": {
+    "checked_at": "2026-12-14T17:15:51+00:00",
+    "txt_sha256": "192008a9b18eaa1694ae01af7333247c577c0c59689e4fefbba80b454e94d618",
+    "dzherelo": "https://data.rada.gov.ua/laws/show/127-2021-%D0%BF/ed20210723.htm",
+    "osnova": "txt",
+    "vidnovleno_indeksiv": 2
+   }
+  }
+ ],
+ "podii": [
+  {
+   "data": "22.02.2021",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "23.02.2021",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20210723",
+  "edcnt": 2,
+  "orgdat": "20210222",
+  "orgnum": "127",
+  "poddat": "20210723",
+  "status_id": "5",
+  "pidstava_nreg": [
+   "748-2021-п"
+  ],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 2 з edcnt=2",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 2,
+   "json_valid_dates": 2,
+   "doc_update_added": [],
+   "datred": "20210723",
+   "editions_total": 2,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 2,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 2
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2021-07-26T13:30:09",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-15T03:41:40+00:00",
+  "snapshot_only": false
+ }
+}

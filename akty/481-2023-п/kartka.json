@@ -1,0 +1,141 @@
+{
+ "nreg": "481-2023-п",
+ "nazva": "Про скасування підпункту 1 пункту 3 змін, що вносяться до постанов Кабінету Міністрів України, затверджених постановою Кабінету Міністрів України від 21 лютого 2018 р. № 103, та внесення зміни до пункту 4 постанови Кабінету Міністрів України від 30 серпня 2017 р. № 704",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/481-2023-п",
+ "perevireno": "2026-12-15T03:49:50+00:00",
+ "redaktsii": [
+  {
+   "ed": "20230512",
+   "data": "12.05.2023",
+   "umovna": false,
+   "data_na_saiti": "12.05.2023",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "ed7dec78b37219202038e58959c738dc032af3786c7ccee6e10ad88e628973b2",
+   "document_date": "20230512",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20260716",
+   "data": "16.07.2026",
+   "umovna": false,
+   "data_na_saiti": "16.07.2026",
+   "opys": "Ухвалення судового рішення, підстава - v9450780-26",
+   "podid": "35",
+   "pidstava": [
+    "v9450780-26"
+   ],
+   "pidstava_nreg": [
+    "v9450780-26"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "2e708f27b717fd974e21b8022284f53c725ffd09e274978a047e76bccbbcdce0",
+   "document_date": "20260716",
+   "text_source": "txt-api"
+  }
+ ],
+ "podii": [
+  {
+   "data": "12.05.2023",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "20.05.2023",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "14.03.2025",
+   "opys": "Ухвалення судового рішення, підстава - v9450805-25",
+   "podid": "35",
+   "pidstava": [
+    "v9450805-25"
+   ],
+   "pidstava_nreg": [
+    "v9450805-25"
+   ],
+   "basis_unresolved": [
+    "v9450805-25"
+   ]
+  },
+  {
+   "data": "16.07.2026",
+   "opys": "Ухвалення судового рішення, підстава - v9450780-26",
+   "podid": "35",
+   "pidstava": [
+    "v9450780-26"
+   ],
+   "pidstava_nreg": [
+    "v9450780-26"
+   ],
+   "basis_unresolved": [
+    "v9450780-26"
+   ]
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20260716",
+  "edcnt": 2,
+  "orgdat": "20230512",
+  "orgnum": "481",
+  "poddat": "20260716",
+  "status_id": "5",
+  "pidstava_nreg": [
+   "v9450780-26"
+  ],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 2 з edcnt=2",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 2,
+   "json_valid_dates": 2,
+   "doc_update_added": [],
+   "datred": "20260716",
+   "editions_total": 2,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 2,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 2
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2026-08-05T17:35:05",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-15T03:49:50+00:00",
+  "snapshot_only": false
+ }
+}

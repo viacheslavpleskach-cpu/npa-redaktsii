@@ -1,0 +1,185 @@
+{
+ "nreg": "499-2008-п",
+ "nazva": "Про затвердження Порядку та умов призначення і виплати одноразової грошової допомоги у разі загибелі (смерті), поранення (контузії, травми або каліцтва) чи інвалідності військовослужбовців, військовозобов'язаних і резервістів, призваних на навчальні (або перевірочні) та спеціальні збори, та інвалідності звільнених з військової служби (зборів) осіб",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/499-2008-п",
+ "perevireno": "2026-12-15T03:50:25+00:00",
+ "redaktsii": [
+  {
+   "ed": "20080528",
+   "data": "28.05.2008",
+   "umovna": false,
+   "data_na_saiti": "28.05.2008",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "89e46d5c4432c4da02057880bdda35b412af3d8a85d0400b6bdba829c7d0b636",
+   "document_date": "20080528",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20091022",
+   "data": "22.10.2009",
+   "umovna": false,
+   "data_na_saiti": "22.10.2009",
+   "opys": "Редакція, підстава - v5920805-09",
+   "podid": "0",
+   "pidstava": [
+    "v5920805-09"
+   ],
+   "pidstava_nreg": [
+    "v5920805-09"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "8233b6f2238b22ea851518517e3eeae2c23ad02a5f7fde58309934b625d07ae5",
+   "document_date": "20091022",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20110808",
+   "data": "08.08.2011",
+   "umovna": false,
+   "data_na_saiti": "08.08.2011",
+   "opys": "Редакція, підстава - v7205805-11",
+   "podid": "0",
+   "pidstava": [
+    "v7205805-11"
+   ],
+   "pidstava_nreg": [
+    "v7205805-11"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "b2c2353ce543f6fcdfbe0606e378dbf4eca066a83d16699bdceab1f7a7f5c8cf",
+   "document_date": "20110808",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20110811",
+   "data": "11.08.2011",
+   "umovna": false,
+   "data_na_saiti": "11.08.2011",
+   "opys": "Редакція, підстава - 815-2011-п",
+   "podid": "0",
+   "pidstava": [
+    "815-2011-п"
+   ],
+   "pidstava_nreg": [
+    "815-2011-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "5c002eb73765699ffdfde7759d1af30e09f2fbb591d1439acb37782ec9bd9735",
+   "document_date": "20110811",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20250101",
+   "data": "01.01.2025",
+   "umovna": false,
+   "data_na_saiti": "01.01.2025",
+   "opys": "Редакція, підстава - 1542-2024-п",
+   "podid": "0",
+   "pidstava": [
+    "1542-2024-п"
+   ],
+   "pidstava_nreg": [
+    "1542-2024-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "b9ce2985866779b03b178bfbd03e64f3e2ae6acc42b37e3e58cbf1cfd84ad8d5",
+   "document_date": "20250101",
+   "text_source": "txt-api"
+  }
+ ],
+ "podii": [
+  {
+   "data": "28.05.2008",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "04.06.2008",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20250101",
+  "edcnt": 5,
+  "orgdat": "20080528",
+  "orgnum": "499",
+  "poddat": "20250101",
+  "status_id": "5",
+  "pidstava_nreg": [
+   "1542-2024-п"
+  ],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 5 з edcnt=5",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 5,
+   "json_valid_dates": 5,
+   "doc_update_added": [],
+   "datred": "20250101",
+   "editions_total": 5,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 5,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 5
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2025-01-29T17:10:05",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-15T03:50:25+00:00",
+  "snapshot_only": false
+ }
+}

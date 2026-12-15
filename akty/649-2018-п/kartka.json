@@ -1,0 +1,167 @@
+{
+ "nreg": "649-2018-п",
+ "nazva": "Питання погашення заборгованості з пенсійних виплат за рішеннями суду",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/649-2018-п",
+ "perevireno": "2026-12-15T03:55:26+00:00",
+ "redaktsii": [
+  {
+   "ed": "20180822",
+   "data": "22.08.2018",
+   "umovna": false,
+   "data_na_saiti": "22.08.2018",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "60462e5c0ebd76e28519ce77e46a4f5ff2e236ea5a9798f4a0d5ddae5530b5df",
+   "document_date": "20180822",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20190830",
+   "data": "30.08.2019",
+   "umovna": false,
+   "data_na_saiti": "30.08.2019",
+   "opys": "Редакція, підстава - 788",
+   "podid": "0",
+   "pidstava": [
+    "788"
+   ],
+   "pidstava_nreg": [
+    "788-2019-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "f045c1b419f557dd191d910f88f3604fdb6da739339a1a92385f569ae07f29bc",
+   "document_date": "20190830",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20200722",
+   "data": "22.07.2020",
+   "umovna": false,
+   "data_na_saiti": "22.07.2020",
+   "opys": "Ухвалення судового рішення, підстава - v5248805-19",
+   "podid": "35",
+   "pidstava": [
+    "v5248805-19"
+   ],
+   "pidstava_nreg": [
+    "v5248805-19"
+   ],
+   "basis_unresolved": [
+    "v5248805-19"
+   ],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "423c12ec997af07262364dd1b2ac6cd1394cb30fbe516050402b93310a848b94",
+   "document_date": "20200722",
+   "text_source": "txt-api"
+  }
+ ],
+ "podii": [
+  {
+   "data": "22.08.2018",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "28.08.2018",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "12.11.2019",
+   "opys": "Ухвалення судового рішення, підстава - v5248805-19",
+   "podid": "35",
+   "pidstava": [
+    "v5248805-19"
+   ],
+   "pidstava_nreg": [
+    "v5248805-19"
+   ],
+   "basis_unresolved": [
+    "v5248805-19"
+   ]
+  },
+  {
+   "data": "22.07.2020",
+   "opys": "Ухвалення судового рішення, підстава - v5248805-19",
+   "podid": "35",
+   "pidstava": [
+    "v5248805-19"
+   ],
+   "pidstava_nreg": [
+    "v5248805-19"
+   ],
+   "basis_unresolved": [
+    "v5248805-19"
+   ]
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20200722",
+  "edcnt": 3,
+  "orgdat": "20180822",
+  "orgnum": "649",
+  "poddat": "20200722",
+  "status_id": "5",
+  "pidstava_nreg": [
+   "v5248805-19"
+  ],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 3 з edcnt=3",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 3,
+   "json_valid_dates": 3,
+   "doc_update_added": [],
+   "datred": "20200722",
+   "editions_total": 3,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 3,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 3
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2020-08-05T16:55:06",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-15T03:55:26+00:00",
+  "snapshot_only": false
+ }
+}

@@ -1,0 +1,105 @@
+{
+ "nreg": "465-99-п",
+ "nazva": "Про затвердження Правил охорони поверхневих вод від забруднення зворотними водами",
+ "stan": "",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/465-99-п",
+ "perevireno": "2026-12-15T03:49:34+00:00",
+ "redaktsii": [
+  {
+   "ed": "19990325",
+   "data": "25.03.1999",
+   "umovna": false,
+   "data_na_saiti": "25.03.1999",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "93fa7f62f7aaee18573931e97e6476c30a5e15272d60c9d14cb2a0ec1c405ea4",
+   "document_date": "19990325",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20131030",
+   "data": "30.10.2013",
+   "umovna": false,
+   "data_na_saiti": "30.10.2013",
+   "opys": "Редакція, підстава - 748-2013-п",
+   "podid": "0",
+   "pidstava": [
+    "748-2013-п"
+   ],
+   "pidstava_nreg": [
+    "748-2013-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "270febbf0c195e3a4cc54d92224eee284ebe20ee066b26b0e123fe4e695444d5",
+   "document_date": "20131030",
+   "text_source": "txt-api"
+  }
+ ],
+ "podii": [
+  {
+   "data": "25.03.1999",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20131030",
+  "edcnt": 2,
+  "orgdat": "19990325",
+  "orgnum": "465",
+  "poddat": "20131030",
+  "status_id": "0",
+  "pidstava_nreg": [
+   "748-2013-п"
+  ],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 2 з edcnt=2",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 2,
+   "json_valid_dates": 2,
+   "doc_update_added": [],
+   "datred": "20131030",
+   "editions_total": 2,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 2,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 2
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2013-10-30T09:50:05",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-15T03:49:34+00:00",
+  "snapshot_only": false
+ }
+}

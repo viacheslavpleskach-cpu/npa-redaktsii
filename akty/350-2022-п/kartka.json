@@ -1,0 +1,87 @@
+{
+ "nreg": "350-2022-п",
+ "nazva": "Про внесення зміни до пункту 1 постанови Кабінету Міністрів України від 28 лютого 2022 р. № 168",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/350-2022-п",
+ "perevireno": "2026-12-14T18:03:22+00:00",
+ "redaktsii": [
+  {
+   "ed": "20220322",
+   "data": "22.03.2022",
+   "umovna": false,
+   "data_na_saiti": "22.03.2022",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "833e6b8c1aeb7f62d280bbf0fa51aee82b4e2692353c7a5c50ec77197958ba7a",
+   "document_date": "20220322",
+   "text_source": "txt-api"
+  }
+ ],
+ "podii": [
+  {
+   "data": "22.03.2022",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "24.03.2022",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20220322",
+  "edcnt": 1,
+  "orgdat": "20220322",
+  "orgnum": "350",
+  "poddat": "20220322",
+  "status_id": "5",
+  "pidstava_nreg": [],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 1 з edcnt=1",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 1,
+   "json_valid_dates": 1,
+   "doc_update_added": [],
+   "datred": "20220322",
+   "editions_total": 1,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 1,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 1
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2022-03-25T18:55:23",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-14T18:03:22+00:00",
+  "snapshot_only": false
+ }
+}

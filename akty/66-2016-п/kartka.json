@@ -1,0 +1,161 @@
+{
+ "nreg": "66-2016-п",
+ "nazva": "Про затвердження Методики визначення середньоринкової вартості легкових автомобілів та внесення змін у додатки 1 і 2 до Порядку визначення середньоринкової вартості легкових автомобілів, мотоциклів, мопедів",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/66-2016-п",
+ "perevireno": "2026-12-15T03:56:49+00:00",
+ "redaktsii": [
+  {
+   "ed": "20160218",
+   "data": "18.02.2016",
+   "umovna": false,
+   "data_na_saiti": "18.02.2016",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "8a5bcd45c33b4bc46d17c88d81d6e4e92ce865394be562d99aea05daf015658a",
+   "document_date": "20160218",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20170624",
+   "data": "24.06.2017",
+   "umovna": false,
+   "data_na_saiti": "24.06.2017",
+   "opys": "Редакція, підстава - 428",
+   "podid": "0",
+   "pidstava": [
+    "428"
+   ],
+   "pidstava_nreg": [
+    "428-2017-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "4d33415448890457281c1c5797b352f57e2de84bfa9eb5d08c5c315e831245c8",
+   "document_date": "20170624",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20191114",
+   "data": "14.11.2019",
+   "umovna": false,
+   "data_na_saiti": "14.11.2019",
+   "opys": "Редакція, підстава - 916",
+   "podid": "0",
+   "pidstava": [
+    "916"
+   ],
+   "pidstava_nreg": [
+    "916-2019-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "fc4b2022380c057208508dc68ec6b5cb8ac4e0aca576826071f3768a37dbf2bb",
+   "document_date": "20191114",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20200807",
+   "data": "07.08.2020",
+   "umovna": false,
+   "data_na_saiti": "07.08.2020",
+   "opys": "Редакція, підстава - 678",
+   "podid": "0",
+   "pidstava": [
+    "678"
+   ],
+   "pidstava_nreg": [
+    "678-2020-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "f67ead2c4b21a24971c916fe320c9597b702a9037f24560fc201946728db2d6c",
+   "document_date": "20200807",
+   "text_source": "txt-api"
+  }
+ ],
+ "podii": [
+  {
+   "data": "18.02.2016",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "19.02.2016",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20200807",
+  "edcnt": 4,
+  "orgdat": "20160218",
+  "orgnum": "66",
+  "poddat": "20200807",
+  "status_id": "5",
+  "pidstava_nreg": [
+   "678-2020-п"
+  ],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 4 з edcnt=4",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 4,
+   "json_valid_dates": 4,
+   "doc_update_added": [],
+   "datred": "20200807",
+   "editions_total": 4,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 4,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 4
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2020-08-10T16:45:08",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-15T03:56:49+00:00",
+  "snapshot_only": false
+ }
+}

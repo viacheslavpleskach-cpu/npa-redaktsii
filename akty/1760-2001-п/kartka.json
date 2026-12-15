@@ -1,0 +1,167 @@
+{
+ "nreg": "1760-2001-п",
+ "nazva": "Про затвердження Порядку визначення категорій пам'яток для занесення об'єктів культурної спадщини до Державного реєстру нерухомих пам'яток України",
+ "stan": "Втратив чинність",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/1760-2001-п",
+ "perevireno": "2026-12-15T03:44:14+00:00",
+ "redaktsii": [
+  {
+   "ed": "20011227",
+   "data": "27.12.2001",
+   "umovna": false,
+   "data_na_saiti": "27.12.2001",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "4560433a7f5fcda758967090a3852869e258164b15abe3572372b3c654cf3ed5",
+   "document_date": "20011227",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20111223",
+   "data": "23.12.2011",
+   "umovna": false,
+   "data_na_saiti": "23.12.2011",
+   "opys": "Редакція, підстава - 1293-2011-п",
+   "podid": "0",
+   "pidstava": [
+    "1293-2011-п"
+   ],
+   "pidstava_nreg": [
+    "1293-2011-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "5a5ed6ee9110247b6fffef6d3efdb40b34f84f86f0d69f17d757f58971d586ce",
+   "document_date": "20111223",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20160929",
+   "data": "29.09.2016",
+   "umovna": false,
+   "data_na_saiti": "29.09.2016",
+   "opys": "Редакція, підстава - 626-2016-п",
+   "podid": "0",
+   "pidstava": [
+    "626-2016-п"
+   ],
+   "pidstava_nreg": [
+    "626-2016-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "bac7ef9599c9e1ed1ff13e1d04cc0ff1a9ac99001230acf988f4e6b0b955e900",
+   "document_date": "20160929",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20190601",
+   "data": "01.06.2019",
+   "umovna": false,
+   "data_na_saiti": "01.06.2019",
+   "opys": "Втрата чинності, підстава - 452-2019-п",
+   "podid": "3",
+   "pidstava": [
+    "452-2019-п"
+   ],
+   "pidstava_nreg": [
+    "452-2019-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "feb1a32ba093d057eb3081b4c12337a4d279bb3e309b8bfdc0af06203b2fe1bb",
+   "document_date": "20190601",
+   "text_source": "txt-api"
+  }
+ ],
+ "podii": [
+  {
+   "data": "27.12.2001",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "01.06.2019",
+   "opys": "Втрата чинності, підстава - 452-2019-п",
+   "podid": "3",
+   "pidstava": [
+    "452-2019-п"
+   ],
+   "pidstava_nreg": [
+    "452-2019-п"
+   ],
+   "basis_unresolved": [
+    "452-2019-п"
+   ]
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20190601",
+  "edcnt": 4,
+  "orgdat": "20011227",
+  "orgnum": "1760",
+  "poddat": "20190601",
+  "status_id": "1",
+  "pidstava_nreg": [
+   "452-2019-п"
+  ],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 4 з edcnt=4",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 4,
+   "json_valid_dates": 4,
+   "doc_update_added": [],
+   "datred": "20190601",
+   "editions_total": 4,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 4,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 4
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2019-06-04T17:30:07",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-15T03:44:14+00:00",
+  "snapshot_only": false
+ }
+}

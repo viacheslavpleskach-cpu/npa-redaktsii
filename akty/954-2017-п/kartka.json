@@ -1,0 +1,193 @@
+{
+ "nreg": "954-2017-п",
+ "nazva": "Про затвердження Положення про використання повітряного простору України",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/954-2017-п",
+ "perevireno": "2026-12-15T04:50:05+00:00",
+ "redaktsii": [
+  {
+   "ed": "20171206",
+   "data": "06.12.2017",
+   "umovna": false,
+   "data_na_saiti": "06.12.2017",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "c64337d99d4735b1bf68ced67eeb7271f16ac05ca40b9352b66ac527cabb557a",
+   "document_date": "20171206",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20190319",
+   "data": "19.03.2019",
+   "umovna": false,
+   "data_na_saiti": "19.03.2019",
+   "opys": "Редакція, підстава - 1217-2018-п",
+   "podid": "0",
+   "pidstava": [
+    "1217-2018-п"
+   ],
+   "pidstava_nreg": [
+    "1217-2018-п"
+   ],
+   "basis_unresolved": [
+    "1217-2018-п"
+   ],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "d730a9162904dcf73fc3001ef68ccf0502186d72f7d391e0a29bc030e82551c6",
+   "document_date": "20190319",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20190504",
+   "data": "04.05.2019",
+   "umovna": false,
+   "data_na_saiti": "04.05.2019",
+   "opys": "Редакція, підстава - 374-2019-п",
+   "podid": "0",
+   "pidstava": [
+    "374-2019-п"
+   ],
+   "pidstava_nreg": [
+    "374-2019-п"
+   ],
+   "basis_unresolved": [
+    "374-2019-п"
+   ],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "41cafa99d5310d263dcfcd63e99554e5da08d80ffa1fa79c5a61667f319534b6",
+   "document_date": "20190504",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20220105",
+   "data": "05.01.2022",
+   "umovna": false,
+   "data_na_saiti": "05.01.2022",
+   "opys": "Редакція, підстава - 1427-2021-п",
+   "podid": "0",
+   "pidstava": [
+    "1427-2021-п"
+   ],
+   "pidstava_nreg": [
+    "1427-2021-п"
+   ],
+   "basis_unresolved": [
+    "1427-2021-п"
+   ],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "850ffe1a96bc5a2df2a31efca51bc53c579f634a3e7bfc21a3a62d987661b91c",
+   "document_date": "20220105",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20251001",
+   "data": "01.10.2025",
+   "umovna": false,
+   "data_na_saiti": "01.10.2025",
+   "opys": "Редакція, підстава - 346-2025-п",
+   "podid": "0",
+   "pidstava": [
+    "346-2025-п"
+   ],
+   "pidstava_nreg": [
+    "346-2025-п"
+   ],
+   "basis_unresolved": [
+    "346-2025-п"
+   ],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "c15dfc858959cd952e06ca98d75894545596cda293ff95a360ee46e312c9d45f",
+   "document_date": "20251001",
+   "text_source": "txt-api"
+  }
+ ],
+ "podii": [
+  {
+   "data": "06.12.2017",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "14.12.2017",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20251001",
+  "edcnt": 5,
+  "orgdat": "20171206",
+  "orgnum": "954",
+  "poddat": "20251001",
+  "status_id": "5",
+  "pidstava_nreg": [
+   "346-2025-п"
+  ],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 5 з edcnt=5",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 5,
+   "json_valid_dates": 5,
+   "doc_update_added": [],
+   "datred": "20251001",
+   "editions_total": 5,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 5,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 5
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2026-03-27T16:05:06",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-15T04:50:05+00:00",
+  "snapshot_only": false
+ }
+}

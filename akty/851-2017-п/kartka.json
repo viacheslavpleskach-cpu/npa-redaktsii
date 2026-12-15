@@ -1,0 +1,87 @@
+{
+ "nreg": "851-2017-п",
+ "nazva": "Про внесення змін до Порядку обчислення пенсій особам, які постраждали внаслідок Чорнобильської катастрофи",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/851-2017-п",
+ "perevireno": "2026-12-14T17:05:06+00:00",
+ "redaktsii": [
+  {
+   "ed": "20171115",
+   "data": "15.11.2017",
+   "umovna": false,
+   "data_na_saiti": "15.11.2017",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "62a16706872e60fd9038e00456378c741286b1f5dcff04f06ade0a4d74c5ca2d",
+   "document_date": "20171115",
+   "text_source": "txt-api"
+  }
+ ],
+ "podii": [
+  {
+   "data": "15.11.2017",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "17.11.2017",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20171115",
+  "edcnt": 1,
+  "orgdat": "20171115",
+  "orgnum": "851",
+  "poddat": "20171115",
+  "status_id": "5",
+  "pidstava_nreg": [],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 1 з edcnt=1",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 1,
+   "json_valid_dates": 1,
+   "doc_update_added": [],
+   "datred": "20171115",
+   "editions_total": 1,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 1,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 1
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2017-11-23T17:35:05",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-14T17:05:06+00:00",
+  "snapshot_only": false
+ }
+}

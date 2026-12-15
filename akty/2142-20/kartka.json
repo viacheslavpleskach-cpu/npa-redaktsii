@@ -1,0 +1,123 @@
+{
+ "nreg": "2142-20",
+ "nazva": "Про внесення змін до Податкового кодексу України та інших законодавчих актів України щодо вдосконалення законодавства на період дії воєнного стану",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/2142-20",
+ "perevireno": "2026-12-15T03:44:56+00:00",
+ "redaktsii": [
+  {
+   "ed": "20220324",
+   "data": "24.03.2022",
+   "umovna": false,
+   "data_na_saiti": "24.03.2022",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "dbf3ee070102fa28eb557a043a501a8149434d4958dbcff8b74a8a430b6294ab",
+   "document_date": "20220324",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20250101",
+   "data": "01.01.2025",
+   "umovna": false,
+   "data_na_saiti": "01.01.2025",
+   "opys": "Редакція, підстава - 3817-20",
+   "podid": "0",
+   "pidstava": [
+    "3817-20"
+   ],
+   "pidstava_nreg": [
+    "3817-20"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "081444108cfa7901adc252090b4f2b109fe94a364eebecfbe774af6354446c7d",
+   "document_date": "20250101",
+   "text_source": "txt-api+html-api",
+   "api_text_fix": {
+    "checked_at": "2026-12-14T18:10:47+00:00",
+    "txt_sha256": "62b06e397490af4a494b692104daa2a98deb64a9b3c5e7edc4c0622c6a14c27c",
+    "dzherelo": "https://data.rada.gov.ua/laws/show/2142-20/ed20250101.htm",
+    "osnova": "txt",
+    "vidnovleno_indeksiv": 9,
+    "zamineno_symvoliv": {
+     "е→∑": 1
+    }
+   }
+  }
+ ],
+ "podii": [
+  {
+   "data": "24.03.2022",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "05.04.2022",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20250101",
+  "edcnt": 2,
+  "orgdat": "20220324",
+  "orgnum": "2142-IX",
+  "poddat": "20250101",
+  "status_id": "5",
+  "pidstava_nreg": [
+   "3817-20"
+  ],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 2 з edcnt=2",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 2,
+   "json_valid_dates": 2,
+   "doc_update_added": [],
+   "datred": "20250101",
+   "editions_total": 2,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 2,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 2
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2025-06-23T22:55:06",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-15T03:44:56+00:00",
+  "snapshot_only": false
+ }
+}

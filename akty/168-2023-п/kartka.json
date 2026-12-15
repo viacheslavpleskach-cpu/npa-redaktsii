@@ -1,0 +1,179 @@
+{
+ "nreg": "168-2023-п",
+ "nazva": "Про індексацію пенсійних і страхових виплат та додаткових заходів щодо підвищення рівня соціального захисту найбільш вразливих верств населення у 2023 році",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/168-2023-п",
+ "perevireno": "2026-12-15T03:41:32+00:00",
+ "redaktsii": [
+  {
+   "ed": "20230224",
+   "data": "24.02.2023",
+   "umovna": false,
+   "data_na_saiti": "24.02.2023",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "61bc0c705160f99b5bbb5432582718300b31bdf7b33c0cbb017d2f5b82026e0d",
+   "document_date": "20230224",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20240301",
+   "data": "01.03.2024",
+   "umovna": false,
+   "data_na_saiti": "01.03.2024",
+   "opys": "Редакція, підстава - 185",
+   "podid": "0",
+   "pidstava": [
+    "185"
+   ],
+   "pidstava_nreg": [
+    "185-2024-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "55bff23b60e3032e0e485420e23c793b2f9431c134621023553d4e9d9e3cb005",
+   "document_date": "20240301",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20251217",
+   "data": "17.12.2025",
+   "umovna": false,
+   "data_na_saiti": "17.12.2025",
+   "opys": "Ухвалення судового рішення, підстава - v8511780-25",
+   "podid": "35",
+   "pidstava": [
+    "v8511780-25"
+   ],
+   "pidstava_nreg": [
+    "v8511780-25"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "9d8ad289b96269d768439c1974545f197c14a3bc01f95033079a17179aecf9c2",
+   "document_date": "20251217",
+   "text_source": "txt-api"
+  }
+ ],
+ "podii": [
+  {
+   "data": "24.02.2023",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "01.03.2023",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "09.01.2024",
+   "opys": "Ухвалення судового рішення, підстава - v8511805-24",
+   "podid": "35",
+   "pidstava": [
+    "v8511805-24"
+   ],
+   "pidstava_nreg": [
+    "v8511805-24"
+   ],
+   "basis_unresolved": [
+    "v8511805-24"
+   ]
+  },
+  {
+   "data": "04.09.2024",
+   "opys": "Ухвалення судового рішення, підстава - v8511705-24",
+   "podid": "35",
+   "pidstava": [
+    "v8511705-24"
+   ],
+   "pidstava_nreg": [
+    "v8511705-24"
+   ],
+   "basis_unresolved": [
+    "v8511705-24"
+   ]
+  },
+  {
+   "data": "17.12.2025",
+   "opys": "Ухвалення судового рішення, підстава - v8511780-25",
+   "podid": "35",
+   "pidstava": [
+    "v8511780-25"
+   ],
+   "pidstava_nreg": [
+    "v8511780-25"
+   ],
+   "basis_unresolved": [
+    "v8511780-25"
+   ]
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20251217",
+  "edcnt": 3,
+  "orgdat": "20230224",
+  "orgnum": "168",
+  "poddat": "20251217",
+  "status_id": "5",
+  "pidstava_nreg": [
+   "v8511780-25"
+  ],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 3 з edcnt=3",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 3,
+   "json_valid_dates": 3,
+   "doc_update_added": [],
+   "datred": "20251217",
+   "editions_total": 3,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 3,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 3
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2026-01-19T17:45:05",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-15T03:41:32+00:00",
+  "snapshot_only": false
+ }
+}

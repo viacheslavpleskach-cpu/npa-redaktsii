@@ -1,0 +1,192 @@
+{
+ "nreg": "482-2016-п",
+ "nazva": "Про внесення змін до деяких постанов Кабінету Міністрів України",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/482-2016-п",
+ "perevireno": "2026-12-15T03:49:58+00:00",
+ "redaktsii": [
+  {
+   "ed": "20160722",
+   "data": "22.07.2016",
+   "umovna": false,
+   "data_na_saiti": "22.07.2016",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "2510d26659102c68ac2cf265b7eff0d112fc2a45ea62b6fa9f81fed53e9040a1",
+   "document_date": "20160722",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20200415",
+   "data": "15.04.2020",
+   "umovna": false,
+   "data_na_saiti": "15.04.2020",
+   "opys": "Редакція, підстава - 274-2020-п",
+   "podid": "0",
+   "pidstava": [
+    "274-2020-п"
+   ],
+   "pidstava_nreg": [
+    "274-2020-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "b674ecb7904adc2433a4c37b04fbe9f4d33596ed807e28a2faa871042025995b",
+   "document_date": "20200415",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20210220",
+   "data": "20.02.2021",
+   "umovna": false,
+   "data_na_saiti": "20.02.2021",
+   "opys": "Редакція, підстава - 124-2021-п",
+   "podid": "0",
+   "pidstava": [
+    "124-2021-п"
+   ],
+   "pidstava_nreg": [
+    "124-2021-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "9f991a6dc149e2b6b1ddf96a3a7d6d36389589b30ff20d6df7482c4d49ee6289",
+   "document_date": "20210220",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20230218",
+   "data": "18.02.2023",
+   "umovna": false,
+   "data_na_saiti": "18.02.2023",
+   "opys": "Редакція, підстава - 1400-2022-п",
+   "podid": "0",
+   "pidstava": [
+    "1400-2022-п"
+   ],
+   "pidstava_nreg": [
+    "1400-2022-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "597137d8e155b7e6de0dad4086f2560b7ab81161591be75527ad205f12389d3c",
+   "document_date": "20230218",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20230614",
+   "data": "14.06.2023",
+   "umovna": false,
+   "data_na_saiti": "14.06.2023",
+   "opys": "Редакція, підстава - 588-2023-п",
+   "podid": "0",
+   "pidstava": [
+    "588-2023-п"
+   ],
+   "pidstava_nreg": [
+    "588-2023-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "11158586e450a8c046294197a2722c8f2e639e45a4c1b51359a3e4c4f1fdb874",
+   "document_date": "20230614",
+   "text_source": "txt-api+html-api",
+   "api_text_fix": {
+    "checked_at": "2026-12-14T19:11:56+00:00",
+    "txt_sha256": "0633789b6b25498b0eb81fcd12953acac6fec729c1ce2eda16b77e535cf6f4dc",
+    "dzherelo": "https://data.rada.gov.ua/laws/show/482-2016-%D0%BF/ed20230614.htm",
+    "osnova": "txt",
+    "vidnovleno_indeksiv": 14
+   }
+  }
+ ],
+ "podii": [
+  {
+   "data": "22.07.2016",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "05.08.2016",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20230614",
+  "edcnt": 5,
+  "orgdat": "20160722",
+  "orgnum": "482",
+  "poddat": "20230614",
+  "status_id": "5",
+  "pidstava_nreg": [
+   "588-2023-п"
+  ],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 5 з edcnt=5",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 5,
+   "json_valid_dates": 5,
+   "doc_update_added": [],
+   "datred": "20230614",
+   "editions_total": 5,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 5,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 5
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2023-06-19T17:45:06",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-15T03:49:58+00:00",
+  "snapshot_only": false
+ }
+}

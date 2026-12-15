@@ -1,0 +1,161 @@
+{
+ "nreg": "724-2014-п",
+ "nazva": "Деякі питання Державної регуляторної служби України",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/724-2014-п",
+ "perevireno": "2026-12-15T04:00:45+00:00",
+ "redaktsii": [
+  {
+   "ed": "20141224",
+   "data": "24.12.2014",
+   "umovna": false,
+   "data_na_saiti": "24.12.2014",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "ce34c425f7118d7ed2fa44ddee8fe591cc3d8cde9d05a492df0a9e4e8fdc414d",
+   "document_date": "20141224",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20200822",
+   "data": "22.08.2020",
+   "umovna": false,
+   "data_na_saiti": "22.08.2020",
+   "opys": "Редакція, підстава - 742",
+   "podid": "0",
+   "pidstava": [
+    "742"
+   ],
+   "pidstava_nreg": [
+    "742-2020-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "36d651c3d2d4e017342a8c4d71d45516e932bb0041856dfc89db9eee729c2760",
+   "document_date": "20200822",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20250812",
+   "data": "12.08.2025",
+   "umovna": false,
+   "data_na_saiti": "12.08.2025",
+   "opys": "Редакція, підстава - 953",
+   "podid": "0",
+   "pidstava": [
+    "953"
+   ],
+   "pidstava_nreg": [
+    "953-2025-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "859d51a6ce8cb1084e2ddb0512dfe05715a99a908efa7a211d5539e4de6413b1",
+   "document_date": "20250812",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20250920",
+   "data": "20.09.2025",
+   "umovna": false,
+   "data_na_saiti": "20.09.2025",
+   "opys": "Редакція, підстава - 1161",
+   "podid": "0",
+   "pidstava": [
+    "1161"
+   ],
+   "pidstava_nreg": [
+    "1161-2025-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "242c260fc9d09c0785acd9b192457e39eeb20309113fd2c7f79e0075b5425f9f",
+   "document_date": "20250920",
+   "text_source": "txt-api"
+  }
+ ],
+ "podii": [
+  {
+   "data": "24.12.2014",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "09.01.2015",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20250920",
+  "edcnt": 4,
+  "orgdat": "20141224",
+  "orgnum": "724",
+  "poddat": "20250920",
+  "status_id": "5",
+  "pidstava_nreg": [
+   "1161-2025-п"
+  ],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 4 з edcnt=4",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 4,
+   "json_valid_dates": 4,
+   "doc_update_added": [],
+   "datred": "20250920",
+   "editions_total": 4,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 4,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 4
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2025-09-22T20:35:05",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-15T04:00:45+00:00",
+  "snapshot_only": false
+ }
+}

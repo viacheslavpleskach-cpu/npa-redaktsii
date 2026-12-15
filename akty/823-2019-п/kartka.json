@@ -1,0 +1,228 @@
+{
+ "nreg": "823-2019-п",
+ "nazva": "Деякі питання здійснення державного нагляду та контролю за додержанням законодавства про працю",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/823-2019-п",
+ "perevireno": "2026-12-15T04:04:57+00:00",
+ "redaktsii": [
+  {
+   "ed": "20190821",
+   "data": "21.08.2019",
+   "umovna": false,
+   "data_na_saiti": "21.08.2019",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "55fcabb6ac900681f6215898633893505df76666de79a0621523ed93c4900766",
+   "document_date": "20190821",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20191231",
+   "data": "31.12.2019",
+   "umovna": false,
+   "data_na_saiti": "31.12.2019",
+   "opys": "Редакція, підстава - 1132-2019-п",
+   "podid": "0",
+   "pidstava": [
+    "1132-2019-п"
+   ],
+   "pidstava_nreg": [
+    "1132-2019-п"
+   ],
+   "basis_unresolved": [
+    "1132-2019-п"
+   ],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "ea3b575ca46e5a63c807042dced6546a17b50ed6ceb4fc6f61065d965a5181d0",
+   "document_date": "20191231",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20200723",
+   "data": "23.07.2020",
+   "umovna": false,
+   "data_na_saiti": "23.07.2020",
+   "opys": "Редакція, підстава - 617-2020-п",
+   "podid": "0",
+   "pidstava": [
+    "617-2020-п"
+   ],
+   "pidstava_nreg": [
+    "617-2020-п"
+   ],
+   "basis_unresolved": [
+    "617-2020-п"
+   ],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "a9d186a4fc49f7a0e0f6f3aaf63ccaa33dd9e739bad81b73e4557d32deb740e3",
+   "document_date": "20200723",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20210803",
+   "data": "03.08.2021",
+   "umovna": false,
+   "data_na_saiti": "03.08.2021",
+   "opys": "Редакція, підстава - 780-2021-п",
+   "podid": "0",
+   "pidstava": [
+    "780-2021-п"
+   ],
+   "pidstava_nreg": [
+    "780-2021-п"
+   ],
+   "basis_unresolved": [
+    "780-2021-п"
+   ],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "1a8c49acf79ea6a0f061cd63f953669be2538b4fc32829a86649d0ae6bbd8927",
+   "document_date": "20210803",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20210914",
+   "data": "14.09.2021",
+   "umovna": false,
+   "data_na_saiti": "14.09.2021",
+   "opys": "Ухвалення судового рішення, підстава - va742805-21",
+   "podid": "35",
+   "pidstava": [
+    "va742805-21"
+   ],
+   "pidstava_nreg": [
+    "va742805-21"
+   ],
+   "basis_unresolved": [
+    "va742805-21"
+   ],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "8ef679e3f387c3acea23016ac73427f760b2851b138beea0966d3e0fcb17606c",
+   "document_date": "20210914",
+   "text_source": "txt-api+html-api",
+   "api_text_fix": {
+    "checked_at": "2026-12-15T04:05:43+00:00",
+    "txt_sha256": "c65e6894bd04b12ed326a4c9228025ffa4c14a77c42427cc34f67f8d572b416f",
+    "dzherelo": "https://data.rada.gov.ua/laws/show/823-2019-%D0%BF/ed20210914.htm",
+    "osnova": "txt",
+    "vidnovleno_indeksiv": 15
+   }
+  }
+ ],
+ "podii": [
+  {
+   "data": "21.08.2019",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "30.08.2019",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "28.04.2021",
+   "opys": "Ухвалення судового рішення, підстава - v1742805-21",
+   "podid": "35",
+   "pidstava": [
+    "v1742805-21"
+   ],
+   "pidstava_nreg": [
+    "v1742805-21"
+   ],
+   "basis_unresolved": [
+    "v1742805-21"
+   ]
+  },
+  {
+   "data": "14.09.2021",
+   "opys": "Ухвалення судового рішення, підстава - va742805-21",
+   "podid": "35",
+   "pidstava": [
+    "va742805-21"
+   ],
+   "pidstava_nreg": [
+    "va742805-21"
+   ],
+   "basis_unresolved": [
+    "va742805-21"
+   ]
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20210914",
+  "edcnt": 5,
+  "orgdat": "20190821",
+  "orgnum": "823",
+  "poddat": "20210914",
+  "status_id": "5",
+  "pidstava_nreg": [
+   "va742805-21"
+  ],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 5 з edcnt=5",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 5,
+   "json_valid_dates": 5,
+   "doc_update_added": [],
+   "datred": "20210914",
+   "editions_total": 5,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 5,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 5
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2021-10-23T14:50:07",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-15T04:04:57+00:00",
+  "snapshot_only": false
+ }
+}

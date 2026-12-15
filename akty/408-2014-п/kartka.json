@@ -1,0 +1,151 @@
+{
+ "nreg": "408-2014-п",
+ "nazva": "Питання запровадження обмежень на проведення перевірок державними інспекціями та іншими контролюючими органами",
+ "stan": "Втратив чинність",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/408-2014-п",
+ "perevireno": "2026-12-15T03:48:43+00:00",
+ "redaktsii": [
+  {
+   "ed": "20140813",
+   "data": "13.08.2014",
+   "umovna": false,
+   "data_na_saiti": "13.08.2014",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "ff93eca448bb1d555d4b2414198ad88a79df5306f8cf3edeb2667c5b92b8aeb3",
+   "document_date": "20140813",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20141016",
+   "data": "16.10.2014",
+   "umovna": false,
+   "data_na_saiti": "16.10.2014",
+   "opys": "Редакція, підстава - 526-2014-п",
+   "podid": "0",
+   "pidstava": [
+    "526-2014-п"
+   ],
+   "pidstava_nreg": [
+    "526-2014-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "a4f7af32e40b19bbc7f54a3195a97f89b901a7ce003cec5ce3bdb2ca57d92758",
+   "document_date": "20141016",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20210305",
+   "data": "05.03.2021",
+   "umovna": false,
+   "data_na_saiti": "05.03.2021",
+   "opys": "Втрата чинності, підстава - 171-2021-п",
+   "podid": "3",
+   "pidstava": [
+    "171-2021-п"
+   ],
+   "pidstava_nreg": [
+    "171-2021-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "6d1666af259d608e87f974f2c2ce2c6a3b4e38b7f5d17c52f71c8e52d12fcd11",
+   "document_date": "20210305",
+   "text_source": "txt-api"
+  }
+ ],
+ "podii": [
+  {
+   "data": "13.08.2014",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "09.09.2014",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "05.03.2021",
+   "opys": "Втрата чинності, підстава - 171-2021-п",
+   "podid": "3",
+   "pidstava": [
+    "171-2021-п"
+   ],
+   "pidstava_nreg": [
+    "171-2021-п"
+   ],
+   "basis_unresolved": [
+    "171-2021-п"
+   ]
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20210305",
+  "edcnt": 3,
+  "orgdat": "20140813",
+  "orgnum": "408",
+  "poddat": "20210305",
+  "status_id": "1",
+  "pidstava_nreg": [
+   "171-2021-п"
+  ],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 3 з edcnt=3",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 3,
+   "json_valid_dates": 3,
+   "doc_update_added": [],
+   "datred": "20210305",
+   "editions_total": 3,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 3,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 3
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2021-03-09T16:40:08",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-15T03:48:43+00:00",
+  "snapshot_only": false
+ }
+}

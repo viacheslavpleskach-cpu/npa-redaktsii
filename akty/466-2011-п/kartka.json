@@ -1,0 +1,888 @@
+{
+ "nreg": "466-2011-п",
+ "nazva": "Деякі питання виконання підготовчих і будівельних робіт",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/466-2011-п",
+ "perevireno": "2026-12-15T03:49:42+00:00",
+ "redaktsii": [
+  {
+   "ed": "20110413",
+   "data": "13.04.2011",
+   "umovna": false,
+   "data_na_saiti": "13.04.2011",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "b913315296c78e9d8fcca9178da3fb1b9a0c1cbc65a1a3e43d758536807324dd",
+   "document_date": "20110413",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20110915",
+   "data": "15.09.2011",
+   "umovna": false,
+   "data_na_saiti": "15.09.2011",
+   "opys": "Редакція, підстава - 949-2011-п",
+   "podid": "0",
+   "pidstava": [
+    "949-2011-п"
+   ],
+   "pidstava_nreg": [
+    "949-2011-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "3e8ffbf9eef84035a3f8c97a245da801ff97fc61d3a02d69772ac3c0c67eacf6",
+   "document_date": "20110915",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20120204",
+   "data": "04.02.2012",
+   "umovna": false,
+   "data_na_saiti": "04.02.2012",
+   "opys": "Редакція, підстава - 43-2012-п",
+   "podid": "0",
+   "pidstava": [
+    "43-2012-п"
+   ],
+   "pidstava_nreg": [
+    "43-2012-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "5fd5f77190fc19508358c103733c4e5dea4127f80e3282e2f56fcdcde9f073c5",
+   "document_date": "20120204",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20120301",
+   "data": "01.03.2012",
+   "umovna": false,
+   "data_na_saiti": "01.03.2012",
+   "opys": "Редакція, підстава - 148-2012-п",
+   "podid": "0",
+   "pidstava": [
+    "148-2012-п"
+   ],
+   "pidstava_nreg": [
+    "148-2012-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "7238c061758cde28845f4a2a14b874934198aa35828fc624b35ea63caf93b5c8",
+   "document_date": "20120301",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20120725",
+   "data": "25.07.2012",
+   "umovna": false,
+   "data_na_saiti": "25.07.2012",
+   "opys": "Редакція, підстава - 653-2012-п",
+   "podid": "0",
+   "pidstava": [
+    "653-2012-п"
+   ],
+   "pidstava_nreg": [
+    "653-2012-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "b3beb80ceb875b0acd3a622919561e5820e9958ad04ae30d7662a81eda751520",
+   "document_date": "20120725",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20131231",
+   "data": "31.12.2013",
+   "umovna": false,
+   "data_na_saiti": "31.12.2013",
+   "opys": "Редакція, підстава - 918-2013-п",
+   "podid": "0",
+   "pidstava": [
+    "918-2013-п"
+   ],
+   "pidstava_nreg": [
+    "918-2013-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "524fca0583597d3ce498db0b94f0f9f76159d332483ae82289ce1bfdf8bd5c6b",
+   "document_date": "20131231",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20150930",
+   "data": "30.09.2015",
+   "umovna": false,
+   "data_na_saiti": "30.09.2015",
+   "opys": "Редакція, підстава - 747-2015-п",
+   "podid": "0",
+   "pidstava": [
+    "747-2015-п"
+   ],
+   "pidstava_nreg": [
+    "747-2015-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "6b0dd9ba0957e1d1411a0c1b1f158b2499e273fd5ad24857bc3f53dd8655591d",
+   "document_date": "20150930",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20151107",
+   "data": "07.11.2015",
+   "umovna": false,
+   "data_na_saiti": "07.11.2015",
+   "opys": "Редакція, підстава - 879-2015-п",
+   "podid": "0",
+   "pidstava": [
+    "879-2015-п"
+   ],
+   "pidstava_nreg": [
+    "879-2015-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "f001e06c68488401d4e9664a430688a16f3f99107a9aec5a9159b07544a95b51",
+   "document_date": "20151107",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20170210",
+   "data": "10.02.2017",
+   "umovna": false,
+   "data_na_saiti": "10.02.2017",
+   "opys": "Редакція, підстава - 1060-2016-п",
+   "podid": "0",
+   "pidstava": [
+    "1060-2016-п"
+   ],
+   "pidstava_nreg": [
+    "1060-2016-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "d9253586fc34136655ebb06c51babc5847facfa10556dae563b13460ff2025f4",
+   "document_date": "20170210",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20170610",
+   "data": "10.06.2017",
+   "umovna": false,
+   "data_na_saiti": "10.06.2017",
+   "opys": "Редакція, підстава - 404-2017-п",
+   "podid": "0",
+   "pidstava": [
+    "404-2017-п"
+   ],
+   "pidstava_nreg": [
+    "404-2017-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "04742edd79303d4f668834087e0a327eb03edf103627ea7685138b157e819e20",
+   "document_date": "20170610",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20180428",
+   "data": "28.04.2018",
+   "umovna": false,
+   "data_na_saiti": "28.04.2018",
+   "opys": "Редакція, підстава - 327-2018-п",
+   "podid": "0",
+   "pidstava": [
+    "327-2018-п"
+   ],
+   "pidstava_nreg": [
+    "327-2018-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "e65f5824841ceb962fcb2c1de64629599c7602dffbb37379085e682f091e762e",
+   "document_date": "20180428",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20190228",
+   "data": "28.02.2019",
+   "umovna": false,
+   "data_na_saiti": "28.02.2019",
+   "opys": "Редакція, підстава - 128-2019-п",
+   "podid": "0",
+   "pidstava": [
+    "128-2019-п"
+   ],
+   "pidstava_nreg": [
+    "128-2019-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "42bfaa90ab7668c3dd674d772c56ef02122980e772caf3785adcd6951e9afb8e",
+   "document_date": "20190228",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20190701",
+   "data": "01.07.2019",
+   "umovna": false,
+   "data_na_saiti": "01.07.2019",
+   "opys": "Редакція, підстава - 367-2019-п",
+   "podid": "0",
+   "pidstava": [
+    "367-2019-п"
+   ],
+   "pidstava_nreg": [
+    "367-2019-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "72df71b9f888438dd8a9026fed5376e96fec37236dd62b1872da3f4fe296620c",
+   "document_date": "20190701",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20200318",
+   "data": "18.03.2020",
+   "umovna": false,
+   "data_na_saiti": "18.03.2020",
+   "opys": "Редакція, підстава - 218-2020-п",
+   "podid": "0",
+   "pidstava": [
+    "218-2020-п"
+   ],
+   "pidstava_nreg": [
+    "218-2020-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "b1a7af90ac3856d4ab742f6b5daf564fc639ea0fcb0bb3d765aebb01e94a26a8",
+   "document_date": "20200318",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20200704",
+   "data": "04.07.2020",
+   "umovna": false,
+   "data_na_saiti": "04.07.2020",
+   "opys": "Редакція, підстава - 559-2020-п",
+   "podid": "0",
+   "pidstava": [
+    "559-2020-п"
+   ],
+   "pidstava_nreg": [
+    "559-2020-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "0f3283095ff26b7cbab52dd3f243d7f0d6a0bdf87c5f1867a808d4c0428473b4",
+   "document_date": "20200704",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20210406",
+   "data": "06.04.2021",
+   "umovna": false,
+   "data_na_saiti": "06.04.2021",
+   "opys": "Редакція, підстава - 303-2021-п",
+   "podid": "0",
+   "pidstava": [
+    "303-2021-п"
+   ],
+   "pidstava_nreg": [
+    "303-2021-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "b2c70ec58c357386268725dc3be59085e7268138ab6e22a1001cff092fb86b8e",
+   "document_date": "20210406",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20210702",
+   "data": "02.07.2021",
+   "umovna": false,
+   "data_na_saiti": "02.07.2021",
+   "opys": "Редакція, підстава - 681-2021-п",
+   "podid": "0",
+   "pidstava": [
+    "681-2021-п"
+   ],
+   "pidstava_nreg": [
+    "681-2021-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "f98ec5c179c3e47a8a274f3336465bf96274ea65c977294edf4b1c5c6ba754ac",
+   "document_date": "20210702",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20210706",
+   "data": "06.07.2021",
+   "umovna": false,
+   "data_na_saiti": "06.07.2021",
+   "opys": "Редакція, підстава - 668-2021-п",
+   "podid": "0",
+   "pidstava": [
+    "668-2021-п"
+   ],
+   "pidstava_nreg": [
+    "668-2021-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "88f65a2954075b9f6bce48964215353f5e593f3610140a71df04f156cbfa1d9f",
+   "document_date": "20210706",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20210916",
+   "data": "16.09.2021",
+   "umovna": false,
+   "data_na_saiti": "16.09.2021",
+   "opys": "Редакція, підстава - 958-2021-п",
+   "podid": "0",
+   "pidstava": [
+    "958-2021-п"
+   ],
+   "pidstava_nreg": [
+    "958-2021-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "e5c7d45db848e216d980c914da218915fdc19fb30449fabaa5eb48e9ffb52e30",
+   "document_date": "20210916",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20220520",
+   "data": "20.05.2022",
+   "umovna": false,
+   "data_na_saiti": "20.05.2022",
+   "opys": "Редакція, підстава - 590-2022-п",
+   "podid": "0",
+   "pidstava": [
+    "590-2022-п"
+   ],
+   "pidstava_nreg": [
+    "590-2022-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "bbc1c08ea4d30481d7bd6ea4800f0ff3945f1556790273d340cb7177158aadbf",
+   "document_date": "20220520",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20220712",
+   "data": "12.07.2022",
+   "umovna": false,
+   "data_na_saiti": "12.07.2022",
+   "opys": "Редакція, підстава - 722-2022-п",
+   "podid": "0",
+   "pidstava": [
+    "722-2022-п"
+   ],
+   "pidstava_nreg": [
+    "722-2022-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "5180b1b5673c164395fa33269064a4ef923c48a01684c86f172ef0e0bf51d4c3",
+   "document_date": "20220712",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20230720",
+   "data": "20.07.2023",
+   "umovna": false,
+   "data_na_saiti": "20.07.2023",
+   "opys": "Редакція, підстава - 727-2023-п",
+   "podid": "0",
+   "pidstava": [
+    "727-2023-п"
+   ],
+   "pidstava_nreg": [
+    "727-2023-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "332ed6af1bdea5c4783346c912869ca45db510aa6be2acd69de1c5ed76837667",
+   "document_date": "20230720",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20240402",
+   "data": "02.04.2024",
+   "umovna": false,
+   "data_na_saiti": "02.04.2024",
+   "opys": "Редакція, підстава - 344-2024-п",
+   "podid": "0",
+   "pidstava": [
+    "344-2024-п"
+   ],
+   "pidstava_nreg": [
+    "344-2024-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "16a41a1a427488abf5f97f141cc90d184a0627f4c29fffb1bebbd621595b9011",
+   "document_date": "20240402",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20240501",
+   "data": "01.05.2024",
+   "umovna": false,
+   "data_na_saiti": "01.05.2024",
+   "opys": "Редакція, підстава - 462-2024-п",
+   "podid": "0",
+   "pidstava": [
+    "462-2024-п"
+   ],
+   "pidstava_nreg": [
+    "462-2024-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "7371fffc537e65ab23b969943dabaa037aba445367216e63d942530d5725d1de",
+   "document_date": "20240501",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20250206",
+   "data": "06.02.2025",
+   "umovna": false,
+   "data_na_saiti": "06.02.2025",
+   "opys": "Редакція, підстава - 117-2025-п",
+   "podid": "0",
+   "pidstava": [
+    "117-2025-п"
+   ],
+   "pidstava_nreg": [
+    "117-2025-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "6189f9a35fa59a8c30f193711be5a4ae47034fc06ecd6148a797ede13306ae68",
+   "document_date": "20250206",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20250211",
+   "data": "11.02.2025",
+   "umovna": false,
+   "data_na_saiti": "11.02.2025",
+   "opys": "Редакція, підстава - 142-2025-п",
+   "podid": "0",
+   "pidstava": [
+    "142-2025-п"
+   ],
+   "pidstava_nreg": [
+    "142-2025-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "501a0c42154e3ca04f2f8beb7df389783397c4a515c435e9dc7f56f06b061ae6",
+   "document_date": "20250211",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20250619",
+   "data": "19.06.2025",
+   "umovna": false,
+   "data_na_saiti": "19.06.2025",
+   "opys": "Редакція, підстава - 713-2025-п",
+   "podid": "0",
+   "pidstava": [
+    "713-2025-п"
+   ],
+   "pidstava_nreg": [
+    "713-2025-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "ca06baa4a0e922c2bd9e51863b60e95024efe297997a40d134636afa981d42d8",
+   "document_date": "20250619",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20251022",
+   "data": "22.10.2025",
+   "umovna": false,
+   "data_na_saiti": "22.10.2025",
+   "opys": "Редакція, підстава - 142-2025-п",
+   "podid": "0",
+   "pidstava": [
+    "142-2025-п"
+   ],
+   "pidstava_nreg": [
+    "142-2025-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "33cec934f18d35543c4581c13b286a0b3b47db65debe8b36a7fcdba039567052",
+   "document_date": "20251022",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20251125",
+   "data": "25.11.2025",
+   "umovna": false,
+   "data_na_saiti": "25.11.2025",
+   "opys": "Редакція, підстава - 1494-2025-п",
+   "podid": "0",
+   "pidstava": [
+    "1494-2025-п"
+   ],
+   "pidstava_nreg": [
+    "1494-2025-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "b01d4bde239fdf0933957e77ac26fb5f94fe76c7700c36a4e6928ba4dfbf56d2",
+   "document_date": "20251125",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20251224",
+   "data": "24.12.2025",
+   "umovna": false,
+   "data_na_saiti": "24.12.2025",
+   "opys": "Редакція, підстава - 1701-2025-п",
+   "podid": "0",
+   "pidstava": [
+    "1701-2025-п"
+   ],
+   "pidstava_nreg": [
+    "1701-2025-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "2e022a8f499ea1fc1461b447316d3be64db1fce5b6e9d7a2778d41ac9c973558",
+   "document_date": "20251224",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20251230",
+   "data": "30.12.2025",
+   "umovna": false,
+   "data_na_saiti": "30.12.2025",
+   "opys": "Редакція, підстава - 1755-2025-п",
+   "podid": "0",
+   "pidstava": [
+    "1755-2025-п"
+   ],
+   "pidstava_nreg": [
+    "1755-2025-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "ec5e1d2c933290622de96135f86c1c5ca57c68f6d9eb258bb93739a470434660",
+   "document_date": "20251230",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20260313",
+   "data": "13.03.2026",
+   "umovna": false,
+   "data_na_saiti": "13.03.2026",
+   "opys": "Редакція, підстава - 305-2026-п",
+   "podid": "0",
+   "pidstava": [
+    "305-2026-п"
+   ],
+   "pidstava_nreg": [
+    "305-2026-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "aa0bea6e85dc1b94797cfe7a5a8d0831509ded4a76a9a85b46236efc805baf66",
+   "document_date": "20260313",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20260325",
+   "data": "25.03.2026",
+   "umovna": false,
+   "data_na_saiti": "25.03.2026",
+   "opys": "Редакція, підстава - 353-2026-п",
+   "podid": "0",
+   "pidstava": [
+    "353-2026-п"
+   ],
+   "pidstava_nreg": [
+    "353-2026-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "f30b5de3eb3b20f9645a999afead472a757159354b0f8ec719af66cb4871931f",
+   "document_date": "20260325",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20260428",
+   "data": "28.04.2026",
+   "umovna": false,
+   "data_na_saiti": "28.04.2026",
+   "opys": "Редакція, підстава - 1494-2025-п",
+   "podid": "0",
+   "pidstava": [
+    "1494-2025-п"
+   ],
+   "pidstava_nreg": [
+    "1494-2025-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "5a4329adba5b15b91049a84e1772b4e701a8c5431a0ff300759cfdb62abdabcb",
+   "document_date": "20260428",
+   "text_source": "txt-api+html-api",
+   "api_text_fix": {
+    "checked_at": "2026-12-14T19:10:29+00:00",
+    "txt_sha256": "81cb4ae56326e6e2d675014a3dd35af351a8f624e17bbb43cf63a48e8565cf79",
+    "dzherelo": "https://data.rada.gov.ua/laws/show/466-2011-%D0%BF/ed20260428.htm",
+    "osnova": "txt",
+    "vidnovleno_indeksiv": 47
+   }
+  }
+ ],
+ "podii": [
+  {
+   "data": "13.04.2011",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "13.05.2011",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20260428",
+  "edcnt": 34,
+  "orgdat": "20110413",
+  "orgnum": "466",
+  "poddat": "20260428",
+  "status_id": "5",
+  "pidstava_nreg": [
+   "1494-2025-п"
+  ],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 34 з edcnt=34",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 34,
+   "json_valid_dates": 34,
+   "doc_update_added": [],
+   "datred": "20260428",
+   "editions_total": 34,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 34,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 34
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2026-04-29T20:55:04",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-15T03:49:42+00:00",
+  "snapshot_only": false
+ }
+}

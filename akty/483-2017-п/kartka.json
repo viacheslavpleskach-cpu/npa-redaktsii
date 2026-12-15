@@ -1,0 +1,127 @@
+{
+ "nreg": "483-2017-п",
+ "nazva": "Про затвердження форм типових рішень про встановлення ставок та пільг із сплати земельного податку та податку на нерухоме майно, відмінне від земельної ділянки",
+ "stan": "Втратив чинність",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/483-2017-п",
+ "perevireno": "2026-12-15T03:50:08+00:00",
+ "redaktsii": [
+  {
+   "ed": "20170524",
+   "data": "24.05.2017",
+   "umovna": false,
+   "data_na_saiti": "24.05.2017",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "423d7c037d150e178e7b63225863505a18114e0412fd4f5d982aca0db432945d",
+   "document_date": "20170524",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20220614",
+   "data": "14.06.2022",
+   "umovna": false,
+   "data_na_saiti": "14.06.2022",
+   "opys": "Втрата чинності, підстава - 677-2022-п",
+   "podid": "3",
+   "pidstava": [
+    "677-2022-п"
+   ],
+   "pidstava_nreg": [
+    "677-2022-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "95411a09dc623d23e5db1fb9dc0f50871e4a14ddfd8d23e1c0e4578a40df6dcd",
+   "document_date": "20220614",
+   "text_source": "txt-api"
+  }
+ ],
+ "podii": [
+  {
+   "data": "24.05.2017",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "24.07.2017",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "14.06.2022",
+   "opys": "Втрата чинності, підстава - 677-2022-п",
+   "podid": "3",
+   "pidstava": [
+    "677-2022-п"
+   ],
+   "pidstava_nreg": [
+    "677-2022-п"
+   ],
+   "basis_unresolved": [
+    "677-2022-п"
+   ]
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20220614",
+  "edcnt": 2,
+  "orgdat": "20170524",
+  "orgnum": "483",
+  "poddat": "20220614",
+  "status_id": "1",
+  "pidstava_nreg": [
+   "677-2022-п"
+  ],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 2 з edcnt=2",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 2,
+   "json_valid_dates": 2,
+   "doc_update_added": [],
+   "datred": "20220614",
+   "editions_total": 2,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 2,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 2
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2022-06-20T10:35:05",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-15T03:50:08+00:00",
+  "snapshot_only": false
+ }
+}

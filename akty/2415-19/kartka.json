@@ -1,0 +1,336 @@
+{
+ "nreg": "2415-19",
+ "nazva": "Про ефективне управління майновими правами правовласників у сфері авторського права і (або) суміжних прав",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/2415-19",
+ "perevireno": "2026-12-14T16:50:49+00:00",
+ "redaktsii": [
+  {
+   "ed": "20180515",
+   "data": "15.05.2018",
+   "umovna": false,
+   "data_na_saiti": "15.05.2018",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "1c91a019866e7411188e4a4d4ce60cc0a5f8549cfcf7c8e7e05b7ec2f033b5f9",
+   "document_date": "20180515",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20200716",
+   "data": "16.07.2020",
+   "umovna": false,
+   "data_na_saiti": "16.07.2020",
+   "opys": "Редакція, підстава - 692-20",
+   "podid": "0",
+   "pidstava": [
+    "692-20"
+   ],
+   "pidstava_nreg": [
+    "692-20"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "8b082f5675e23111be59b9ca8b0d2770f772c8eaf8c384442b3ec8cedbfdde1e",
+   "document_date": "20200716",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20201014",
+   "data": "14.10.2020",
+   "umovna": false,
+   "data_na_saiti": "14.10.2020",
+   "opys": "Редакція, підстава - 703-20",
+   "podid": "0",
+   "pidstava": [
+    "703-20"
+   ],
+   "pidstava_nreg": [
+    "703-20"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "898bfc825f39c018c4391d4f8bfaf7f370f4165633620d13a3dbc245316f9343",
+   "document_date": "20201014",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20201129",
+   "data": "29.11.2020",
+   "umovna": false,
+   "data_na_saiti": "29.11.2020",
+   "opys": "Редакція, підстава - 943-20",
+   "podid": "0",
+   "pidstava": [
+    "943-20"
+   ],
+   "pidstava_nreg": [
+    "943-20"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "3821e9d9b86ded33729ecf68982f8f1f99d1ec34f6c513e51de617c038bc861f",
+   "document_date": "20201129",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20220213",
+   "data": "13.02.2022",
+   "umovna": false,
+   "data_na_saiti": "13.02.2022",
+   "opys": "Редакція, підстава - 1960-20",
+   "podid": "0",
+   "pidstava": [
+    "1960-20"
+   ],
+   "pidstava_nreg": [
+    "1960-20"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "13df552ae7b3ca5b69de560871ce4e5c2c3a0fc93498dd2fa1e9ed49290de5d5",
+   "document_date": "20220213",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20221007",
+   "data": "07.10.2022",
+   "umovna": false,
+   "data_na_saiti": "07.10.2022",
+   "opys": "Редакція, підстава - 2310-20",
+   "podid": "0",
+   "pidstava": [
+    "2310-20"
+   ],
+   "pidstava_nreg": [
+    "2310-20"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "55594339d67a8691a3f266c9afd5b122ee71428bc9429747b815cb9e1f49a7e0",
+   "document_date": "20221007",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20230101",
+   "data": "01.01.2023",
+   "umovna": false,
+   "data_na_saiti": "01.01.2023",
+   "opys": "Редакція, підстава - 2811-20",
+   "podid": "0",
+   "pidstava": [
+    "2811-20"
+   ],
+   "pidstava_nreg": [
+    "2811-20"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "450e036ce8affe1929de7766f4aabf71bc693dede58f1ae06c06c9ac0414fe21",
+   "document_date": "20230101",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20230331",
+   "data": "31.03.2023",
+   "umovna": false,
+   "data_na_saiti": "31.03.2023",
+   "opys": "Редакція, підстава - 2849-20",
+   "podid": "0",
+   "pidstava": [
+    "2849-20"
+   ],
+   "pidstava_nreg": [
+    "2849-20"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "476d25704c5f8b4be96396a06b3014c63cd4e6313974b581d4a57a3d0fda3cd1",
+   "document_date": "20230331",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20230415",
+   "data": "15.04.2023",
+   "umovna": false,
+   "data_na_saiti": "15.04.2023",
+   "opys": "Редакція, підстава - 2974-20",
+   "podid": "0",
+   "pidstava": [
+    "2974-20"
+   ],
+   "pidstava_nreg": [
+    "2974-20"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "21b90f7d72aed605460054769911bf8c12773c14aff9d2e794803f487d6595ca",
+   "document_date": "20230415",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20241115",
+   "data": "15.11.2024",
+   "umovna": false,
+   "data_na_saiti": "15.11.2024",
+   "opys": "Редакція, підстава - 4017-20",
+   "podid": "0",
+   "pidstava": [
+    "4017-20"
+   ],
+   "pidstava_nreg": [
+    "4017-20"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "490f946ea7d0b8350b3c531705e469b37d7dd6cc8c58446f81ce20c7afd3df88",
+   "document_date": "20241115",
+   "text_source": "txt-api+html-api",
+   "api_text_fix": {
+    "checked_at": "2026-12-14T06:17:50+00:00",
+    "txt_sha256": "3f4f13515ff1acffa7b163e6ea02d48cf4515809ed4d4a2bd0f6308d41f54ffd",
+    "dzherelo": "https://data.rada.gov.ua/laws/show/2415-19/ed20241115.htm",
+    "osnova": "txt",
+    "vidnovleno_indeksiv": 10
+   }
+  },
+  {
+   "ed": "20270324",
+   "data": "24.03.2027",
+   "umovna": false,
+   "data_na_saiti": "24.03.2027",
+   "opys": "Редакція, підстава - 4888-20",
+   "podid": "0",
+   "pidstava": [
+    "4888-20"
+   ],
+   "pidstava_nreg": [
+    "4888-20"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "b5126f74e86a481e76fadfca61c59134c162118acbb47e8503413d8bf873047d",
+   "document_date": "20270324",
+   "text_source": "txt-api"
+  }
+ ],
+ "podii": [
+  {
+   "data": "15.05.2018",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "22.07.2018",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20241115",
+  "edcnt": 11,
+  "orgdat": "20180515",
+  "orgnum": "2415-VIII",
+  "poddat": "20241115",
+  "status_id": "5",
+  "pidstava_nreg": [
+   "4017-20"
+  ],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 11 з edcnt=11",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 11,
+   "json_valid_dates": 11,
+   "doc_update_added": [],
+   "datred": "20241115",
+   "editions_total": 11,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 11,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 11
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2026-07-03T15:40:08",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-14T16:50:49+00:00",
+  "snapshot_only": false
+ }
+}

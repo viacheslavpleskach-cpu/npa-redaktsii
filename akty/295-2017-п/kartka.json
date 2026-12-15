@@ -1,0 +1,134 @@
+{
+ "nreg": "295-2017-п",
+ "nazva": "Деякі питання реалізації статті 259 Кодексу законів про працю України та статті 34 Закону України “Про місцеве самоврядування в Україні”",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/295-2017-п",
+ "perevireno": "2026-12-15T03:47:16+00:00",
+ "redaktsii": [
+  {
+   "ed": "20170426",
+   "data": "26.04.2017",
+   "umovna": false,
+   "data_na_saiti": "26.04.2017",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "20b56e5129bf6278fb7a86c353874cb39f4e1b1e6dd6688f540d2ded9705c103",
+   "document_date": "20170426",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20190514",
+   "data": "14.05.2019",
+   "umovna": false,
+   "data_na_saiti": "14.05.2019",
+   "opys": "Ухвалення судового рішення, підстава - v8917805-19",
+   "podid": "35",
+   "pidstava": [
+    "v8917805-19"
+   ],
+   "pidstava_nreg": [
+    "v8917805-19"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "7a8cfdab288eb6a3848501d0a62607aa22edcce34989b1501a36fc8143472502",
+   "document_date": "20190514",
+   "text_source": "txt-api+html-api",
+   "api_text_fix": {
+    "checked_at": "2026-12-14T18:48:25+00:00",
+    "txt_sha256": "5cdb7d50001392cb9e91c600037d8c1044e00c60fdec0edf497303b1eb788db5",
+    "dzherelo": "https://data.rada.gov.ua/laws/show/295-2017-%D0%BF/ed20190514.htm",
+    "osnova": "txt",
+    "vidnovleno_indeksiv": 15
+   }
+  }
+ ],
+ "podii": [
+  {
+   "data": "26.04.2017",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "16.05.2017",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "14.05.2019",
+   "opys": "Ухвалення судового рішення, підстава - v8917805-19",
+   "podid": "35",
+   "pidstava": [
+    "v8917805-19"
+   ],
+   "pidstava_nreg": [
+    "v8917805-19"
+   ],
+   "basis_unresolved": [
+    "v8917805-19"
+   ]
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20190514",
+  "edcnt": 2,
+  "orgdat": "20170426",
+  "orgnum": "295",
+  "poddat": "20190514",
+  "status_id": "5",
+  "pidstava_nreg": [
+   "v8917805-19"
+  ],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 2 з edcnt=2",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 2,
+   "json_valid_dates": 2,
+   "doc_update_added": [],
+   "datred": "20190514",
+   "editions_total": 2,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 2,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 2
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2019-05-31T16:35:06",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-15T03:47:16+00:00",
+  "snapshot_only": false
+ }
+}

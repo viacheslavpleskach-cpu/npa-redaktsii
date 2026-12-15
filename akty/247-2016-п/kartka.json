@@ -1,0 +1,87 @@
+{
+ "nreg": "247-2016-п",
+ "nazva": "Деякі питання територіальних органів Державної фіскальної служби",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/247-2016-п",
+ "perevireno": "2026-12-14T18:26:34+00:00",
+ "redaktsii": [
+  {
+   "ed": "20160330",
+   "data": "30.03.2016",
+   "umovna": false,
+   "data_na_saiti": "30.03.2016",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "b564e4f5646ef9f1038511fd73f4c5e087e6a69b1531d10b0cf41a192edac2f6",
+   "document_date": "20160330",
+   "text_source": "txt-api"
+  }
+ ],
+ "podii": [
+  {
+   "data": "30.03.2016",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "06.04.2016",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20160330",
+  "edcnt": 1,
+  "orgdat": "20160330",
+  "orgnum": "247",
+  "poddat": "20160330",
+  "status_id": "5",
+  "pidstava_nreg": [],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 1 з edcnt=1",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 1,
+   "json_valid_dates": 1,
+   "doc_update_added": [],
+   "datred": "20160330",
+   "editions_total": 1,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 1,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 1
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2016-04-08T13:00:04",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-14T18:26:34+00:00",
+  "snapshot_only": false
+ }
+}

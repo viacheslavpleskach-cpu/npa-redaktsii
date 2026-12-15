@@ -1,0 +1,87 @@
+{
+ "nreg": "239-2017-п",
+ "nazva": "Про внесення змін та визнання такими, що втратили чинність, деяких постанов Кабінету Міністрів України",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/239-2017-п",
+ "perevireno": "2026-12-14T18:23:18+00:00",
+ "redaktsii": [
+  {
+   "ed": "20170310",
+   "data": "10.03.2017",
+   "umovna": false,
+   "data_na_saiti": "10.03.2017",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "3e5f10a9f491a69717c40fec45fa689efc0a96047352dc301d7df90a3f556709",
+   "document_date": "20170310",
+   "text_source": "txt-api"
+  }
+ ],
+ "podii": [
+  {
+   "data": "10.03.2017",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "15.04.2017",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20170310",
+  "edcnt": 1,
+  "orgdat": "20170310",
+  "orgnum": "239",
+  "poddat": "20170310",
+  "status_id": "5",
+  "pidstava_nreg": [],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 1 з edcnt=1",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 1,
+   "json_valid_dates": 1,
+   "doc_update_added": [],
+   "datred": "20170310",
+   "editions_total": 1,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 1,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 1
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2017-04-26T17:25:04",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-14T18:23:18+00:00",
+  "snapshot_only": false
+ }
+}

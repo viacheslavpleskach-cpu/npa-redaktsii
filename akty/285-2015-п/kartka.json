@@ -1,0 +1,137 @@
+{
+ "nreg": "285-2015-п",
+ "nazva": "Про компенсаційні виплати особам, які постраждали внаслідок Чорнобильської катастрофи, та визнання такими, що втратили чинність, деяких постанов Кабінету Міністрів України",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/285-2015-п",
+ "perevireno": "2026-12-15T03:42:50+00:00",
+ "redaktsii": [
+  {
+   "ed": "20150514",
+   "data": "14.05.2015",
+   "umovna": false,
+   "data_na_saiti": "14.05.2015",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "b340e6881821cf3b2659eb8406e3de6272ebb531bf7c8563d4c97c7b4c02e538",
+   "document_date": "20150514",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20161102",
+   "data": "02.11.2016",
+   "umovna": false,
+   "data_na_saiti": "02.11.2016",
+   "opys": "Редакція, підстава - 759-2016-п",
+   "podid": "0",
+   "pidstava": [
+    "759-2016-п"
+   ],
+   "pidstava_nreg": [
+    "759-2016-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "4a30ad0970122cb3ffd231ffc86e08ac2fdc1b7be3871a463630488bea634b2f",
+   "document_date": "20161102",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20190816",
+   "data": "16.08.2019",
+   "umovna": false,
+   "data_na_saiti": "16.08.2019",
+   "opys": "Редакція, підстава - 718-2019-п",
+   "podid": "0",
+   "pidstava": [
+    "718-2019-п"
+   ],
+   "pidstava_nreg": [
+    "718-2019-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "d67c6bf91204b7e55cfc5161f7face6af0cb342e45093d88cdf3dc0e7287e59f",
+   "document_date": "20190816",
+   "text_source": "txt-api"
+  }
+ ],
+ "podii": [
+  {
+   "data": "14.05.2015",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "22.05.2015",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20190816",
+  "edcnt": 3,
+  "orgdat": "20150514",
+  "orgnum": "285",
+  "poddat": "20190816",
+  "status_id": "5",
+  "pidstava_nreg": [
+   "718-2019-п"
+  ],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 3 з edcnt=3",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 3,
+   "json_valid_dates": 3,
+   "doc_update_added": [],
+   "datred": "20190816",
+   "editions_total": 3,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 3,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 3
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2019-08-21T12:40:09",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-15T03:42:50+00:00",
+  "snapshot_only": false
+ }
+}

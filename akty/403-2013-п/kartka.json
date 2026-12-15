@@ -1,0 +1,137 @@
+{
+ "nreg": "403-2013-п",
+ "nazva": "Про затвердження Порядку визначення середньоринкової вартості легкових автомобілів, мотоциклів, мопедів",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/403-2013-п",
+ "perevireno": "2026-12-15T03:48:35+00:00",
+ "redaktsii": [
+  {
+   "ed": "20130410",
+   "data": "10.04.2013",
+   "umovna": false,
+   "data_na_saiti": "10.04.2013",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "d5336bf3b563dfc634d01444af697e34e5312fbe9aa61dbb0ac2971163d031d1",
+   "document_date": "20130410",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20160219",
+   "data": "19.02.2016",
+   "umovna": false,
+   "data_na_saiti": "19.02.2016",
+   "opys": "Редакція, підстава - 66-2016-п",
+   "podid": "0",
+   "pidstava": [
+    "66-2016-п"
+   ],
+   "pidstava_nreg": [
+    "66-2016-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "da540c5769c4086ea7be5ac276e8c0b01b8497e6825205fd73ef6f71577287d6",
+   "document_date": "20160219",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20191114",
+   "data": "14.11.2019",
+   "umovna": false,
+   "data_na_saiti": "14.11.2019",
+   "opys": "Редакція, підстава - 916-2019-п",
+   "podid": "0",
+   "pidstava": [
+    "916-2019-п"
+   ],
+   "pidstava_nreg": [
+    "916-2019-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "18f2a1e69141a986e3ba29a5cb2505281a873090e014bfc5104246a2c988ef83",
+   "document_date": "20191114",
+   "text_source": "txt-api"
+  }
+ ],
+ "podii": [
+  {
+   "data": "10.04.2013",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "11.06.2013",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20191114",
+  "edcnt": 3,
+  "orgdat": "20130410",
+  "orgnum": "403",
+  "poddat": "20191114",
+  "status_id": "5",
+  "pidstava_nreg": [
+   "916-2019-п"
+  ],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 3 з edcnt=3",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 3,
+   "json_valid_dates": 3,
+   "doc_update_added": [],
+   "datred": "20191114",
+   "editions_total": 3,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 3,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 3
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2019-11-26T12:55:06",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-15T03:48:35+00:00",
+  "snapshot_only": false
+ }
+}

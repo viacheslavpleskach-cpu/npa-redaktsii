@@ -1,0 +1,127 @@
+{
+ "nreg": "209-2025-п",
+ "nazva": "Про індексацію пенсійних і страхових виплат та додаткові заходи щодо підвищення рівня соціального захисту найбільш вразливих верств населення у 2025 році",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/209-2025-п",
+ "perevireno": "2026-12-15T03:44:47+00:00",
+ "redaktsii": [
+  {
+   "ed": "20250225",
+   "data": "25.02.2025",
+   "umovna": false,
+   "data_na_saiti": "25.02.2025",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "536899ea43d1c9fbf5f5f91fa7b4eeb6022b44f00db22fc11040ae771f4c9c00",
+   "document_date": "20250225",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20260210",
+   "data": "10.02.2026",
+   "umovna": false,
+   "data_na_saiti": "10.02.2026",
+   "opys": "Ухвалення судового рішення, підстава - v4123805-26",
+   "podid": "35",
+   "pidstava": [
+    "v4123805-26"
+   ],
+   "pidstava_nreg": [
+    "v4123805-26"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "d8a604eeb73e8afd6d5687df6b8ee04ea404432aa6a3429cb07d7baff1970e70",
+   "document_date": "20260210",
+   "text_source": "txt-api"
+  }
+ ],
+ "podii": [
+  {
+   "data": "25.02.2025",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "01.03.2025",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "10.02.2026",
+   "opys": "Ухвалення судового рішення, підстава - v4123805-26",
+   "podid": "35",
+   "pidstava": [
+    "v4123805-26"
+   ],
+   "pidstava_nreg": [
+    "v4123805-26"
+   ],
+   "basis_unresolved": [
+    "v4123805-26"
+   ]
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20260210",
+  "edcnt": 2,
+  "orgdat": "20250225",
+  "orgnum": "209",
+  "poddat": "20260210",
+  "status_id": "5",
+  "pidstava_nreg": [
+   "v4123805-26"
+  ],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 2 з edcnt=2",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 2,
+   "json_valid_dates": 2,
+   "doc_update_added": [],
+   "datred": "20260210",
+   "editions_total": 2,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 2,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 2
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2026-07-10T15:55:06",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-15T03:44:47+00:00",
+  "snapshot_only": false
+ }
+}

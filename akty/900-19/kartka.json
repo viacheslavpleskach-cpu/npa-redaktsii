@@ -1,0 +1,87 @@
+{
+ "nreg": "900-19",
+ "nazva": "Про внесення змін до деяких законів України щодо забезпечення гарантій соціального захисту колишніх працівників органів внутрішніх справ України та членів їхніх сімей",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/900-19",
+ "perevireno": "2026-12-14T07:04:00+00:00",
+ "redaktsii": [
+  {
+   "ed": "20151223",
+   "data": "23.12.2015",
+   "umovna": false,
+   "data_na_saiti": "23.12.2015",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "431b87bba801577ace889d5783fa648055919f05633785b54eb2af025a100cdb",
+   "document_date": "20151223",
+   "text_source": "txt-api"
+  }
+ ],
+ "podii": [
+  {
+   "data": "23.12.2015",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "29.12.2015",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20151223",
+  "edcnt": 1,
+  "orgdat": "20151223",
+  "orgnum": "900-VIII",
+  "poddat": "20151223",
+  "status_id": "5",
+  "pidstava_nreg": [],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 1 з edcnt=1",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 1,
+   "json_valid_dates": 1,
+   "doc_update_added": [],
+   "datred": "20151223",
+   "editions_total": 1,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 1,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 1
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2016-01-19T09:55:05",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-14T07:04:00+00:00",
+  "snapshot_only": false
+ }
+}

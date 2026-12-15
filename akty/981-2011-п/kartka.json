@@ -1,0 +1,129 @@
+{
+ "nreg": "981-2011-п",
+ "nazva": "Про утворення територіальних органів Державної податкової служби",
+ "stan": "Втратив чинність",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/981-2011-п",
+ "perevireno": "2026-12-15T04:51:06+00:00",
+ "redaktsii": [
+  {
+   "ed": "20110921",
+   "data": "21.09.2011",
+   "umovna": false,
+   "data_na_saiti": "21.09.2011",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "bdfa3528d2c096915c4f5ca79dd1d21412005da12aaa57cfa348fcdb9d7e55c2",
+   "document_date": "20110921",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20140812",
+   "data": "12.08.2014",
+   "umovna": false,
+   "data_na_saiti": "12.08.2014",
+   "opys": "Втрата чинності, підстава - 311-2014-п",
+   "podid": "3",
+   "pidstava": [
+    "311-2014-п"
+   ],
+   "pidstava_nreg": [
+    "311-2014-п"
+   ],
+   "basis_unresolved": [
+    "311-2014-п"
+   ],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "d09c86c86400f774e633c10627d05ee91eccf02cba2fb657c922e9c4724e41cd",
+   "document_date": "20140812",
+   "text_source": "txt-api"
+  }
+ ],
+ "podii": [
+  {
+   "data": "21.09.2011",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "24.09.2011",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "12.08.2014",
+   "opys": "Втрата чинності, підстава - 311-2014-п",
+   "podid": "3",
+   "pidstava": [
+    "311-2014-п"
+   ],
+   "pidstava_nreg": [
+    "311-2014-п"
+   ],
+   "basis_unresolved": [
+    "311-2014-п"
+   ]
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20140812",
+  "edcnt": 2,
+  "orgdat": "20110921",
+  "orgnum": "981",
+  "poddat": "20140812",
+  "status_id": "1",
+  "pidstava_nreg": [
+   "311-2014-п"
+  ],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 2 з edcnt=2",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 2,
+   "json_valid_dates": 2,
+   "doc_update_added": [],
+   "datred": "20140812",
+   "editions_total": 2,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 2,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 2
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2014-08-12T17:50:04",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-15T04:51:06+00:00",
+  "snapshot_only": false
+ }
+}

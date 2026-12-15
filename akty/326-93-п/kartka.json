@@ -1,0 +1,105 @@
+{
+ "nreg": "326-93-п",
+ "nazva": "Про Концепцію побудови національної статистики України та Державну програму переходу на міжнародну систему обліку і статистики",
+ "stan": "",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/326-93-п",
+ "perevireno": "2026-12-15T03:47:57+00:00",
+ "redaktsii": [
+  {
+   "ed": "19930504",
+   "data": "04.05.1993",
+   "umovna": false,
+   "data_na_saiti": "04.05.1993",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "59fd1a0bf797bc9997b2b0e6c9f04323966f42c638e1e5f67316cbc21627963f",
+   "document_date": "19930504",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "19950608",
+   "data": "08.06.1995",
+   "umovna": false,
+   "data_na_saiti": "08.06.1995",
+   "opys": "Редакція, підстава - 403-95-п",
+   "podid": "0",
+   "pidstava": [
+    "403-95-п"
+   ],
+   "pidstava_nreg": [
+    "403-95-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "bf854f98ecad7d0ba55ca7ca13bcf2a718b3692f5810062c0700eb4c30249b69",
+   "document_date": "19950608",
+   "text_source": "txt-api"
+  }
+ ],
+ "podii": [
+  {
+   "data": "04.05.1993",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "19950608",
+  "edcnt": 2,
+  "orgdat": "19930504",
+  "orgnum": "326",
+  "poddat": "19950608",
+  "status_id": "0",
+  "pidstava_nreg": [
+   "403-95-п"
+  ],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 2 з edcnt=2",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 2,
+   "json_valid_dates": 2,
+   "doc_update_added": [],
+   "datred": "19950608",
+   "editions_total": 2,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 2,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 2
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2010-07-10T20:56:17",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-15T03:47:57+00:00",
+  "snapshot_only": false
+ }
+}
