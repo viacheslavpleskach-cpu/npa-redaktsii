@@ -1,0 +1,87 @@
+{
+ "nreg": "289-2019-п",
+ "nazva": "Про грошове забезпечення співробітників Служби судової охорони",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/289-2019-п",
+ "perevireno": "2026-12-15T04:18:28+00:00",
+ "redaktsii": [
+  {
+   "ed": "20190403",
+   "data": "03.04.2019",
+   "umovna": false,
+   "data_na_saiti": "03.04.2019",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "cda12faa3bf7867d33a56d532c1e4debe42d180fcfd43fcc3a1b45486fe1d4bf",
+   "document_date": "20190403",
+   "text_source": "txt-api"
+  }
+ ],
+ "podii": [
+  {
+   "data": "03.04.2019",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "06.04.2019",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20190403",
+  "edcnt": 1,
+  "orgdat": "20190403",
+  "orgnum": "289",
+  "poddat": "20190403",
+  "status_id": "5",
+  "pidstava_nreg": [],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 1 з edcnt=1",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 1,
+   "json_valid_dates": 1,
+   "doc_update_added": [],
+   "datred": "20190403",
+   "editions_total": 1,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 1,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 1
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2019-04-09T17:40:08",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-15T04:18:28+00:00",
+  "snapshot_only": false
+ }
+}

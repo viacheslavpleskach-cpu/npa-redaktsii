@@ -1,0 +1,216 @@
+{
+ "nreg": "1150-20",
+ "nazva": "Про Бюро економічної безпеки України",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/1150-20",
+ "perevireno": "2026-12-15T03:40:40+00:00",
+ "redaktsii": [
+  {
+   "ed": "20210128",
+   "data": "28.01.2021",
+   "umovna": false,
+   "data_na_saiti": "28.01.2021",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "4fd74dd14e84ad63e2b989780c193bd8230c1fd7e71c78f2a30b1d57f113e479",
+   "document_date": "20210128",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20211009",
+   "data": "09.10.2021",
+   "umovna": false,
+   "data_na_saiti": "09.10.2021",
+   "opys": "Редакція, підстава - 1774-20",
+   "podid": "0",
+   "pidstava": [
+    "1774-20"
+   ],
+   "pidstava_nreg": [
+    "1774-20"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "ded3e1ff474ac1ffa51f1317d636d244cb4f24bf071c06fc59645c37b95c0304",
+   "document_date": "20211009",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20220101",
+   "data": "01.01.2022",
+   "umovna": false,
+   "data_na_saiti": "01.01.2022",
+   "opys": "Редакція, підстава - 1089-20",
+   "podid": "0",
+   "pidstava": [
+    "1089-20"
+   ],
+   "pidstava_nreg": [
+    "1089-20"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "96ec423d59ef4daff8d9026027a5fe2f4138ea91beffa0896faf77f4198b4148",
+   "document_date": "20220101",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20230331",
+   "data": "31.03.2023",
+   "umovna": false,
+   "data_na_saiti": "31.03.2023",
+   "opys": "Редакція, підстава - 2849-20",
+   "podid": "0",
+   "pidstava": [
+    "2849-20"
+   ],
+   "pidstava_nreg": [
+    "2849-20"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "3f457318a8d2971e93b1961e460d5485255c4c6b065396922794ab2078b9d127",
+   "document_date": "20230331",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20240101",
+   "data": "01.01.2024",
+   "umovna": false,
+   "data_na_saiti": "01.01.2024",
+   "opys": "Редакція, підстава - 1909-20",
+   "podid": "0",
+   "pidstava": [
+    "1909-20"
+   ],
+   "pidstava_nreg": [
+    "1909-20"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "8321b42d14e6fd74478deddb0811c9ef18807dc3feb8cc4647384f2f001fc466",
+   "document_date": "20240101",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20240630",
+   "data": "30.06.2024",
+   "umovna": false,
+   "data_na_saiti": "30.06.2024",
+   "opys": "Редакція, підстава - 3840-20",
+   "podid": "0",
+   "pidstava": [
+    "3840-20"
+   ],
+   "pidstava_nreg": [
+    "3840-20"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "421f23639cdf590e6d67c8b2096a6d33743f02f04a76acc0aaac85697d7a5125",
+   "document_date": "20240630",
+   "text_source": "txt-api+html-api",
+   "api_text_fix": {
+    "checked_at": "2026-12-14T08:03:36+00:00",
+    "txt_sha256": "75a58fbf117f45b9fe481caf0b3e21b8f20d064f2c750e993f5d2196166248e9",
+    "dzherelo": "https://data.rada.gov.ua/laws/show/1150-20/ed20240630.htm",
+    "osnova": "txt",
+    "vidnovleno_indeksiv": 13
+   }
+  }
+ ],
+ "podii": [
+  {
+   "data": "28.01.2021",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "25.03.2021",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20240630",
+  "edcnt": 6,
+  "orgdat": "20210128",
+  "orgnum": "1150-IX",
+  "poddat": "20240630",
+  "status_id": "5",
+  "pidstava_nreg": [
+   "3840-20"
+  ],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 6 з edcnt=6",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 6,
+   "json_valid_dates": 6,
+   "doc_update_added": [],
+   "datred": "20240630",
+   "editions_total": 6,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 6,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 6
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2026-05-11T10:55:05",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-15T03:40:40+00:00",
+  "snapshot_only": false
+ }
+}

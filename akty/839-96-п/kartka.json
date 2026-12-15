@@ -1,0 +1,129 @@
+{
+ "nreg": "839-96-п",
+ "nazva": "Про додаткові заходи щодо соціального захисту населення в умовах реформування системи платежів за житлово-комунальні послуги",
+ "stan": "",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/839-96-п",
+ "perevireno": "2026-12-15T09:04:59+00:00",
+ "redaktsii": [
+  {
+   "ed": "19960726",
+   "data": "26.07.1996",
+   "umovna": false,
+   "data_na_saiti": "26.07.1996",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "0c348b195819a2bc6ebe5f26ca29a5a4fe2e776fc9f627cfb6ad79a69ee70483",
+   "document_date": "19960726",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "19980507",
+   "data": "07.05.1998",
+   "umovna": false,
+   "data_na_saiti": "07.05.1998",
+   "opys": "Редакція, підстава - 626-98-п",
+   "podid": "0",
+   "pidstava": [
+    "626-98-п"
+   ],
+   "pidstava_nreg": [
+    "626-98-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "110166dd38c8952cd1060ede894aed7b464180df4ffbbe99e226252e5e8857b8",
+   "document_date": "19980507",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "19980825",
+   "data": "25.08.1998",
+   "umovna": false,
+   "data_na_saiti": "25.08.1998",
+   "opys": "Редакція, підстава - 1336-98-п",
+   "podid": "0",
+   "pidstava": [
+    "1336-98-п"
+   ],
+   "pidstava_nreg": [
+    "1336-98-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "33db771b39652228ea936ba7c0e84f3ebd1691cdb1c4d981e25b14b4306d25c6",
+   "document_date": "19980825",
+   "text_source": "txt-api"
+  }
+ ],
+ "podii": [
+  {
+   "data": "26.07.1996",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "19980825",
+  "edcnt": 3,
+  "orgdat": "19960726",
+  "orgnum": "839",
+  "poddat": "19980825",
+  "status_id": "0",
+  "pidstava_nreg": [
+   "1336-98-п"
+  ],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 3 з edcnt=3",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 3,
+   "json_valid_dates": 3,
+   "doc_update_added": [],
+   "datred": "19980825",
+   "editions_total": 3,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 3,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 3
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2010-07-10T20:57:22",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-15T09:04:59+00:00",
+  "snapshot_only": false
+ }
+}

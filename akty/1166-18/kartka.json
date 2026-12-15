@@ -1,0 +1,409 @@
+{
+ "nreg": "1166-18",
+ "nazva": "Про запобігання фінансової катастрофи та створення передумов для економічного зростання в Україні",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/1166-18",
+ "perevireno": "2026-12-15T03:40:24+00:00",
+ "redaktsii": [
+  {
+   "ed": "20140327",
+   "data": "27.03.2014",
+   "umovna": false,
+   "data_na_saiti": "27.03.2014",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "e6ede1734d3f79796331e0240b932751856cf0079c11cc43b62a2bdbf2b6cecd",
+   "document_date": "20140327",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20140419",
+   "data": "19.04.2014",
+   "umovna": false,
+   "data_na_saiti": "19.04.2014",
+   "opys": "Редакція, підстава - 1200-18",
+   "podid": "0",
+   "pidstava": [
+    "1200-18"
+   ],
+   "pidstava_nreg": [
+    "1200-18"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "d3a91d25d57fae32b8abb8d4d6b79022183284085264389b05c39b67372c37f5",
+   "document_date": "20140419",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20140802",
+   "data": "02.08.2014",
+   "umovna": false,
+   "data_na_saiti": "02.08.2014",
+   "opys": "Редакція, підстава - 1200-18",
+   "podid": "0",
+   "pidstava": [
+    "1200-18"
+   ],
+   "pidstava_nreg": [
+    "1200-18"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "6e311226ecfc9d93f610a1c2600e38aac762c4b2f99eb26c936de88b9c531949",
+   "document_date": "20140802",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20150101",
+   "data": "01.01.2015",
+   "umovna": false,
+   "data_na_saiti": "01.01.2015",
+   "opys": "Редакція, підстава - 77-VIII",
+   "podid": "0",
+   "pidstava": [
+    "77-VIII"
+   ],
+   "pidstava_nreg": [
+    "77-19"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "034f5bce0be400121f3fda238a7cf4914afd71560b1e4b04ac6b044642d16460",
+   "document_date": "20150101",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20150715",
+   "data": "15.07.2015",
+   "umovna": false,
+   "data_na_saiti": "15.07.2015",
+   "opys": "Редакція, підстава - 1697-VII",
+   "podid": "0",
+   "pidstava": [
+    "1697-VII"
+   ],
+   "pidstava_nreg": [
+    "1697-18"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "8f938760c337813f36281cde9d948d805aaa5b142b96cd98f68c6432fce0e7fd",
+   "document_date": "20150715",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20151107",
+   "data": "07.11.2015",
+   "umovna": false,
+   "data_na_saiti": "07.11.2015",
+   "opys": "Редакція, підстава - 580-19",
+   "podid": "0",
+   "pidstava": [
+    "580-19"
+   ],
+   "pidstava_nreg": [
+    "580-19"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "140df826f94c51f98f320548f9e7c2509659b9f67b970d0c9e19d4137c70bcab",
+   "document_date": "20151107",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20160501",
+   "data": "01.05.2016",
+   "umovna": false,
+   "data_na_saiti": "01.05.2016",
+   "opys": "Редакція, підстава - 889-19",
+   "podid": "0",
+   "pidstava": [
+    "889-19"
+   ],
+   "pidstava_nreg": [
+    "889-19"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "e3f42b29c2e5b06e56ba03078e2ec3f2872105c6db89214bdf96283267e88387",
+   "document_date": "20160501",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20170928",
+   "data": "28.09.2017",
+   "umovna": false,
+   "data_na_saiti": "28.09.2017",
+   "opys": "Редакція, підстава - 2145-19",
+   "podid": "0",
+   "pidstava": [
+    "2145-19"
+   ],
+   "pidstava_nreg": [
+    "2145-19"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "cae5dff1502ebe8dbb4656aa0d46ce1e9920c91e5f7d347614501f3690ea2926",
+   "document_date": "20170928",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20171011",
+   "data": "11.10.2017",
+   "umovna": false,
+   "data_na_saiti": "11.10.2017",
+   "opys": "Редакція, підстава - 2148-19",
+   "podid": "0",
+   "pidstava": [
+    "2148-19"
+   ],
+   "pidstava_nreg": [
+    "2148-19"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "e58421254c40de88100747dd99851c11a11ced40b18d01c864815c0cbedc4d49",
+   "document_date": "20171011",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20181219",
+   "data": "19.12.2018",
+   "umovna": false,
+   "data_na_saiti": "19.12.2018",
+   "opys": "Редакція, підстава - 2449-19",
+   "podid": "0",
+   "pidstava": [
+    "2449-19"
+   ],
+   "pidstava_nreg": [
+    "2449-19"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "b591649e1d2de469805e29c0521d960713092de7984188c56b1ae033ac02a5ca",
+   "document_date": "20181219",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20200415",
+   "data": "15.04.2020",
+   "umovna": false,
+   "data_na_saiti": "15.04.2020",
+   "opys": "Визнання неконституційними окремих положень, підстава - va02p710-20",
+   "podid": "26",
+   "pidstava": [
+    "va02p710-20"
+   ],
+   "pidstava_nreg": [
+    "va02p710-20"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "eb7ebbdb8137e07f428fdf823f183e3286e40f3e9f204be5e166bb339bce562f",
+   "document_date": "20200415",
+   "text_source": "txt-api+html-api",
+   "api_text_fix": {
+    "checked_at": "2026-12-14T07:57:20+00:00",
+    "txt_sha256": "4db9b6af32c32871d6d81b123ca2e6513fd176eea8f30ce67e2ba53d684edcc7",
+    "dzherelo": "https://data.rada.gov.ua/laws/show/1166-18/ed20200415.htm",
+    "osnova": "html",
+    "vidnovleno_indeksiv": 33
+   }
+  },
+  {
+   "ed": "20280117",
+   "data": "17.01.2028",
+   "umovna": false,
+   "data_na_saiti": "17.01.2028",
+   "opys": "Редакція, підстава - 4147-20",
+   "podid": "0",
+   "pidstava": [
+    "4147-20"
+   ],
+   "pidstava_nreg": [
+    "4147-20"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "16de3dde23f9501c66f3e59a1646a8af8c118418f185dc462eabe2fbfb2a3331",
+   "document_date": "20280117",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "30000101",
+   "data": null,
+   "umovna": true,
+   "data_na_saiti": "через 6 місяців з дня припинення або скасування воєнного стану в Україні",
+   "opys": "Редакція, підстава - 3077-20",
+   "podid": "0",
+   "pidstava": [
+    "3077-20"
+   ],
+   "pidstava_nreg": [
+    "3077-20"
+   ],
+   "basis_unresolved": [],
+   "comment": "через 6 місяців з дня припинення або скасування воєнного стану в Україні",
+   "tekst": false,
+   "text_status": "missing",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false
+  }
+ ],
+ "podii": [
+  {
+   "data": "27.03.2014",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "01.04.2014",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "07.11.2018",
+   "opys": "Визнання конституційними окремих положень, підстава - v009p710-18",
+   "podid": "25",
+   "pidstava": [
+    "v009p710-18"
+   ],
+   "pidstava_nreg": [
+    "v009p710-18"
+   ],
+   "basis_unresolved": [
+    "v009p710-18"
+   ]
+  },
+  {
+   "data": "15.04.2020",
+   "opys": "Визнання неконституційними окремих положень, підстава - va02p710-20",
+   "podid": "26",
+   "pidstava": [
+    "va02p710-20"
+   ],
+   "pidstava_nreg": [
+    "va02p710-20"
+   ],
+   "basis_unresolved": [
+    "va02p710-20"
+   ]
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20200415",
+  "edcnt": 13,
+  "orgdat": "20140327",
+  "orgnum": "1166-VII",
+  "poddat": "20200415",
+  "status_id": "5",
+  "pidstava_nreg": [
+   "va02p710-20"
+  ],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 13 з edcnt=13",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 13,
+   "json_valid_dates": 13,
+   "doc_update_added": [],
+   "datred": "20200415",
+   "editions_total": 13,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 12,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 12
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2025-07-21T17:05:06",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-15T03:40:24+00:00",
+  "snapshot_only": false
+ }
+}

@@ -1,0 +1,192 @@
+{
+ "nreg": "622-2016-п",
+ "nazva": "Деякі питання пенсійного забезпечення окремих категорій осіб",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/622-2016-п",
+ "perevireno": "2026-12-15T09:04:34+00:00",
+ "redaktsii": [
+  {
+   "ed": "20160914",
+   "data": "14.09.2016",
+   "umovna": false,
+   "data_na_saiti": "14.09.2016",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "938a6ab496af4515680f56470aab4ccae5feb9f19dd84f4a24f245410a26fa0c",
+   "document_date": "20160914",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20180206",
+   "data": "06.02.2018",
+   "umovna": false,
+   "data_na_saiti": "06.02.2018",
+   "opys": "Редакція, підстава - 27-2018-п",
+   "podid": "0",
+   "pidstava": [
+    "27-2018-п"
+   ],
+   "pidstava_nreg": [
+    "27-2018-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "da034d6cabcffed57cb771b63805d06646dfb2be00b7245a91df793ee77a43da",
+   "document_date": "20180206",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20200101",
+   "data": "01.01.2020",
+   "umovna": false,
+   "data_na_saiti": "01.01.2020",
+   "opys": "Редакція, підстава - 469-2019-п",
+   "podid": "0",
+   "pidstava": [
+    "469-2019-п"
+   ],
+   "pidstava_nreg": [
+    "469-2019-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "c33c12eb382950bdd2044016f4489a84c4c3c26b92af9bd43a1c5368002ce9a3",
+   "document_date": "20200101",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20240720",
+   "data": "20.07.2024",
+   "umovna": false,
+   "data_na_saiti": "20.07.2024",
+   "opys": "Редакція, підстава - 823-2024-п",
+   "podid": "0",
+   "pidstava": [
+    "823-2024-п"
+   ],
+   "pidstava_nreg": [
+    "823-2024-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "0cfe012fc9044b4a610919332ba85ec41e90cf49c95be5f0f7dee364ffd5437f",
+   "document_date": "20240720",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20260101",
+   "data": "01.01.2026",
+   "umovna": false,
+   "data_na_saiti": "01.01.2026",
+   "opys": "Редакція, підстава - 1784-2025-п",
+   "podid": "0",
+   "pidstava": [
+    "1784-2025-п"
+   ],
+   "pidstava_nreg": [
+    "1784-2025-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "620a6316602fb748e8ea787e4af06106c75b739544af82c5fb804d65d6293c38",
+   "document_date": "20260101",
+   "text_source": "txt-api+html-api",
+   "api_text_fix": {
+    "checked_at": "2026-12-15T04:15:56+00:00",
+    "txt_sha256": "f3501dcc622f98b4628406700ab7d693672c87d0b2da33dfed967a2305dce4b0",
+    "dzherelo": "https://data.rada.gov.ua/laws/show/622-2016-%D0%BF/ed20260101.htm",
+    "osnova": "txt",
+    "vidnovleno_indeksiv": 13
+   }
+  }
+ ],
+ "podii": [
+  {
+   "data": "14.09.2016",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "23.09.2016",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20260101",
+  "edcnt": 5,
+  "orgdat": "20160914",
+  "orgnum": "622",
+  "poddat": "20260101",
+  "status_id": "5",
+  "pidstava_nreg": [
+   "1784-2025-п"
+  ],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 5 з edcnt=5",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 5,
+   "json_valid_dates": 5,
+   "doc_update_added": [],
+   "datred": "20260101",
+   "editions_total": 5,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 5,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 5
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2026-01-13T17:10:06",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-15T09:04:34+00:00",
+  "snapshot_only": false
+ }
+}

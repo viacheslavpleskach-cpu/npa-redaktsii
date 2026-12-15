@@ -1,0 +1,218 @@
+{
+ "nreg": "4661-17",
+ "nazva": "Про внесення змін до Податкового кодексу України та деяких інших законів України щодо впорядкування податкового декларування",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/4661-17",
+ "perevireno": "2026-12-15T09:46:09+00:00",
+ "redaktsii": [
+  {
+   "ed": "20120424",
+   "data": "24.04.2012",
+   "umovna": false,
+   "data_na_saiti": "24.04.2012",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "84fb982dd85ca95635a929c63eea53482675b7206a4d0fcca34b6c0193f5be71",
+   "document_date": "20120424",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20140302",
+   "data": "02.03.2014",
+   "umovna": false,
+   "data_na_saiti": "02.03.2014",
+   "opys": "Редакція, підстава - 794-VII",
+   "podid": "0",
+   "pidstava": [
+    "794-VII"
+   ],
+   "pidstava_nreg": [
+    "794-18"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "b3bcfd118d3b2d8f3af0bc884eef1afcfbdb932daeb561be3f22feb78bf5770f",
+   "document_date": "20140302",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20150808",
+   "data": "08.08.2015",
+   "umovna": false,
+   "data_na_saiti": "08.08.2015",
+   "opys": "Редакція, підстава - 595-VIII",
+   "podid": "0",
+   "pidstava": [
+    "595-VIII"
+   ],
+   "pidstava_nreg": [
+    "595-19"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "6f968769e171b09e08618b80532f97a9804e1046d08c0a03e2a2e7397a37b0ff",
+   "document_date": "20150808",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20170105",
+   "data": "05.01.2017",
+   "umovna": false,
+   "data_na_saiti": "05.01.2017",
+   "opys": "Редакція, підстава - 1798-VIII",
+   "podid": "0",
+   "pidstava": [
+    "1798-VIII"
+   ],
+   "pidstava_nreg": [
+    "1798-19"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "9a2dbbdc6510e0c9425bdd51bed8b71697c626f4d70d9b02e6520deb11be2b26",
+   "document_date": "20170105",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20200101",
+   "data": "01.01.2020",
+   "umovna": false,
+   "data_na_saiti": "01.01.2020",
+   "opys": "Редакція, підстава - 396-20",
+   "podid": "0",
+   "pidstava": [
+    "396-20"
+   ],
+   "pidstava_nreg": [
+    "396-20"
+   ],
+   "basis_unresolved": [
+    "396-20"
+   ],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "f5c25a78f689bf93633f0378216e8cf6c0932f02b644bb27d58821f178d89e95",
+   "document_date": "20200101",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "30000101",
+   "data": null,
+   "umovna": true,
+   "data_na_saiti": "не раніше ніж через шість місяців з дня припинення або скасування воєнного стану в Україні",
+   "opys": "Редакція, підстава - 3077-20",
+   "podid": "0",
+   "pidstava": [
+    "3077-20"
+   ],
+   "pidstava_nreg": [
+    "3077-20"
+   ],
+   "basis_unresolved": [
+    "3077-20"
+   ],
+   "comment": "не раніше ніж через шість місяців з дня припинення або скасування воєнного стану в Україні",
+   "tekst": false,
+   "text_status": "missing",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false
+  }
+ ],
+ "podii": [
+  {
+   "data": "24.04.2012",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "28.04.2012",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20200101",
+  "edcnt": 6,
+  "orgdat": "20120424",
+  "orgnum": "4661-VI",
+  "poddat": "20200101",
+  "status_id": "5",
+  "pidstava_nreg": [
+   "396-20"
+  ],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 6 з edcnt=6",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 6,
+   "json_valid_dates": 6,
+   "doc_update_added": [],
+   "datred": "20200101",
+   "editions_total": 6,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 5,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 5
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2025-05-30T11:25:06",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-15T09:46:09+00:00",
+  "snapshot_only": false,
+  "pidstavy_offline": {
+   "data": "2026-12-15",
+   "dzherelo": "автори комітів lexifina/ukraine-law (з карток Ради); NNN/РР-вр — верхній регістр",
+   "lyshylos_syrykh": [
+    "3077-20",
+    "396-20"
+   ]
+  }
+ }
+}

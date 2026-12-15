@@ -1,0 +1,249 @@
+{
+ "nreg": "213-19",
+ "nazva": "Про внесення змін до деяких законодавчих актів України щодо пенсійного забезпечення",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/213-19",
+ "perevireno": "2026-12-15T09:01:58+00:00",
+ "redaktsii": [
+  {
+   "ed": "20150302",
+   "data": "02.03.2015",
+   "umovna": false,
+   "data_na_saiti": "02.03.2015",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "826084f246fb58bd5c8c0445775425a3dab0aceae0e0555baff4647923be0533",
+   "document_date": "20150302",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20151229",
+   "data": "29.12.2015",
+   "umovna": false,
+   "data_na_saiti": "29.12.2015",
+   "opys": "Редакція, підстава - 900-19",
+   "podid": "0",
+   "pidstava": [
+    "900-19"
+   ],
+   "pidstava_nreg": [
+    "900-19"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "023412e5eea51e8463408680d91b96e92e4a8bb69b5619fdcce018651921c5d2",
+   "document_date": "20151229",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20160116",
+   "data": "16.01.2016",
+   "umovna": false,
+   "data_na_saiti": "16.01.2016",
+   "opys": "Редакція, підстава - 848-19",
+   "podid": "0",
+   "pidstava": [
+    "848-19"
+   ],
+   "pidstava_nreg": [
+    "848-19"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "a41c2c19a8d5efb7473366e4d62445e6baa1effa167d1997f08765657ce414e3",
+   "document_date": "20160116",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20181219",
+   "data": "19.12.2018",
+   "umovna": false,
+   "data_na_saiti": "19.12.2018",
+   "opys": "Редакція, підстава - 2449-19",
+   "podid": "0",
+   "pidstava": [
+    "2449-19"
+   ],
+   "pidstava_nreg": [
+    "2449-19"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "830b2e92d075fafacfd6f7d4b6214cd9f657f2789d4b1d61a49fdfc281df574f",
+   "document_date": "20181219",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20200618",
+   "data": "18.06.2020",
+   "umovna": false,
+   "data_na_saiti": "18.06.2020",
+   "opys": "Визнання неконституційними окремих положень, підстава - va05p710-20",
+   "podid": "26",
+   "pidstava": [
+    "va05p710-20"
+   ],
+   "pidstava_nreg": [
+    "va05p710-20"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "6fc2097f2e641d3c55c5f0e8ba377f69090e08e43a523c0969d5026af7067f9c",
+   "document_date": "20200618",
+   "text_source": "txt-api+html-api",
+   "api_text_fix": {
+    "checked_at": "2026-12-15T03:50:34+00:00",
+    "txt_sha256": "627336b17999644e620c8603b0e07dc56d0ddc525ff48c91e71c1b41d38fd9de",
+    "dzherelo": "https://data.rada.gov.ua/laws/show/213-19/ed20200618.htm",
+    "osnova": "txt",
+    "vidnovleno_indeksiv": 1
+   }
+  },
+  {
+   "ed": "30000101",
+   "data": null,
+   "umovna": true,
+   "data_na_saiti": "не раніше ніж через шість місяців з дня припинення або скасування воєнного стану в Україні",
+   "opys": "Редакція, підстава - 3077-20",
+   "podid": "0",
+   "pidstava": [
+    "3077-20"
+   ],
+   "pidstava_nreg": [
+    "3077-20"
+   ],
+   "basis_unresolved": [],
+   "comment": "не раніше ніж через шість місяців з дня припинення або скасування воєнного стану в Україні",
+   "tekst": false,
+   "text_status": "missing",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false
+  }
+ ],
+ "podii": [
+  {
+   "data": "02.03.2015",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "28.03.2015",
+   "opys": "Набрання чинності окремими положеннями",
+   "podid": "30",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "01.04.2015",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "08.06.2016",
+   "opys": "Визнання неконституційними окремих положень, підстава - v004p710-16",
+   "podid": "26",
+   "pidstava": [
+    "v004p710-16"
+   ],
+   "pidstava_nreg": [
+    "v004p710-16"
+   ],
+   "basis_unresolved": [
+    "v004p710-16"
+   ]
+  },
+  {
+   "data": "18.06.2020",
+   "opys": "Визнання неконституційними окремих положень, підстава - va05p710-20",
+   "podid": "26",
+   "pidstava": [
+    "va05p710-20"
+   ],
+   "pidstava_nreg": [
+    "va05p710-20"
+   ],
+   "basis_unresolved": [
+    "va05p710-20"
+   ]
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20200618",
+  "edcnt": 6,
+  "orgdat": "20150302",
+  "orgnum": "213-VIII",
+  "poddat": "20200618",
+  "status_id": "5",
+  "pidstava_nreg": [
+   "va05p710-20"
+  ],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 6 з edcnt=6",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 6,
+   "json_valid_dates": 6,
+   "doc_update_added": [],
+   "datred": "20200618",
+   "editions_total": 6,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 5,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 5
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2025-05-30T11:25:06",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-15T09:01:58+00:00",
+  "snapshot_only": false
+ }
+}

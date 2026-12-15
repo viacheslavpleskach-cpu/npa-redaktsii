@@ -1,0 +1,144 @@
+{
+ "nreg": "1041-2022-п",
+ "nazva": "Деякі питання надання житлових субсидій та пільг на оплату житлово-комунальних послуг, придбання твердого та рідкого пічного побутового палива і скрапленого газу Пенсійним фондом України",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/1041-2022-п",
+ "perevireno": "2026-12-15T09:05:33+00:00",
+ "redaktsii": [
+  {
+   "ed": "20220916",
+   "data": "16.09.2022",
+   "umovna": false,
+   "data_na_saiti": "16.09.2022",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "d0477f21a462cd0a2e55addcd76d8b3a79a16ca8eaea9024ed68549eb9f4f20b",
+   "document_date": "20220916",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20240510",
+   "data": "10.05.2024",
+   "umovna": false,
+   "data_na_saiti": "10.05.2024",
+   "opys": "Редакція, підстава - 521-2024-п",
+   "podid": "0",
+   "pidstava": [
+    "521-2024-п"
+   ],
+   "pidstava_nreg": [
+    "521-2024-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "4e86dfd23cc9df1c372c40ed78dfdd72394392d34872a65c7378991f64c9659f",
+   "document_date": "20240510",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20251101",
+   "data": "01.11.2025",
+   "umovna": false,
+   "data_na_saiti": "01.11.2025",
+   "opys": "Редакція, підстава - 765-2025-п",
+   "podid": "0",
+   "pidstava": [
+    "765-2025-п"
+   ],
+   "pidstava_nreg": [
+    "765-2025-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "93463ca54666485a734d2140b91db2e5e8d1b35c244d29796771b6f990b82763",
+   "document_date": "20251101",
+   "text_source": "txt-api+html-api",
+   "api_text_fix": {
+    "checked_at": "2026-12-15T04:22:08+00:00",
+    "txt_sha256": "f7b2f9313859af51c56c3e654c7f6ddea866e57e392c9ddde46ec0ea736a82f5",
+    "dzherelo": "https://data.rada.gov.ua/laws/show/1041-2022-%D0%BF/ed20251101.htm",
+    "osnova": "txt",
+    "vidnovleno_indeksiv": 22
+   }
+  }
+ ],
+ "podii": [
+  {
+   "data": "16.09.2022",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "23.09.2022",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20251101",
+  "edcnt": 3,
+  "orgdat": "20220916",
+  "orgnum": "1041",
+  "poddat": "20251101",
+  "status_id": "5",
+  "pidstava_nreg": [
+   "765-2025-п"
+  ],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 3 з edcnt=3",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 3,
+   "json_valid_dates": 3,
+   "doc_update_added": [],
+   "datred": "20251101",
+   "editions_total": 3,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 3,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 3
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2025-11-01T02:40:05",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-15T09:05:33+00:00",
+  "snapshot_only": false
+ }
+}

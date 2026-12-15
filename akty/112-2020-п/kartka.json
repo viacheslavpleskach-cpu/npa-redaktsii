@@ -1,0 +1,127 @@
+{
+ "nreg": "112-2020-п",
+ "nazva": "Деякі питання виплати у 2020 році разової грошової допомоги, передбаченої Законами України “Про статус ветеранів війни, гарантії їх соціального захисту” і “Про жертви нацистських переслідувань”",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/112-2020-п",
+ "perevireno": "2026-12-15T09:04:42+00:00",
+ "redaktsii": [
+  {
+   "ed": "20200219",
+   "data": "19.02.2020",
+   "umovna": false,
+   "data_na_saiti": "19.02.2020",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "55e1072a61ba6f0ab52dee01b73193e118720cfadfa50d7cb64428f0425bf0e0",
+   "document_date": "20200219",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20200813",
+   "data": "13.08.2020",
+   "umovna": false,
+   "data_na_saiti": "13.08.2020",
+   "opys": "Ухвалення судового рішення, підстава - v9677805-20",
+   "podid": "35",
+   "pidstava": [
+    "v9677805-20"
+   ],
+   "pidstava_nreg": [
+    "v9677805-20"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "a0787c95848298f0434b13ec5aa69f534e0d2ec2f6a24ccb5202506948d83e69",
+   "document_date": "20200813",
+   "text_source": "txt-api"
+  }
+ ],
+ "podii": [
+  {
+   "data": "19.02.2020",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "25.02.2020",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "13.08.2020",
+   "opys": "Ухвалення судового рішення, підстава - v9677805-20",
+   "podid": "35",
+   "pidstava": [
+    "v9677805-20"
+   ],
+   "pidstava_nreg": [
+    "v9677805-20"
+   ],
+   "basis_unresolved": [
+    "v9677805-20"
+   ]
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20200813",
+  "edcnt": 2,
+  "orgdat": "20200219",
+  "orgnum": "112",
+  "poddat": "20200813",
+  "status_id": "5",
+  "pidstava_nreg": [
+   "v9677805-20"
+  ],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 2 з edcnt=2",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 2,
+   "json_valid_dates": 2,
+   "doc_update_added": [],
+   "datred": "20200813",
+   "editions_total": 2,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 2,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 2
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2020-12-09T16:35:08",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-15T09:04:42+00:00",
+  "snapshot_only": false
+ }
+}

@@ -1,0 +1,87 @@
+{
+ "nreg": "394-20",
+ "nazva": "Про внесення змін до деяких законодавчих актів України щодо забезпечення конституційних принципів у сферах енергетики та комунальних послуг",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/394-20",
+ "perevireno": "2026-12-15T09:40:57+00:00",
+ "redaktsii": [
+  {
+   "ed": "20191219",
+   "data": "19.12.2019",
+   "umovna": false,
+   "data_na_saiti": "19.12.2019",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "6aef9bcdeebaa6af072567b2a59dbc100678e54c63d3d3e1d3274b2f0d8c4799",
+   "document_date": "20191219",
+   "text_source": "txt-api"
+  }
+ ],
+ "podii": [
+  {
+   "data": "19.12.2019",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "29.12.2019",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20191219",
+  "edcnt": 1,
+  "orgdat": "20191219",
+  "orgnum": "394-IX",
+  "poddat": "20191219",
+  "status_id": "5",
+  "pidstava_nreg": [],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 1 з edcnt=1",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 1,
+   "json_valid_dates": 1,
+   "doc_update_added": [],
+   "datred": "20191219",
+   "editions_total": 1,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 1,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 1
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2026-02-16T08:00:29",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-15T09:40:57+00:00",
+  "snapshot_only": false
+ }
+}

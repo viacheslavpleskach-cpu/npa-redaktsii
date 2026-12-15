@@ -1,0 +1,185 @@
+{
+ "nreg": "2050-14",
+ "nazva": "Про компенсацію громадянам втрати частини доходів у зв'язку з порушенням строків їх виплати",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/2050-14",
+ "perevireno": "2026-12-15T03:40:05+00:00",
+ "redaktsii": [
+  {
+   "ed": "20001019",
+   "data": "19.10.2000",
+   "umovna": false,
+   "data_na_saiti": "19.10.2000",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "9d2c1c30c294f9416d97582a504d3c3ed7bb0a67a55d150be197143dd89d89cb",
+   "document_date": "20001019",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20030101",
+   "data": "01.01.2003",
+   "umovna": false,
+   "data_na_saiti": "01.01.2003",
+   "opys": "Редакція, підстава - 431-15",
+   "podid": "0",
+   "pidstava": [
+    "431-15"
+   ],
+   "pidstava_nreg": [
+    "431-15"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "56d20e892a203e0890551c38bd9f51e25d82ad7f4119aaaa4ef7214f35d1e50f",
+   "document_date": "20030101",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20030211",
+   "data": "11.02.2003",
+   "umovna": false,
+   "data_na_saiti": "11.02.2003",
+   "opys": "Редакція, підстава - 429-15",
+   "podid": "0",
+   "pidstava": [
+    "429-15"
+   ],
+   "pidstava_nreg": [
+    "429-15"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "7347a054b09c6f8c46dda961627206bced963da62efc1e3e3a91be7908240427",
+   "document_date": "20030211",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20210226",
+   "data": "26.02.2021",
+   "umovna": false,
+   "data_na_saiti": "26.02.2021",
+   "opys": "Редакція, підстава - 1214-20",
+   "podid": "0",
+   "pidstava": [
+    "1214-20"
+   ],
+   "pidstava_nreg": [
+    "1214-20"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "7e3a781119aecc98409af9e0bac5bbd16bcb5e7fe3ad01c241e1f376f3c1683c",
+   "document_date": "20210226",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20250404",
+   "data": "04.04.2025",
+   "umovna": false,
+   "data_na_saiti": "04.04.2025",
+   "opys": "Редакція, підстава - 4158-20",
+   "podid": "0",
+   "pidstava": [
+    "4158-20"
+   ],
+   "pidstava_nreg": [
+    "4158-20"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "c5067c20d4cee391900e49e02157dbb17db012cd5ee67cb78e3c35dfe3d43567",
+   "document_date": "20250404",
+   "text_source": "txt-api"
+  }
+ ],
+ "podii": [
+  {
+   "data": "19.10.2000",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "01.01.2001",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20250404",
+  "edcnt": 5,
+  "orgdat": "20001019",
+  "orgnum": "2050-III",
+  "poddat": "20250404",
+  "status_id": "5",
+  "pidstava_nreg": [
+   "4158-20"
+  ],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 5 з edcnt=5",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 5,
+   "json_valid_dates": 5,
+   "doc_update_added": [],
+   "datred": "20250404",
+   "editions_total": 5,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 5,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 5
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2025-04-04T02:10:05",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-15T03:40:05+00:00",
+  "snapshot_only": false
+ }
+}

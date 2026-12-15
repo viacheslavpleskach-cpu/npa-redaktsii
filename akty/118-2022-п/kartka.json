@@ -1,0 +1,113 @@
+{
+ "nreg": "118-2022-п",
+ "nazva": "Про індексацію пенсій та заходи щодо підвищення рівня соціального захисту найбільш вразливих верств населення у 2022 році",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/118-2022-п",
+ "perevireno": "2026-12-15T09:03:42+00:00",
+ "redaktsii": [
+  {
+   "ed": "20220216",
+   "data": "16.02.2022",
+   "umovna": false,
+   "data_na_saiti": "16.02.2022",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "5cff6adcd6ab40a325adae958694478b9bd4ced569a3a724e49b5caaadbe8b37",
+   "document_date": "20220216",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20230301",
+   "data": "01.03.2023",
+   "umovna": false,
+   "data_na_saiti": "01.03.2023",
+   "opys": "Редакція, підстава - 168-2023-п",
+   "podid": "0",
+   "pidstava": [
+    "168-2023-п"
+   ],
+   "pidstava_nreg": [
+    "168-2023-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "35ff57c77612dea86b38e1760f8ea229d96e4ecf083f49c49e60c0fc1443af4f",
+   "document_date": "20230301",
+   "text_source": "txt-api"
+  }
+ ],
+ "podii": [
+  {
+   "data": "16.02.2022",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "01.03.2022",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20230301",
+  "edcnt": 2,
+  "orgdat": "20220216",
+  "orgnum": "118",
+  "poddat": "20230301",
+  "status_id": "5",
+  "pidstava_nreg": [
+   "168-2023-п"
+  ],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 2 з edcnt=2",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 2,
+   "json_valid_dates": 2,
+   "doc_update_added": [],
+   "datred": "20230301",
+   "editions_total": 2,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 2,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 2
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2023-03-01T17:05:09",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-15T09:03:42+00:00",
+  "snapshot_only": false
+ }
+}

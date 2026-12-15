@@ -1,0 +1,199 @@
+{
+ "nreg": "4212-17",
+ "nazva": "Про внесення змін до Закону України \"Про відновлення платоспроможності боржника або визнання його банкрутом\"",
+ "stan": "Втратив чинність",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/4212-17",
+ "perevireno": "2026-12-15T09:44:42+00:00",
+ "redaktsii": [
+  {
+   "ed": "20111222",
+   "data": "22.12.2011",
+   "umovna": false,
+   "data_na_saiti": "22.12.2011",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "e87b6dedab4eaa60db0dbaf91ad20c48caad1f261bb5de44d5ff22f88555cb6c",
+   "document_date": "20111222",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20150628",
+   "data": "28.06.2015",
+   "umovna": false,
+   "data_na_saiti": "28.06.2015",
+   "opys": "Редакція, підстава - 222-VIII",
+   "podid": "0",
+   "pidstava": [
+    "222-VIII"
+   ],
+   "pidstava_nreg": [
+    "222-19"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "9a3f7110f2fda29df1469afb27f13eace09213f275c2d98895b201171a07c89f",
+   "document_date": "20150628",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20161005",
+   "data": "05.10.2016",
+   "umovna": false,
+   "data_na_saiti": "05.10.2016",
+   "opys": "Редакція, підстава - 1404-VIII",
+   "podid": "0",
+   "pidstava": [
+    "1404-VIII"
+   ],
+   "pidstava_nreg": [
+    "1404-19"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "3ccc3c82c4e155a34ec6d6408069844a0b25c0055fd34ad39fa2a315dac0e440",
+   "document_date": "20161005",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20191021",
+   "data": "21.10.2019",
+   "umovna": false,
+   "data_na_saiti": "21.10.2019",
+   "opys": "Втрата чинності, підстава - 2597-19",
+   "podid": "3",
+   "pidstava": [
+    "2597-19"
+   ],
+   "pidstava_nreg": [
+    "2597-19"
+   ],
+   "basis_unresolved": [
+    "2597-19"
+   ],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "2252f74d9992acffa6539c57383333c13e7d96310d5a5635bdece5d3f8ca8e8b",
+   "document_date": "20191021",
+   "text_source": "txt-api+html-api",
+   "api_text_fix": {
+    "checked_at": "2026-12-15T09:45:17+00:00",
+    "txt_sha256": "ad228705358ad94d5b21b41edfd1d96cd5028d4df4b9d83125916ed6e60c9043",
+    "dzherelo": "https://data.rada.gov.ua/laws/show/4212-17/ed20191021.htm",
+    "osnova": "txt",
+    "vidnovleno_indeksiv": 2
+   }
+  }
+ ],
+ "podii": [
+  {
+   "data": "22.12.2011",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "19.01.2012",
+   "opys": "Набрання чинності окремими положеннями",
+   "podid": "30",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "18.01.2013",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "21.10.2019",
+   "opys": "Втрата чинності, підстава - 2597-19",
+   "podid": "3",
+   "pidstava": [
+    "2597-19"
+   ],
+   "pidstava_nreg": [
+    "2597-19"
+   ],
+   "basis_unresolved": [
+    "2597-19"
+   ]
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20191021",
+  "edcnt": 4,
+  "orgdat": "20111222",
+  "orgnum": "4212-VI",
+  "poddat": "20191021",
+  "status_id": "1",
+  "pidstava_nreg": [
+   "2597-19"
+  ],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 4 з edcnt=4",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 4,
+   "json_valid_dates": 4,
+   "doc_update_added": [],
+   "datred": "20191021",
+   "editions_total": 4,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 4,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 4
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2020-03-06T12:40:08",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-15T09:44:42+00:00",
+  "snapshot_only": false,
+  "pidstavy_offline": {
+   "data": "2026-12-15",
+   "dzherelo": "автори комітів lexifina/ukraine-law (з карток Ради); NNN/РР-вр — верхній регістр",
+   "lyshylos_syrykh": [
+    "2597-19"
+   ]
+  }
+ }
+}

@@ -1,0 +1,87 @@
+{
+ "nreg": "452/97-вр",
+ "nazva": "Про ратифікацію Європейської хартії місцевого самоврядування",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/452/97-вр",
+ "perevireno": "2026-12-15T09:45:34+00:00",
+ "redaktsii": [
+  {
+   "ed": "19970715",
+   "data": "15.07.1997",
+   "umovna": false,
+   "data_na_saiti": "15.07.1997",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "f66e5ff9543512ccd6bb33c59cc8f834ea13fed56b64209953ff5d0dad712d75",
+   "document_date": "19970715",
+   "text_source": "txt-api"
+  }
+ ],
+ "podii": [
+  {
+   "data": "15.07.1997",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "29.07.1997",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "19970715",
+  "edcnt": 1,
+  "orgdat": "19970715",
+  "orgnum": "452/97-ВР",
+  "poddat": "19970715",
+  "status_id": "5",
+  "pidstava_nreg": [],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 1 з edcnt=1",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 1,
+   "json_valid_dates": 1,
+   "doc_update_added": [],
+   "datred": "19970715",
+   "editions_total": 1,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 1,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 1
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2010-07-10T20:55:27",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-15T09:45:34+00:00",
+  "snapshot_only": false
+ }
+}

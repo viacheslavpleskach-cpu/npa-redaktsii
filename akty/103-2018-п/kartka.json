@@ -1,0 +1,207 @@
+{
+ "nreg": "103-2018-п",
+ "nazva": "Про перерахунок пенсій особам, які звільнені з військової служби, та деяким іншим категоріям осіб",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/103-2018-п",
+ "perevireno": "2026-12-15T09:02:41+00:00",
+ "redaktsii": [
+  {
+   "ed": "20180221",
+   "data": "21.02.2018",
+   "umovna": false,
+   "data_na_saiti": "21.02.2018",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "dfd299cad6b8ff41628f89d8f804daff40a7eab0fa2923f7e85379263faea7ca",
+   "document_date": "20180221",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20200101",
+   "data": "01.01.2020",
+   "umovna": false,
+   "data_na_saiti": "01.01.2020",
+   "opys": "Редакція, підстава - 1088-2019-п",
+   "podid": "0",
+   "pidstava": [
+    "1088-2019-п"
+   ],
+   "pidstava_nreg": [
+    "1088-2019-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "38210792fce275ebcde91df81536b5006d2d1e98bc534123c7062f713b8cecc4",
+   "document_date": "20200101",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20230520",
+   "data": "20.05.2023",
+   "umovna": false,
+   "data_na_saiti": "20.05.2023",
+   "opys": "Редакція, підстава - 481-2023-п",
+   "podid": "0",
+   "pidstava": [
+    "481-2023-п"
+   ],
+   "pidstava_nreg": [
+    "481-2023-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "9e3b8e680bbfa81706b918d36234f93a2b6c4c984e07e1f7cf7f9f1b406bea22",
+   "document_date": "20230520",
+   "text_source": "txt-api"
+  }
+ ],
+ "podii": [
+  {
+   "data": "21.02.2018",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "24.02.2018",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "12.12.2018",
+   "opys": "Ухвалення судового рішення, підстава - v3858805-18",
+   "podid": "35",
+   "pidstava": [
+    "v3858805-18"
+   ],
+   "pidstava_nreg": [
+    "v3858805-18"
+   ],
+   "basis_unresolved": [
+    "v3858805-18"
+   ]
+  },
+  {
+   "data": "14.05.2019",
+   "opys": "Ухвалення судового рішення, підстава - v2704805-19",
+   "podid": "35",
+   "pidstava": [
+    "v2704805-19"
+   ],
+   "pidstava_nreg": [
+    "v2704805-19"
+   ],
+   "basis_unresolved": [
+    "v2704805-19"
+   ]
+  },
+  {
+   "data": "29.01.2020",
+   "opys": "Ухвалення судового рішення, підстава - v6453805-20",
+   "podid": "35",
+   "pidstava": [
+    "v6453805-20"
+   ],
+   "pidstava_nreg": [
+    "v6453805-20"
+   ],
+   "basis_unresolved": [
+    "v6453805-20"
+   ]
+  },
+  {
+   "data": "19.01.2021",
+   "opys": "Ухвалення судового рішення, підстава - v6077805-21",
+   "podid": "35",
+   "pidstava": [
+    "v6077805-21"
+   ],
+   "pidstava_nreg": [
+    "v6077805-21"
+   ],
+   "basis_unresolved": [
+    "v6077805-21"
+   ]
+  },
+  {
+   "data": "20.10.2022",
+   "opys": "Ухвалення судового рішення, підстава - v6453780-22",
+   "podid": "35",
+   "pidstava": [
+    "v6453780-22"
+   ],
+   "pidstava_nreg": [
+    "v6453780-22"
+   ],
+   "basis_unresolved": [
+    "v6453780-22"
+   ]
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20230520",
+  "edcnt": 3,
+  "orgdat": "20180221",
+  "orgnum": "103",
+  "poddat": "20230520",
+  "status_id": "5",
+  "pidstava_nreg": [
+   "481-2023-п"
+  ],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 3 з edcnt=3",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 3,
+   "json_valid_dates": 3,
+   "doc_update_added": [],
+   "datred": "20230520",
+   "editions_total": 3,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 3,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 3
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2023-05-22T11:00:04",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-15T09:02:41+00:00",
+  "snapshot_only": false
+ }
+}

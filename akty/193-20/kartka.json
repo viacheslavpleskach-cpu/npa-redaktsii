@@ -1,0 +1,158 @@
+{
+ "nreg": "193-20",
+ "nazva": "Про внесення змін до Закону України \"Про судоустрій і статус суддів\" та деяких законів України щодо діяльності органів суддівського врядування",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/193-20",
+ "perevireno": "2026-12-15T09:01:50+00:00",
+ "redaktsii": [
+  {
+   "ed": "20191016",
+   "data": "16.10.2019",
+   "umovna": false,
+   "data_na_saiti": "16.10.2019",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "0d6ceb3b6008a4e4f29caf26cf9bb2bf7c3f1959c614848417247fc57babb266",
+   "document_date": "20191016",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20210805",
+   "data": "05.08.2021",
+   "umovna": false,
+   "data_na_saiti": "05.08.2021",
+   "opys": "Редакція, підстава - 1629-20",
+   "podid": "0",
+   "pidstava": [
+    "1629-20"
+   ],
+   "pidstava_nreg": [
+    "1629-20"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "23477cfd26b614cbb35d13b354916b4d72c0f670b953aafeb2c09ce09c5ba484",
+   "document_date": "20210805",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20231230",
+   "data": "30.12.2023",
+   "umovna": false,
+   "data_na_saiti": "30.12.2023",
+   "opys": "Редакція, підстава - 3511-20",
+   "podid": "0",
+   "pidstava": [
+    "3511-20"
+   ],
+   "pidstava_nreg": [
+    "3511-20"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "35620a373fafd6ff7d83eff99774f9c7fed8d9ce9847fc07ae6fc98bbcef711f",
+   "document_date": "20231230",
+   "text_source": "txt-api+html-api",
+   "api_text_fix": {
+    "checked_at": "2026-12-15T03:49:35+00:00",
+    "txt_sha256": "16699a34106e6af61e6c684cb7d859a0880025587b47e3c61dcfacd26e8e01a2",
+    "dzherelo": "https://data.rada.gov.ua/laws/show/193-20/ed20231230.htm",
+    "osnova": "txt",
+    "vidnovleno_indeksiv": 12
+   }
+  }
+ ],
+ "podii": [
+  {
+   "data": "16.10.2019",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "07.11.2019",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "11.03.2020",
+   "opys": "Визнання неконституційними окремих положень, підстава - v004p710-20",
+   "podid": "26",
+   "pidstava": [
+    "v004p710-20"
+   ],
+   "pidstava_nreg": [
+    "v004p710-20"
+   ],
+   "basis_unresolved": [
+    "v004p710-20"
+   ]
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20231230",
+  "edcnt": 3,
+  "orgdat": "20191016",
+  "orgnum": "193-IX",
+  "poddat": "20231230",
+  "status_id": "5",
+  "pidstava_nreg": [
+   "3511-20"
+  ],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 3 з edcnt=3",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 3,
+   "json_valid_dates": 3,
+   "doc_update_added": [],
+   "datred": "20231230",
+   "editions_total": 3,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 3,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 3
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2024-01-03T16:55:06",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-15T09:01:50+00:00",
+  "snapshot_only": false
+ }
+}

@@ -1,0 +1,87 @@
+{
+ "nreg": "3248-15",
+ "nazva": "Про внесення змін до Кодексу законів про працю України",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/3248-15",
+ "perevireno": "2026-12-15T04:48:14+00:00",
+ "redaktsii": [
+  {
+   "ed": "20051220",
+   "data": "20.12.2005",
+   "umovna": false,
+   "data_na_saiti": "20.12.2005",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "1f6ca5c788b47a7177a79f296d4b6170241fb21edd4ac83e11894baa6fd902b6",
+   "document_date": "20051220",
+   "text_source": "txt-api"
+  }
+ ],
+ "podii": [
+  {
+   "data": "20.12.2005",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "05.01.2006",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20051220",
+  "edcnt": 1,
+  "orgdat": "20051220",
+  "orgnum": "3248-IV",
+  "poddat": "20051220",
+  "status_id": "5",
+  "pidstava_nreg": [],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 1 з edcnt=1",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 1,
+   "json_valid_dates": 1,
+   "doc_update_added": [],
+   "datred": "20051220",
+   "editions_total": 1,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 1,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 1
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2010-06-21T19:22:59",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-15T04:48:14+00:00",
+  "snapshot_only": false
+ }
+}

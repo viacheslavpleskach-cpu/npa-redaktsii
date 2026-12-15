@@ -1,0 +1,87 @@
+{
+ "nreg": "2983-20",
+ "nazva": "Про внесення змін до деяких законів України щодо разової грошової виплати ветеранам війни та жертвам нацистських переслідувань",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/2983-20",
+ "perevireno": "2026-12-15T03:51:08+00:00",
+ "redaktsii": [
+  {
+   "ed": "20230320",
+   "data": "20.03.2023",
+   "umovna": false,
+   "data_na_saiti": "20.03.2023",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "e1ae5fd4728464a30db1cb54f2fade631237dc36fa137262724e63993ded479c",
+   "document_date": "20230320",
+   "text_source": "txt-api"
+  }
+ ],
+ "podii": [
+  {
+   "data": "20.03.2023",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "15.04.2023",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20230320",
+  "edcnt": 1,
+  "orgdat": "20230320",
+  "orgnum": "2983-IX",
+  "poddat": "20230320",
+  "status_id": "5",
+  "pidstava_nreg": [],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 1 з edcnt=1",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 1,
+   "json_valid_dates": 1,
+   "doc_update_added": [],
+   "datred": "20230320",
+   "editions_total": 1,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 1,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 1
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2024-03-28T11:45:06",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-15T03:51:08+00:00",
+  "snapshot_only": false
+ }
+}

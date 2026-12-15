@@ -1,0 +1,120 @@
+{
+ "nreg": "543-2019-п",
+ "nazva": "Про внесення змін до деяких постанов Кабінету Міністрів України",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/543-2019-п",
+ "perevireno": "2026-12-15T09:03:15+00:00",
+ "redaktsii": [
+  {
+   "ed": "20190626",
+   "data": "26.06.2019",
+   "umovna": false,
+   "data_na_saiti": "26.06.2019",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "068fed6d74487d5595e75d8ccbd158784bcf7da3eac37933a8411d99ff7eab45",
+   "document_date": "20190626",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20200501",
+   "data": "01.05.2020",
+   "umovna": false,
+   "data_na_saiti": "01.05.2020",
+   "opys": "Редакція, підстава - 251-2020-п",
+   "podid": "0",
+   "pidstava": [
+    "251-2020-п"
+   ],
+   "pidstava_nreg": [
+    "251-2020-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "827681cfc3017dc7df460cf15c89c3b1b9e304eccf6a71ba5b0c3cb72a10339d",
+   "document_date": "20200501",
+   "text_source": "txt-api+html-api",
+   "api_text_fix": {
+    "checked_at": "2026-12-15T04:03:03+00:00",
+    "txt_sha256": "78ecbc6117df1775e5d12aa9f0ce68cc7cd92f8ce56c67df02f7319f32ee2093",
+    "dzherelo": "https://data.rada.gov.ua/laws/show/543-2019-%D0%BF/ed20200501.htm",
+    "osnova": "txt",
+    "vidnovleno_indeksiv": 2
+   }
+  }
+ ],
+ "podii": [
+  {
+   "data": "26.06.2019",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "01.07.2019",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20200501",
+  "edcnt": 2,
+  "orgdat": "20190626",
+  "orgnum": "543",
+  "poddat": "20200501",
+  "status_id": "5",
+  "pidstava_nreg": [
+   "251-2020-п"
+  ],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 2 з edcnt=2",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 2,
+   "json_valid_dates": 2,
+   "doc_update_added": [],
+   "datred": "20200501",
+   "editions_total": 2,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 2,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 2
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2020-05-01T01:25:06",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-15T09:03:15+00:00",
+  "snapshot_only": false
+ }
+}

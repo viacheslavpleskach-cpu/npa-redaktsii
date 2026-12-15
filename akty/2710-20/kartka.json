@@ -1,0 +1,192 @@
+{
+ "nreg": "2710-20",
+ "nazva": "Про Державний бюджет України на 2023 рік",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/2710-20",
+ "perevireno": "2026-12-15T09:06:48+00:00",
+ "redaktsii": [
+  {
+   "ed": "20221103",
+   "data": "03.11.2022",
+   "umovna": false,
+   "data_na_saiti": "03.11.2022",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "76fce0a3784bbd44f3dec18fde3c62af7952fa99098af8c5bdb5edbaa8afa1ae",
+   "document_date": "20221103",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20230322",
+   "data": "22.03.2023",
+   "umovna": false,
+   "data_na_saiti": "22.03.2023",
+   "opys": "Редакція, підстава - 2953-20",
+   "podid": "0",
+   "pidstava": [
+    "2953-20"
+   ],
+   "pidstava_nreg": [
+    "2953-20"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "05add777e445e4e5f52c008cfe68028e2698f5ed91e88cdb107a870f3db72607",
+   "document_date": "20230322",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20230415",
+   "data": "15.04.2023",
+   "umovna": false,
+   "data_na_saiti": "15.04.2023",
+   "opys": "Редакція, підстава - 2992-20",
+   "podid": "0",
+   "pidstava": [
+    "2992-20"
+   ],
+   "pidstava_nreg": [
+    "2992-20"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "dcdfab6ab455b86912d6f457164a9dab960c647e5bdf1ab0ad7c968fff4d9fb0",
+   "document_date": "20230415",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20230721",
+   "data": "21.07.2023",
+   "umovna": false,
+   "data_na_saiti": "21.07.2023",
+   "opys": "Редакція, підстава - 3166-20",
+   "podid": "0",
+   "pidstava": [
+    "3166-20"
+   ],
+   "pidstava_nreg": [
+    "3166-20"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "a1f7333ee4d4139d639327b58eaacd071179f89829079ab448e562cb3c2540d4",
+   "document_date": "20230721",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20231022",
+   "data": "22.10.2023",
+   "umovna": false,
+   "data_na_saiti": "22.10.2023",
+   "opys": "Редакція, підстава - 3415-20",
+   "podid": "0",
+   "pidstava": [
+    "3415-20"
+   ],
+   "pidstava_nreg": [
+    "3415-20"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "61d8fa0efff6c2d9156dc0578b490c8e5f148717ee7885a1c0e67d7c6ad0d3c0",
+   "document_date": "20231022",
+   "text_source": "txt-api+html-api",
+   "api_text_fix": {
+    "checked_at": "2026-12-15T04:41:59+00:00",
+    "txt_sha256": "58f86753274b65366818e8c88c358f3aad5f85e2cbd9745c7cebaa2cb201389f",
+    "dzherelo": "https://data.rada.gov.ua/laws/show/2710-20/ed20231022.htm",
+    "osnova": "txt",
+    "vidnovleno_indeksiv": 33
+   }
+  }
+ ],
+ "podii": [
+  {
+   "data": "03.11.2022",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "01.01.2023",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20231022",
+  "edcnt": 5,
+  "orgdat": "20221103",
+  "orgnum": "2710-IX",
+  "poddat": "20231022",
+  "status_id": "5",
+  "pidstava_nreg": [
+   "3415-20"
+  ],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 5 з edcnt=5",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 5,
+   "json_valid_dates": 5,
+   "doc_update_added": [],
+   "datred": "20231022",
+   "editions_total": 5,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 5,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 5
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2023-10-23T17:20:06",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-15T09:06:48+00:00",
+  "snapshot_only": false
+ }
+}

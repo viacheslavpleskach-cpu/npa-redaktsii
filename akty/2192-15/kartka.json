@@ -1,0 +1,87 @@
+{
+ "nreg": "2192-15",
+ "nazva": "Про внесення змін до Закону України \"Про поліпшення матеріального становища інвалідів війни\"",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/2192-15",
+ "perevireno": "2026-12-14T08:08:41+00:00",
+ "redaktsii": [
+  {
+   "ed": "20041118",
+   "data": "18.11.2004",
+   "umovna": false,
+   "data_na_saiti": "18.11.2004",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "54f543d85e4d2e2fab236b886beccdd70c56cbeeb678f75fd2eb159705b1451b",
+   "document_date": "20041118",
+   "text_source": "txt-api"
+  }
+ ],
+ "podii": [
+  {
+   "data": "18.11.2004",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "01.01.2005",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20041118",
+  "edcnt": 1,
+  "orgdat": "20041118",
+  "orgnum": "2192-IV",
+  "poddat": "20041118",
+  "status_id": "5",
+  "pidstava_nreg": [],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 1 з edcnt=1",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 1,
+   "json_valid_dates": 1,
+   "doc_update_added": [],
+   "datred": "20041118",
+   "editions_total": 1,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 1,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 1
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2010-06-21T19:03:25",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-14T08:08:41+00:00",
+  "snapshot_only": false
+ }
+}

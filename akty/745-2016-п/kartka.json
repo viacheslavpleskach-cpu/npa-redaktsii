@@ -1,0 +1,87 @@
+{
+ "nreg": "745-2016-п",
+ "nazva": "Про внесення змін до постанови Кабінету Міністрів України від 25 березня 2015 р. № 302",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/745-2016-п",
+ "perevireno": "2026-12-15T04:22:26+00:00",
+ "redaktsii": [
+  {
+   "ed": "20161026",
+   "data": "26.10.2016",
+   "umovna": false,
+   "data_na_saiti": "26.10.2016",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "c166f4b6f6bef853a0eaef5c8909b30583016ee44ff8b226d2253f2ea846fa8b",
+   "document_date": "20161026",
+   "text_source": "txt-api"
+  }
+ ],
+ "podii": [
+  {
+   "data": "26.10.2016",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "01.11.2016",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20161026",
+  "edcnt": 1,
+  "orgdat": "20161026",
+  "orgnum": "745",
+  "poddat": "20161026",
+  "status_id": "5",
+  "pidstava_nreg": [],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 1 з edcnt=1",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 1,
+   "json_valid_dates": 1,
+   "doc_update_added": [],
+   "datred": "20161026",
+   "editions_total": 1,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 1,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 1
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2016-11-07T17:20:05",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-15T04:22:26+00:00",
+  "snapshot_only": false
+ }
+}

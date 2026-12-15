@@ -1,0 +1,137 @@
+{
+ "nreg": "1522-2006-п",
+ "nazva": "Про передачу органам Пенсійного фонду України функцій з призначення і виплати пенсій деяким категоріям громадян",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/1522-2006-п",
+ "perevireno": "2026-12-15T09:04:17+00:00",
+ "redaktsii": [
+  {
+   "ed": "20061102",
+   "data": "02.11.2006",
+   "umovna": false,
+   "data_na_saiti": "02.11.2006",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "2b178ba17f304f399cda4c79824d7779a0d7a7afd35cf29320ad5405c14e5ef4",
+   "document_date": "20061102",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20090525",
+   "data": "25.05.2009",
+   "umovna": false,
+   "data_na_saiti": "25.05.2009",
+   "opys": "Редакція, підстава - 464-2009-п",
+   "podid": "0",
+   "pidstava": [
+    "464-2009-п"
+   ],
+   "pidstava_nreg": [
+    "464-2009-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "f23e777119078dfcd003e7bdb946e7f988161b9847859808f2c6188b38684b81",
+   "document_date": "20090525",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20140117",
+   "data": "17.01.2014",
+   "umovna": false,
+   "data_na_saiti": "17.01.2014",
+   "opys": "Редакція, підстава - 955-2013-п",
+   "podid": "0",
+   "pidstava": [
+    "955-2013-п"
+   ],
+   "pidstava_nreg": [
+    "955-2013-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "5a2e45b7b5aad846a4c0e21c3b7227f71700d3acfaca1c67799297fe23591850",
+   "document_date": "20140117",
+   "text_source": "txt-api"
+  }
+ ],
+ "podii": [
+  {
+   "data": "02.11.2006",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "07.11.2006",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20140117",
+  "edcnt": 3,
+  "orgdat": "20061102",
+  "orgnum": "1522",
+  "poddat": "20140117",
+  "status_id": "5",
+  "pidstava_nreg": [
+   "955-2013-п"
+  ],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 3 з edcnt=3",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 3,
+   "json_valid_dates": 3,
+   "doc_update_added": [],
+   "datred": "20140117",
+   "editions_total": 3,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 3,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 3
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2014-01-17T10:00:12",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-15T09:04:17+00:00",
+  "snapshot_only": false
+ }
+}

@@ -1,0 +1,137 @@
+{
+ "nreg": "1603-15",
+ "nazva": "Про поліпшення матеріального становища учасників бойових дій та осіб з інвалідністю внаслідок війни",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/1603-15",
+ "perevireno": "2026-12-15T03:39:38+00:00",
+ "redaktsii": [
+  {
+   "ed": "20040316",
+   "data": "16.03.2004",
+   "umovna": false,
+   "data_na_saiti": "16.03.2004",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "f7005b22eb6e94c3322e215729a54a211890b782bbedd33b69574fe5ab9c7c13",
+   "document_date": "20040316",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20050101",
+   "data": "01.01.2005",
+   "umovna": false,
+   "data_na_saiti": "01.01.2005",
+   "opys": "Редакція, підстава - 2192-15",
+   "podid": "0",
+   "pidstava": [
+    "2192-15"
+   ],
+   "pidstava_nreg": [
+    "2192-15"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "9b16b35165fc595f01b8c475c75258c7f1890518779ba6405b8c7d243d8a023d",
+   "document_date": "20050101",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20181104",
+   "data": "04.11.2018",
+   "umovna": false,
+   "data_na_saiti": "04.11.2018",
+   "opys": "Редакція, підстава - 2581-19",
+   "podid": "0",
+   "pidstava": [
+    "2581-19"
+   ],
+   "pidstava_nreg": [
+    "2581-19"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "d56ffac21ffad3ae9022f628c1792065052071e14d87d9e5a6c4d6c3206cbc02",
+   "document_date": "20181104",
+   "text_source": "txt-api"
+  }
+ ],
+ "podii": [
+  {
+   "data": "16.03.2004",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "18.04.2004",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20181104",
+  "edcnt": 3,
+  "orgdat": "20040316",
+  "orgnum": "1603-IV",
+  "poddat": "20181104",
+  "status_id": "5",
+  "pidstava_nreg": [
+   "2581-19"
+  ],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 3 з edcnt=3",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 3,
+   "json_valid_dates": 3,
+   "doc_update_added": [],
+   "datred": "20181104",
+   "editions_total": 3,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 3,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 3
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2019-11-07T17:40:08",
+  "sync_version": "4.2.7",
+  "checked_at": "2026-12-15T03:39:38+00:00",
+  "snapshot_only": false
+ }
+}
