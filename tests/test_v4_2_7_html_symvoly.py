@@ -95,7 +95,8 @@ class TestRecheck(unittest.TestCase):
 
     def test_other_reasons_not_rechecked(self):
         self.assertFalse(S.needs_issue_recheck(self.entry("4.2.6", "у HTML немає верхніх індексів, яких бракує в TXT")))
-        self.assertFalse(S.needs_issue_recheck(self.entry("4.2.6", "HTML не перевірявся: текст збережено перерваним запуском до v4.2.6")))
+        # з 4.2.10 позначку без перевірки HTML перевіряють один раз (test_v4_2_10_nepereviryni)
+        self.assertTrue(S.needs_issue_recheck(self.entry("4.2.6", "HTML не перевірявся: текст збережено перерваним запуском до v4.2.6")))
 
 
 if __name__ == "__main__":

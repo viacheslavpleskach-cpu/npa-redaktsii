@@ -26,6 +26,10 @@
 * старі офіційні номери підстав зберігаються; нові номери беруться з картки акта-підстави,
   а не виводяться евристично із суфікса nreg.
 
+v4.2.10 (15.12.2026): позначки «втрачено верхні індекси» з описом «HTML не перевірявся» (офлайн-відновлення карток
+перерваного запуску, 4.2.6) перевіряються за HTML API один раз (UNCHECKED_RECHECK_FROM): раніше вони лишалися назавжди
+(2456-17 ed20150101 в архіві; 2464-17 ed20121119 у пакеті A).
+
 v4.2.9 (15.12.2026) додає (звірка в Chrome 15.12.2026 Податкового кодексу 2755-17 ed20261128):
 * відновлення за HTML API розпізнає виноски верхнім індексом після слова («води підземні - 1 )» у HTML, «підземні1)» у TXT)
   і на початку рядка («- 1) З 1 січня …» / «1) З 1 січня …»): « - N» після не-цифри — необов'язкова позначка: якщо в TXT
@@ -201,7 +205,7 @@ except ImportError as exc:  # pragma: no cover - runtime diagnostic
 
 DATA_HOST = "https://data.rada.gov.ua"
 PUBLIC_HOST = "https://zakon.rada.gov.ua"
-VERSION = "4.2.9"
+VERSION = "4.2.10"
 USER_AGENT = "OpenData"
 DOC_UPDATE_URL = f"{DATA_HOST}/ogd/zak/laws/data/csv/doc-update.txt"
 PODIA_URL = f"{DATA_HOST}/ogd/zak/laws/data/csv/podia.txt"
@@ -965,6 +969,9 @@ NREG_REF_RECHECK_FROM = (4, 2, 5)
 SYMBOL_RECHECK_FROM = (4, 2, 7)
 # v4.2.9: ті самі позначки ще раз — виноски верхнім індексом після слова чи на початку рядка (« - 1 )» у HTML).
 FOOTNOTE_RECHECK_FROM = (4, 2, 9)
+# v4.2.10: позначки, поставлені під час офлайн-відновлення карток після перерваного запуску (4.2.6), — HTML API тоді
+# не перевірявся («HTML не перевірявся: текст збережено перерваним запуском…»); перевірити за HTML один раз.
+UNCHECKED_RECHECK_FROM = (4, 2, 10)
 
 
 def _version_tuple(v: str | None) -> tuple[int, ...]:
@@ -987,6 +994,8 @@ def needs_issue_recheck(entry: dict[str, Any]) -> bool:
     if "зміст TXT API відрізняється" in issue and ver < NREG_REF_RECHECK_FROM:
         if _NREG_REF_TIGHT_RE.search(f"{ac.get('rozbizhnist') or ''} {ac.get('html') or ''}"):
             return True
+    if "верхні індекси" in issue and ver < UNCHECKED_RECHECK_FROM and "HTML не перевірявся" in (ac.get("html") or ""):
+        return True
     if "верхні індекси" in issue and ver < max(SYMBOL_RECHECK_FROM, FOOTNOTE_RECHECK_FROM):
         return "зміст HTML відрізняється від TXT" in (ac.get("html") or "")
     return False
