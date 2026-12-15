@@ -1790,29 +1790,19 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "TXT API втрачає верхні індекси (14-1, 14-2, 15-1, 15-2, 17-1); залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-08T06:14:22+00:00",
-    "api_sha256": "b9ac024498dc88d5382a9a6fb760b27d3db17d5c11e5e4db15bdc86385b075ea",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [
-     "14-1",
-     "14-2",
-     "15-1",
-     "15-2",
-     "17-1",
-     "66-1",
-     "79-1",
-     "16-1",
-     "102-1",
-     "148-1"
-    ],
-    "rozbizhnist": "старий: …айонів,міст;е)вирішенняземельнихспорів;е-1)встановленнятазмінамежсіл,селищ,яківходятьдоскладувідпові… / API: …айонів,міст;е)вирішенняземельнихспорів;е1)встановленнятазмінамежсіл,селищ,яківходятьдоскладувідповід…",
-    "html": "HTML API: зміст HTML відрізняється від TXT біля «014, № 1, ст.4 № 365-VII від 02.07.2013 № 366-VII від 02.07.2013 № 402-VII від 0»"
+   "sha256": "c46d535343a30e8f3eefb2eed3642b52fa4ddafdd102c36bd9df5c848a964064",
+   "document_date": "20131109",
+   "text_source": "txt-api+html-api",
+   "api_text_fix": {
+    "checked_at": "2026-12-14T06:00:44+00:00",
+    "txt_sha256": "b9ac024498dc88d5382a9a6fb760b27d3db17d5c11e5e4db15bdc86385b075ea",
+    "dzherelo": "https://data.rada.gov.ua/laws/show/2768-14/ed20131109.htm",
+    "osnova": "html",
+    "vidnovleno_indeksiv": 44
    }
   },
   {
@@ -2993,18 +2983,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-08T06:21:24+00:00",
-    "api_sha256": "8b8f917e418f1e39848c569f33b0bc49a4d62dd5d8213414051b07abf4dca2cc",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …ер;в)цільовепризначенняземельноїділянки;г)умовидоговорукупівлі-продажуземельноїділянки,правемфітевзи… / API: …ер;в)цільовепризначенняземельноїділянки;/--/г)умовидоговорукупівлі-продажуземельноїділянки,правемфіт…"
-   }
+   "sha256": "8b8f917e418f1e39848c569f33b0bc49a4d62dd5d8213414051b07abf4dca2cc",
+   "document_date": "20210724",
+   "text_source": "txt-api"
   },
   {
    "ed": "20210820",
@@ -3022,18 +3007,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-08T06:21:33+00:00",
-    "api_sha256": "3b0eff09bc9c8102dde3e0288a6f81010efd350485f302c5da87545695313d51",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …ер;в)цільовепризначенняземельноїділянки;г)умовидоговорукупівлі-продажуземельноїділянки,правемфітевзи… / API: …ер;в)цільовепризначенняземельноїділянки;/--/г)умовидоговорукупівлі-продажуземельноїділянки,правемфіт…"
-   }
+   "sha256": "3b0eff09bc9c8102dde3e0288a6f81010efd350485f302c5da87545695313d51",
+   "document_date": "20210820",
+   "text_source": "txt-api"
   },
   {
    "ed": "20211006",
@@ -3051,18 +3031,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-08T06:21:41+00:00",
-    "api_sha256": "823409e7a092dc05532574af34c3ea4b2d698f83c62a24df39700d64808c546c",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …ер;в)цільовепризначенняземельноїділянки;г)умовидоговорукупівлі-продажуземельноїділянки,правемфітевзи… / API: …ер;в)цільовепризначенняземельноїділянки;/--/г)умовидоговорукупівлі-продажуземельноїділянки,правемфіт…"
-   }
+   "sha256": "823409e7a092dc05532574af34c3ea4b2d698f83c62a24df39700d64808c546c",
+   "document_date": "20211006",
+   "text_source": "txt-api"
   },
   {
    "ed": "20211007",
@@ -3080,18 +3055,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-08T06:21:49+00:00",
-    "api_sha256": "968641798b159eaf7d582fb50c7e45ea0885af1310a0c2ec3919ba4569da42ad",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …ер;в)цільовепризначенняземельноїділянки;г)умовидоговорукупівлі-продажуземельноїділянки,правемфітевзи… / API: …ер;в)цільовепризначенняземельноїділянки;/--/г)умовидоговорукупівлі-продажуземельноїділянки,правемфіт…"
-   }
+   "sha256": "968641798b159eaf7d582fb50c7e45ea0885af1310a0c2ec3919ba4569da42ad",
+   "document_date": "20211007",
+   "text_source": "txt-api"
   },
   {
    "ed": "20211020",
@@ -3109,18 +3079,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-08T06:21:58+00:00",
-    "api_sha256": "2bf4bee42c3259e819a42121bc9a75e0a5c052d509939037e7bcbefded86893f",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …ер;в)цільовепризначенняземельноїділянки;г)умовидоговорукупівлі-продажуземельноїділянки,правемфітевзи… / API: …ер;в)цільовепризначенняземельноїділянки;/--/г)умовидоговорукупівлі-продажуземельноїділянки,правемфіт…"
-   }
+   "sha256": "2bf4bee42c3259e819a42121bc9a75e0a5c052d509939037e7bcbefded86893f",
+   "document_date": "20211020",
+   "text_source": "txt-api"
   },
   {
    "ed": "20211028",
@@ -3138,18 +3103,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-08T06:22:10+00:00",
-    "api_sha256": "b2790fa78b9c19ca8a207b1773763debf8f82e4b80ca420e33c675aced358ee0",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …ер;в)цільовепризначенняземельноїділянки;г)умовидоговорукупівлі-продажуземельноїділянки,правемфітевзи… / API: …ер;в)цільовепризначенняземельноїділянки;/--/г)умовидоговорукупівлі-продажуземельноїділянки,правемфіт…"
-   }
+   "sha256": "b2790fa78b9c19ca8a207b1773763debf8f82e4b80ca420e33c675aced358ee0",
+   "document_date": "20211028",
+   "text_source": "txt-api"
   },
   {
    "ed": "20211126",
@@ -3167,18 +3127,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-08T06:22:19+00:00",
-    "api_sha256": "67d55158bfea691d34345a7ff52a03b9b1b39b197f5162fb0381a5fe6ef615e4",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …ер;в)цільовепризначенняземельноїділянки;г)умовидоговорукупівлі-продажуземельноїділянки,правемфітевзи… / API: …ер;в)цільовепризначенняземельноїділянки;/--/г)умовидоговорукупівлі-продажуземельноїділянки,правемфіт…"
-   }
+   "sha256": "67d55158bfea691d34345a7ff52a03b9b1b39b197f5162fb0381a5fe6ef615e4",
+   "document_date": "20211126",
+   "text_source": "txt-api"
   },
   {
    "ed": "20211210",
@@ -3196,18 +3151,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-08T06:22:27+00:00",
-    "api_sha256": "c4179401b1cbb371e4b7dbc5ff51848d9c27ce12888a7da258cb49fa8acf5f01",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …ер;в)цільовепризначенняземельноїділянки;г)умовидоговорукупівлі-продажуземельноїділянки,правемфітевзи… / API: …ер;в)цільовепризначенняземельноїділянки;/--/г)умовидоговорукупівлі-продажуземельноїділянки,правемфіт…"
-   }
+   "sha256": "c4179401b1cbb371e4b7dbc5ff51848d9c27ce12888a7da258cb49fa8acf5f01",
+   "document_date": "20211210",
+   "text_source": "txt-api"
   },
   {
    "ed": "20211215",
@@ -3225,18 +3175,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-08T06:22:35+00:00",
-    "api_sha256": "0f4d99f63fdb9483777a6f4b0a0fd3d79fbf354a1b0a382eb5537b3a84c3e1a4",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …ер;в)цільовепризначенняземельноїділянки;г)умовидоговорукупівлі-продажуземельноїділянки,правемфітевзи… / API: …ер;в)цільовепризначенняземельноїділянки;/--/г)умовидоговорукупівлі-продажуземельноїділянки,правемфіт…"
-   }
+   "sha256": "0f4d99f63fdb9483777a6f4b0a0fd3d79fbf354a1b0a382eb5537b3a84c3e1a4",
+   "document_date": "20211215",
+   "text_source": "txt-api"
   },
   {
    "ed": "20211219",
@@ -3254,18 +3199,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-08T06:22:43+00:00",
-    "api_sha256": "90201d907fdd9e174e4b31c99fd11563058d00190731ff6ea53eb8a6b6096f24",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …ер;в)цільовепризначенняземельноїділянки;г)умовидоговорукупівлі-продажуземельноїділянки,правемфітевзи… / API: …ер;в)цільовепризначенняземельноїділянки;/--/г)умовидоговорукупівлі-продажуземельноїділянки,правемфіт…"
-   }
+   "sha256": "90201d907fdd9e174e4b31c99fd11563058d00190731ff6ea53eb8a6b6096f24",
+   "document_date": "20211219",
+   "text_source": "txt-api"
   },
   {
    "ed": "20220101",
@@ -3285,18 +3225,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-08T06:22:53+00:00",
-    "api_sha256": "718984e279c65d8aa9807bd26e1b7454b75401336c46e05c45afad3a6534d581",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …гопризначенняземельноїділянкинепотребує:розробленнядокументаціїізземлеустрою(крімвипадківформуванняз… / API: …гопризначенняземельноїділянкинепотребує:/--/розробленнядокументаціїізземлеустрою(крімвипадківформува…"
-   }
+   "sha256": "718984e279c65d8aa9807bd26e1b7454b75401336c46e05c45afad3a6534d581",
+   "document_date": "20220101",
+   "text_source": "txt-api"
   },
   {
    "ed": "20220405",
@@ -3314,18 +3249,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-08T06:23:03+00:00",
-    "api_sha256": "aac0298da7925e2756b7de8c7cc749074867f61fd4bd73fa50e1adafef76c009",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …гопризначенняземельноїділянкинепотребує:розробленнядокументаціїізземлеустрою(крімвипадківформуванняз… / API: …гопризначенняземельноїділянкинепотребує:/--/розробленнядокументаціїізземлеустрою(крімвипадківформува…"
-   }
+   "sha256": "aac0298da7925e2756b7de8c7cc749074867f61fd4bd73fa50e1adafef76c009",
+   "document_date": "20220405",
+   "text_source": "txt-api"
   },
   {
    "ed": "20220407",
@@ -3343,18 +3273,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-08T06:23:11+00:00",
-    "api_sha256": "bf5537bfbf16084272dbf291f0daa167a6f4d4e4dd2fe2108d2d30a91c79a04d",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …гопризначенняземельноїділянкинепотребує:розробленнядокументаціїізземлеустрою(крімвипадківформуванняз… / API: …гопризначенняземельноїділянкинепотребує:/--/розробленнядокументаціїізземлеустрою(крімвипадківформува…"
-   }
+   "sha256": "bf5537bfbf16084272dbf291f0daa167a6f4d4e4dd2fe2108d2d30a91c79a04d",
+   "document_date": "20220407",
+   "text_source": "txt-api"
   },
   {
    "ed": "20220507",
@@ -3372,18 +3297,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-08T06:23:20+00:00",
-    "api_sha256": "e7a9e052149e18a5cb75058f3b22238869644f4b413e598f06958704e16bec8f",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …гопризначенняземельноїділянкинепотребує:розробленнядокументаціїізземлеустрою(крімвипадківформуванняз… / API: …гопризначенняземельноїділянкинепотребує:/--/розробленнядокументаціїізземлеустрою(крімвипадківформува…"
-   }
+   "sha256": "e7a9e052149e18a5cb75058f3b22238869644f4b413e598f06958704e16bec8f",
+   "document_date": "20220507",
+   "text_source": "txt-api"
   },
   {
    "ed": "20220526",
@@ -3401,18 +3321,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-08T06:23:28+00:00",
-    "api_sha256": "acdcbcdd34279b6f0de17763a4be929ca51bc90336cf6de74b4408a7e84f81d6",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …гопризначенняземельноїділянкинепотребує:розробленнядокументаціїізземлеустрою(крімвипадківформуванняз… / API: …гопризначенняземельноїділянкинепотребує:/--/розробленнядокументаціїізземлеустрою(крімвипадківформува…"
-   }
+   "sha256": "acdcbcdd34279b6f0de17763a4be929ca51bc90336cf6de74b4408a7e84f81d6",
+   "document_date": "20220526",
+   "text_source": "txt-api"
   },
   {
    "ed": "20220609",
@@ -3430,18 +3345,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-08T06:23:37+00:00",
-    "api_sha256": "c3e17c6a5c1d5b4d50be39d6fe8953cbf1c862972d1d7df0e59822e9b04ae534",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …гопризначенняземельноїділянкинепотребує:розробленнядокументаціїізземлеустрою(крімвипадківформуванняз… / API: …гопризначенняземельноїділянкинепотребує:/--/розробленнядокументаціїізземлеустрою(крімвипадківформува…"
-   }
+   "sha256": "c3e17c6a5c1d5b4d50be39d6fe8953cbf1c862972d1d7df0e59822e9b04ae534",
+   "document_date": "20220609",
+   "text_source": "txt-api"
   },
   {
    "ed": "20220710",
@@ -3459,18 +3369,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-08T06:23:47+00:00",
-    "api_sha256": "f3468e093e1b66ff0a0ad0c73ab5397909e63c86e638461b3773f398584f546e",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …гопризначенняземельноїділянкинепотребує:розробленнядокументаціїізземлеустрою(крімвипадківформуванняз… / API: …гопризначенняземельноїділянкинепотребує:/--/розробленнядокументаціїізземлеустрою(крімвипадківформува…"
-   }
+   "sha256": "f3468e093e1b66ff0a0ad0c73ab5397909e63c86e638461b3773f398584f546e",
+   "document_date": "20220710",
+   "text_source": "txt-api"
   },
   {
    "ed": "20220914",
@@ -3488,18 +3393,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-08T06:23:54+00:00",
-    "api_sha256": "59ec9f2a3bfef9cc17bba51a4dabf40e78b7df478cd5e940f3b114bc668d13dc",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …гопризначенняземельноїділянкинепотребує:розробленнядокументаціїізземлеустрою(крімвипадківформуванняз… / API: …гопризначенняземельноїділянкинепотребує:/--/розробленнядокументаціїізземлеустрою(крімвипадківформува…"
-   }
+   "sha256": "59ec9f2a3bfef9cc17bba51a4dabf40e78b7df478cd5e940f3b114bc668d13dc",
+   "document_date": "20220914",
+   "text_source": "txt-api"
   },
   {
    "ed": "20221010",
@@ -3517,18 +3417,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-08T06:24:03+00:00",
-    "api_sha256": "1966f1292dff84bab749ca817725e597f54ce69bfbab015c677724d2cf29972b",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …гопризначенняземельноїділянкинепотребує:розробленнядокументаціїізземлеустрою(крімвипадківформуванняз… / API: …гопризначенняземельноїділянкинепотребує:/--/розробленнядокументаціїізземлеустрою(крімвипадківформува…"
-   }
+   "sha256": "1966f1292dff84bab749ca817725e597f54ce69bfbab015c677724d2cf29972b",
+   "document_date": "20221010",
+   "text_source": "txt-api"
   },
   {
    "ed": "20221119",
@@ -3546,18 +3441,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-08T06:24:13+00:00",
-    "api_sha256": "b08f654db74fa1ff961d81a9654558bb9d67c3dae40a9f7f2f86cdb2f2eb1acd",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …гопризначенняземельноїділянкинепотребує:розробленнядокументаціїізземлеустрою(крімвипадківформуванняз… / API: …гопризначенняземельноїділянкинепотребує:/--/розробленнядокументаціїізземлеустрою(крімвипадківформува…"
-   }
+   "sha256": "b08f654db74fa1ff961d81a9654558bb9d67c3dae40a9f7f2f86cdb2f2eb1acd",
+   "document_date": "20221119",
+   "text_source": "txt-api"
   },
   {
    "ed": "20230323",
@@ -3577,18 +3467,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-08T06:24:22+00:00",
-    "api_sha256": "1e426a4100414d30d33eec4fb8c69acf9004d733aa78dec5efce821aa24ac97e",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …гопризначенняземельноїділянкинепотребує:розробленнядокументаціїізземлеустрою(крімвипадківформуванняз… / API: …гопризначенняземельноїділянкинепотребує:/--/розробленнядокументаціїізземлеустрою(крімвипадківформува…"
-   }
+   "sha256": "1e426a4100414d30d33eec4fb8c69acf9004d733aa78dec5efce821aa24ac97e",
+   "document_date": "20230323",
+   "text_source": "txt-api"
   },
   {
    "ed": "20230328",
@@ -3606,18 +3491,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-08T06:24:31+00:00",
-    "api_sha256": "054fd0d64f9c8ce16421bbe87d34af51a6876c05bcd2309a3b472415b6270719",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …гопризначенняземельноїділянкинепотребує:розробленнядокументаціїізземлеустрою(крімвипадківформуванняз… / API: …гопризначенняземельноїділянкинепотребує:/--/розробленнядокументаціїізземлеустрою(крімвипадківформува…"
-   }
+   "sha256": "054fd0d64f9c8ce16421bbe87d34af51a6876c05bcd2309a3b472415b6270719",
+   "document_date": "20230328",
+   "text_source": "txt-api"
   },
   {
    "ed": "20230331",
@@ -3635,18 +3515,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-08T06:24:41+00:00",
-    "api_sha256": "a09195a6dcaf45f4bd3f273261089dee937b0d23fa1fb824fc6c6c99ae4aae99",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …гопризначенняземельноїділянкинепотребує:розробленнядокументаціїізземлеустрою(крімвипадківформуванняз… / API: …гопризначенняземельноїділянкинепотребує:/--/розробленнядокументаціїізземлеустрою(крімвипадківформува…"
-   }
+   "sha256": "a09195a6dcaf45f4bd3f273261089dee937b0d23fa1fb824fc6c6c99ae4aae99",
+   "document_date": "20230331",
+   "text_source": "txt-api"
   },
   {
    "ed": "20230506",
@@ -3664,18 +3539,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-08T06:24:50+00:00",
-    "api_sha256": "ec3291dddd11360f3218dabf320fdcf47630a7afa0f3344b16514ef2a4ed820a",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …гопризначенняземельноїділянкинепотребує:розробленнядокументаціїізземлеустрою(крімвипадківформуванняз… / API: …гопризначенняземельноїділянкинепотребує:/--/розробленнядокументаціїізземлеустрою(крімвипадківформува…"
-   }
+   "sha256": "ec3291dddd11360f3218dabf320fdcf47630a7afa0f3344b16514ef2a4ed820a",
+   "document_date": "20230506",
+   "text_source": "txt-api"
   },
   {
    "ed": "20230608",
@@ -3693,18 +3563,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-08T06:24:58+00:00",
-    "api_sha256": "5dea35d4bb28ed2b63947946003edc77027e6bb99bec5a7f0d0e041131ab7267",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …гопризначенняземельноїділянкинепотребує:розробленнядокументаціїізземлеустрою(крімвипадківформуванняз… / API: …гопризначенняземельноїділянкинепотребує:/--/розробленнядокументаціїізземлеустрою(крімвипадківформува…"
-   }
+   "sha256": "5dea35d4bb28ed2b63947946003edc77027e6bb99bec5a7f0d0e041131ab7267",
+   "document_date": "20230608",
+   "text_source": "txt-api"
   },
   {
    "ed": "20230622",
@@ -3722,18 +3587,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-08T06:25:07+00:00",
-    "api_sha256": "e126238154e0ba66965bfd93df39c68a71d7707a1e5f1a6589be967318ae6e34",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …гопризначенняземельноїділянкинепотребує:розробленнядокументаціїізземлеустрою(крімвипадківформуванняз… / API: …гопризначенняземельноїділянкинепотребує:/--/розробленнядокументаціїізземлеустрою(крімвипадківформува…"
-   }
+   "sha256": "e126238154e0ba66965bfd93df39c68a71d7707a1e5f1a6589be967318ae6e34",
+   "document_date": "20230622",
+   "text_source": "txt-api"
   },
   {
    "ed": "20230727",
@@ -3751,18 +3611,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-08T06:25:16+00:00",
-    "api_sha256": "1d19f1ebb02d376c30ce0a05e85d3c5512baca8f2edb8cdbf0be46490f7ee1f1",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …гопризначенняземельноїділянкинепотребує:розробленнядокументаціїізземлеустрою(крімвипадківформуванняз… / API: …гопризначенняземельноїділянкинепотребує:/--/розробленнядокументаціїізземлеустрою(крімвипадківформува…"
-   }
+   "sha256": "1d19f1ebb02d376c30ce0a05e85d3c5512baca8f2edb8cdbf0be46490f7ee1f1",
+   "document_date": "20230727",
+   "text_source": "txt-api"
   },
   {
    "ed": "20230903",
@@ -3780,18 +3635,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-08T06:25:26+00:00",
-    "api_sha256": "a3e1d6cab7618f6705aaa5ad51cf34920559909182453657d9bdeb315917f8d1",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …гопризначенняземельноїділянкинепотребує:розробленнядокументаціїізземлеустрою(крімвипадківформуванняз… / API: …гопризначенняземельноїділянкинепотребує:/--/розробленнядокументаціїізземлеустрою(крімвипадківформува…"
-   }
+   "sha256": "a3e1d6cab7618f6705aaa5ad51cf34920559909182453657d9bdeb315917f8d1",
+   "document_date": "20230903",
+   "text_source": "txt-api"
   },
   {
    "ed": "20230917",
@@ -3809,18 +3659,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-08T06:25:35+00:00",
-    "api_sha256": "3a5cb9a706a35ad9593626cbae369ae2d65531fab656bf0510fc42a98e870843",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …гопризначенняземельноїділянкинепотребує:розробленнядокументаціїізземлеустрою(крімвипадківформуванняз… / API: …гопризначенняземельноїділянкинепотребує:/--/розробленнядокументаціїізземлеустрою(крімвипадківформува…"
-   }
+   "sha256": "3a5cb9a706a35ad9593626cbae369ae2d65531fab656bf0510fc42a98e870843",
+   "document_date": "20230917",
+   "text_source": "txt-api"
   },
   {
    "ed": "20240101",
@@ -3838,18 +3683,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-08T06:25:45+00:00",
-    "api_sha256": "a0ecb04857b321f951ed5fb1cb3415d3426e052e56862436a8e1a5f6952fcd65",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …гопризначенняземельноїділянкинепотребує:розробленнядокументаціїізземлеустрою(крімвипадківформуванняз… / API: …гопризначенняземельноїділянкинепотребує:/--/розробленнядокументаціїізземлеустрою(крімвипадківформува…"
-   }
+   "sha256": "a0ecb04857b321f951ed5fb1cb3415d3426e052e56862436a8e1a5f6952fcd65",
+   "document_date": "20240101",
+   "text_source": "txt-api"
   },
   {
    "ed": "20240104",
@@ -3867,18 +3707,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-09T05:52:28+00:00",
-    "api_sha256": "6c453e03a23e17b578dde084d63e86e300dafbee8002418ae904ac042a6915d3",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …гопризначенняземельноїділянкинепотребує:розробленнядокументаціїізземлеустрою(крімвипадківформуванняз… / API: …гопризначенняземельноїділянкинепотребує:/--/розробленнядокументаціїізземлеустрою(крімвипадківформува…"
-   }
+   "sha256": "6c453e03a23e17b578dde084d63e86e300dafbee8002418ae904ac042a6915d3",
+   "document_date": "20240104",
+   "text_source": "txt-api"
   },
   {
    "ed": "20240126",
@@ -3896,18 +3731,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-09T05:52:38+00:00",
-    "api_sha256": "81883fb34a087d8338293402d55c6cffa25bbfc1228a2c651a6f9466bbb7225f",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …гопризначенняземельноїділянкинепотребує:розробленнядокументаціїізземлеустрою(крімвипадківформуванняз… / API: …гопризначенняземельноїділянкинепотребує:/--/розробленнядокументаціїізземлеустрою(крімвипадківформува…"
-   }
+   "sha256": "81883fb34a087d8338293402d55c6cffa25bbfc1228a2c651a6f9466bbb7225f",
+   "document_date": "20240126",
+   "text_source": "txt-api"
   },
   {
    "ed": "20240528",
@@ -3925,18 +3755,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-09T05:52:47+00:00",
-    "api_sha256": "7abf25e600e13761cb0019416d2ba2b2002d2d9a1d2d3858eae55c961ed077c3",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …гопризначенняземельноїділянкинепотребує:розробленнядокументаціїізземлеустрою(крімвипадківформуванняз… / API: …гопризначенняземельноїділянкинепотребує:/--/розробленнядокументаціїізземлеустрою(крімвипадківформува…"
-   }
+   "sha256": "7abf25e600e13761cb0019416d2ba2b2002d2d9a1d2d3858eae55c961ed077c3",
+   "document_date": "20240528",
+   "text_source": "txt-api"
   },
   {
    "ed": "20240921",
@@ -3954,18 +3779,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-09T05:52:56+00:00",
-    "api_sha256": "bfe1ed2760d53eef48c528e2fb3b1e86b245ac12d6e53da01a54be1580c2f20b",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …гопризначенняземельноїділянкинепотребує:розробленнядокументаціїізземлеустрою(крімвипадківформуванняз… / API: …гопризначенняземельноїділянкинепотребує:/--/розробленнядокументаціїізземлеустрою(крімвипадківформува…"
-   }
+   "sha256": "bfe1ed2760d53eef48c528e2fb3b1e86b245ac12d6e53da01a54be1580c2f20b",
+   "document_date": "20240921",
+   "text_source": "txt-api"
   },
   {
    "ed": "20241108",
@@ -3985,18 +3805,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-09T05:53:05+00:00",
-    "api_sha256": "33c98eb8353a4e73bcf707c667de70658b4f395d849621f95ba7be86ae2580bd",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …гопризначенняземельноїділянкинепотребує:розробленнядокументаціїізземлеустрою(крімвипадківформуванняз… / API: …гопризначенняземельноїділянкинепотребує:/--/розробленнядокументаціїізземлеустрою(крімвипадківформува…"
-   }
+   "sha256": "33c98eb8353a4e73bcf707c667de70658b4f395d849621f95ba7be86ae2580bd",
+   "document_date": "20241108",
+   "text_source": "txt-api"
   },
   {
    "ed": "20241115",
@@ -4014,18 +3829,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-09T05:53:14+00:00",
-    "api_sha256": "6682e992adbeb04cf4d827f550715a05113d9fbf2c6884e4631bd9b418114bd5",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …гопризначенняземельноїділянкинепотребує:розробленнядокументаціїізземлеустрою(крімвипадківформуванняз… / API: …гопризначенняземельноїділянкинепотребує:/--/розробленнядокументаціїізземлеустрою(крімвипадківформува…"
-   }
+   "sha256": "6682e992adbeb04cf4d827f550715a05113d9fbf2c6884e4631bd9b418114bd5",
+   "document_date": "20241115",
+   "text_source": "txt-api"
   },
   {
    "ed": "20250101",
@@ -4043,18 +3853,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-09T05:53:23+00:00",
-    "api_sha256": "24eec2f205464c352189e62af0402b39f2e7fd1edb8719ebd6f57ab37c5b9779",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …гопризначенняземельноїділянкинепотребує:розробленнядокументаціїізземлеустрою(крімвипадківформуванняз… / API: …гопризначенняземельноїділянкинепотребує:/--/розробленнядокументаціїізземлеустрою(крімвипадківформува…"
-   }
+   "sha256": "24eec2f205464c352189e62af0402b39f2e7fd1edb8719ebd6f57ab37c5b9779",
+   "document_date": "20250101",
+   "text_source": "txt-api"
   },
   {
    "ed": "20250207",
@@ -4072,18 +3877,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-09T05:53:33+00:00",
-    "api_sha256": "74b58e1b53a72693d2908167fe5e386bbf7465fb2fd52ebc4ef07c071eb1a191",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …гопризначенняземельноїділянкинепотребує:розробленнядокументаціїізземлеустрою(крімвипадківформуванняз… / API: …гопризначенняземельноїділянкинепотребує:/--/розробленнядокументаціїізземлеустрою(крімвипадківформува…"
-   }
+   "sha256": "74b58e1b53a72693d2908167fe5e386bbf7465fb2fd52ebc4ef07c071eb1a191",
+   "document_date": "20250207",
+   "text_source": "txt-api"
   },
   {
    "ed": "20250808",
@@ -4101,18 +3901,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-09T05:53:41+00:00",
-    "api_sha256": "1e03262c8d6f7dcaddff1e29430d491b1eef6cbe87d725ebe44fb3b583f457e0",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …гопризначенняземельноїділянкинепотребує:розробленнядокументаціїізземлеустрою(крімвипадківформуванняз… / API: …гопризначенняземельноїділянкинепотребує:/--/розробленнядокументаціїізземлеустрою(крімвипадківформува…"
-   }
+   "sha256": "1e03262c8d6f7dcaddff1e29430d491b1eef6cbe87d725ebe44fb3b583f457e0",
+   "document_date": "20250808",
+   "text_source": "txt-api"
   },
   {
    "ed": "20250828",
@@ -4130,18 +3925,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-09T05:53:49+00:00",
-    "api_sha256": "05f8efbf823f60c0166b3bdb7a3fc6bc3b66790fda521410595c8afdc73640b8",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …гопризначенняземельноїділянкинепотребує:розробленнядокументаціїізземлеустрою(крімвипадківформуванняз… / API: …гопризначенняземельноїділянкинепотребує:/--/розробленнядокументаціїізземлеустрою(крімвипадківформува…"
-   }
+   "sha256": "05f8efbf823f60c0166b3bdb7a3fc6bc3b66790fda521410595c8afdc73640b8",
+   "document_date": "20250828",
+   "text_source": "txt-api"
   },
   {
    "ed": "20250912",
@@ -4159,18 +3949,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-09T05:53:57+00:00",
-    "api_sha256": "b85f0f8b1039ddf68f0e6afb446257bcb92615738ff2018654cb2c17bedf3c57",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …гопризначенняземельноїділянкинепотребує:розробленнядокументаціїізземлеустрою(крімвипадківформуванняз… / API: …гопризначенняземельноїділянкинепотребує:/--/розробленнядокументаціїізземлеустрою(крімвипадківформува…"
-   }
+   "sha256": "b85f0f8b1039ddf68f0e6afb446257bcb92615738ff2018654cb2c17bedf3c57",
+   "document_date": "20250912",
+   "text_source": "txt-api"
   },
   {
    "ed": "20251031",
@@ -4188,18 +3973,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-09T05:54:06+00:00",
-    "api_sha256": "70b75cec6bd5f50818ccfac698df2f7e809a0a0b9353b2df4282a9fe130b3e4b",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …гопризначенняземельноїділянкинепотребує:розробленнядокументаціїізземлеустрою(крімвипадківформуванняз… / API: …гопризначенняземельноїділянкинепотребує:/--/розробленнядокументаціїізземлеустрою(крімвипадківформува…"
-   }
+   "sha256": "70b75cec6bd5f50818ccfac698df2f7e809a0a0b9353b2df4282a9fe130b3e4b",
+   "document_date": "20251031",
+   "text_source": "txt-api"
   },
   {
    "ed": "20251219",
@@ -4217,18 +3997,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-09T05:54:15+00:00",
-    "api_sha256": "07d1b7378c26c70102b73c2653b0b76ed5bc60f5db4c6fa5f451b2fc104bd0f3",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …гопризначенняземельноїділянкинепотребує:розробленнядокументаціїізземлеустрою(крімвипадківформуванняз… / API: …гопризначенняземельноїділянкинепотребує:/--/розробленнядокументаціїізземлеустрою(крімвипадківформува…"
-   }
+   "sha256": "07d1b7378c26c70102b73c2653b0b76ed5bc60f5db4c6fa5f451b2fc104bd0f3",
+   "document_date": "20251219",
+   "text_source": "txt-api"
   },
   {
    "ed": "20260215",
@@ -4246,18 +4021,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-09T05:54:23+00:00",
-    "api_sha256": "f2911578bf907303fa231e423569dfe2960fc371a3f7379039ac137c222e9813",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …гопризначенняземельноїділянкинепотребує:розробленнядокументаціїізземлеустрою(крімвипадківформуванняз… / API: …гопризначенняземельноїділянкинепотребує:/--/розробленнядокументаціїізземлеустрою(крімвипадківформува…"
-   }
+   "sha256": "f2911578bf907303fa231e423569dfe2960fc371a3f7379039ac137c222e9813",
+   "document_date": "20260215",
+   "text_source": "txt-api"
   },
   {
    "ed": "20260508",
@@ -4275,18 +4045,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-09T05:54:31+00:00",
-    "api_sha256": "e03bfc143f73ded32ea59ea1dc69a6534aa8f7091b51298ea967a61a52855e63",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …гопризначенняземельноїділянкинепотребує:розробленнядокументаціїізземлеустрою(крімвипадківформуванняз… / API: …гопризначенняземельноїділянкинепотребує:/--/розробленнядокументаціїізземлеустрою(крімвипадківформува…"
-   }
+   "sha256": "e03bfc143f73ded32ea59ea1dc69a6534aa8f7091b51298ea967a61a52855e63",
+   "document_date": "20260508",
+   "text_source": "txt-api"
   },
   {
    "ed": "20260621",
@@ -4304,18 +4069,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-09T05:54:41+00:00",
-    "api_sha256": "ce64b134ac02654303cf7e98dfe9c9350308e4882c451250076b6b8faf224cd9",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …гопризначенняземельноїділянкинепотребує:розробленнядокументаціїізземлеустрою(крімвипадківформуванняз… / API: …гопризначенняземельноїділянкинепотребує:/--/розробленнядокументаціїізземлеустрою(крімвипадківформува…"
-   }
+   "sha256": "ce64b134ac02654303cf7e98dfe9c9350308e4882c451250076b6b8faf224cd9",
+   "document_date": "20260621",
+   "text_source": "txt-api"
   },
   {
    "ed": "20260722",
@@ -4333,18 +4093,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-09T05:54:49+00:00",
-    "api_sha256": "3424bf5b8d7a39d38c5fb837c6bc41ce76d3aa887ec8a3cd83aadfcf6214c628",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …гопризначенняземельноїділянкинепотребує:розробленнядокументаціїізземлеустрою(крімвипадківформуванняз… / API: …гопризначенняземельноїділянкинепотребує:/--/розробленнядокументаціїізземлеустрою(крімвипадківформува…"
-   }
+   "sha256": "3424bf5b8d7a39d38c5fb837c6bc41ce76d3aa887ec8a3cd83aadfcf6214c628",
+   "document_date": "20260722",
+   "text_source": "txt-api"
   },
   {
    "ed": "20260825",
@@ -4362,18 +4117,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-09T05:54:58+00:00",
-    "api_sha256": "5332b4c97ecc2f3a91691ba89240ad5c09889d88f2ff0b5e3e3d03f3bbde471b",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …гопризначенняземельноїділянкинепотребує:розробленнядокументаціїізземлеустрою(крімвипадківформуванняз… / API: …гопризначенняземельноїділянкинепотребує:/--/розробленнядокументаціїізземлеустрою(крімвипадківформува…"
-   }
+   "sha256": "5332b4c97ecc2f3a91691ba89240ad5c09889d88f2ff0b5e3e3d03f3bbde471b",
+   "document_date": "20260825",
+   "text_source": "txt-api"
   },
   {
    "ed": "20261001",
@@ -4393,18 +4143,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-09T05:55:06+00:00",
-    "api_sha256": "19d34499ad5a36dfb8a2613af21cf138abb7a5eb62ff0ce58bcfd358b674a20e",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …гопризначенняземельноїділянкинепотребує:розробленнядокументаціїізземлеустрою(крімвипадківформуванняз… / API: …гопризначенняземельноїділянкинепотребує:/--/розробленнядокументаціїізземлеустрою(крімвипадківформува…"
-   }
+   "sha256": "19d34499ad5a36dfb8a2613af21cf138abb7a5eb62ff0ce58bcfd358b674a20e",
+   "document_date": "20261001",
+   "text_source": "txt-api"
   },
   {
    "ed": "20261016",
@@ -4422,29 +4167,19 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "TXT API втрачає верхні індекси (14-1, 14-2, 15-1, 15-2, 17-1); залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-09T05:55:23+00:00",
-    "api_sha256": "0917d1c14cda0a565aedb2eea1797bdc464d2c3b016a56b2cb9bb05e81394080",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [
-     "14-1",
-     "14-2",
-     "15-1",
-     "15-2",
-     "17-1",
-     "3-1",
-     "17-2",
-     "37-1",
-     "46-1",
-     "46-2"
-    ],
-    "rozbizhnist": "старий: …янок;ї)встановленнятазмінамежсіл,селищ;ї-1)внесеннядоКабінетуМіністрівУкраїнипропозиційщодовстановле… / API: …янок;ї)встановленнятазмінамежсіл,селищ;ї1)внесеннядоКабінетуМіністрівУкраїнипропозиційщодовстановлен…",
-    "html": "HTML API: зміст HTML відрізняється від TXT біля «кону № 1423-IX від 28.04.2021} {Пункт \"е1\" статті 10 виключено на підставі Закон»"
+   "sha256": "c4619b04ac511dd9710edcd50120d1686a87901a19859127c8455639f72e689f",
+   "document_date": "20261016",
+   "text_source": "txt-api+html-api",
+   "api_text_fix": {
+    "checked_at": "2026-12-14T06:08:21+00:00",
+    "txt_sha256": "0917d1c14cda0a565aedb2eea1797bdc464d2c3b016a56b2cb9bb05e81394080",
+    "dzherelo": "https://data.rada.gov.ua/laws/show/2768-14/ed20261016.htm",
+    "osnova": "html",
+    "vidnovleno_indeksiv": 158
    }
   },
   {
@@ -4463,18 +4198,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-09T05:55:32+00:00",
-    "api_sha256": "1250a3d9da5beacaf40cdd0f4920671693ccda92c2848d809e18fdb23acfd942",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …гопризначенняземельноїділянкинепотребує:розробленнядокументаціїізземлеустрою(крімвипадківформуванняз… / API: …гопризначенняземельноїділянкинепотребує:/--/розробленнядокументаціїізземлеустрою(крімвипадківформува…"
-   }
+   "sha256": "1250a3d9da5beacaf40cdd0f4920671693ccda92c2848d809e18fdb23acfd942",
+   "document_date": "20261226",
+   "text_source": "txt-api"
   },
   {
    "ed": "20280427",
@@ -4492,18 +4222,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-09T05:55:40+00:00",
-    "api_sha256": "d26d90c68cae5efe361128ec06d6f41b72eeeefb4f738daa6469898c6b13de71",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …гопризначенняземельноїділянкинепотребує:розробленнядокументаціїізземлеустрою(крімвипадківформуванняз… / API: …гопризначенняземельноїділянкинепотребує:/--/розробленнядокументаціїізземлеустрою(крімвипадківформува…"
-   }
+   "sha256": "d26d90c68cae5efe361128ec06d6f41b72eeeefb4f738daa6469898c6b13de71",
+   "document_date": "20280427",
+   "text_source": "txt-api"
   },
   {
    "ed": "20291027",
@@ -4521,18 +4246,13 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "зміст TXT API відрізняється від тексту браузерного імпорту; залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-09T05:55:48+00:00",
-    "api_sha256": "0d521724443b261a771c9245255a26e7a2b7b8a75ed3e51e99b61540fec960e4",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [],
-    "rozbizhnist": "старий: …гопризначенняземельноїділянкинепотребує:розробленнядокументаціїізземлеустрою(крімвипадківформуванняз… / API: …гопризначенняземельноїділянкинепотребує:/--/розробленнядокументаціїізземлеустрою(крімвипадківформува…"
-   }
+   "sha256": "0d521724443b261a771c9245255a26e7a2b7b8a75ed3e51e99b61540fec960e4",
+   "document_date": "20291027",
+   "text_source": "txt-api"
   },
   {
    "ed": "30000101",

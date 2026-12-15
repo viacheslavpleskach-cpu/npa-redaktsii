@@ -1365,22 +1365,19 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "TXT API втрачає верхні індекси (1-1, 21-1, 6-1); залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-09T06:09:52+00:00",
-    "api_sha256": "816f27f11506f53714cfbd26e8b13ef2923cbafcbd4267d5b675d860f7e14f22",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [
-     "1-1",
-     "21-1",
-     "6-1"
-    ],
-    "rozbizhnist": "старий: …етах\"ГолосУкраїни\"або\"Урядовийкур'єр\").1-1.ПоложенняцьогоЗаконузастосовуютьсягосподарськимисудамипід… / API: …етах\"ГолосУкраїни\"або\"Урядовийкур'єр\").11.ПоложенняцьогоЗаконузастосовуютьсягосподарськимисудамипідч…",
-    "html": "HTML API: зміст HTML відрізняється від TXT біля «014, № 8, ст.90 № 155-VII від 22.03.2013} {У тексті Закону слова \"арбітражний су»"
+   "sha256": "fd80541dea4b90905ab37394c51cf2ef73e3dc62a43400c3d9405d54425fc0fa",
+   "document_date": "20130411",
+   "text_source": "txt-api+html-api",
+   "api_text_fix": {
+    "checked_at": "2026-12-14T06:09:02+00:00",
+    "txt_sha256": "816f27f11506f53714cfbd26e8b13ef2923cbafcbd4267d5b675d860f7e14f22",
+    "dzherelo": "https://data.rada.gov.ua/laws/show/2343-12/ed20130411.htm",
+    "osnova": "html",
+    "vidnovleno_indeksiv": 7
    }
   },
   {
@@ -1399,22 +1396,19 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "TXT API втрачає верхні індекси (1-1, 21-1, 6-1); залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-09T06:10:09+00:00",
-    "api_sha256": "09bb8853ded1f90eb5392c1f3351ab099bbea40b394f5b1c5730950990809a8d",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [
-     "1-1",
-     "21-1",
-     "6-1"
-    ],
-    "rozbizhnist": "старий: …етах\"ГолосУкраїни\"або\"Урядовийкур'єр\").1-1.ПоложенняцьогоЗаконузастосовуютьсягосподарськимисудамипід… / API: …етах\"ГолосУкраїни\"або\"Урядовийкур'єр\").11.ПоложенняцьогоЗаконузастосовуютьсягосподарськимисудамипідч…",
-    "html": "HTML API: зміст HTML відрізняється від TXT біля «014, № 8, ст.90 № 155-VII від 22.03.2013} {У тексті Закону слова \"арбітражний су»"
+   "sha256": "85a3f2675b17743b3e4d1be0adc095cd4ecea968f9a682400ad60bd73a06cec2",
+   "document_date": "20130418",
+   "text_source": "txt-api+html-api",
+   "api_text_fix": {
+    "checked_at": "2026-12-14T06:09:19+00:00",
+    "txt_sha256": "09bb8853ded1f90eb5392c1f3351ab099bbea40b394f5b1c5730950990809a8d",
+    "dzherelo": "https://data.rada.gov.ua/laws/show/2343-12/ed20130418.htm",
+    "osnova": "html",
+    "vidnovleno_indeksiv": 7
    }
   },
   {
@@ -1435,23 +1429,19 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "TXT API втрачає верхні індекси (7-1, 1-1, 21-1, 6-1); залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-09T06:10:26+00:00",
-    "api_sha256": "2b5e0265aad98d7153ab7126d2c8f0253a2182728e10d626296ed4a8a43dac1c",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [
-     "7-1",
-     "1-1",
-     "21-1",
-     "6-1"
-    ],
-    "rozbizhnist": "старий: …рушенопровадженняусправіпробанкрутство;7-1)вживатизаходівдонедопущеннябудь-якоїможливостівиникненняк… / API: …рушенопровадженняусправіпробанкрутство;71)вживатизаходівдонедопущеннябудь-якоїможливостівиникненняко…",
-    "html": "HTML API: зміст HTML відрізняється від TXT біля «14, № 8, ст.90 № 155-VII від 22.03.2013 № 224-VII від 14.05.2013 № 245-VII від 1»"
+   "sha256": "0742a5ae1abf834e259fcef7c81abecb5a3fb004fd98d46c773372dcc28c9308",
+   "document_date": "20130609",
+   "text_source": "txt-api+html-api",
+   "api_text_fix": {
+    "checked_at": "2026-12-14T06:09:38+00:00",
+    "txt_sha256": "2b5e0265aad98d7153ab7126d2c8f0253a2182728e10d626296ed4a8a43dac1c",
+    "dzherelo": "https://data.rada.gov.ua/laws/show/2343-12/ed20130609.htm",
+    "osnova": "html",
+    "vidnovleno_indeksiv": 9
    }
   },
   {
@@ -1470,24 +1460,19 @@
    "basis_unresolved": [],
    "comment": "",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "TXT API втрачає верхні індекси (7-1, 1-1, 4-1, 21-1, 6-1); залишено текст браузерного імпорту, звірити із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-09T06:10:42+00:00",
-    "api_sha256": "ef6f0d17195ac9c0ffe5c05f9e450da5ab0ac8ce267d1cf2f9963b716edcd4b2",
-    "zbih_zmistu": false,
-    "vtracheni_indeksy": [
-     "7-1",
-     "1-1",
-     "4-1",
-     "21-1",
-     "6-1"
-    ],
-    "rozbizhnist": "старий: …рушенопровадженняусправіпробанкрутство;7-1)вживатизаходівдонедопущеннябудь-якоїможливостівиникненняк… / API: …рушенопровадженняусправіпробанкрутство;71)вживатизаходівдонедопущеннябудь-якоїможливостівиникненняко…",
-    "html": "HTML API: зміст HTML відрізняється від TXT біля «14, № 8, ст.90 № 155-VII від 22.03.2013 № 224-VII від 14.05.2013 № 238-VII від 1»"
+   "sha256": "71084796e08e8dbfd6c559e46ddf885654ec34c4e138110976c444db9a09f566",
+   "document_date": "20130616",
+   "text_source": "txt-api+html-api",
+   "api_text_fix": {
+    "checked_at": "2026-12-14T06:09:56+00:00",
+    "txt_sha256": "ef6f0d17195ac9c0ffe5c05f9e450da5ab0ac8ce267d1cf2f9963b716edcd4b2",
+    "dzherelo": "https://data.rada.gov.ua/laws/show/2343-12/ed20130616.htm",
+    "osnova": "html",
+    "vidnovleno_indeksiv": 11
    }
   },
   {
@@ -1872,10 +1857,16 @@
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "sha256": "8a33d3d93f10bdd344ff2d5413a08ac984d47552927bbdb22b4b2c2637eceffd",
+   "sha256": "042c18e01ade6ddf3c0b3de1b2adb9953e02df807d0ea1589477dd25dc50cc4e",
    "document_date": "20191021",
-   "text_source": "txt-api",
-   "api_text_issue": "TXT API втрачає верхні індекси («пунктом 211» замість «пунктом 21-1»); іншого тексту в архіві немає — номери з верхніми індексами звіряти із сайтом (24.11.2026)"
+   "text_source": "txt-api+html-api",
+   "api_text_fix": {
+    "checked_at": "2026-12-14T06:10:15+00:00",
+    "txt_sha256": "8a33d3d93f10bdd344ff2d5413a08ac984d47552927bbdb22b4b2c2637eceffd",
+    "dzherelo": "https://data.rada.gov.ua/laws/show/2343-12/ed20191021.htm",
+    "osnova": "txt",
+    "vidnovleno_indeksiv": 19
+   }
   }
  ],
  "podii": [
