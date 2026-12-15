@@ -332,5 +332,26 @@
    "zbih_bez_indeksiv": 315,
    "zbih_strohyi": 315
   }
+ },
+ "3668-17": {
+  "20240101": {
+   "data": "2026-12-15",
+   "instrument": "zvirka_saitu 1.0.1",
+   "prymitka": "позначка «втрачено верхні індекси (1-1)» хибна: абзац із пунктом 1-1 замінено законом; знято з рішення власника 15.12.2026",
+   "red": "Редакція від 01.01.2024, підстава - 1953-IX",
+   "rozbizhni": [],
+   "rozbizhnykh": 0,
+   "statei_arkhiv": 2,
+   "statei_sait": 2,
+   "tekst": "архів",
+   "tekst_sha256": "85039391e85d3861d738c24f4e37032fbb8a37040e9188e07ef11ee93af16722",
+   "url": "https://zakon.rada.gov.ua/laws/show/3668-17/ed20240101",
+   "zbih": {
+    "1": "cfde744c",
+    "2": "065a520d"
+   },
+   "zbih_bez_indeksiv": 2,
+   "zbih_strohyi": 2
+  }
  }
 }

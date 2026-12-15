@@ -33,6 +33,12 @@ class TestHashJsParity(unittest.TestCase):
         self.assertEqual(Z.fnv(n), "909b5f97")
         self.assertEqual(Z.fnv(Z.loose(n)), "4b200951")
 
+    def test_markup_before_article(self):
+        # 1.0.1: «/*Стаття 2.» у TXT API (3668-17) — окрема стаття, як і на сайті
+        txt = "Стаття 1. Перша\nтекст.\n/*Стаття 2. Друга\nще текст.\n"
+        self.assertEqual([l for l, _v in Z.statti(txt)], ["1", "2"])
+        self.assertEqual(Z.norm(dict(Z.statti(txt))["2"]), "Стаття2.Другащетекст.")
+
     def test_articles_and_js(self):
         self.assertEqual([l for l, _v in Z.statti(TEKST)], ["1", "15-1", "16"])
         js = Z.js_statti(TEKST)

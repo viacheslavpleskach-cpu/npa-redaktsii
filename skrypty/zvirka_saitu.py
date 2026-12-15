@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """zvirka_saitu.py — постатейна звірка тексту редакції з архіву зі сторінкою zakon.rada.gov.ua у браузері.
 
-Автор: В'ячеслав Плескач. 15.12.2026.
+Автор: В'ячеслав Плескач. 15.12.2026; 1.0.1 — рядок статті з розміткою «/*» (3668-17).
 
 Навіщо. Сторінки zakon.rada.gov.ua скриптами не завантажуються (robots.txt), тож звірку тексту архіву із сайтом
 робить Claude у браузері власника (Claude in Chrome), разово відкривши сторінку редакції. Сторінка великого акта —
@@ -41,12 +41,13 @@ import re
 import sys
 
 KORIN = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-VERSIIA = "1.0"
+VERSIIA = "1.0.1"
 SEHMENT = 500
 ZAPYS = os.path.join("dani", "zvirka_saitu.json")
 
 _TIGHT = re.compile(r"\(\s?\d{2,5}[а-яіїєґ]?(?:/\d{2}-(?:ВР|вр)|-\d{2})\s?\)")
-_ART = re.compile(r"^\s*Стаття (\d+(?:-\d+)*)\.")
+# 1.0.1: у TXT API рядок статті може починатися з розмітки «/*» («/*Стаття 2.» у 3668-17) — на сайті її немає
+_ART = re.compile(r"^\s*(?:/\*\s*)?Стаття (\d+(?:-\d+)*)\.")
 
 
 def norm(s: str) -> str:
