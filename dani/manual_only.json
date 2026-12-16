@@ -63,13 +63,14 @@
   },
   "vrp_52-0-15-17": {
    "nazva": "Регламент Вищої ради правосуддя (рішення ВРП від 24.01.2017 № 52/0/15-17)",
-   "reason": "HTTP 302 → https://data.rada.gov.ua/go/a",
+   "reason": "акта немає на zakon.rada.gov.ua і в API data.rada.gov.ua; PDF актуалізованого тексту з сайту ВРП, наданий власником архіву",
    "http": [
     "https://data.rada.gov.ua/laws/card/vrp_52-0-15-17.json: HTTP 404",
     "https://data.rada.gov.ua/rada/card/vrp_52-0-15-17.json: HTTP 302 → https://data.rada.gov.ua/go/a"
    ],
    "checked_at": "2026-12-16T06:22:21+00:00",
-   "dzherelo": "https://hcj.gov.ua/sites/default/files/field/reglament_vrp_05.11.2026_aktualizovanyy_tekst.pdf"
+   "dzherelo": "https://hcj.gov.ua/sites/default/files/field/reglament_vrp_05.11.2026_aktualizovanyy_tekst.pdf",
+   "api_reason": "HTTP 302 → https://data.rada.gov.ua/go/a"
   }
  }
 }

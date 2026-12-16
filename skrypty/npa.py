@@ -255,7 +255,9 @@ def potribna_kartka(akt, na=None, stattia=None):
 def cmd_akty(a):
     for r in perelik():
         k = kartka(r['nreg']) if r['nreg'] else None
-        st = (f"{sum(1 for x in k['redaktsii'] if x['tekst'])}/{len(k['redaktsii'])} ред., перевірено {k['perevireno'][:10]}"
+        # 16.12.2026: дата перевірки — пізніша з картки і dani/perevirka.json (як у redaktsii і stattia);
+        # раніше тут була лише дата картки, і акти без змін виглядали неперевіреними тижнями.
+        st = (f"{sum(1 for x in k['redaktsii'] if x['tekst'])}/{len(k['redaktsii'])} ред., перевірено {data_perevirky(k).isoformat()}"
               if k else ('немає на сайті' if r['rezhym'] == 'nemaie' else 'ще не завантажено'))
         print(f"{r['nreg'] or '—':14} {r['skorocheno'][:45]:45} {r['rezhym']:7} {st}")
 

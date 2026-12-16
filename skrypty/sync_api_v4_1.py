@@ -26,6 +26,10 @@
 * старі офіційні номери підстав зберігаються; нові номери беруться з картки акта-підстави,
   а не виводяться евристично із суфікса nreg.
 
+v4.2.11 (16.12.2026): запис реєстру dani/manual_only.json під час sync не замінюється цілком — причину власника
+(чи ruchna_perevirka картки акта з ручним джерелом поза zakon/data.rada.gov.ua) не перезаписує відповідь API, вона йде
+в api_reason (Регламент ВРП vrp_52-0-15-17: sync --changed 16.12.2026 замінив причину на «HTTP 302 → …/go/a»).
+
 v4.2.10 (15.12.2026): позначки «втрачено верхні індекси» з описом «HTML не перевірявся» (офлайн-відновлення карток
 перерваного запуску, 4.2.6) перевіряються за HTML API один раз (UNCHECKED_RECHECK_FROM): раніше вони лишалися назавжди
 (2456-17 ed20150101 в архіві; 2464-17 ed20121119 у пакеті A).
@@ -205,7 +209,7 @@ except ImportError as exc:  # pragma: no cover - runtime diagnostic
 
 DATA_HOST = "https://data.rada.gov.ua"
 PUBLIC_HOST = "https://zakon.rada.gov.ua"
-VERSION = "4.2.10"
+VERSION = "4.2.11"
 USER_AGENT = "OpenData"
 DOC_UPDATE_URL = f"{DATA_HOST}/ogd/zak/laws/data/csv/doc-update.txt"
 PODIA_URL = f"{DATA_HOST}/ogd/zak/laws/data/csv/podia.txt"
@@ -2844,6 +2848,50 @@ def save_manual_only(root: Path, items: dict[str, dict[str, Any]]) -> None:
     atomic_write(root / MANUAL_ONLY_PATH, (json.dumps(payload, ensure_ascii=False, indent=1) + "\n").encode("utf-8"))
 
 
+def _auto_manual_reason(entry: dict[str, Any]) -> bool:
+    """v4.2.11: причина в реєстрі ручних актів записана синхронізатором (відповідь API), а не власником."""
+    reason = str(entry.get("reason") or "")
+    if not reason or reason == "endpoint недоступний" or reason == entry.get("api_reason"):
+        return True
+    if reason.startswith(("HTTP ", "Картка ")):
+        return True
+    return any(str(h).endswith(reason) for h in entry.get("http") or [])
+
+
+def manual_only_entry(root: Path, nreg: str, row: dict[str, Any], prev: dict[str, Any] | None,
+                      evidence: dict[str, Any], fallback: str) -> dict[str, Any]:
+    """Запис реєстру dani/manual_only.json після відповіді API «акт поза API».
+
+    v4.2.11 (16.12.2026): запис не замінюється цілком. Поля попереднього запису зберігаються; оновлюються лише
+    відповідь API (http, checked_at). Причину, яку записав власник, не перезаписує відповідь API — вона йде
+    в api_reason. Якщо такої причини немає, а акт має ручне джерело поза zakon/data.rada.gov.ua (dzherelo
+    картки, напр. PDF сайту ВРП), причина береться з ruchna_perevirka картки (chomu_vruchnu; sposib).
+    Реальний випадок: Регламент ВРП (vrp_52-0-15-17) — sync --changed 16.12.2026 замінив причину власника
+    на «HTTP 302 → https://data.rada.gov.ua/go/a».
+    """
+    prev = dict(prev or {})
+    card = _load_old_card(root, nreg) or {}
+    auto = str(evidence.get("reason") or fallback)
+    owner = None if _auto_manual_reason(prev) else str(prev.get("reason"))
+    dzherelo = str(card.get("dzherelo") or "")
+    rp = card.get("ruchna_perevirka") if isinstance(card.get("ruchna_perevirka"), dict) else {}
+    if (not owner and dzherelo and (urlparse(dzherelo).hostname or "") not in _RADA_HOSTS
+            and rp.get("chomu_vruchnu")):
+        owner = "; ".join(str(x) for x in (rp.get("chomu_vruchnu"), rp.get("sposib")) if x)
+    entry = prev
+    entry["nazva"] = prev.get("nazva") or row.get("nazva") or row.get("skorocheno") or nreg
+    entry["http"] = evidence.get("http", [])
+    entry["checked_at"] = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
+    entry["dzherelo"] = prev.get("dzherelo") or dzherelo or f"{PUBLIC_HOST}/laws/show/{nreg}"
+    if owner:
+        entry["reason"] = owner
+        entry["api_reason"] = auto
+    else:
+        entry["reason"] = auto
+        entry.pop("api_reason", None)
+    return entry
+
+
 def _manual_recent(entry: dict[str, Any] | None, days: int = MANUAL_RECHECK_DAYS) -> bool:
     if not entry:
         return False
@@ -3054,15 +3102,8 @@ def _run_sync(args: argparse.Namespace, root: Path, rows: list[dict[str, str]], 
             manual.append(nreg)
             print(f"{nreg}: ОНОВЛЮВАТИ ВРУЧНУ — {exc}")
             if not args.dry_run and client.manual_evidence.get(nreg):
-                ev = client.manual_evidence[nreg]
-                manual_reg[nreg] = {
-                    "nazva": row.get("nazva") or row.get("skorocheno") or nreg,
-                    "reason": ev.get("reason", str(exc)),
-                    "http": ev.get("http", []),
-                    "checked_at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
-                    "dzherelo": ((_load_old_card(root, nreg) or {}).get("dzherelo")
-                                 or f"{PUBLIC_HOST}/laws/show/{nreg}"),
-                }
+                manual_reg[nreg] = manual_only_entry(root, nreg, row, manual_reg.get(nreg),
+                                                     client.manual_evidence[nreg], str(exc))
                 save_manual_only(root, manual_reg)
         except BudgetExceeded as exc:
             print(f"ЗУПИНКА ЗА БЮДЖЕТОМ ТРАФІКУ: {exc}", file=sys.stderr)
