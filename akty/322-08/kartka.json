@@ -4,7 +4,7 @@
  "stan": "Чинний",
  "rezhym": "povna",
  "dzherelo": "https://zakon.rada.gov.ua/laws/show/322-08",
- "perevireno": "2026-11-24T16:18:28+00:00",
+ "perevireno": "2026-12-16T06:20:46+00:00",
  "redaktsii": [
   {
    "ed": "19960723",
@@ -3634,6 +3634,27 @@
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false
+  },
+  {
+   "ed": "30000103",
+   "data": null,
+   "umovna": true,
+   "data_na_saiti": "через 6 місяців з дня припинення чи скасування воєнного стану",
+   "opys": "Редакція, підстава - 5007-IX",
+   "podid": "0",
+   "pidstava": [
+    "5007-IX"
+   ],
+   "pidstava_nreg": [
+    "5007-20"
+   ],
+   "basis_unresolved": [],
+   "comment": "через 6 місяців з дня припинення чи скасування воєнного стану",
+   "tekst": false,
+   "text_status": "missing",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false
   }
  ],
  "podii": [
@@ -3681,7 +3702,7 @@
  "bez_redaktsii": false,
  "api": {
   "datred": "20261104",
-  "edcnt": 148,
+  "edcnt": 149,
   "orgdat": "19711210",
   "orgnum": "322-VIII",
   "poddat": "20261104",
@@ -3691,32 +3712,32 @@
   ],
   "source": "json-card",
   "history_complete": true,
-  "history_reason": "знайдено 148 з edcnt=148",
+  "history_reason": "знайдено 149 з edcnt=149",
   "edition_catalog_complete": true,
   "unresolved_edition_ids": [],
   "invalid_source_records": [],
   "resolved_edition_ids": [],
   "separate_edition_ids": [],
   "counts": {
-   "edcnt": 148,
-   "json_valid_dates": 148,
+   "edcnt": 149,
+   "json_valid_dates": 149,
    "doc_update_added": [],
    "datred": "20261104",
-   "editions_total": 148,
+   "editions_total": 149,
    "invalid_unique": 0
   },
   "texts": {
-   "verified": 0,
-   "legacy_unverified": 146,
+   "verified": 146,
+   "legacy_unverified": 0,
    "corrupt": 0,
    "date_mismatch": 0,
    "missing": 0,
    "expected": 146
   },
-  "all_texts_verified": false,
-  "doc_update_modified": "2026-11-12T11:05:06",
-  "sync_version": "4.1.7",
-  "checked_at": "2026-11-24T16:18:28+00:00",
+  "all_texts_verified": true,
+  "doc_update_modified": "2026-12-14T17:25:08",
+  "sync_version": "4.2.10",
+  "checked_at": "2026-12-16T06:20:46+00:00",
   "snapshot_only": false
  }
 }

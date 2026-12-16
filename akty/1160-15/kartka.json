@@ -4,7 +4,7 @@
  "stan": "Чинний",
  "rezhym": "povna",
  "dzherelo": "https://zakon.rada.gov.ua/laws/show/1160-15",
- "perevireno": "2026-12-15T04:59:41+00:00",
+ "perevireno": "2026-12-16T06:23:12+00:00",
  "redaktsii": [
   {
    "ed": "20030911",
@@ -457,6 +457,30 @@
    "sha256": "d831816367956684fd44b27857f5d71e7fad8f18a288489a7f030523432664c5",
    "document_date": "20251031",
    "text_source": "txt-api"
+  },
+  {
+   "ed": "20280427",
+   "data": "27.04.2028",
+   "umovna": false,
+   "data_na_saiti": "27.04.2028",
+   "opys": "Редакція, підстава - 5020-IX",
+   "podid": "0",
+   "pidstava": [
+    "5020-IX"
+   ],
+   "pidstava_nreg": [
+    "5020-20"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "016bfea89e4d0e133e7ffa2c10cee688651b388c86b78478a2ce1d0851274daa",
+   "document_date": "20280427",
+   "text_source": "txt-api"
   }
  ],
  "podii": [
@@ -480,7 +504,7 @@
  "bez_redaktsii": false,
  "api": {
   "datred": "20251031",
-  "edcnt": 19,
+  "edcnt": 20,
   "orgdat": "20030911",
   "orgnum": "1160-IV",
   "poddat": "20251031",
@@ -490,32 +514,32 @@
   ],
   "source": "json-card",
   "history_complete": true,
-  "history_reason": "знайдено 19 з edcnt=19",
+  "history_reason": "знайдено 20 з edcnt=20",
   "edition_catalog_complete": true,
   "unresolved_edition_ids": [],
   "invalid_source_records": [],
   "resolved_edition_ids": [],
   "separate_edition_ids": [],
   "counts": {
-   "edcnt": 19,
-   "json_valid_dates": 19,
+   "edcnt": 20,
+   "json_valid_dates": 20,
    "doc_update_added": [],
    "datred": "20251031",
-   "editions_total": 19,
+   "editions_total": 20,
    "invalid_unique": 0
   },
   "texts": {
-   "verified": 19,
+   "verified": 20,
    "legacy_unverified": 0,
    "corrupt": 0,
    "date_mismatch": 0,
    "missing": 0,
-   "expected": 19
+   "expected": 20
   },
   "all_texts_verified": true,
-  "doc_update_modified": "2025-10-31T02:25:06",
-  "sync_version": "4.2.7",
-  "checked_at": "2026-12-15T04:59:41+00:00",
+  "doc_update_modified": "2026-12-15T11:20:11",
+  "sync_version": "4.2.10",
+  "checked_at": "2026-12-16T06:23:12+00:00",
   "snapshot_only": false
  }
 }

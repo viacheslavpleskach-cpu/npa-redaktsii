@@ -94,24 +94,19 @@
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "sha256": "48941c3d84209ae0d5a9cbe60c7fd83e2cfc327a7b08d2521fc1ddabb91b187e",
+   "sha256": "59631c6a4cd77352574dbb6e91b08145f6610b674a4d55203aad814374d79d72",
    "document_date": "20260101",
-   "text_source": "txt-api",
-   "api_text_issue": "TXT API втрачає верхні індекси (128-1, 200-1, 26-1, 16-1, 57-1 у попередній редакції записані через дефіс); номери з верхніми індексами звіряти із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-14T05:10:35+00:00",
-    "api_sha256": "48941c3d84209ae0d5a9cbe60c7fd83e2cfc327a7b08d2521fc1ddabb91b187e",
-    "vtracheni_indeksy": [
-     "128-1",
-     "200-1",
-     "26-1",
-     "16-1",
-     "57-1",
-     "9-1",
-     "234-2"
-    ],
-    "versiia": "4.2.7",
-    "html": "зміст HTML відрізняється від TXT біля «; доповнити приміткою 3 такого змісту: \"3) В умовах дії угоди про розподіл проду» (і поза примітками)"
+   "text_source": "txt-api+html-api",
+   "api_text_fix": {
+    "checked_at": "2026-12-16T06:26:28+00:00",
+    "txt_sha256": "48941c3d84209ae0d5a9cbe60c7fd83e2cfc327a7b08d2521fc1ddabb91b187e",
+    "dzherelo": "https://data.rada.gov.ua/laws/show/2245-19/ed20260101.htm",
+    "osnova": "txt",
+    "vidnovleno_indeksiv": 37,
+    "zamineno_symvoliv": {
+     "S→Σ": 1
+    },
+    "vynosky": 1
    }
   }
  ],

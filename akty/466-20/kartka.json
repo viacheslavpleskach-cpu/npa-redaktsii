@@ -70,27 +70,19 @@
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "sha256": "e322692b84100a933310934bf6dd0f3e304c5975ffb10984ba2c36f2e7eb82fe",
+   "sha256": "91a5886eec8c24eb08dbb5cf96fe566fc5dc9e92140c385e9e648512f461a3bb",
    "document_date": "20220101",
-   "text_source": "txt-api",
-   "api_text_issue": "TXT API втрачає верхні індекси (39-2, 19-1, 19-2, 19-3, 42-1 у попередній редакції записані через дефіс); номери з верхніми індексами звіряти із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-14T05:11:46+00:00",
-    "api_sha256": "e322692b84100a933310934bf6dd0f3e304c5975ffb10984ba2c36f2e7eb82fe",
-    "vtracheni_indeksy": [
-     "39-2",
-     "19-1",
-     "19-2",
-     "19-3",
-     "42-1",
-     "200-1",
-     "108-1",
-     "125-1",
-     "112-1",
-     "119-1"
-    ],
-    "versiia": "4.2.7",
-    "html": "зміст HTML відрізняється від TXT біля «й) період становить менше 70 доларів США4\"; доповнити приміткою 4 такого змісту:» (і поза примітками)"
+   "text_source": "txt-api+html-api",
+   "api_text_fix": {
+    "checked_at": "2026-12-16T06:26:39+00:00",
+    "txt_sha256": "e322692b84100a933310934bf6dd0f3e304c5975ffb10984ba2c36f2e7eb82fe",
+    "dzherelo": "https://data.rada.gov.ua/laws/show/466-20/ed20220101.htm",
+    "osnova": "txt",
+    "vidnovleno_indeksiv": 349,
+    "zamineno_symvoliv": {
+     "S→Σ": 2
+    },
+    "vynosky": 2
    }
   }
  ],

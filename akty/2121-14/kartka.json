@@ -4,7 +4,7 @@
  "stan": "Чинний",
  "rezhym": "povna",
  "dzherelo": "https://zakon.rada.gov.ua/laws/show/2121-14",
- "perevireno": "2026-12-15T05:21:11+00:00",
+ "perevireno": "2026-12-16T06:23:30+00:00",
  "redaktsii": [
   {
    "ed": "20001207",
@@ -39,9 +39,7 @@
    "pidstava_nreg": [
     "2740-14"
    ],
-   "basis_unresolved": [
-    "2740-14"
-   ],
+   "basis_unresolved": [],
    "comment": "",
    "tekst": true,
    "text_status": "verified",
@@ -91,9 +89,7 @@
     "249-15",
     "485-15"
    ],
-   "basis_unresolved": [
-    "249-15"
-   ],
+   "basis_unresolved": [],
    "comment": "",
    "tekst": true,
    "text_status": "verified",
@@ -2267,9 +2263,7 @@
    "pidstava_nreg": [
     "78-20"
    ],
-   "basis_unresolved": [
-    "78-20"
-   ],
+   "basis_unresolved": [],
    "comment": "",
    "tekst": true,
    "text_status": "verified",
@@ -2823,9 +2817,7 @@
     "2654-20",
     "2888-20"
    ],
-   "basis_unresolved": [
-    "2654-20"
-   ],
+   "basis_unresolved": [],
    "comment": "",
    "tekst": true,
    "text_status": "verified",
@@ -3464,9 +3456,7 @@
    "pidstava_nreg": [
     "4985-20"
    ],
-   "basis_unresolved": [
-    "4985-20"
-   ],
+   "basis_unresolved": [],
    "comment": "",
    "tekst": true,
    "text_status": "verified",
@@ -3475,6 +3465,30 @@
    "snapshot_only": false,
    "sha256": "bb19a4b21c340e58c07898ec273c5d92fea0a126b8c088093ac20f2059dff983",
    "document_date": "20270701",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20280427",
+   "data": "27.04.2028",
+   "umovna": false,
+   "data_na_saiti": "27.04.2028",
+   "opys": "Редакція, підстава - 5020-IX",
+   "podid": "0",
+   "pidstava": [
+    "5020-IX"
+   ],
+   "pidstava_nreg": [
+    "5020-20"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "fa978c34dde574f155e2f84a055847063096dd42a3953b9826dd74ee862e06c3",
+   "document_date": "20280427",
    "text_source": "txt-api"
   },
   {
@@ -3490,9 +3504,7 @@
    "pidstava_nreg": [
     "2147а-19"
    ],
-   "basis_unresolved": [
-    "2147а-19"
-   ],
+   "basis_unresolved": [],
    "comment": "через 30 днів із дня опублікування ДСА України повідомлення про початок функціонування Єдиного державного реєстру виконавчих документів у газеті \"Голос України\"",
    "tekst": false,
    "text_status": "missing",
@@ -3513,9 +3525,7 @@
    "pidstava_nreg": [
     "2074-20"
    ],
-   "basis_unresolved": [
-    "2074-20"
-   ],
+   "basis_unresolved": [],
    "comment": "з дня набрання чинності законом України про внесення змін до Податкового кодексу України щодо особливостей оподаткування операцій з віртуальними активами",
    "tekst": false,
    "text_status": "missing",
@@ -3559,7 +3569,7 @@
  "bez_redaktsii": false,
  "api": {
   "datred": "20261125",
-  "edcnt": 145,
+  "edcnt": 146,
   "orgdat": "20001207",
   "orgnum": "2121-III",
   "poddat": "20261125",
@@ -3569,45 +3579,32 @@
   ],
   "source": "json-card",
   "history_complete": true,
-  "history_reason": "знайдено 145 з edcnt=145",
+  "history_reason": "знайдено 146 з edcnt=146",
   "edition_catalog_complete": true,
   "unresolved_edition_ids": [],
   "invalid_source_records": [],
   "resolved_edition_ids": [],
   "separate_edition_ids": [],
   "counts": {
-   "edcnt": 145,
-   "json_valid_dates": 145,
+   "edcnt": 146,
+   "json_valid_dates": 146,
    "doc_update_added": [],
    "datred": "20261125",
-   "editions_total": 145,
+   "editions_total": 146,
    "invalid_unique": 0
   },
   "texts": {
-   "verified": 143,
+   "verified": 144,
    "legacy_unverified": 0,
    "corrupt": 0,
    "date_mismatch": 0,
    "missing": 0,
-   "expected": 143
+   "expected": 144
   },
   "all_texts_verified": true,
-  "doc_update_modified": "2026-11-25T02:10:07",
-  "sync_version": "4.2.7",
-  "checked_at": "2026-12-15T05:21:11+00:00",
-  "snapshot_only": false,
-  "pidstavy_offline": {
-   "data": "2026-12-15",
-   "dzherelo": "автори комітів lexifina/ukraine-law (з карток Ради); NNN/РР-вр — верхній регістр",
-   "lyshylos_syrykh": [
-    "2074-20",
-    "2147а-19",
-    "249-15",
-    "2654-20",
-    "2740-14",
-    "4985-20",
-    "78-20"
-   ]
-  }
+  "doc_update_modified": "2026-12-15T17:10:11",
+  "sync_version": "4.2.10",
+  "checked_at": "2026-12-16T06:23:30+00:00",
+  "snapshot_only": false
  }
 }

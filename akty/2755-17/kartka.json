@@ -4,7 +4,7 @@
  "stan": "Чинний",
  "rezhym": "chynna",
  "dzherelo": "https://zakon.rada.gov.ua/laws/show/2755-17",
- "perevireno": "2026-12-09T05:51:22+00:00",
+ "perevireno": "2026-12-16T06:21:43+00:00",
  "redaktsii": [
   {
    "ed": "20101202",
@@ -5341,28 +5341,33 @@
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "sha256": "4f865e915029d7d12e7afd52372f38759220a2ad2a39643b76049bfcc33be401",
+   "sha256": "2e212d643920e64062d0d22234482f6e24468122dd5eb5e6248c8447eeae02e6",
    "document_date": "20261128",
-   "text_source": "txt-api",
-   "api_text_issue": "TXT API втрачає верхні індекси (208-1, 39-3, 35-1, 39-2, 364-1); номери з верхніми індексами звіряти із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-14T05:52:18+00:00",
-    "api_sha256": "4f865e915029d7d12e7afd52372f38759220a2ad2a39643b76049bfcc33be401",
-    "vtracheni_indeksy": [
-     "208-1",
-     "39-3",
-     "35-1",
-     "39-2",
-     "364-1",
-     "369-2",
-     "42-1",
-     "9-4",
-     "19-1",
-     "19-3"
-    ],
-    "versiia": "4.2.8",
-    "html": "зміст HTML відрізняється від TXT біля «талічні) корисні копалини, води підземні1), води поверхневі, грязі лікувальні (п» (і поза примітками)"
-   }
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20261213",
+   "data": "13.12.2026",
+   "umovna": false,
+   "data_na_saiti": "13.12.2026",
+   "opys": "Редакція, підстава - 5088-IX",
+   "podid": "0",
+   "pidstava": [
+    "5088-IX"
+   ],
+   "pidstava_nreg": [
+    "5088-20"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "ea7da2d6c18c79ad9da39c5a26c6c89495ff3c308abe5c2cd5a0bb25d4ba49b6",
+   "document_date": "20261213",
+   "text_source": "txt-api"
   },
   {
    "ed": "20261231",
@@ -5497,14 +5502,14 @@
  ],
  "bez_redaktsii": false,
  "api": {
-  "datred": "20261128",
-  "edcnt": 249,
+  "datred": "20261213",
+  "edcnt": 250,
   "orgdat": "20101202",
   "orgnum": "2755-VI",
-  "poddat": "20261128",
+  "poddat": "20261213",
   "status_id": "5",
   "pidstava_nreg": [
-   "5064-20"
+   "5088-20"
   ],
   "source": "json-card",
   "history_complete": false,
@@ -5515,11 +5520,11 @@
   "resolved_edition_ids": [],
   "separate_edition_ids": [],
   "counts": {
-   "edcnt": 249,
-   "json_valid_dates": 249,
+   "edcnt": 250,
+   "json_valid_dates": 250,
    "doc_update_added": [],
-   "datred": "20261128",
-   "editions_total": 249,
+   "datred": "20261213",
+   "editions_total": 250,
    "invalid_unique": 0
   },
   "texts": {
@@ -5531,9 +5536,9 @@
    "expected": 1
   },
   "all_texts_verified": true,
-  "doc_update_modified": "2026-12-02T17:35:08",
-  "sync_version": "4.2.1",
-  "checked_at": "2026-12-09T05:51:22+00:00",
+  "doc_update_modified": "2026-12-14T17:25:08",
+  "sync_version": "4.2.10",
+  "checked_at": "2026-12-16T06:21:43+00:00",
   "snapshot_only": false
  }
 }

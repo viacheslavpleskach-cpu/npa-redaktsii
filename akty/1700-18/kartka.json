@@ -4,7 +4,7 @@
  "stan": "Чинний",
  "rezhym": "povna",
  "dzherelo": "https://zakon.rada.gov.ua/laws/show/1700-18",
- "perevireno": "2026-12-02T05:52:16+00:00",
+ "perevireno": "2026-12-16T06:20:56+00:00",
  "redaktsii": [
   {
    "ed": "20141014",
@@ -2257,14 +2257,14 @@
  ],
  "bez_redaktsii": false,
  "api": {
-  "datred": "20261128",
+  "datred": "20261211",
   "edcnt": 92,
   "orgdat": "20141014",
   "orgnum": "1700-VII",
-  "poddat": "20261128",
+  "poddat": "20261211",
   "status_id": "5",
   "pidstava_nreg": [
-   "5052-20"
+   "5031-20"
   ],
   "source": "json-card",
   "history_complete": true,
@@ -2278,22 +2278,22 @@
    "edcnt": 92,
    "json_valid_dates": 92,
    "doc_update_added": [],
-   "datred": "20261128",
+   "datred": "20261211",
    "editions_total": 92,
    "invalid_unique": 0
   },
   "texts": {
-   "verified": 1,
-   "legacy_unverified": 87,
+   "verified": 87,
+   "legacy_unverified": 1,
    "corrupt": 0,
    "date_mismatch": 0,
    "missing": 0,
    "expected": 88
   },
   "all_texts_verified": false,
-  "doc_update_modified": "2026-11-28T02:25:10",
-  "sync_version": "4.2.0",
-  "checked_at": "2026-12-02T05:52:16+00:00",
+  "doc_update_modified": "2026-12-11T02:10:08",
+  "sync_version": "4.2.10",
+  "checked_at": "2026-12-16T06:20:56+00:00",
   "snapshot_only": false
  }
 }

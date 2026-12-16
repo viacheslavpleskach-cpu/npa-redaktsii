@@ -4,7 +4,7 @@
  "stan": "Чинний",
  "rezhym": "povna",
  "dzherelo": "https://zakon.rada.gov.ua/laws/show/389-19",
- "perevireno": "2026-11-24T16:23:41+00:00",
+ "perevireno": "2026-12-16T06:22:07+00:00",
  "redaktsii": [
   {
    "ed": "20150512",
@@ -889,14 +889,14 @@
  ],
  "bez_redaktsii": false,
  "api": {
-  "datred": "20260304",
+  "datred": "20261211",
   "edcnt": 36,
   "orgdat": "20150512",
   "orgnum": "389-VIII",
-  "poddat": "20260304",
+  "poddat": "20261211",
   "status_id": "5",
   "pidstava_nreg": [
-   "4779-20"
+   "5031-20"
   ],
   "source": "json-card",
   "history_complete": true,
@@ -910,22 +910,22 @@
    "edcnt": 36,
    "json_valid_dates": 36,
    "doc_update_added": [],
-   "datred": "20260304",
+   "datred": "20261211",
    "editions_total": 36,
    "invalid_unique": 0
   },
   "texts": {
-   "verified": 0,
-   "legacy_unverified": 36,
+   "verified": 36,
+   "legacy_unverified": 0,
    "corrupt": 0,
    "date_mismatch": 0,
    "missing": 0,
    "expected": 36
   },
-  "all_texts_verified": false,
-  "doc_update_modified": "2026-11-17T17:05:06",
-  "sync_version": "4.1.7",
-  "checked_at": "2026-11-24T16:23:41+00:00",
+  "all_texts_verified": true,
+  "doc_update_modified": "2026-12-11T02:10:08",
+  "sync_version": "4.2.10",
+  "checked_at": "2026-12-16T06:22:07+00:00",
   "snapshot_only": false
  }
 }

@@ -4,7 +4,7 @@
  "stan": "Чинний",
  "rezhym": "povna",
  "dzherelo": "https://zakon.rada.gov.ua/laws/show/448/96-вр",
- "perevireno": "2026-12-15T05:47:27+00:00",
+ "perevireno": "2026-12-16T06:23:48+00:00",
  "redaktsii": [
   {
    "ed": "19961030",
@@ -87,9 +87,7 @@
    "pidstava_nreg": [
     "2299-14"
    ],
-   "basis_unresolved": [
-    "2299-14"
-   ],
+   "basis_unresolved": [],
    "comment": "",
    "tekst": true,
    "text_status": "verified",
@@ -1406,9 +1404,7 @@
    "pidstava_nreg": [
     "4985-20"
    ],
-   "basis_unresolved": [
-    "4985-20"
-   ],
+   "basis_unresolved": [],
    "comment": "",
    "tekst": true,
    "text_status": "verified",
@@ -1441,6 +1437,30 @@
    "snapshot_only": false,
    "sha256": "6cd0545b813a41bfc8b62179875ff02e8f3fcd0d0ccbc63c6fb4129f0ef826ce",
    "document_date": "20280101",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20280427",
+   "data": "27.04.2028",
+   "umovna": false,
+   "data_na_saiti": "27.04.2028",
+   "opys": "Редакція, підстава - 5020-IX",
+   "podid": "0",
+   "pidstava": [
+    "5020-IX"
+   ],
+   "pidstava_nreg": [
+    "5020-20"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "a72ea997e31276e88d1cfdc1d459187e8dd721025bea0b989236adca50724d2d",
+   "document_date": "20280427",
    "text_source": "txt-api"
   },
   {
@@ -1525,7 +1545,7 @@
  "bez_redaktsii": false,
  "api": {
   "datred": "20260101",
-  "edcnt": 61,
+  "edcnt": 62,
   "orgdat": "19961030",
   "orgnum": "448/96-ВР",
   "poddat": "20260101",
@@ -1536,40 +1556,32 @@
   ],
   "source": "json-card",
   "history_complete": true,
-  "history_reason": "знайдено 61 з edcnt=61",
+  "history_reason": "знайдено 62 з edcnt=62",
   "edition_catalog_complete": true,
   "unresolved_edition_ids": [],
   "invalid_source_records": [],
   "resolved_edition_ids": [],
   "separate_edition_ids": [],
   "counts": {
-   "edcnt": 61,
-   "json_valid_dates": 61,
+   "edcnt": 62,
+   "json_valid_dates": 62,
    "doc_update_added": [],
    "datred": "20260101",
-   "editions_total": 61,
+   "editions_total": 62,
    "invalid_unique": 0
   },
   "texts": {
-   "verified": 59,
+   "verified": 60,
    "legacy_unverified": 0,
    "corrupt": 0,
    "date_mismatch": 0,
    "missing": 0,
-   "expected": 59
+   "expected": 60
   },
   "all_texts_verified": true,
-  "doc_update_modified": "2026-11-09T16:50:05",
-  "sync_version": "4.2.7",
-  "checked_at": "2026-12-15T05:47:27+00:00",
-  "snapshot_only": false,
-  "pidstavy_offline": {
-   "data": "2026-12-15",
-   "dzherelo": "автори комітів lexifina/ukraine-law (з карток Ради); NNN/РР-вр — верхній регістр",
-   "lyshylos_syrykh": [
-    "2299-14",
-    "4985-20"
-   ]
-  }
+  "doc_update_modified": "2026-12-15T17:10:11",
+  "sync_version": "4.2.10",
+  "checked_at": "2026-12-16T06:23:48+00:00",
+  "snapshot_only": false
  }
 }

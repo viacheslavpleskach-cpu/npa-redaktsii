@@ -94,27 +94,19 @@
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "sha256": "0212c4d8bbce1030430e0eb2c7acd32b7c7e1df1ff852f73fab2a643d200e645",
+   "sha256": "a4aa9f01eaf13244284b7bc10ffe34145028d79a64a9af0b6af4a9f700058e25",
    "document_date": "20250101",
-   "text_source": "txt-api",
-   "api_text_issue": "TXT API втрачає верхні індекси (120-1, 123-1, 128-1, 200-1, 215-1 у попередній редакції записані через дефіс); номери з верхніми індексами звіряти із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-14T05:12:42+00:00",
-    "api_sha256": "0212c4d8bbce1030430e0eb2c7acd32b7c7e1df1ff852f73fab2a643d200e645",
-    "vtracheni_indeksy": [
-     "120-1",
-     "123-1",
-     "128-1",
-     "200-1",
-     "215-1",
-     "256-1",
-     "268-1",
-     "292-1",
-     "15-2",
-     "9-1"
-    ],
-    "versiia": "4.2.7",
-    "html": "зміст HTML відрізняється від TXT біля «та легувальних металів 5,00 залізна руда1) 8,00 урановмісні (в технологічному ро» (і поза примітками)"
+   "text_source": "txt-api+html-api",
+   "api_text_fix": {
+    "checked_at": "2026-12-16T06:26:52+00:00",
+    "txt_sha256": "0212c4d8bbce1030430e0eb2c7acd32b7c7e1df1ff852f73fab2a643d200e645",
+    "dzherelo": "https://data.rada.gov.ua/laws/show/71-19/ed20250101.htm",
+    "osnova": "txt",
+    "vidnovleno_indeksiv": 128,
+    "zamineno_symvoliv": {
+     "S→Σ": 15
+    },
+    "vynosky": 4
    }
   }
  ],

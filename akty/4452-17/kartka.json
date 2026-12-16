@@ -4,7 +4,7 @@
  "stan": "Чинний",
  "rezhym": "chynna",
  "dzherelo": "https://zakon.rada.gov.ua/laws/show/4452-17",
- "perevireno": "2026-12-15T03:43:50+00:00",
+ "perevireno": "2026-12-16T06:22:30+00:00",
  "redaktsii": [
   {
    "ed": "20120223",
@@ -979,9 +979,9 @@
    "expected": 1
   },
   "all_texts_verified": true,
-  "doc_update_modified": "2026-12-02T17:35:08",
-  "sync_version": "4.2.7",
-  "checked_at": "2026-12-15T03:43:50+00:00",
+  "doc_update_modified": "2026-12-15T11:20:11",
+  "sync_version": "4.2.10",
+  "checked_at": "2026-12-16T06:22:30+00:00",
   "snapshot_only": false
  }
 }
