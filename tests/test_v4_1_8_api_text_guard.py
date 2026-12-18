@@ -101,7 +101,9 @@ class TestHelpers(unittest.TestCase):
         root, _, _ = world(SAME, eds=("20190101", "20200101"))
         eds = card(root)["redaktsii"]
         self.assertIn("Стаття 15-1", S.previous_text(root, NREG, eds, "20200101"))
-        self.assertIsNone(S.previous_text(root, NREG, eds, "20190101"))
+        # v4.4.0: попередньої немає — зразок з найближчої наступної редакції (дозавантаження історії «назад»)
+        self.assertIn("Стаття 15-1", S.previous_text(root, NREG, eds, "20190101"))
+        self.assertIsNone(S.previous_text(root, NREG, eds[:1], "20190101"))
 
 
 class TestRepairLegacy(unittest.TestCase):

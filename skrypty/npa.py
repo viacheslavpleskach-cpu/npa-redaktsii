@@ -171,6 +171,12 @@ def podiia(k, slovo):
     return None
 
 
+def rezhym_z_daty(k):
+    """4.4.0: режим «povna:РРРР-ММ-ДД» — тексти редакцій з дати (Податковий кодекс з 01.01.2021). Дата або None."""
+    m = re.fullmatch(r'povna:(\d{4})-?(\d{2})-?(\d{2})', str(k.get('rezhym') or '').strip())
+    return dt.date(int(m.group(1)), int(m.group(2)), int(m.group(3))) if m else None
+
+
 def redaktsiia_na(k, na):
     """(редакція, попередження) — редакція, чинна на дату na."""
     pop = []
@@ -225,6 +231,10 @@ def redaktsiia_na(k, na):
                    f'що саме він діяв на {ukr(na)}, архівом не підтверджено')
     elif k.get('rezhym') == 'chynna':
         pop.append('режим «chynna»: в архіві зберігається лише чинний текст, не вся історія редакцій')
+    vid = rezhym_z_daty(k)
+    if vid and na < vid:
+        pop.append(f'в архіві тексти редакцій з {ukr(vid)} (режим «{k.get("rezhym")}»); на {ukr(na)} — '
+                   'лише дані переліку редакцій, текст узяти з сайту')
     if r.get('text_status') in ('corrupt', 'date_mismatch'):
         pop.append(f'текст цієї редакції не пройшов перевірку цілісності ({r["text_status"]}) — звірити із сайтом')
     perev = data_perevirky(k)
@@ -320,6 +330,9 @@ def cmd_redaktsii(a):
     api = k.get('api') or {}
     if api.get('history_complete') is False and k.get('rezhym') == 'povna':
         print('⚠ повноту історії редакцій не підтверджено: ' + str(api.get('history_reason') or ''))
+    elif rezhym_z_daty(k):
+        print(f'⚠ режим «{k.get("rezhym")}»: тексти редакцій в архіві — з {ukr(rezhym_z_daty(k))} '
+              '(і редакція, чинна на цю дату); раніші — лише в переліку')
     elif k.get('rezhym') != 'povna':
         print(f'⚠ режим «{k.get("rezhym")}»: в архіві не вся історія редакцій')
     sohodni = dt.date.today()
@@ -394,7 +407,9 @@ def cmd_zminy(a):
                 print(f'{d:12} змінено, підстава {", ".join(r["pidstava"]) or "—"}{prym}')
             bulo = bulo or cur is not None
         prev, bez = cur, []
-    if k['rezhym'] != 'povna':
+    if rezhym_z_daty(k):
+        print(f'⚠ історія змін — з {ukr(rezhym_z_daty(k))} (режим «{k["rezhym"]}»): раніші зміни статті не показано')
+    elif k['rezhym'] != 'povna':
         print(f'⚠ в архіві не всі редакції (режим «{k["rezhym"]}»)')
     # акт із кількох документів (КУпАП до 07.05.2017 — окремі документи): історія вище — лише в межах цього документа
     skor = next((r['skorocheno'] for r in perelik() if r['nreg'] == k['nreg']), '')

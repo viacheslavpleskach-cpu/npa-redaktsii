@@ -26,6 +26,12 @@
 * старі офіційні номери підстав зберігаються; нові номери беруться з картки акта-підстави,
   а не виводяться евристично із суфікса nreg.
 
+v4.4.0 (18.12.2026): режим «povna:РРРР-ММ-ДД» у perelik_aktiv.csv — тексти редакцій з дати і редакції, чинної на цю
+дату (Податковий кодекс — povna:2021-01-01); раніші — лише в переліку картки (history_complete = false з поясненням).
+Відсутні очікувані тексти дозавантажує verify --repair (щоденна порція NAS); тижневий sync --changed не вважає
+відсутніми тексти раніших дат. previous_text: якщо попередньої редакції в архіві немає — найближча наступна, щоб і
+перша дозавантажена редакція звірялася на втрату верхніх індексів (з пізнішою, де індекси вже відновлено).
+
 v4.3.1 (18.12.2026): звірка TXT/HTML під час відновлення індексів не зупиняється на «[ image ]» усередині рядка HTML
 (формула-зображення; «[ image ],» у 1210-2011-п ed20250911) і на регістрі літер («РОЗДІЛ VIII» у TXT, «Розділ VIII» у
 HTML і на сайті — 4061-17 ed20121202; береться написання HTML); позначки «зміст HTML відрізняється від TXT», поставлені
@@ -255,7 +261,7 @@ except ImportError as exc:  # pragma: no cover - runtime diagnostic
 
 DATA_HOST = "https://data.rada.gov.ua"
 PUBLIC_HOST = "https://zakon.rada.gov.ua"
-VERSION = "4.3.1"
+VERSION = "4.4.0"
 USER_AGENT = "OpenData"
 DOC_UPDATE_URL = f"{DATA_HOST}/ogd/zak/laws/data/csv/doc-update.txt"
 PODIA_URL = f"{DATA_HOST}/ogd/zak/laws/data/csv/podia.txt"
@@ -1073,11 +1079,15 @@ def keep_issue_text(info: dict[str, Any], auto_text: str) -> str:
 
 
 def previous_text(root: Path, nreg: str, editions: list[dict[str, Any]], ed: str) -> str | None:
-    """Тіло тексту найближчої попередньої редакції, що є в архіві (для перевірки нового тексту)."""
+    """Тіло тексту найближчої попередньої редакції, що є в архіві (для перевірки нового тексту).
+
+    v4.4.0: якщо попередньої в архіві немає — найближчої наступної (дозавантаження історії «назад», як ПК з
+    01.01.2021: перша завантажена редакція звіряється з пізнішою, у якій індекси вже відновлено за HTML API)."""
     ids = [e.get("ed") for e in sorted(editions, key=edition_sort_key) if e.get("ed")]
     if ed not in ids:
         return None
-    for prev in reversed(ids[:ids.index(ed)]):
+    i = ids.index(ed)
+    for prev in list(reversed(ids[:i])) + [x for x in ids[i + 1:] if not x.startswith("3000")]:
         p = skh.tekst_path(root / "akty" / slug(nreg), prev)
         if p.exists():
             try:
@@ -2473,11 +2483,15 @@ def normalized_card(root: Path, nreg: str, row: dict[str, str], parsed: dict[str
     # Посилання лишається читабельним; URL-кодування використовується лише в HTTP-запитах.
     dzherelo = f"{PUBLIC_HOST}/{prefix}/show/{nreg}"
     mode = row.get("rezhym", existing.get("rezhym", "povna"))
+    base_mode, vid = rezhym_osnova(mode)
     catalog_complete = bool(parsed.get("edition_catalog_complete", parsed.get("history_complete", False)))
     snapshot = any(x.get("snapshot_only") for x in editions)
     # Сумісне поле для npa.py: історію редакцій підтверджено (каталог повний, режим povna, не snapshot).
     history_complete = catalog_complete and mode == "povna" and not snapshot
-    if mode != "povna":
+    if vid:
+        history_reason = (f"режим «{mode}»: тексти редакцій зберігаються з {date_display(vid)} "
+                          "(і редакція, чинна на цю дату); раніші — лише в переліку редакцій")
+    elif base_mode != "povna":
         history_reason = f"режим «{mode}»: зберігається не вся історія редакцій"
     elif snapshot:
         history_reason = "єдиний snapshot без історії редакцій"
@@ -2540,12 +2554,37 @@ def _apply_manual(item: dict[str, Any], old: dict[str, Any] | None) -> None:
         item["ruchna_pravka"] = pr
 
 
+_REZHYM_Z_DATY_RE = re.compile(r"povna:(\d{4})-?(\d{2})-?(\d{2})")
+
+
+def rezhym_osnova(mode: str | None) -> tuple[str, str | None]:
+    """v4.4.0: режим «povna:РРРР-ММ-ДД» — повна історія з дати (Податковий кодекс з 01.01.2021).
+    Повертає (базовий режим, дата РРРРММДД | None)."""
+    m = _REZHYM_Z_DATY_RE.fullmatch(str(mode or "").strip())
+    if m:
+        return "povna", m.group(1) + m.group(2) + m.group(3)
+    return str(mode or "povna").strip(), None
+
+
+def _vid_filter(ids: list[str], vid: str | None) -> list[str]:
+    """Редакції з дати vid і редакція, чинна на vid (остання раніша), — щоб норму на vid теж було видно."""
+    if not vid:
+        return ids
+    datovani = [(edition_date(x) or x[:8], x) for x in ids]
+    pislia = [x for d, x in datovani if d >= vid]
+    pered = [x for d, x in datovani if d < vid]
+    return ([pered[-1]] if pered else []) + pislia
+
+
 def choose_editions(mode: str, editions: list[dict[str, Any]], today: dt.date | None = None,
                     include_conditional: bool = False) -> list[str | None]:
     today = today or dt.date.today()
-    real_ids = [x["ed"] for x in editions if x.get("ed") and not x["ed"].startswith("3000")]
+    mode, vid = rezhym_osnova(mode)
+    real_ids = [x["ed"] for x in sorted(editions, key=edition_sort_key)
+                if x.get("ed") and not x["ed"].startswith("3000")]
     conditional_ids = [x["ed"] for x in editions if x.get("ed", "").startswith("3000")]
     if mode == "povna":
+        real_ids = _vid_filter(real_ids, vid)
         selected: list[str | None] = real_ids if real_ids else [None]
         return selected + (conditional_ids if include_conditional else [])
     eligible = [ed for ed in real_ids if dt.datetime.strptime(edition_date(ed) or ed[:8], "%Y%m%d").date() <= today]
@@ -2611,7 +2650,7 @@ def sync_one(client: RadaHTTP, root: Path, row: dict[str, str],
     mode = str(row.get("rezhym", "povna")).strip()
     if not nreg or mode == "nemaie":
         return {"nreg": nreg, "status": "пропущено", "reason": "немає номера або режим nemaie"}
-    if mode not in {"povna", "chynna", "odyn"}:
+    if rezhym_osnova(mode)[0] not in {"povna", "chynna", "odyn"}:
         raise SyncError(f"Невідомий режим зберігання {mode!r} для {nreg}.")
 
     old_card = _load_old_card(root, nreg)
@@ -2654,7 +2693,7 @@ def sync_one(client: RadaHTTP, root: Path, row: dict[str, str],
         info_messages.append("у наборі doc-update пропущено записи з некоректною датою редакції: "
                              + ", ".join(parsed["invalid_source_ids"]))
     conditional = [x["ed"] for x in editions if str(x.get("ed", "")).startswith("3000")]
-    if conditional and mode == "povna" and not include_conditional:
+    if conditional and rezhym_osnova(mode)[0] == "povna" and not include_conditional:
         info_messages.append(
             "умовні редакції не включено до звичайної синхронізації: " + ", ".join(conditional) +
             "; їхні умови збережено в kartka.json"
@@ -3027,6 +3066,11 @@ def _is_row_changed(root: Path, row: dict[str, str], bulk_dates: set[str],
         return (bool(target) and target not in files), ("відсутній файл єдиного snapshot" if target and target not in files else "snapshot актуальний")
     missing_metadata = bulk_dates - known_dates
     missing_text = known_dates - files
+    _bm, vid = rezhym_osnova(mode)
+    if vid:
+        # v4.4.0: «povna з дати» — тексти раніших редакцій не очікуються
+        expected = {edition_date(e) or e[:8] for e in choose_editions(mode, card.get("redaktsii", [])) if e}
+        missing_text = expected - files
     if missing_metadata or missing_text:
         why = []
         if missing_metadata:

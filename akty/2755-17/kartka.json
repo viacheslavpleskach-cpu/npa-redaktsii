@@ -2,7 +2,7 @@
  "nreg": "2755-17",
  "nazva": "Податковий кодекс України",
  "stan": "Чинний",
- "rezhym": "chynna",
+ "rezhym": "povna:2021-01-01",
  "dzherelo": "https://zakon.rada.gov.ua/laws/show/2755-17",
  "perevireno": "2026-12-16T06:21:43+00:00",
  "redaktsii": [
@@ -5513,7 +5513,7 @@
   ],
   "source": "json-card",
   "history_complete": false,
-  "history_reason": "режим «chynna»: зберігається не вся історія редакцій",
+  "history_reason": "режим «povna:2021-01-01»: тексти редакцій зберігаються з 01.01.2021 (і редакція, чинна на цю дату); раніші — лише в переліку редакцій",
   "edition_catalog_complete": true,
   "unresolved_edition_ids": [],
   "invalid_source_records": [],
