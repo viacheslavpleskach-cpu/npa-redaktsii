@@ -1,0 +1,87 @@
+{
+ "nreg": "1416-20",
+ "nazva": "Про внесення змін до деяких законодавчих актів України щодо забезпечення поетапного впровадження Єдиної судової інформаційно-телекомунікаційної системи",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/1416-20",
+ "perevireno": "2026-12-16T06:23:43+00:00",
+ "redaktsii": [
+  {
+   "ed": "20210427",
+   "data": "27.04.2021",
+   "umovna": false,
+   "data_na_saiti": "27.04.2021",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "9460ba09f2d3194fbcd0591485990e7029eddcbc467b161efc4d7382d52cf795",
+   "document_date": "20210427",
+   "text_source": "txt-api"
+  }
+ ],
+ "podii": [
+  {
+   "data": "27.04.2021",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "26.05.2021",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20210427",
+  "edcnt": 1,
+  "orgdat": "20210427",
+  "orgnum": "1416-IX",
+  "poddat": "20210427",
+  "status_id": "5",
+  "pidstava_nreg": [],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 1 з edcnt=1",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 1,
+   "json_valid_dates": 1,
+   "doc_update_added": [],
+   "datred": "20210427",
+   "editions_total": 1,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 1,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 1
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2021-07-27T12:50:07",
+  "sync_version": "4.2.9",
+  "checked_at": "2026-12-16T06:23:43+00:00",
+  "snapshot_only": false
+ }
+}

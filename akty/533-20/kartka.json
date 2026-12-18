@@ -1,0 +1,168 @@
+{
+ "nreg": "533-20",
+ "nazva": "Про внесення змін до Податкового кодексу України та інших законів України щодо підтримки платників податків на період здійснення заходів, спрямованих на запобігання виникненню і поширенню коронавірусної хвороби (COVID-19)",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/533-20",
+ "perevireno": "2026-12-16T16:23:17+00:00",
+ "redaktsii": [
+  {
+   "ed": "20200317",
+   "data": "17.03.2020",
+   "umovna": false,
+   "data_na_saiti": "17.03.2020",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "b3083790f9d05cd2941bf1ef303b669475e3bec7f9df8d6195748e4558a0ab62",
+   "document_date": "20200317",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20200402",
+   "data": "02.04.2020",
+   "umovna": false,
+   "data_na_saiti": "02.04.2020",
+   "opys": "Редакція, підстава - 540-IX",
+   "podid": "0",
+   "pidstava": [
+    "540-IX"
+   ],
+   "pidstava_nreg": [
+    "540-20"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "aab648d13e2968365761fff35cdd24143694559d7d9b725ed7e3985719aed52e",
+   "document_date": "20200402",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20200529",
+   "data": "29.05.2020",
+   "umovna": false,
+   "data_na_saiti": "29.05.2020",
+   "opys": "Редакція, підстава - 591-IX",
+   "podid": "0",
+   "pidstava": [
+    "591-IX"
+   ],
+   "pidstava_nreg": [
+    "591-20"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "80409a12ea70365f43a8c9335f3f15fcf859b0482b4bed63741c904104dc80f9",
+   "document_date": "20200529",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20230702",
+   "data": "02.07.2023",
+   "umovna": false,
+   "data_na_saiti": "02.07.2023",
+   "opys": "Редакція, підстава - 3156-20",
+   "podid": "0",
+   "pidstava": [
+    "3156-20"
+   ],
+   "pidstava_nreg": [
+    "3156-20"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "3334ae8b32458a89c43133652ce12500035737397ae408dea047fd28441be6c5",
+   "document_date": "20230702",
+   "text_source": "txt-api+html-api",
+   "api_text_fix": {
+    "checked_at": "2026-12-16T10:53:58+00:00",
+    "txt_sha256": "845791699be75d9c4177217ccb5cae84d371e0bcfad49a5d5bbfdb4ea7b2c2c6",
+    "dzherelo": "https://data.rada.gov.ua/laws/show/533-20/ed20230702.htm",
+    "osnova": "txt",
+    "vidnovleno_indeksiv": 21
+   }
+  }
+ ],
+ "podii": [
+  {
+   "data": "17.03.2020",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "18.03.2020",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20230702",
+  "edcnt": 4,
+  "orgdat": "20200317",
+  "orgnum": "533-IX",
+  "poddat": "20230702",
+  "status_id": "5",
+  "pidstava_nreg": [
+   "3156-20"
+  ],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 4 з edcnt=4",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 4,
+   "json_valid_dates": 4,
+   "doc_update_added": [],
+   "datred": "20230702",
+   "editions_total": 4,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 4,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 4
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2023-07-04T16:50:09",
+  "sync_version": "4.2.9",
+  "checked_at": "2026-12-16T16:23:17+00:00",
+  "snapshot_only": false
+ }
+}

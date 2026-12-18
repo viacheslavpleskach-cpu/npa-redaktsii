@@ -1,0 +1,168 @@
+{
+ "nreg": "5405-17",
+ "nazva": "Про внесення змін до деяких законодавчих актів України щодо виконання господарських зобов'язань",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/5405-17",
+ "perevireno": "2026-12-16T16:23:37+00:00",
+ "redaktsii": [
+  {
+   "ed": "20121002",
+   "data": "02.10.2012",
+   "umovna": false,
+   "data_na_saiti": "02.10.2012",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "4554c8ed46451d33c6784ee1e1dd12422145486d97bc949bf13de4f534ad56ab",
+   "document_date": "20121002",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20161005",
+   "data": "05.10.2016",
+   "umovna": false,
+   "data_na_saiti": "05.10.2016",
+   "opys": "Редакція, підстава - 1404-19",
+   "podid": "0",
+   "pidstava": [
+    "1404-19"
+   ],
+   "pidstava_nreg": [
+    "1404-19"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "14bdfb46bf1f6046eec0e33f1ff1d80957063912160ed099dce1a21ada45bdc1",
+   "document_date": "20161005",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20191021",
+   "data": "21.10.2019",
+   "umovna": false,
+   "data_na_saiti": "21.10.2019",
+   "opys": "Редакція, підстава - 2597-19",
+   "podid": "0",
+   "pidstava": [
+    "2597-19"
+   ],
+   "pidstava_nreg": [
+    "2597-19"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "f3f6323f50914b792749b3e4e61e8caa2632a88cc4f6e97f4446dcb8593dc6d0",
+   "document_date": "20191021",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20250828",
+   "data": "28.08.2025",
+   "umovna": false,
+   "data_na_saiti": "28.08.2025",
+   "opys": "Редакція, підстава - 4196-20",
+   "podid": "0",
+   "pidstava": [
+    "4196-20"
+   ],
+   "pidstava_nreg": [
+    "4196-20"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "9580999cae340c15b32ed065ade2d842d2e218b549eff5152f2651180512b306",
+   "document_date": "20250828",
+   "text_source": "txt-api+html-api",
+   "api_text_fix": {
+    "checked_at": "2026-12-16T11:00:38+00:00",
+    "txt_sha256": "34dcfa2095440e40fcc7e206f30ce95320d3e7a2f3202dc1b0d433cc8ac3014c",
+    "dzherelo": "https://data.rada.gov.ua/laws/show/5405-17/ed20250828.htm",
+    "osnova": "txt",
+    "vidnovleno_indeksiv": 2
+   }
+  }
+ ],
+ "podii": [
+  {
+   "data": "02.10.2012",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "04.11.2012",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20250828",
+  "edcnt": 4,
+  "orgdat": "20121002",
+  "orgnum": "5405-VI",
+  "poddat": "20250828",
+  "status_id": "5",
+  "pidstava_nreg": [
+   "4196-20"
+  ],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 4 з edcnt=4",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 4,
+   "json_valid_dates": 4,
+   "doc_update_added": [],
+   "datred": "20250828",
+   "editions_total": 4,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 4,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 4
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2025-12-02T17:15:06",
+  "sync_version": "4.2.9",
+  "checked_at": "2026-12-16T16:23:37+00:00",
+  "snapshot_only": false
+ }
+}

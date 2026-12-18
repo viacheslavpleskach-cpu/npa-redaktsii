@@ -1,0 +1,151 @@
+{
+ "nreg": "1331-2007-п",
+ "nazva": "Про затвердження Порядку та умов виплати одноразової грошової допомоги у разі загибелі (смерті), поранення (контузії, травми або каліцтва) чи інвалідності співробітників кадрового складу розвідувальних органів",
+ "stan": "Втратив чинність",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/1331-2007-п",
+ "perevireno": "2026-12-17T05:39:27+00:00",
+ "redaktsii": [
+  {
+   "ed": "20071121",
+   "data": "21.11.2007",
+   "umovna": false,
+   "data_na_saiti": "21.11.2007",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "9a85f45ca9442a4f5bac5cd070d1781e0bb80add38b161c8f55e04b3a3e9d95a",
+   "document_date": "20071121",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20121119",
+   "data": "19.11.2012",
+   "umovna": false,
+   "data_na_saiti": "19.11.2012",
+   "opys": "Редакція, підстава - 868-2012-п",
+   "podid": "0",
+   "pidstava": [
+    "868-2012-п"
+   ],
+   "pidstava_nreg": [
+    "868-2012-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "f746c3445f25962b84d9a7604fe5475b2ee660b8fd9d32eb96936482dab57c58",
+   "document_date": "20121119",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20210424",
+   "data": "24.04.2021",
+   "umovna": false,
+   "data_na_saiti": "24.04.2021",
+   "opys": "Втрата чинності, підстава - 391-2021-п",
+   "podid": "3",
+   "pidstava": [
+    "391-2021-п"
+   ],
+   "pidstava_nreg": [
+    "391-2021-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "3627f4f240b0fb3799da01305719a3bdf640826c062442fe0520555147731bc6",
+   "document_date": "20210424",
+   "text_source": "txt-api"
+  }
+ ],
+ "podii": [
+  {
+   "data": "21.11.2007",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "28.11.2007",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "24.04.2021",
+   "opys": "Втрата чинності, підстава - 391-2021-п",
+   "podid": "3",
+   "pidstava": [
+    "391-2021-п"
+   ],
+   "pidstava_nreg": [
+    "391-2021-п"
+   ],
+   "basis_unresolved": [
+    "391-2021-п"
+   ]
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20210424",
+  "edcnt": 3,
+  "orgdat": "20071121",
+  "orgnum": "1331",
+  "poddat": "20210424",
+  "status_id": "1",
+  "pidstava_nreg": [
+   "391-2021-п"
+  ],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 3 з edcnt=3",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 3,
+   "json_valid_dates": 3,
+   "doc_update_added": [],
+   "datred": "20210424",
+   "editions_total": 3,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 3,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 3
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2021-04-27T16:35:06",
+  "sync_version": "4.2.9",
+  "checked_at": "2026-12-17T05:39:27+00:00",
+  "snapshot_only": false
+ }
+}

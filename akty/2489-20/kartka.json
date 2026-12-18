@@ -1,0 +1,87 @@
+{
+ "nreg": "2489-20",
+ "nazva": "Про внесення змін до Закону України \"Про соціальний і правовий захист військовослужбовців та членів їх сімей\" щодо призначення і виплати одноразової грошової допомоги",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/2489-20",
+ "perevireno": "2026-12-16T07:34:18+00:00",
+ "redaktsii": [
+  {
+   "ed": "20220729",
+   "data": "29.07.2022",
+   "umovna": false,
+   "data_na_saiti": "29.07.2022",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "e8e7e64b693916706a295aef53e72cba68201508433d44d3fca8a2fa9a581094",
+   "document_date": "20220729",
+   "text_source": "txt-api"
+  }
+ ],
+ "podii": [
+  {
+   "data": "29.07.2022",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "25.08.2022",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20220729",
+  "edcnt": 1,
+  "orgdat": "20220729",
+  "orgnum": "2489-IX",
+  "poddat": "20220729",
+  "status_id": "5",
+  "pidstava_nreg": [],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 1 з edcnt=1",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 1,
+   "json_valid_dates": 1,
+   "doc_update_added": [],
+   "datred": "20220729",
+   "editions_total": 1,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 1,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 1
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2022-08-23T16:15:06",
+  "sync_version": "4.2.9",
+  "checked_at": "2026-12-16T07:34:18+00:00",
+  "snapshot_only": false
+ }
+}

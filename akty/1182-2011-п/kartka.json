@@ -1,0 +1,175 @@
+{
+ "nreg": "1182-2011-п",
+ "nazva": "Про затвердження модельного статуту товариства з обмеженою відповідальністю",
+ "stan": "Втратив чинність",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/1182-2011-п",
+ "perevireno": "2026-12-17T05:38:37+00:00",
+ "redaktsii": [
+  {
+   "ed": "20111116",
+   "data": "16.11.2011",
+   "umovna": false,
+   "data_na_saiti": "16.11.2011",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "f2019c45d0fe87388a589e26f67bc07e76839c5cbe36cc2bdedf64106caf3fab",
+   "document_date": "20111116",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20151023",
+   "data": "23.10.2015",
+   "umovna": false,
+   "data_na_saiti": "23.10.2015",
+   "opys": "Редакція, підстава - 820-2015-п",
+   "podid": "0",
+   "pidstava": [
+    "820-2015-п"
+   ],
+   "pidstava_nreg": [
+    "820-2015-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "6391dd9407e99ff6877cad7b50523f3f05099a427cd11f05bab82b62e2187839",
+   "document_date": "20151023",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20190428",
+   "data": "28.04.2019",
+   "umovna": false,
+   "data_na_saiti": "28.04.2019",
+   "opys": "Редакція, підстава - 367-2019-п",
+   "podid": "0",
+   "pidstava": [
+    "367-2019-п"
+   ],
+   "pidstava_nreg": [
+    "367-2019-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "529fdf63522c1a84c07cea231bdd4ac0d0a4b44cc19ac0d00ddc23b65e313f9b",
+   "document_date": "20190428",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20190618",
+   "data": "18.06.2019",
+   "umovna": false,
+   "data_na_saiti": "18.06.2019",
+   "opys": "Втрата чинності, підстава - 367-2019-п",
+   "podid": "3",
+   "pidstava": [
+    "367-2019-п"
+   ],
+   "pidstava_nreg": [
+    "367-2019-п"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "23925030cb19e2e3be499744034a56df1dbf3a2b2626bc2708ba177c85fc1209",
+   "document_date": "20190618",
+   "text_source": "txt-api"
+  }
+ ],
+ "podii": [
+  {
+   "data": "16.11.2011",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "23.11.2011",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "18.06.2019",
+   "opys": "Втрата чинності, підстава - 367-2019-п",
+   "podid": "3",
+   "pidstava": [
+    "367-2019-п"
+   ],
+   "pidstava_nreg": [
+    "367-2019-п"
+   ],
+   "basis_unresolved": [
+    "367-2019-п"
+   ]
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20190618",
+  "edcnt": 4,
+  "orgdat": "20111116",
+  "orgnum": "1182",
+  "poddat": "20190618",
+  "status_id": "1",
+  "pidstava_nreg": [
+   "367-2019-п"
+  ],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 4 з edcnt=4",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 4,
+   "json_valid_dates": 4,
+   "doc_update_added": [],
+   "datred": "20190618",
+   "editions_total": 4,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 4,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 4
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2019-07-24T17:30:10",
+  "sync_version": "4.2.9",
+  "checked_at": "2026-12-17T05:38:37+00:00",
+  "snapshot_only": false
+ }
+}

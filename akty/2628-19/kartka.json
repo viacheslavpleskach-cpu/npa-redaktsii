@@ -1,0 +1,265 @@
+{
+ "nreg": "2628-19",
+ "nazva": "Про внесення змін до Податкового кодексу України та деяких інших законодавчих актів України щодо покращення адміністрування та перегляду ставок окремих податків і зборів",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/2628-19",
+ "perevireno": "2026-12-17T06:02:44+00:00",
+ "redaktsii": [
+  {
+   "ed": "20181123",
+   "data": "23.11.2018",
+   "umovna": false,
+   "data_na_saiti": "23.11.2018",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "05137095c69161670a03693c2dded61f342c38652447b22ee6166dc30e26c3e7",
+   "document_date": "20181123",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20190522",
+   "data": "22.05.2019",
+   "umovna": false,
+   "data_na_saiti": "22.05.2019",
+   "opys": "Редакція, підстава - 2725-19",
+   "podid": "0",
+   "pidstava": [
+    "2725-19"
+   ],
+   "pidstava_nreg": [
+    "2725-19"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "bd1fe04cf79b78e57005422722cff2bfa71bd620e506cf50f65b1e98ab616b07",
+   "document_date": "20190522",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20190701",
+   "data": "01.07.2019",
+   "umovna": false,
+   "data_na_saiti": "01.07.2019",
+   "opys": "Редакція, підстава - 2019-VIII",
+   "podid": "0",
+   "pidstava": [
+    "2019-VIII"
+   ],
+   "pidstava_nreg": [
+    "2019-19"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "179b85821ad8b1109658f508561ea751422c60781a974cf89abe793b30db688a",
+   "document_date": "20190701",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20191229",
+   "data": "29.12.2019",
+   "umovna": false,
+   "data_na_saiti": "29.12.2019",
+   "opys": "Редакція, підстава - 391-20",
+   "podid": "0",
+   "pidstava": [
+    "391-20"
+   ],
+   "pidstava_nreg": [
+    "391-20"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "59e71ef1c69dcc17a31153c9bf599aef00f223064f6337c8c230a48c42c3dc27",
+   "document_date": "20191229",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20200402",
+   "data": "02.04.2020",
+   "umovna": false,
+   "data_na_saiti": "02.04.2020",
+   "opys": "Редакція, підстава - 540-20",
+   "podid": "0",
+   "pidstava": [
+    "540-20"
+   ],
+   "pidstava_nreg": [
+    "540-20"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "dbafbc26ffbf6a403e382f945a08cd88c24313682059cb814d90d090485e5dba",
+   "document_date": "20200402",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20250101",
+   "data": "01.01.2025",
+   "umovna": false,
+   "data_na_saiti": "01.01.2025",
+   "opys": "Редакція, підстава - 3817-20",
+   "podid": "0",
+   "pidstava": [
+    "3817-20"
+   ],
+   "pidstava_nreg": [
+    "3817-20"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "5c3b144669b2196320ebfe99cb1c083ce38bf3d49b824b81e8c7fa5266a6721b",
+   "document_date": "20250101",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20260101",
+   "data": "01.01.2026",
+   "umovna": false,
+   "data_na_saiti": "01.01.2026",
+   "opys": "Редакція, підстава - 3928-20",
+   "podid": "0",
+   "pidstava": [
+    "3928-20"
+   ],
+   "pidstava_nreg": [
+    "3928-20"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "cbd70299a13812391d4aaa1214fb09d97790c27c4f328f4e649abbae9c4d0fac",
+   "document_date": "20260101",
+   "text_source": "txt-api+html-api",
+   "api_text_fix": {
+    "checked_at": "2026-12-16T07:35:45+00:00",
+    "txt_sha256": "b23faf99dcc4450041de17d8b0637831faf833a51d684df791db251426c3f9fb",
+    "dzherelo": "https://data.rada.gov.ua/laws/show/2628-19/ed20260101.htm",
+    "osnova": "txt",
+    "vidnovleno_indeksiv": 79,
+    "zamineno_symvoliv": {
+     "е→∑": 12
+    },
+    "vynosky": 1
+   }
+  },
+  {
+   "ed": "30000101",
+   "data": null,
+   "umovna": true,
+   "data_na_saiti": "з дня припинення чи скасування воєнного стану",
+   "opys": "Редакція, підстава - 3153-20",
+   "podid": "0",
+   "pidstava": [
+    "3153-20"
+   ],
+   "pidstava_nreg": [
+    "3153-20"
+   ],
+   "basis_unresolved": [],
+   "comment": "з дня припинення чи скасування воєнного стану",
+   "tekst": false,
+   "text_status": "missing",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false
+  }
+ ],
+ "podii": [
+  {
+   "data": "23.11.2018",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "01.01.2019",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20260101",
+  "edcnt": 8,
+  "orgdat": "20181123",
+  "orgnum": "2628-VIII",
+  "poddat": "20260101",
+  "status_id": "5",
+  "pidstava_nreg": [
+   "3928-20"
+  ],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 8 з edcnt=8",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 8,
+   "json_valid_dates": 8,
+   "doc_update_added": [],
+   "datred": "20260101",
+   "editions_total": 8,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 7,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 7
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2026-02-15T10:16:27",
+  "sync_version": "4.2.9",
+  "checked_at": "2026-12-17T06:02:44+00:00",
+  "snapshot_only": false
+ }
+}

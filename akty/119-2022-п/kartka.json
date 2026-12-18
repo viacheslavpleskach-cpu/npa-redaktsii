@@ -1,0 +1,134 @@
+{
+ "nreg": "119-2022-п",
+ "nazva": "Про внесення змін до постанови Кабінету Міністрів України від 17 липня 1992 р. № 393",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/119-2022-п",
+ "perevireno": "2026-12-17T05:38:45+00:00",
+ "redaktsii": [
+  {
+   "ed": "20220216",
+   "data": "16.02.2022",
+   "umovna": false,
+   "data_na_saiti": "16.02.2022",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "3403e39711e673ecd2acb9040d8635cda308d114cbe6c3ccde8001a4560d7e9f",
+   "document_date": "20220216",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20250828",
+   "data": "28.08.2025",
+   "umovna": false,
+   "data_na_saiti": "28.08.2025",
+   "opys": "Ухвалення судового рішення, підстава - v3694705-25",
+   "podid": "35",
+   "pidstava": [
+    "v3694705-25"
+   ],
+   "pidstava_nreg": [
+    "v3694705-25"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "8e8368f38cea6b4ecd274c282b87d699c7256e39e91b198028392fdbcd368260",
+   "document_date": "20250828",
+   "text_source": "txt-api+html-api",
+   "api_text_fix": {
+    "checked_at": "2026-12-16T06:10:13+00:00",
+    "txt_sha256": "c67bb8c9765388c4c6238236865d938ea96d2807570b588fa2e0cb073e415d8f",
+    "dzherelo": "https://data.rada.gov.ua/laws/show/119-2022-%D0%BF/ed20250828.htm",
+    "osnova": "txt",
+    "vidnovleno_indeksiv": 8
+   }
+  }
+ ],
+ "podii": [
+  {
+   "data": "16.02.2022",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "19.02.2022",
+   "opys": "Набрання чинності",
+   "podid": "1",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "28.08.2025",
+   "opys": "Ухвалення судового рішення, підстава - v3694705-25",
+   "podid": "35",
+   "pidstava": [
+    "v3694705-25"
+   ],
+   "pidstava_nreg": [
+    "v3694705-25"
+   ],
+   "basis_unresolved": [
+    "v3694705-25"
+   ]
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20250828",
+  "edcnt": 2,
+  "orgdat": "20220216",
+  "orgnum": "119",
+  "poddat": "20250828",
+  "status_id": "5",
+  "pidstava_nreg": [
+   "v3694705-25"
+  ],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 2 з edcnt=2",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 2,
+   "json_valid_dates": 2,
+   "doc_update_added": [],
+   "datred": "20250828",
+   "editions_total": 2,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 2,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 2
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2025-10-10T15:00:12",
+  "sync_version": "4.2.9",
+  "checked_at": "2026-12-17T05:38:45+00:00",
+  "snapshot_only": false
+ }
+}
