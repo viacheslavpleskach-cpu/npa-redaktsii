@@ -26,6 +26,9 @@
 * старі офіційні номери підстав зберігаються; нові номери беруться з картки акта-підстави,
   а не виводяться евристично із суфікса nreg.
 
+v4.4.1 (18.12.2026): verify --include-conditional робить умовні редакції 3000xxxx актів у режимі povna очікуваними —
+verify --repair --include-conditional дозавантажує відсутні умовні тексти (58 на 18.12.2026; NAS — денна порція).
+
 v4.4.0 (18.12.2026): режим «povna:РРРР-ММ-ДД» у perelik_aktiv.csv — тексти редакцій з дати і редакції, чинної на цю
 дату (Податковий кодекс — povna:2021-01-01); раніші — лише в переліку картки (history_complete = false з поясненням).
 Відсутні очікувані тексти дозавантажує verify --repair (щоденна порція NAS); тижневий sync --changed не вважає
@@ -261,7 +264,7 @@ except ImportError as exc:  # pragma: no cover - runtime diagnostic
 
 DATA_HOST = "https://data.rada.gov.ua"
 PUBLIC_HOST = "https://zakon.rada.gov.ua"
-VERSION = "4.4.0"
+VERSION = "4.4.1"
 USER_AGENT = "OpenData"
 DOC_UPDATE_URL = f"{DATA_HOST}/ogd/zak/laws/data/csv/doc-update.txt"
 PODIA_URL = f"{DATA_HOST}/ogd/zak/laws/data/csv/podia.txt"
@@ -3249,15 +3252,19 @@ def _rows_for(root: Path, nreg: str | None) -> list[dict[str, str]]:
     return rows
 
 
-def audit_act(root: Path, row: dict[str, str]) -> dict[str, Any]:
-    """Класифікує всі файли редакцій акта й очікувані, але відсутні тексти."""
+def audit_act(root: Path, row: dict[str, str], include_conditional: bool = False) -> dict[str, Any]:
+    """Класифікує всі файли редакцій акта й очікувані, але відсутні тексти.
+
+    v4.4.1: з include_conditional (verify --include-conditional) умовні редакції 3000xxxx актів у режимі povna теж
+    очікувані — verify --repair дозавантажує відсутні (рішення власника 18.12.2026: 58 умовних редакцій без тексту)."""
     nreg = row["nreg"].strip()
     mode = row.get("rezhym", "povna")
     card = _load_old_card(root, nreg) or {}
     editions = card.get("redaktsii", [])
     adir = root / "akty" / slug(nreg)
     files = skh.redaktsii(adir)
-    expected = [e for e in choose_editions(mode, editions) if e] if editions else []
+    expected = [e for e in choose_editions(mode, editions, include_conditional=include_conditional) if e] \
+        if editions else []
     items: list[dict[str, str]] = []
     for ed in sorted(files | set(expected)):
         e = None if ed == "bez_redaktsii" else ed
@@ -3278,7 +3285,7 @@ def run_verify(args: argparse.Namespace) -> int:
     problems: list[tuple[str, dict[str, str]]] = []
     missing_cards: list[str] = []
     for row in rows:
-        res = audit_act(root, row)
+        res = audit_act(root, row, include_conditional=bool(getattr(args, "include_conditional", False)))
         report.append(res)
         for k, v in res["counts"].items():
             total[k] += v
@@ -3876,7 +3883,7 @@ def build_parser() -> argparse.ArgumentParser:
     ver.add_argument("--json", help="записати повний звіт у JSON")
     ver.add_argument("--repair", action="store_true", help="заново завантажити corrupt/date_mismatch/відсутні тексти з перевіркою DocumentDate")
     ver.add_argument("--include-legacy", action="store_true", help="з --repair: також замінити legacy_unverified (лише явним рішенням власника)")
-    ver.add_argument("--include-conditional", action="store_true", help="з --repair: дозволити умовні 3000xxxx")
+    ver.add_argument("--include-conditional", action="store_true", help="умовні редакції 3000xxxx актів у режимі povna — очікувані (v4.4.1); з --repair — завантажити й перевірити їх")
     ver.add_argument("--force", action="store_true",
                      help="з --repair --include-legacy: повторно перевірити редакції з позначкою api_text_issue")
     ver.add_argument("--api-text-issue", action="store_true",

@@ -82,6 +82,18 @@ class TestAudit(Arch):
         missing = sorted(it["ed"] for it in res["items"] if it["state"] == "missing" and it["expected"])
         self.assertEqual(missing, ["20201223", "20210101", "20210515"])   # 20191001 не очікується
 
+    def test_conditional_expected_with_flag(self):
+        # v4.4.1: умовна редакція очікувана лише з include_conditional
+        k = json.loads((self.root / "akty" / "2755-17" / "kartka.json").read_text(encoding="utf-8"))
+        k["redaktsii"] = ED
+        (self.root / "akty" / "2755-17" / "kartka.json").write_text(json.dumps(k, ensure_ascii=False), encoding="utf-8")
+        row = {"nreg": "2755-17", "rezhym": "povna:2021-01-01"}
+        miss = lambda res: [it["ed"] for it in res["items"] if it["state"] == "missing" and it["expected"]]
+        self.assertNotIn("30000101", miss(S.audit_act(self.root, row)))
+        self.assertIn("30000101", miss(S.audit_act(self.root, row, include_conditional=True)))
+        self.assertNotIn("30000101", miss(S.audit_act(self.root, {"nreg": "2755-17", "rezhym": "chynna"},
+                                                       include_conditional=True)))
+
     def test_npa_warns_before_date(self):
         shutil.copytree(SKRYPTY, self.root / "skrypty", ignore=shutil.ignore_patterns("__pycache__"))
         r = subprocess.run([sys.executable, "-I", str(self.root / "skrypty" / "npa.py"), "stattia", "2755-17", "14",
