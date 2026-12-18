@@ -26,6 +26,11 @@
 * старі офіційні номери підстав зберігаються; нові номери беруться з картки акта-підстави,
   а не виводяться евристично із суфікса nreg.
 
+v4.3.1 (18.12.2026): звірка TXT/HTML під час відновлення індексів не зупиняється на «[ image ]» усередині рядка HTML
+(формула-зображення; «[ image ],» у 1210-2011-п ed20250911) і на регістрі літер («РОЗДІЛ VIII» у TXT, «Розділ VIII» у
+HTML і на сайті — 4061-17 ed20121202; береться написання HTML); позначки «зміст HTML відрізняється від TXT», поставлені
+до 4.3.1, перевіряються ще раз (IMAGE_CASE_RECHECK_FROM; в архіві таких дві — обидві звірено в Chrome 18.12.2026).
+
 v4.3.0 (18.12.2026): тексти читаються через skrypty/skhovyshche.py — у репозиторії вони зберігаються абзацами
 (akty/<номер>/abzatsy.txt + sklad.json; 3,7 ГБ → 0,19 ГБ). Читання (verify, попередня редакція, аудит, pravka) працює
 з обома форматами; запис нових текстів (sync, verify --repair, anomaly --record-separate) — лише в акт у форматі txt
@@ -250,7 +255,7 @@ except ImportError as exc:  # pragma: no cover - runtime diagnostic
 
 DATA_HOST = "https://data.rada.gov.ua"
 PUBLIC_HOST = "https://zakon.rada.gov.ua"
-VERSION = "4.3.0"
+VERSION = "4.3.1"
 USER_AGENT = "OpenData"
 DOC_UPDATE_URL = f"{DATA_HOST}/ogd/zak/laws/data/csv/doc-update.txt"
 PODIA_URL = f"{DATA_HOST}/ogd/zak/laws/data/csv/podia.txt"
@@ -767,7 +772,10 @@ def html_text_lines(doc: str) -> tuple[list[str], dict[str, str]]:
         return [], meta
     meta["tekst_vid"] = _HTML_TEXT_FROM_RE.match(lines[start]).group(1)
     end = max((k for k, ln in enumerate(lines) if ln.startswith("© Офіційний вебпортал")), default=len(lines))
-    return [ln for ln in lines[start + 1:end] if ln != "[ image ]"], meta
+    # v4.3.1: «[ image ]» (формула-зображення) прибирається й усередині рядка («[ image ],» у 1210-2011-п ed20250911 —
+    # у TXT на цьому місці лише кома), а не лише як окремий рядок.
+    out = [" ".join(ln.replace("[ image ]", " ").split()) for ln in lines[start + 1:end]]
+    return [ln for ln in out if ln], meta
 
 
 # v4.2.7: подробиці останнього прийнятого відновлення (заміни символів, фрагменти з TXT) — для звіту в картці.
@@ -805,6 +813,7 @@ def restore_superscripts_from_html(txt_body: str, html_doc: str, *, nreg: str | 
     wild = 0                       # v4.2.7: фрагментів, узятих з TXT замість посилання-адреси в HTML
     take = 0                       # скільки ще символів TXT узяти на місці позначки \x01
     vynosky = 0                    # v4.2.9: виносок верхнім індексом після слова (у TXT — без дефіса)
+    reiestr = 0                    # v4.3.1: літер, що відрізняються лише регістром («РОЗДІЛ» у TXT, «Розділ» у HTML)
     for pos, c in enumerate(txt_body):
         if c.isspace():
             out.append(c)
@@ -849,6 +858,12 @@ def restore_superscripts_from_html(txt_body: str, html_doc: str, *, nreg: str | 
             out.append(fm[j])
             j += 1
             continue
+        if j < len(fm) and fm[j] != nc(c) and c.isalpha() and fm[j].lower() == c.lower():
+            # v4.3.1: регістр літери (заголовок розділу великими літерами в TXT) — береться написання HTML (= сайт)
+            reiestr += 1
+            out.append(fm[j])
+            j += 1
+            continue
         if j >= len(fm) or fm[j] != nc(c):
             ctx = " ".join(txt_body[max(0, pos - 40):pos + 40].split())
             why = f"зміст HTML відрізняється від TXT біля «{ctx}»"
@@ -863,6 +878,8 @@ def restore_superscripts_from_html(txt_body: str, html_doc: str, *, nreg: str | 
             return None, 0, "у HTML немає верхніх індексів чи символів, яких бракує в TXT", ""
         _LAST_HTML_FIX.clear()
         _LAST_HTML_FIX.update({"symvoly": symvoly, "z_txt_zamist_posylan": wild, "vynosky": vynosky})
+        if reiestr:
+            _LAST_HTML_FIX["reiestr"] = reiestr
         return "".join(out), inserted, "", "txt"
     if "\x01" in marked:
         return None, 0, why + " (і поза примітками)", ""
@@ -1017,6 +1034,9 @@ FOOTNOTE_RECHECK_FROM = (4, 2, 9)
 # v4.2.10: позначки, поставлені під час офлайн-відновлення карток після перерваного запуску (4.2.6), — HTML API тоді
 # не перевірявся («HTML не перевірявся: текст збережено перерваним запуском…»); перевірити за HTML один раз.
 UNCHECKED_RECHECK_FROM = (4, 2, 10)
+# v4.3.1: «[ image ]» усередині рядка HTML і регістр літер більше не зупиняють звірку TXT/HTML — позначки
+# «зміст HTML відрізняється від TXT», поставлені до 4.3.1, перевіряються ще раз (один раз).
+IMAGE_CASE_RECHECK_FROM = (4, 3, 1)
 
 
 def _version_tuple(v: str | None) -> tuple[int, ...]:
@@ -1041,7 +1061,7 @@ def needs_issue_recheck(entry: dict[str, Any]) -> bool:
             return True
     if "верхні індекси" in issue and ver < UNCHECKED_RECHECK_FROM and "HTML не перевірявся" in (ac.get("html") or ""):
         return True
-    if "верхні індекси" in issue and ver < max(SYMBOL_RECHECK_FROM, FOOTNOTE_RECHECK_FROM):
+    if "верхні індекси" in issue and ver < max(SYMBOL_RECHECK_FROM, FOOTNOTE_RECHECK_FROM, IMAGE_CASE_RECHECK_FROM):
         return "зміст HTML відрізняється від TXT" in (ac.get("html") or "")
     return False
 

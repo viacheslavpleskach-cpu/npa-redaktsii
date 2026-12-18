@@ -41,7 +41,7 @@ import re
 import sys
 
 KORIN = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-VERSIIA = "1.1"
+VERSIIA = "1.2"
 SEHMENT = 500
 ZAPYS = os.path.join("dani", "zvirka_saitu.json")
 
@@ -50,7 +50,14 @@ _TIGHT = re.compile(r"\(\s?\d{2,5}[а-яіїєґ]?(?:/\d{2}-(?:ВР|вр)|-\d{2}
 _ART = re.compile(r"^\s*(?:/\*\s*)?Стаття (\d+(?:-\d+)*)\.")
 
 
-def norm(s: str) -> str:
+# 1.2: слово-заголовок великими літерами («РОЗДІЛ VIII» у TXT API, «Розділ VIII» на сайті — 4061-17, ст. 62)
+# порівнюється без регістру. Записи звірок версій до 1.2 перевіряються старою нормалізацією (без цього правила).
+_ZAHOLOVOK_RE = re.compile(r"(?<![А-ЯІЇЄҐA-Zа-яіїєґ'])(РОЗДІЛ|ПІДРОЗДІЛ|ГЛАВА|ЧАСТИНА|КНИГА|ПАРАГРАФ)(?![А-ЯІЇЄҐA-Zа-яіїєґ'])")
+
+
+def norm(s: str, reiestr: bool = True) -> str:
+    if reiestr:
+        s = _ZAHOLOVOK_RE.sub(lambda m: m.group(1)[0] + m.group(1)[1:].lower(), s)
     s = re.sub(r"[’ʼ`´']", "'", s)
     s = re.sub(r'[«»“”„"]', '"', s)
     s = re.sub(r"[–—−‑]", "-", s)
@@ -129,8 +136,14 @@ def tekst_redaktsii(nreg: str, ed: str, fail: str | None) -> tuple[str, str]:
     return tilo(data.decode("utf-8")), str(skh.tekst_path(d, ed))
 
 
-def kheshi(body: str) -> list[list[str]]:
-    return [[l, fnv(norm(v)), fnv(loose(norm(v)))] for l, v in statti(body)]
+def kheshi(body: str, reiestr: bool = True) -> list[list[str]]:
+    return [[l, fnv(norm(v, reiestr)), fnv(loose(norm(v, reiestr)))] for l, v in statti(body)]
+
+
+def _stara_normalizatsiia(z: dict) -> bool:
+    """Запис звірки зроблено версією до 1.2 — її хеші пораховано без правила регістру заголовків."""
+    m = re.search(r"(\d+)\.(\d+)", z.get("instrument", ""))
+    return bool(m) and (int(m.group(1)), int(m.group(2))) < (1, 2)
 
 
 def data_red(ed: str) -> str:
@@ -147,7 +160,7 @@ let nsup=0;
 orig.forEach((e,i)=>{ if(e.tagName==='SUP'||getComputedStyle(e).verticalAlign==='super'){ const c=cl[i]; const tx=c.textContent; if(/^\d/.test(tx)){c.textContent='-'+tx; nsup++;} } });
 document.body.appendChild(C); C.style.position='absolute'; C.style.left='-99999px';
 const t=C.innerText; C.remove();
-function norm(s){s=s.replace(/[’ʼ`´']/g,"'").replace(/[«»“”„"]/g,'"').replace(/[–—−‑]/g,'-');s=s.replace(/\s+/g,' ').split('/*').join('').split('*/').join('').split('|').join('');s=s.replace(/(?<!\d)\/-|-\/(?!\d)/g,' ');s=s.replace(/\( [^()\s]*\d[^()\s]* \)/g,'');s=s.replace(/\(\s?\d{2,5}[а-яіїєґ]?(?:\/\d{2}-(?:ВР|вр)|-\d{2})\s?\)/g,'');let p;do{p=s;s=s.replace(/\{[^{}]*\}/g,'');}while(s!==p);return s.replace(/\s+/g,'');}
+function norm(s){s=s.replace(/(?<![А-ЯІЇЄҐA-Zа-яіїєґ'])(РОЗДІЛ|ПІДРОЗДІЛ|ГЛАВА|ЧАСТИНА|КНИГА|ПАРАГРАФ)(?![А-ЯІЇЄҐA-Zа-яіїєґ'])/g,w=>w[0]+w.slice(1).toLowerCase());s=s.replace(/[’ʼ`´']/g,"'").replace(/[«»“”„"]/g,'"').replace(/[–—−‑]/g,'-');s=s.replace(/\s+/g,' ').split('/*').join('').split('*/').join('').split('|').join('');s=s.replace(/(?<!\d)\/-|-\/(?!\d)/g,' ');s=s.replace(/\( [^()\s]*\d[^()\s]* \)/g,'');s=s.replace(/\(\s?\d{2,5}[а-яіїєґ]?(?:\/\d{2}-(?:ВР|вр)|-\d{2})\s?\)/g,'');let p;do{p=s;s=s.replace(/\{[^{}]*\}/g,'');}while(s!==p);return s.replace(/\s+/g,'');}
 function loose(s){return s.replace(/(?<=[\dIVXLC])-(?=\d)/g,'');}
 function fnv(s){let h=0x811c9dc5;for(let i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,0x01000193)>>>0;}return h.toString(16).padStart(8,'0');}
 const ART=[];{let cur=null,buf=[];for(const ln of t.split('\n')){const m=ln.match(/^\s*Стаття (\d+(?:-\d+)*)\./);if(m){if(cur)ART.push([cur,buf.join('\n')]);cur=m[1];buf=[ln];}else if(cur)buf.push(ln);}if(cur)ART.push([cur,buf.join('\n')]);}
@@ -233,7 +246,7 @@ def zapys_save(root: str, data: dict) -> None:
 def perevirka_offline(body: str, z: dict) -> dict:
     """Текст проти статей, що під час звірки збіглися із сайтом (їхні хеші = хеші сайту)."""
     zb = z.get("zbih", {})
-    cur = {l: s for l, s, _lo in kheshi(body)}
+    cur = {l: s for l, s, _lo in kheshi(body, reiestr=not _stara_normalizatsiia(z))}
     tak = [l for l, h in zb.items() if cur.get(l) == h]
     ni = [l for l, h in zb.items() if cur.get(l) != h]
     nevidomo = [l for l in cur if l not in zb]

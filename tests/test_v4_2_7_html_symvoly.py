@@ -89,9 +89,11 @@ class TestRecheck(unittest.TestCase):
     def test_html_mismatch_rechecked_once(self):
         h = "зміст HTML відрізняється від TXT біля «(Кпокр) і 0,2» (і поза примітками)"
         self.assertTrue(S.needs_issue_recheck(self.entry("4.2.6", h)))
-        # 4.2.9 (виноски після слова) — ще одна повторна перевірка; позначка 4.2.9 — ні
+        # 4.2.9 (виноски після слова) — ще одна повторна перевірка; 4.3.1 («[ image ]» у рядку, регістр) — ще одна;
+        # позначка 4.3.1 — ні
         self.assertTrue(S.needs_issue_recheck(self.entry("4.2.7", h)))
-        self.assertFalse(S.needs_issue_recheck(self.entry("4.2.9", h)))
+        self.assertTrue(S.needs_issue_recheck(self.entry("4.2.9", h)))
+        self.assertFalse(S.needs_issue_recheck(self.entry("4.3.1", h)))
 
     def test_other_reasons_not_rechecked(self):
         self.assertFalse(S.needs_issue_recheck(self.entry("4.2.6", "у HTML немає верхніх індексів, яких бракує в TXT")))
