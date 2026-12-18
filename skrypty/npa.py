@@ -17,9 +17,40 @@
 Скрипт сам попереджає, якщо дата раніша за прийняття / набрання чинності, акт втратив
 чинність, є редакції з умовною датою набрання чинності або дата пізніша за останню перевірку архіву.
 """
-import argparse, csv, datetime as dt, difflib, glob, json, os, re, sys
+import argparse, csv, datetime as dt, difflib, json, os, re, sys, tempfile
 
 KORIN = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+
+def _skhovyshche():
+    # 18.12.2026: тексти — через skhovyshche.py (txt або абзаци); -I не додає теку скрипта до шляхів імпорту
+    import importlib.util
+    fp = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'skhovyshche.py')
+    if os.path.exists(fp):
+        spec = importlib.util.spec_from_file_location('skhovyshche', fp)
+        m = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(m)
+        return m
+
+    class _Txt:  # без skhovyshche.py — лише формат txt
+        @staticmethod
+        def format_akta(d):
+            return 'abzatsy' if (d / 'sklad.json').exists() else 'txt'
+
+        @staticmethod
+        def tekst_path(d, ed):
+            return d / 'red' / f'{ed}.txt'
+
+        @staticmethod
+        def chytaty(d, ed):
+            if (d / 'sklad.json').exists():
+                sys.exit('Тексти архіву зберігаються абзацами — поруч із npa.py потрібен skhovyshche.py (оновіть skrypty/).')
+            p = d / 'red' / f'{ed}.txt'
+            return p.read_bytes() if p.exists() else None
+    return _Txt
+
+
+SKH = _skhovyshche()
 SAIT = 'https://zakon.rada.gov.ua'
 
 
@@ -166,7 +197,7 @@ def redaktsiia_na(k, na):
         pop.append(f'{ukr(na)} набрали чинності {len(odnodenni)} редакції: '
                    + '; '.join(f"{x['opys']} [ed{x['ed']}]" for x in odnodenni)
                    + f'; на цю дату застосовано останню за карткою сайту ({r["opys"]}); '
-                   + f'текст іншої — akty/{k["nreg"].replace("/", "_")}/red/<ідентифікатор>.txt')
+                   + f'текст іншої — npa.py tekst {k["nreg"]} --ed <ідентифікатор>')
     # v4.1.8: неточний текст API (втрата верхніх індексів тощо)
     if r.get('api_text_issue'):
         pop.append(f"текст редакції: {r['api_text_issue']}")
@@ -203,11 +234,32 @@ def redaktsiia_na(k, na):
 
 
 def tekst(nreg, ed):
-    p = os.path.join(KORIN, 'akty', nreg.replace('/', '_'), 'red', f'{ed}.txt')
-    if not os.path.exists(p):
+    """Рядки тексту редакції без шапки і назва джерела (файл txt або «akty/<номер>/abzatsy.txt#<ед>»)."""
+    from pathlib import Path
+    d = Path(KORIN) / 'akty' / nreg.replace('/', '_')
+    p = str(SKH.tekst_path(d, ed))
+    data = SKH.chytaty(d, ed)
+    if data is None:
         return None, p
-    radky = open(p, encoding='utf-8').read().split('\n')
+    radky = data.decode('utf-8').split('\n')
     return [x for x in radky if not x.startswith('# ')], p
+
+
+def fail_tekstu(nreg, ed):
+    """Шлях до файла з повним текстом редакції: у форматі txt — сам файл, в абзацах — відтворена копія в теці
+    тимчасових файлів (побайтово, SHA-256 звірено зі складом)."""
+    from pathlib import Path
+    d = Path(KORIN) / 'akty' / nreg.replace('/', '_')
+    if SKH.format_akta(d) == 'txt':
+        p = d / 'red' / f'{ed}.txt'
+        return str(p) if p.exists() else None
+    data = SKH.chytaty(d, ed)
+    if data is None:
+        return None
+    out = Path(tempfile.gettempdir()) / 'npa_tekst' / f"{nreg.replace('/', '_')}_{ed}.txt"
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_bytes(data)
+    return str(out)
 
 
 MEZHA = re.compile(r'^(Стаття\s+\d|Розділ\s|РОЗДІЛ\s|Глава\s|ГЛАВА\s|Параграф\s|§\s*\d|Книга\s|КНИГА\s)')
@@ -306,12 +358,18 @@ def cmd_tekst(a):
         k = kartka(nreg)
         if not k:
             sys.exit(f'{nreg}: акт є в переліку, але ще не завантажений в архів.')
-        r, pop = redaktsiia_na(k, na)
+        if getattr(a, 'ed', None):              # конкретна редакція (напр. перша з двох того самого дня)
+            r = next((x for x in k['redaktsii'] if x.get('ed') == a.ed), None)
+            if not r:
+                sys.exit(f"{nreg}: редакції {a.ed} в картці немає")
+            pop = []
+        else:
+            r, pop = redaktsiia_na(k, na)
         if not r:
             sys.exit('\n'.join('⚠ ' + p for p in pop))
-        radky, p = tekst(k['nreg'], r['ed'])
+        f = fail_tekstu(k['nreg'], r['ed'])
         print(shapka(k, r, na, pop))
-        print('Файл: ' + (p if radky is not None else 'немає в архіві'))
+        print('Файл: ' + (f or 'немає в архіві'))
 
 
 def cmd_zminy(a):
@@ -421,7 +479,7 @@ def main():
     sp.add_parser('akty').set_defaults(f=cmd_akty)
     p = sp.add_parser('redaktsii'); p.add_argument('akt'); p.set_defaults(f=cmd_redaktsii)
     p = sp.add_parser('stattia'); p.add_argument('akt'); p.add_argument('stattia'); p.add_argument('--na'); p.set_defaults(f=cmd_stattia)
-    p = sp.add_parser('tekst'); p.add_argument('akt'); p.add_argument('--na'); p.set_defaults(f=cmd_tekst)
+    p = sp.add_parser('tekst'); p.add_argument('akt'); p.add_argument('--na'); p.add_argument('--ed', help='ідентифікатор редакції (напр. 201503286)'); p.set_defaults(f=cmd_tekst)
     p = sp.add_parser('zminy'); p.add_argument('akt'); p.add_argument('stattia'); p.set_defaults(f=cmd_zminy)
     p = sp.add_parser('porivniaty'); p.add_argument('akt'); p.add_argument('stattia'); p.add_argument('--z', required=True); p.add_argument('--po', required=True); p.set_defaults(f=cmd_porivniaty)
     p = sp.add_parser('poshuk'); p.add_argument('akt'); p.add_argument('fraza'); p.add_argument('--na'); p.add_argument('--max', type=int, default=30); p.set_defaults(f=cmd_poshuk)

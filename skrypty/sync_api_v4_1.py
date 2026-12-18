@@ -26,6 +26,12 @@
 * старі офіційні номери підстав зберігаються; нові номери беруться з картки акта-підстави,
   а не виводяться евристично із суфікса nreg.
 
+v4.3.0 (18.12.2026): тексти читаються через skrypty/skhovyshche.py — у репозиторії вони зберігаються абзацами
+(akty/<номер>/abzatsy.txt + sklad.json; 3,7 ГБ → 0,19 ГБ). Читання (verify, попередня редакція, аудит, pravka) працює
+з обома форматами; запис нових текстів (sync, verify --repair, anomaly --record-separate) — лише в акт у форматі txt
+(NAS, ПК): для акта в абзацах — SyncError з порадою (skhovyshche.py eksport). pravka в акті з абзацами оновлює шапку
+через skhovyshche.zapysaty. Без файла skhovyshche.py поруч скрипт працює лише з txt.
+
 v4.2.11 (16.12.2026): запис реєстру dani/manual_only.json під час sync не замінюється цілком — причину власника
 (чи ruchna_perevirka картки акта з ручним джерелом поза zakon/data.rada.gov.ua) не перезаписує відповідь API, вона йде
 в api_reason (Регламент ВРП vrp_52-0-15-17: sync --changed 16.12.2026 замінив причину на «HTTP 302 → …/go/a»).
@@ -193,6 +199,41 @@ from pathlib import Path
 from typing import Any, Iterable
 from urllib.parse import quote, urlparse
 
+
+def _load_skhovyshche():
+    """v4.3.0: тексти — через skrypty/skhovyshche.py (txt або абзаци). `python3 -I` не додає теку скрипта до шляхів
+    імпорту, тому модуль підвантажується за шляхом. Без нього (стара копія скриптів) — запасний варіант лише для txt."""
+    import importlib.util
+    p = Path(__file__).resolve().parent / "skhovyshche.py"
+    if p.exists():
+        spec = importlib.util.spec_from_file_location("skhovyshche", p)
+        m = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(m)
+        return m
+
+    class _Txt:  # лише формат txt
+        SkhovyshcheError = RuntimeError
+
+        @staticmethod
+        def format_akta(d):
+            return "txt"
+
+        @staticmethod
+        def redaktsii(d):
+            return {x.stem for x in (d / "red").glob("*.txt")} if (d / "red").is_dir() else set()
+
+        @staticmethod
+        def tekst_path(d, ed):
+            return d / "red" / f"{ed}.txt"
+
+        @staticmethod
+        def vymahaty_txt(d, dija="запис"):
+            return None
+    return _Txt
+
+
+skh = _load_skhovyshche()
+
 try:  # v4.2.0: київський час для DocumentDate (на Windows без пакета tzdata — запасне правило нижче)
     from zoneinfo import ZoneInfo
     try:
@@ -209,7 +250,7 @@ except ImportError as exc:  # pragma: no cover - runtime diagnostic
 
 DATA_HOST = "https://data.rada.gov.ua"
 PUBLIC_HOST = "https://zakon.rada.gov.ua"
-VERSION = "4.2.11"
+VERSION = "4.3.0"
 USER_AGENT = "OpenData"
 DOC_UPDATE_URL = f"{DATA_HOST}/ogd/zak/laws/data/csv/doc-update.txt"
 PODIA_URL = f"{DATA_HOST}/ogd/zak/laws/data/csv/podia.txt"
@@ -1017,7 +1058,7 @@ def previous_text(root: Path, nreg: str, editions: list[dict[str, Any]], ed: str
     if ed not in ids:
         return None
     for prev in reversed(ids[:ids.index(ed)]):
-        p = root / "akty" / slug(nreg) / "red" / f"{prev}.txt"
+        p = skh.tekst_path(root / "akty" / slug(nreg), prev)
         if p.exists():
             try:
                 return split_text_file(p.read_bytes().decode("utf-8"))[1]
@@ -2348,8 +2389,8 @@ def normalized_card(root: Path, nreg: str, row: dict[str, str], parsed: dict[str
     if status_warning and warnings is not None:
         warnings.append(status_warning)
     old_editions = {x.get("ed"): x for x in existing.get("redaktsii", []) if x.get("ed")}
-    red_dir = root / "akty" / slug(nreg) / "red"
-    existing_files = {p.stem for p in red_dir.glob("*.txt")} if red_dir.exists() else set()
+    adir = root / "akty" / slug(nreg)
+    existing_files = skh.redaktsii(adir)
     editions: list[dict[str, Any]] = []
     for incoming in parsed.get("redaktsii", []):
         ed = incoming.get("ed")
@@ -2370,7 +2411,7 @@ def normalized_card(root: Path, nreg: str, row: dict[str, str], parsed: dict[str
             "basis_unresolved": list(merged.get("basis_unresolved") or []),
             "comment": merged.get("comment") or "",
             "tekst": ed in existing_files,
-            "text_status": (classify_text_file(red_dir / f"{ed}.txt", ed, nreg)[0]
+            "text_status": (classify_text_file(skh.tekst_path(adir, ed), ed, nreg)[0]
                             if ed in existing_files else "missing"),
             "bez_posylannia": bool(merged.get("bez_posylannia")),
             "source": merged.get("source", "api"),
@@ -2389,7 +2430,7 @@ def normalized_card(root: Path, nreg: str, row: dict[str, str], parsed: dict[str
                 "opys": "Єдиний збережений текст (дата з doc-update; повна історія редакцій відсутня)",
                 "podid": "", "pidstava": [], "pidstava_nreg": [],
                 "basis_unresolved": [], "comment": "", "tekst": date in existing_files,
-                "text_status": (classify_text_file(red_dir / f"{date}.txt", date, nreg)[0]
+                "text_status": (classify_text_file(skh.tekst_path(adir, date), date, nreg)[0]
                                 if date in existing_files else "missing"),
                 "bez_posylannia": True, "source": "doc-update-single-snapshot",
                 "snapshot_only": True,
@@ -2401,7 +2442,7 @@ def normalized_card(root: Path, nreg: str, row: dict[str, str], parsed: dict[str
             continue
         old_copy = dict(old)
         old_copy["tekst"] = (ed in existing_files)
-        old_copy["text_status"] = (classify_text_file(red_dir / f"{ed}.txt", ed, nreg)[0]
+        old_copy["text_status"] = (classify_text_file(skh.tekst_path(adir, ed), ed, nreg)[0]
                                    if ed in existing_files else "missing")
         old_copy["source"] = old_copy.get("source") or "archive-only"
         _apply_manual(old_copy, old)
@@ -2494,15 +2535,16 @@ def choose_editions(mode: str, editions: list[dict[str, Any]], today: dt.date | 
 
 
 def existing_text_editions(root: Path, nreg: str) -> set[str]:
-    red_dir = root / "akty" / slug(nreg) / "red"
-    if not red_dir.exists():
-        return set()
-    return {p.stem for p in red_dir.glob("*.txt")}
+    return skh.redaktsii(root / "akty" / slug(nreg))
 
 
 def write_text_file(root: Path, nreg: str, card: dict[str, Any], ed: str | None,
                     text: str, info: dict[str, Any] | None, actual_date: str,
                     digest: str) -> Path:
+    try:
+        skh.vymahaty_txt(root / "akty" / slug(nreg), "запис тексту")
+    except skh.SkhovyshcheError as exc:
+        raise SyncError(str(exc))
     folder = root / "akty" / slug(nreg) / "red"
     folder.mkdir(parents=True, exist_ok=True)
     key = ed or "bez_redaktsii"
@@ -2604,7 +2646,7 @@ def sync_one(client: RadaHTTP, root: Path, row: dict[str, str],
     for ed in selected:
         info = next((x for x in editions if x.get("ed") == ed), None) if ed else None
         key = ed or "bez_redaktsii"
-        target = root / "akty" / slug(nreg) / "red" / f"{key}.txt"
+        target = skh.tekst_path(root / "akty" / slug(nreg), key)
         if target.exists() and not force:
             skipped.append(key)
             state = (info or {}).get("text_status") or classify_text_file(target, ed, nreg)[0]
@@ -3107,8 +3149,7 @@ def _run_sync(args: argparse.Namespace, root: Path, rows: list[dict[str, str]], 
                 save_manual_only(root, manual_reg)
         except BudgetExceeded as exc:
             print(f"ЗУПИНКА ЗА БЮДЖЕТОМ ТРАФІКУ: {exc}", file=sys.stderr)
-            red = root / "akty" / slug(nreg) / "red"
-            n_red = len(list(red.glob("*.txt"))) if red.is_dir() else 0
+            n_red = len(skh.redaktsii(root / "akty" / slug(nreg)))
             print(f"{nreg}: зупинено за бюджетом — у теці акта {n_red} текстів; картку буде записано, коли "
                   "завантажено всі тексти (наступний запуск продовжить з цього акта)")
             stopped = True
@@ -3150,14 +3191,14 @@ def audit_act(root: Path, row: dict[str, str]) -> dict[str, Any]:
     mode = row.get("rezhym", "povna")
     card = _load_old_card(root, nreg) or {}
     editions = card.get("redaktsii", [])
-    red_dir = root / "akty" / slug(nreg) / "red"
-    files = {p.stem for p in red_dir.glob("*.txt")} if red_dir.exists() else set()
+    adir = root / "akty" / slug(nreg)
+    files = skh.redaktsii(adir)
     expected = [e for e in choose_editions(mode, editions) if e] if editions else []
     items: list[dict[str, str]] = []
     for ed in sorted(files | set(expected)):
         e = None if ed == "bez_redaktsii" else ed
         entry = next((x for x in editions if (x.get("ed") or "bez_redaktsii") == ed), None) or {}
-        state, detail = classify_text_file(red_dir / f"{ed}.txt", e, nreg, expected_sha=entry.get("sha256"))
+        state, detail = classify_text_file(skh.tekst_path(adir, ed), e, nreg, expected_sha=entry.get("sha256"))
         items.append({"ed": ed, "state": state, "detail": detail, "expected": ed in expected})
     counts = {state: sum(1 for x in items if x["state"] == state) for state in TEXT_STATES}
     return {"nreg": nreg, "mode": mode, "items": items, "counts": counts, "card": bool(card),
@@ -3305,7 +3346,7 @@ def run_verify(args: argparse.Namespace) -> int:
                     stopped = client.blocked
                 continue
             digest = hashlib.sha256(body.encode("utf-8")).hexdigest()
-            text_path = root / "akty" / slug(nreg) / "red" / f"{it['ed']}.txt"
+            text_path = skh.tekst_path(root / "akty" / slug(nreg), it['ed'])
             if accepted:
                 # v4.2.4: власник звірив редакцію із сайтом і прийняв текст API; зміст зі старим не порівнюється.
                 old_body = split_text_file(text_path.read_bytes().decode("utf-8"))[1] if text_path.exists() else ""
@@ -3662,7 +3703,8 @@ def run_pravka(args: argparse.Namespace) -> int:
                              "zapysano": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
                              "bulo": {"opys": old_opys, "pidstava": old_basis}}
     item["opys"], item["pidstava"] = new_opys, basis
-    path = root / "akty" / slug(nreg) / "red" / f"{ed}.txt"
+    adir = root / "akty" / slug(nreg)
+    path = skh.tekst_path(adir, ed)
     header_note = "файла тексту немає"
     if path.exists():
         data = path.read_bytes().decode("utf-8")
@@ -3679,7 +3721,10 @@ def run_pravka(args: argparse.Namespace) -> int:
                 changed = True
             k += 1
         if changed:
-            atomic_write(path, nl.join(lines).encode("utf-8"))
+            if skh.format_akta(adir) == "abzatsy":
+                skh.zapysaty(adir, ed, nl.join(lines).encode("utf-8"))  # v4.3.0: тексти репозиторію — абзацами
+            else:
+                atomic_write(path, nl.join(lines).encode("utf-8"))
             header_note = "шапку файла оновлено (тіло без змін)"
         else:
             header_note = "шапку файла не змінено (старий опис у ній не знайдено)"

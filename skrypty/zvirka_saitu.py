@@ -27,7 +27,7 @@
   perevirka NREG ED [--tekst ФАЙЛ] — без браузера: той самий текст, що звірявся (SHA-256), або які статті змінилися.
 
 --tekst — інший текст тієї самої редакції (напр. відновлений за HTML API до запису в архів); без нього — файл
-akty/<номер>/red/<ED>.txt (у частковому клоні — після git sparse-checkout add '/akty/<номер>/').
+текст редакції з архіву (txt чи абзаци — через skhovyshche.py).
 
 Мережі скрипт не використовує. Для записаних у dani/zvirka_saitu.json звірок діють правила надсилання даних
 скіла «npa-redaktsii».
@@ -41,7 +41,7 @@ import re
 import sys
 
 KORIN = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-VERSIIA = "1.0.1"
+VERSIIA = "1.1"
 SEHMENT = 500
 ZAPYS = os.path.join("dani", "zvirka_saitu.json")
 
@@ -105,13 +105,28 @@ def slug(nreg: str) -> str:
     return nreg.replace("/", "_")
 
 
+def _skhovyshche():
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("skhovyshche", os.path.join(os.path.dirname(os.path.abspath(__file__)), "skhovyshche.py"))
+    m = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(m)
+    return m
+
+
 def tekst_redaktsii(nreg: str, ed: str, fail: str | None) -> tuple[str, str]:
-    path = fail or os.path.join(KORIN, "akty", slug(nreg), "red", f"{ed}.txt")
-    if not os.path.exists(path):
-        sys.exit(f"Немає файла {path} (частковий клон — git sparse-checkout add '/akty/{slug(nreg)}/')")
-    with open(path, encoding="utf-8") as f:
-        body = tilo(f.read())
-    return body, path
+    if fail:
+        if not os.path.exists(fail):
+            sys.exit(f"Немає файла {fail}")
+        with open(fail, encoding="utf-8") as f:
+            return tilo(f.read()), fail
+    # 1.1: тексти архіву — через skhovyshche.py (txt або абзаци)
+    from pathlib import Path
+    skh = _skhovyshche()
+    d = Path(KORIN) / "akty" / slug(nreg)
+    data = skh.chytaty(d, ed)
+    if data is None:
+        sys.exit(f"Тексту {nreg} ed{ed} в архіві немає ({skh.tekst_path(d, ed)})")
+    return tilo(data.decode("utf-8")), str(skh.tekst_path(d, ed))
 
 
 def kheshi(body: str) -> list[list[str]]:
