@@ -26,6 +26,9 @@
 * старі офіційні номери підстав зберігаються; нові номери беруться з картки акта-підстави,
   а не виводяться евристично із суфікса nreg.
 
+v4.5.3 (19.12.2026): verify --repair --nreg <акт> --spysok <файл> — відновлюються лише редакції з переліку; інші
+відсутні тексти акта цим запуском не чіпаються (пакети додаткових комп'ютерів: кожне місце — свої редакції).
+
 v4.5.2 (19.12.2026): тексти редакцій, що ще не набрали чинності (майбутні й умовні), verify --repair --include-legacy
 завантажує повторно, коли акт змінився на порталі (dani/maibutni.json — api.doc_update_modified, за яким їх перевірено):
 пізніший закон змінює таку редакцію під тим самим ідентифікатором (1404-19 ed20290101).
@@ -276,7 +279,7 @@ except ImportError as exc:  # pragma: no cover - runtime diagnostic
 
 DATA_HOST = "https://data.rada.gov.ua"
 PUBLIC_HOST = "https://zakon.rada.gov.ua"
-VERSION = "4.5.2"
+VERSION = "4.5.3"
 USER_AGENT = "OpenData"
 DOC_UPDATE_URL = f"{DATA_HOST}/ogd/zak/laws/data/csv/doc-update.txt"
 PODIA_URL = f"{DATA_HOST}/ogd/zak/laws/data/csv/podia.txt"
@@ -3471,9 +3474,45 @@ def audit_act(root: Path, row: dict[str, str], include_conditional: bool = False
             "missing_card": not bool(card)}
 
 
+def load_spysok(path: str, nreg: str | None) -> set[str]:
+    """v4.5.3: перелік редакцій для verify --spysok — JSON-список, JSON {"nreg": …, "redaktsii": […]} або текст
+    (ідентифікатори через пробіл, кому чи з нового рядка). Для пакетів додаткових комп'ютерів: кожне місце
+    завантажує лише свої редакції акта, решту відсутніх не чіпає."""
+    raw = Path(path).read_text(encoding="utf-8-sig")
+    try:
+        data = json.loads(raw)
+    except ValueError:
+        data = re.split(r"[\s,;]+", raw)
+    if isinstance(data, dict):
+        if data.get("nreg") and nreg and str(data["nreg"]).strip() != nreg:
+            raise SyncError(f"--spysok: перелік для {data['nreg']}, а запуск для {nreg}")
+        data = data.get("redaktsii") or []
+    if not isinstance(data, list):
+        raise SyncError("--spysok: очікується список ідентифікаторів редакцій")
+    eds: set[str] = set()
+    for x in data:
+        x = str(x).strip()
+        if not x:
+            continue
+        ed = valid_edition_id(x)
+        if not ed:
+            raise SyncError(f"--spysok: некоректний ідентифікатор редакції {x!r}")
+        eds.add(ed)
+    if not eds:
+        raise SyncError("--spysok: перелік порожній")
+    return eds
+
+
 def run_verify(args: argparse.Namespace) -> int:
     """Аудит цілісності текстів. Без --repair нічого не змінює й мережі не використовує."""
     root = args.root.resolve()
+    spysok: set[str] | None = None
+    if getattr(args, "spysok", None):
+        if not args.nreg:
+            raise SyncError("--spysok потребує --nreg: перелік стосується редакцій одного акта")
+        spysok = load_spysok(args.spysok, args.nreg)
+        print(f"--spysok: лише {len(spysok)} редакцій {args.nreg} з переліку {args.spysok}; "
+              "інші відсутні тексти цим запуском не відновлюються")
     rows = _rows_for(root, args.nreg)
     total = {state: 0 for state in TEXT_STATES}
     report: list[dict[str, Any]] = []
@@ -3491,6 +3530,8 @@ def run_verify(args: argparse.Namespace) -> int:
             print(f"    ⚠ missing_card: немає akty/{slug(res['nreg'])}/kartka.json — очікуваний набір редакцій "
                   f"неможливо перевірити; спершу sync --nreg {res['nreg']}")
         for it in res["items"]:
+            if spysok is not None and it["ed"] not in spysok:
+                continue   # v4.5.3: поза переліком --spysok — не ціль і не проблема цього запуску
             if it["state"] in ("corrupt", "date_mismatch") or (it["state"] == "missing" and it["expected"]):
                 problems.append((res["nreg"], it))
                 print(f"    {it['ed']}: {it['state']} — {it['detail']}")
@@ -3569,6 +3610,8 @@ def run_verify(args: argparse.Namespace) -> int:
             recheck |= {(r["nreg"], x.get("ed")) for x in c.get("redaktsii", []) if needs_issue_recheck(x)}
     else:
         recheck = set()
+    if spysok is not None:
+        targets = [(n, it) for n, it in targets if it["ed"] in spysok]
     if not targets:
         zapysaty_maibutni(root, maibutni_pending, [], set())
         print("Відновлювати нічого.")
@@ -4098,6 +4141,8 @@ def build_parser() -> argparse.ArgumentParser:
     ver.add_argument("--api-text-issue", action="store_true",
                      help="з --repair: повторно перевірити редакції з позначкою про втрату верхніх індексів, "
                           "ще не перевірені цією версією (індекси — з HTML API тієї самої редакції)")
+    ver.add_argument("--spysok", help="з --nreg: лише редакції з цього файла (JSON-список, JSON з полем "
+                     "\"redaktsii\" або текст) — для порцій на кількох комп'ютерах (v4.5.3)")
     ver.add_argument("--ed", help="з --pryiniaty-api: ідентифікатор редакції, напр. 20280101")
     ver.add_argument("--pryiniaty-api", action="store_true",
                      help="з --repair --include-legacy --nreg --ed: прийняти текст API однієї редакції за рішенням "
