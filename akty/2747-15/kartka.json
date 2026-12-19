@@ -3565,10 +3565,13 @@
    "basis_unresolved": [],
    "comment": "вводиться в дію з дня припинення чи скасування воєнного стану в Україні",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "065aebb8192de8a6c83c9667f8fbf7033501864c475d042a246ec1944d82539f",
+   "document_date": "30000101",
+   "text_source": "txt-api"
   },
   {
    "ed": "30000102",
@@ -3586,10 +3589,13 @@
    "basis_unresolved": [],
    "comment": "через 1 рік з дня припинення або скасування воєнного стану",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "c16461603a8a2918fe1d0ad99799c0be7229b378a02579190c841d3cecbf9b70",
+   "document_date": "30000102",
+   "text_source": "txt-api"
   },
   {
    "ed": "30000103",
@@ -3607,10 +3613,13 @@
    "basis_unresolved": [],
    "comment": "вводиться в дію через дванадцять місяців з дня припинення чи скасування воєнного стану в Україні",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "d803af3586b18faebcbc5acf032782fb6439e98b42bad9938b48c0952f9c2061",
+   "document_date": "30000103",
+   "text_source": "txt-api"
   },
   {
    "ed": "30000104",
@@ -3628,10 +3637,13 @@
    "basis_unresolved": [],
    "comment": "з дня набуття Україною статусу держави - члена Європейського Союзу",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "8e7481c7e1b06a804e915009f556d6b197c812eae6af309c11bdf3c7ff5da499",
+   "document_date": "30000104",
+   "text_source": "txt-api"
   }
  ],
  "podii": [

@@ -456,10 +456,13 @@
    "basis_unresolved": [],
    "comment": "через шість місяців з дня скасування чи припинення воєнного стану",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "d81e37738d13e63a1264f22872237713084903ed84430414a4bacab8b2c0a06f",
+   "document_date": "30000101",
+   "text_source": "txt-api"
   },
   {
    "ed": "30000102",
@@ -477,10 +480,13 @@
    "basis_unresolved": [],
    "comment": "через один рік з дня припинення або скасування воєнного стану в Україні",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "4dbf9e09b47f0cc3f73ae2822e12330008e5be70687346703542af202e11e1b3",
+   "document_date": "30000102",
+   "text_source": "txt-api"
   }
  ],
  "podii": [

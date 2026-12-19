@@ -1100,10 +1100,13 @@
    "basis_unresolved": [],
    "comment": "з дня набрання чинності законом України про внесення змін до Податкового кодексу України щодо особливостей оподаткування операцій з віртуальними активами",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "6408fa34566eaddbb78581c9027952dc901e92b5f3033a08cc53e335d91ac73b",
+   "document_date": "30000101",
+   "text_source": "txt-api"
   }
  ],
  "podii": [

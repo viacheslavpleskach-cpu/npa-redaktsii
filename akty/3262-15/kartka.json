@@ -404,10 +404,13 @@
    "basis_unresolved": [],
    "comment": "з дня початку функціонування підсистеми (модуля) Єдиної судової інформаційно-телекомунікаційної системи, що забезпечує функціонування Єдиного державного реєстру судових рішень",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "e2d1c58e0ed5c0ea69437efaa41e34dec88b434ee4b2ff9ae7bb67004572ef10",
+   "document_date": "30000101",
+   "text_source": "txt-api"
   }
  ],
  "podii": [

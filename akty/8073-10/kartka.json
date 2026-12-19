@@ -2895,10 +2895,13 @@
    "basis_unresolved": [],
    "comment": "через 30 днів із дня опублікування ДСА України повідомлення про початок функціонування Єдиного державного реєстру виконавчих документів у газеті \"Голос України\"",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "2ae48ba39147ce993ed3600d23f158d63b8b1a9755ded7c5d4b203a72c1b3abb",
+   "document_date": "30000101",
+   "text_source": "txt-api"
   },
   {
    "ed": "30000102",
@@ -2916,10 +2919,13 @@
    "basis_unresolved": [],
    "comment": "не раніше ніж через шість місяців з дня припинення або скасування воєнного стану в Україні",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "c90a547ca45c9845d2e0285977140cf705e7ef8569371188b69803c334af887e",
+   "document_date": "30000102",
+   "text_source": "txt-api"
   },
   {
    "ed": "30000103",
@@ -2937,10 +2943,13 @@
    "basis_unresolved": [],
    "comment": "через шість місяців з дня припинення чи скасування воєнного стану",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "9ac8306850dc920dba4948036ed6c3d7dba02beb111c4bbe8aa55948b4481317",
+   "document_date": "30000103",
+   "text_source": "txt-api"
   }
  ],
  "podii": [
