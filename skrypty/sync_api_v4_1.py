@@ -26,6 +26,10 @@
 * старі офіційні номери підстав зберігаються; нові номери беруться з картки акта-підстави,
   а не виводяться евристично із суфікса nreg.
 
+v4.5.2 (19.12.2026): тексти редакцій, що ще не набрали чинності (майбутні й умовні), verify --repair --include-legacy
+завантажує повторно, коли акт змінився на порталі (dani/maibutni.json — api.doc_update_modified, за яким їх перевірено):
+пізніший закон змінює таку редакцію під тим самим ідентифікатором (1404-19 ed20290101).
+
 v4.5.1 (19.12.2026): verify --repair --include-legacy (денна порція NAS) один раз перевіряє struktura_loss і вже
 збережені тексти verified (за SHA-256; перевірені без втрат — у dani/struktura.json): текст із втратою відновлюється за
 HTML API, як позначена редакція, — без ручних позначок власника.
@@ -272,7 +276,7 @@ except ImportError as exc:  # pragma: no cover - runtime diagnostic
 
 DATA_HOST = "https://data.rada.gov.ua"
 PUBLIC_HOST = "https://zakon.rada.gov.ua"
-VERSION = "4.5.1"
+VERSION = "4.5.2"
 USER_AGENT = "OpenData"
 DOC_UPDATE_URL = f"{DATA_HOST}/ogd/zak/laws/data/csv/doc-update.txt"
 PODIA_URL = f"{DATA_HOST}/ogd/zak/laws/data/csv/podia.txt"
@@ -769,6 +773,77 @@ def struktura_targets(root: Path, report: list[dict[str, Any]], seen: set[tuple[
     if changed and not dry_run:
         atomic_write(path, (json.dumps(done, ensure_ascii=False, indent=0, sort_keys=True) + "\n").encode("utf-8"))
     return out
+
+
+MAIBUTNI_FILE = "maibutni.json"
+
+
+def _maibutnia(ed: str | None, today: str) -> bool:
+    """Редакція, що ще не набрала чинності: умовна (3000xxxx) або з датою пізніше за сьогодні."""
+    return bool(ed) and (ed.startswith("3000") or (len(ed) == 8 and ed.isdigit() and ed > today))
+
+
+def maibutni_targets(root: Path, report: list[dict[str, Any]], seen: set[tuple[str, str]],
+                     today: str | None = None) -> tuple[list[tuple[str, dict[str, str]]], dict[str, str]]:
+    """v4.5.2: повторне завантаження текстів редакцій, що ще не набрали чинності (майбутні й умовні).
+
+    Пізніший закон може змінити таку редакцію до набрання нею чинності, і сайт перераховує її текст під тим самим
+    ідентифікатором (1404-19 ed20290101: «суб’єкт оціночної діяльності» → «суб’єкт оцінки», звірено 19.12.2026;
+    1618-15 ed20280101, 11.12.2026). Синхронізатор такі тексти не перезавантажував. Тепер: для акта, у якого
+    `api.doc_update_modified` картки відрізняється від записаного в dani/maibutni.json ({"<nreg>": "<modified>"}),
+    перевірені тексти таких редакцій стають цілями verify --repair (TXT API тієї самої редакції, ті самі перевірки
+    DocumentDate, індексів і HTML); після того як усі вони оброблені, modified записується. Перший прохід — усі акти
+    (≈93 тексти, ≈55 МБ, 19.12.2026), далі — лише акти, що змінилися на порталі. Повертає (цілі, {nreg: modified})
+    для запису після циклу."""
+    today = today or dt.date.today().strftime("%Y%m%d")
+    path = root / "dani" / MAIBUTNI_FILE
+    try:
+        done = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+        if not isinstance(done, dict):
+            raise ValueError("не об'єкт")
+    except (ValueError, OSError) as exc:
+        print(f"⚠ dani/{MAIBUTNI_FILE} не прочитано ({exc}); майбутні редакції — перевірка заново")
+        done = {}
+    out: list[tuple[str, dict[str, str]]] = []
+    pending: dict[str, str] = {}
+    for r in report:
+        nreg = r["nreg"]
+        c = _load_old_card(root, nreg) or {}
+        mod = str((c.get("api") or {}).get("doc_update_modified") or "")
+        if not mod or done.get(nreg) == mod:
+            continue
+        items = [it for it in r["items"] if it.get("state") == "verified" and _maibutnia(it.get("ed"), today)
+                 and (nreg, it["ed"]) not in seen]
+        pending[nreg] = mod
+        for it in items:
+            out.append((nreg, dict(it, onovlennia="1")))
+    if out:
+        print(f"Майбутні й умовні редакції: повторна перевірка тексту — {len(out)} у {len({n for n, _ in out})} актах")
+    return out, pending
+
+
+def zapysaty_maibutni(root: Path, pending: dict[str, str], targets: list[tuple[str, dict[str, str]]],
+                      done: set[tuple[str, str]]) -> None:
+    """v4.5.2: записати modified актів, усі майбутні редакції яких у цьому запуску оброблено."""
+    if not pending:
+        return
+    path = root / "dani" / MAIBUTNI_FILE
+    try:
+        data = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+    except (ValueError, OSError):
+        data = {}
+    need: dict[str, set[str]] = {}
+    for n, it in targets:
+        if it.get("onovlennia"):
+            need.setdefault(n, set()).add(it["ed"])
+    changed = False
+    for nreg, mod in pending.items():
+        if all((nreg, ed) in done for ed in need.get(nreg, ())):
+            if data.get(nreg) != mod:
+                data[nreg] = mod
+                changed = True
+    if changed:
+        atomic_write(path, (json.dumps(data, ensure_ascii=False, indent=0, sort_keys=True) + "\n").encode("utf-8"))
 
 
 def text_loss(reference: str, new: str) -> list[str]:
@@ -3464,6 +3539,7 @@ def run_verify(args: argparse.Namespace) -> int:
         prychyny = load_pryiniaty_api(root)
     if accept is None and args.include_legacy:
         targets += [(r["nreg"], it) for r in report for it in r["items"] if it["state"] == "legacy_unverified"]
+    maibutni_pending: dict[str, str] = {}
     if accept is None and (getattr(args, "api_text_issue", False) or args.include_legacy):
         # v4.2.2: і з --include-legacy — щоденна порція сама один раз перевіряє позначки попередніх версій.
         # v4.1.9: повторна перевірка редакцій з позначкою api_text_issue (старий текст залишено або
@@ -3483,6 +3559,9 @@ def run_verify(args: argparse.Namespace) -> int:
         if args.include_legacy:
             # v4.5.1: одноразова структурна перевірка збережених текстів (struktura_targets).
             targets += struktura_targets(root, report, {(n, it["ed"]) for n, it in targets})
+            # v4.5.2: майбутні й умовні редакції — повторно, коли акт змінився на порталі (maibutni_targets).
+            m_targets, maibutni_pending = maibutni_targets(root, report, {(n, it["ed"]) for n, it in targets})
+            targets += m_targets
         recheck = {(n, it["ed"]) for n, it in targets[n_before:]}
         # Ті самі редакції, що вже потрапили до цілей через --include-legacy: перевірити повторно теж.
         for r in report:
@@ -3491,6 +3570,7 @@ def run_verify(args: argparse.Namespace) -> int:
     else:
         recheck = set()
     if not targets:
+        zapysaty_maibutni(root, maibutni_pending, [], set())
         print("Відновлювати нічого.")
         return 1 if missing_cards else 0
     client = make_client(args, root)
@@ -3628,6 +3708,9 @@ def run_verify(args: argparse.Namespace) -> int:
                     kept += 1
                     continue
             elif ed and info is not None:
+                if it.get("onovlennia") and info.get("sha256") and info.get("sha256") != digest:
+                    print(f"{nreg} {it['ed']}: [ЗМІНА] текст редакції, що ще не набрала чинності, на порталі змінився "
+                          "(пізніший закон) — замінено новим")
                 prev_body = previous_text(root, nreg, card.get("redaktsii", []), ed)
                 lost = text_loss(prev_body, body) if prev_body else []
                 lost += [x for x in struktura_loss(body) if x not in lost]   # v4.5.0: і для акта з одним текстом
@@ -3672,6 +3755,7 @@ def run_verify(args: argparse.Namespace) -> int:
     finally:
         if args.request_log:
             client.save_request_log(Path(args.request_log))
+        zapysaty_maibutni(root, maibutni_pending, targets, done)
     remaining = len(targets) - fixed - kept
     print(f"Ціль: {len(targets)}; відновлено: {fixed}; залишено старий текст: {kept}; не вдалося: {failed}; "
           f"пропущено: {skipped}; "

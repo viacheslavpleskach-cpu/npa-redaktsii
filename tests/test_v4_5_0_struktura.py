@@ -117,6 +117,62 @@ class TestStrukturnaPerevirkaZberezhenykh(unittest.TestCase):
         self.assertNotIn("структурна перевірка —", out)
 
 
+def world_maibutnia(stored, api_text, ed="20990101", mod="2026-12-19T10:00:00"):
+    """4.5.2: акт із редакцією, що ще не набрала чинності; у картці — modified з doc-update."""
+    import hashlib
+    root = make_archive([(NREG, "А", "Акт", "povna")])
+    d = root / "akty" / NREG
+    (d / "red").mkdir(parents=True)
+    e = {"ed": ed, "data": f"{ed[6:8]}.{ed[4:6]}.{ed[:4]}", "opys": "Редакція", "pidstava": [], "tekst": True,
+         "text_status": "verified", "text_source": "txt-api"}
+    c = {"nreg": NREG, "nazva": "Тест", "rezhym": "povna", "dzherelo": f"https://zakon.rada.gov.ua/laws/show/{NREG}",
+         "perevireno": "2026-11-24T00:00:00+00:00", "podii": [], "api": {"doc_update_modified": mod}, "redaktsii": [e]}
+    digest = hashlib.sha256(stored.rstrip().encode("utf-8")).hexdigest()
+    S.write_text_file(root, NREG, c, ed, stored, e, ed, digest)
+    e.update({"sha256": digest, "document_date": ed})
+    (d / "kartka.json").write_text(json.dumps(c, ensure_ascii=False), encoding="utf-8")
+    sess = FakeSession()
+    sess.route(txt_url(NREG, ed), body=api_text, headers={"DocumentDate": http_date_for(ed)})
+    return root, sess, make_client(root, sess)
+
+
+class TestMaibutniRedaktsii(unittest.TestCase):
+    """4.5.2: текст редакції, що ще не набрала чинності, змінився на порталі — verify --repair його оновлює."""
+
+    def test_changed_future_text_replaced_once(self):
+        new = GOOD.replace("Стаття 16. Друга\n1. Текст.", "Стаття 16. Друга\n1. Новий текст після зміни закону.")
+        root, sess, client = world_maibutnia(GOOD, new)
+        rc, out = repair(root, client)
+        self.assertIn("[ЗМІНА]", out)
+        self.assertIn("Новий текст після зміни закону", body_of(root, "20990101"))
+        done = json.loads((root / "dani" / S.MAIBUTNI_FILE).read_text(encoding="utf-8"))
+        self.assertEqual(done[NREG], "2026-12-19T10:00:00")
+        n = len(sess.calls)
+        rc, out = repair(root, client)  # modified той самий — повторно не завантажується
+        self.assertEqual(len(sess.calls), n, out)
+
+    def test_same_text_recorded(self):
+        root, sess, client = world_maibutnia(GOOD, GOOD)
+        rc, out = repair(root, client)
+        self.assertNotIn("[ЗМІНА]", out)
+        self.assertEqual(body_of(root, "20990101"), GOOD.rstrip())
+        self.assertIn(NREG, json.loads((root / "dani" / S.MAIBUTNI_FILE).read_text(encoding="utf-8")))
+
+    def test_new_modified_triggers_again(self):
+        root, sess, client = world_maibutnia(GOOD, GOOD)
+        repair(root, client)
+        c = card(root); c["api"]["doc_update_modified"] = "2027-01-05T10:00:00"
+        (root / "akty" / NREG / "kartka.json").write_text(json.dumps(c, ensure_ascii=False), encoding="utf-8")
+        n = len(sess.calls)
+        repair(root, client)
+        self.assertGreater(len(sess.calls), n)
+
+    def test_in_force_edition_not_refetched(self):
+        root, sess, client = world_maibutnia(GOOD, GOOD, ed="20200101")
+        rc, out = repair(root, client)
+        self.assertEqual(sess.calls, [], out)
+
+
 class TestSyncFirstEdition(unittest.TestCase):
     def test_single_edition_restored_on_download(self):
         root = make_archive([(NREG, "А", "Акт", "povna")])
