@@ -146,7 +146,9 @@ class TestMaibutniRedaktsii(unittest.TestCase):
         self.assertIn("[ЗМІНА]", out)
         self.assertIn("Новий текст після зміни закону", body_of(root, "20990101"))
         done = json.loads((root / "dani" / S.MAIBUTNI_FILE).read_text(encoding="utf-8"))
-        self.assertEqual(done[NREG], "2026-12-19T10:00:00")
+        self.assertEqual(done[NREG]["modified"], "2026-12-19T10:00:00")
+        self.assertTrue(done[NREG]["complete"])
+        self.assertEqual(done[NREG]["checked"], ["20990101"])
         n = len(sess.calls)
         rc, out = repair(root, client)  # modified той самий — повторно не завантажується
         self.assertEqual(len(sess.calls), n, out)

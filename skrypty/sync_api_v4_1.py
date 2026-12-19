@@ -26,6 +26,10 @@
 * старі офіційні номери підстав зберігаються; нові номери беруться з картки акта-підстави,
   а не виводяться евристично із суфікса nreg.
 
+v4.5.6 (20.12.2026; після трьох незалежних рецензій): прогрес майбутніх редакцій за ed, окремий облік kept і deferred;
+verify --json — future_targets, future_kept, other_targets; сигнали NPA_STOP. Офлайн-план перенесення стану з 4.5.2–4.5.3
+без --spysok — plan_452.py. Транспорт 4.5.3 (ZIP doc-update не вводиться).
+
 v4.5.3 (19.12.2026): verify --repair --nreg <акт> --spysok <файл> — відновлюються лише редакції з переліку; інші
 відсутні тексти акта цим запуском не чіпаються (пакети додаткових комп'ютерів: кожне місце — свої редакції).
 
@@ -279,7 +283,7 @@ except ImportError as exc:  # pragma: no cover - runtime diagnostic
 
 DATA_HOST = "https://data.rada.gov.ua"
 PUBLIC_HOST = "https://zakon.rada.gov.ua"
-VERSION = "4.5.3"
+VERSION = "4.5.6"
 USER_AGENT = "OpenData"
 DOC_UPDATE_URL = f"{DATA_HOST}/ogd/zak/laws/data/csv/doc-update.txt"
 PODIA_URL = f"{DATA_HOST}/ogd/zak/laws/data/csv/podia.txt"
@@ -752,7 +756,7 @@ def struktura_targets(root: Path, report: list[dict[str, Any]], seen: set[tuple[
                 continue
             e = entries.get(ed) or {}
             sha = e.get("sha256") or ""
-            if not sha or done.get(nreg, {}).get(ed) == sha or "верхні індекси" in (e.get("api_text_issue") or ""):
+            if not sha or (isinstance(done.get(nreg), dict) and done[nreg].get(ed) == sha) or "верхні індекси" in (e.get("api_text_issue") or ""):
                 continue
             try:
                 raw = skh.chytaty(d, ed, perevirka=False)
@@ -769,7 +773,9 @@ def struktura_targets(root: Path, report: list[dict[str, Any]], seen: set[tuple[
                       "відновлення за HTML API")
                 out.append((nreg, it))
             else:
-                done.setdefault(nreg, {})[ed] = sha
+                if not isinstance(done.get(nreg), dict):
+                    done[nreg] = {}
+                done[nreg][ed] = sha
                 changed = True
     if checked:
         print(f"Структурна перевірка збережених текстів: перевірено {checked}, з імовірною втратою індексів {found}")
@@ -787,66 +793,114 @@ def _maibutnia(ed: str | None, today: str) -> bool:
 
 
 def maibutni_targets(root: Path, report: list[dict[str, Any]], seen: set[tuple[str, str]],
-                     today: str | None = None) -> tuple[list[tuple[str, dict[str, str]]], dict[str, str]]:
-    """v4.5.2: повторне завантаження текстів редакцій, що ще не набрали чинності (майбутні й умовні).
+                     today: str | None = None, include_conditional: bool = False
+                     ) -> tuple[list[tuple[str, dict[str, str]]], dict[str, dict[str, Any]]]:
+    """v4.5.5: повертає майбутні/умовні редакції, які ще потребують повторної перевірки.
 
-    Пізніший закон може змінити таку редакцію до набрання нею чинності, і сайт перераховує її текст під тим самим
-    ідентифікатором (1404-19 ed20290101: «суб’єкт оціночної діяльності» → «суб’єкт оцінки», звірено 19.12.2026;
-    1618-15 ed20280101, 11.12.2026). Синхронізатор такі тексти не перезавантажував. Тепер: для акта, у якого
-    `api.doc_update_modified` картки відрізняється від записаного в dani/maibutni.json ({"<nreg>": "<modified>"}),
-    перевірені тексти таких редакцій стають цілями verify --repair (TXT API тієї самої редакції, ті самі перевірки
-    DocumentDate, індексів і HTML); після того як усі вони оброблені, modified записується. Перший прохід — усі акти
-    (≈93 тексти, ≈55 МБ, 19.12.2026), далі — лише акти, що змінилися на порталі. Повертає (цілі, {nreg: modified})
-    для запису після циклу."""
+    Стан зберігається окремо за кожною редакцією, а не одним маркером на весь акт. Це необхідно для
+    `verify --repair --nreg ... --spysok ...`: кілька пакетів можуть обробляти різні редакції одного акта
+    в окремих запусках. Маркер `modified` записується як завершений лише після перевірки кожного ed.
+
+    Новий формат dani/maibutni.json:
+      {"<nreg>": {"modified": "...", "expected": ["YYYYMMDD", ...],
+                  "checked": ["YYYYMMDD", ...], "kept": [], "deferred": [], "complete": true}}
+
+    Старий формат {"<nreg>": "<modified>"} не містить доказу перевірки за кожним ed. Тому під час
+    одноразової міграції його не вважаємо достатнім: усі актуальні майбутні редакції перевіряються ще раз.
+    """
     today = today or dt.date.today().strftime("%Y%m%d")
     path = root / "dani" / MAIBUTNI_FILE
     try:
-        done = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
-        if not isinstance(done, dict):
+        state = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+        if not isinstance(state, dict):
             raise ValueError("не об'єкт")
     except (ValueError, OSError) as exc:
         print(f"⚠ dani/{MAIBUTNI_FILE} не прочитано ({exc}); майбутні редакції — перевірка заново")
-        done = {}
+        state = {}
+
     out: list[tuple[str, dict[str, str]]] = []
-    pending: dict[str, str] = {}
+    pending: dict[str, dict[str, Any]] = {}
     for r in report:
         nreg = r["nreg"]
         c = _load_old_card(root, nreg) or {}
         mod = str((c.get("api") or {}).get("doc_update_modified") or "")
-        if not mod or done.get(nreg) == mod:
+        if not mod:
             continue
-        items = [it for it in r["items"] if it.get("state") == "verified" and _maibutnia(it.get("ed"), today)
-                 and (nreg, it["ed"]) not in seen]
-        pending[nreg] = mod
-        for it in items:
+
+        # Усі майбутні/умовні редакції з картки-звіту входять до контрольного переліку незалежно від
+        # їх поточного стану. Відсутні/пошкоджені/legacy-цілі вже додаються іншими гілками repair;
+        # тут додаємо лише verified, які інакше не потрапили б до targets.
+        candidates = [it for it in r["items"] if _maibutnia(it.get("ed"), today)]
+        if not include_conditional and rezhym_osnova(r.get("mode", ""))[0] == "povna":
+            present = {it["ed"] for it in candidates}
+            candidates.extend({"ed": e["ed"], "state": "missing"} for e in c.get("redaktsii", [])
+                              if (e.get("ed") or "").startswith("3000") and e["ed"] not in present)
+        expected = sorted({str(it["ed"]) for it in candidates})
+        old = state.get(nreg)
+        if not expected and not isinstance(old, dict):
+            continue
+        valid = {it["ed"] for it in candidates if it["state"] == "verified"}
+        checked = set()
+        if isinstance(old, dict) and old.get("modified") == mod:
+            saved = old.get("checked")
+            if isinstance(saved, list) and all(isinstance(x, str) for x in saved):
+                checked = valid.intersection(saved)
+        issues = {e.get("ed") for e in c.get("redaktsii", []) if e.get("api_text_issue")}
+        kept = {it["ed"] for it in candidates
+                if it["state"] == "legacy_unverified" and it["ed"] in issues}
+        deferred = [ed for ed in expected if ed.startswith("3000") and not include_conditional
+                    and ed not in checked and ed not in kept]
+        pending[nreg] = {"modified": mod, "expected": expected, "checked": sorted(checked),
+                         "kept": sorted(kept), "deferred": deferred}
+        for it in candidates:
+            ed = str(it["ed"])
+            # Умовні редакції залишаються в expected/checked, але не стають мережевою ціллю без
+            # явного --include-conditional. Інакше кожен запуск без цього прапорця повторно
+            # знаходив би їх, після чого run_verify пропускав би їх у циклі repair.
+            if ed.startswith("3000") and not include_conditional:
+                continue
+            if ed in checked or it.get("state") != "verified" or (nreg, ed) in seen:
+                continue
             out.append((nreg, dict(it, onovlennia="1")))
+
     if out:
         print(f"Майбутні й умовні редакції: повторна перевірка тексту — {len(out)} у {len({n for n, _ in out})} актах")
     return out, pending
 
 
-def zapysaty_maibutni(root: Path, pending: dict[str, str], targets: list[tuple[str, dict[str, str]]],
-                      done: set[tuple[str, str]]) -> None:
-    """v4.5.2: записати modified актів, усі майбутні редакції яких у цьому запуску оброблено."""
+def zapysaty_maibutni(root: Path, pending: dict[str, dict[str, Any]],
+                      done: set[tuple[str, str]], retained=()) -> None:
+    """Зараховуємо тільки успішно збережені редакції. Розбіжності потребують рішення."""
     if not pending:
         return
     path = root / "dani" / MAIBUTNI_FILE
     try:
         data = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+        if not isinstance(data, dict):
+            data = {}
     except (ValueError, OSError):
         data = {}
-    need: dict[str, set[str]] = {}
-    for n, it in targets:
-        if it.get("onovlennia"):
-            need.setdefault(n, set()).add(it["ed"])
+
     changed = False
-    for nreg, mod in pending.items():
-        if all((nreg, ed) in done for ed in need.get(nreg, ())):
-            if data.get(nreg) != mod:
-                data[nreg] = mod
-                changed = True
-    if changed:
-        atomic_write(path, (json.dumps(data, ensure_ascii=False, indent=0, sort_keys=True) + "\n").encode("utf-8"))
+    for nreg, item in pending.items():
+        mod = str(item.get("modified") or "")
+        expected = sorted({str(x) for x in item.get("expected", [])})
+        checked = {str(x) for x in item.get("checked", [])}
+        checked.update(ed for n, ed in done if n == nreg)
+        checked.intersection_update(expected)
+        kept = set(item["kept"]) | {ed for n, ed in retained if n == nreg}
+        kept = (kept & set(expected)) - checked
+        record = {**item, "checked": sorted(checked), "kept": sorted(kept),
+                  "deferred": sorted(set(item["deferred"]) - checked - kept),
+                  "complete": set(expected).issubset(checked)}
+        if kept and data.get(nreg) != record:
+            print(f"{nreg}: потребують звірки з сайтом — {', '.join(sorted(kept))}")
+        if data.get(nreg) != record:
+            data[nreg] = record
+            changed = True
+    if not changed:
+        return
+    atomic_write(path, (json.dumps(data, ensure_ascii=False, indent=0, sort_keys=True) + "\n").encode("utf-8"))
 
 
 def text_loss(reference: str, new: str) -> list[str]:
@@ -1179,7 +1233,8 @@ def load_pryiniaty_api(root: Path) -> dict[tuple[str, str], str]:
         return {}
     try:
         data = json.loads(path.read_text(encoding="utf-8"))
-        out = {(str(n), str(ed)): str(why).strip() for n, eds in data.items() for ed, why in eds.items()}
+        out = {(str(n), str(ed)): str(why).strip() for n, eds in data.items() for ed, why in eds.items()
+               if isinstance(why, str) and why.strip()}
     except (ValueError, AttributeError, OSError) as exc:
         print(f"⚠ dani/pryiniaty_api.json не прочитано ({exc}); рішення власника не застосовано")
         return {}
@@ -3311,7 +3366,12 @@ def run_sync(args: argparse.Namespace) -> int:
     client = make_client(args, root)
     try:
         return _run_sync(args, root, rows, client)
+    except BudgetExceeded:
+        print("NPA_STOP=budget", file=sys.stderr)
+        raise
     finally:
+        if client.blocked:
+            print("NPA_STOP=blocked", file=sys.stderr)
         if getattr(args, "request_log", None):
             client.save_request_log(Path(args.request_log))
 
@@ -3503,6 +3563,38 @@ def load_spysok(path: str, nreg: str | None) -> set[str]:
     return eds
 
 
+def other_targets(root, report, include_conditional):
+    """Черга для NAS без запису стану. Структуру перевіряє repair і за відсутності втрат."""
+    decisions = load_pryiniaty_api(root)
+    try:
+        cache = json.loads((root / "dani" / STRUKTURA_FILE).read_text(encoding="utf-8"))
+        if not isinstance(cache, dict):
+            cache = {}
+    except (OSError, ValueError):
+        cache = {}
+    out = set()
+    for row in report:
+        n = row["nreg"]
+        card = _load_old_card(root, n) or {}
+        entries = {x.get("ed"): x for x in card.get("redaktsii", [])}
+        saved = cache.get(n)
+        if not isinstance(saved, dict):
+            saved = {}
+        for it in row["items"]:
+            ed, state = it["ed"], it["state"]
+            if ed.startswith("3000") and not include_conditional:
+                continue
+            entry = entries.get(ed, {})
+            sha = entry.get("sha256")
+            if (state in ("corrupt", "date_mismatch")
+                    or (state == "legacy_unverified" and (n, ed) in decisions)
+                    or (state in ("legacy_unverified", "verified") and needs_issue_recheck(entry))
+                    or (state == "verified" and ed != "bez_redaktsii" and sha
+                        and saved.get(ed) != sha and "верхні індекси" not in (entry.get("api_text_issue") or ""))):
+                out.add((n, ed))
+    return sorted(out)
+
+
 def run_verify(args: argparse.Namespace) -> int:
     """Аудит цілісності текстів. Без --repair нічого не змінює й мережі не використовує."""
     root = args.root.resolve()
@@ -3541,8 +3633,12 @@ def run_verify(args: argparse.Namespace) -> int:
     print("legacy_unverified — старі файли браузерного імпорту без SHA-256/DocumentDate: їх не видалено й не "
           "перезаписано; для цитування звіряти з офіційним джерелом за посиланням у шапці файла.")
     if args.json:
+        future, progress = maibutni_targets(root, report, set(), include_conditional=args.include_conditional)
         Path(args.json).parent.mkdir(parents=True, exist_ok=True)
-        Path(args.json).write_text(json.dumps({"version": VERSION, "total": total, "missing_card": missing_cards,
+        Path(args.json).write_text(json.dumps({"other_targets": other_targets(root, report, args.include_conditional),
+                                               "future_targets": [[n, it["ed"]] for n, it in future],
+                                               "future_kept": [[n, ed] for n, st in progress.items() for ed in st["kept"]],
+                                               "version": VERSION, "total": total, "missing_card": missing_cards,
                                                "akty": report},
                                               ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
         print(f"Звіт: {args.json}")
@@ -3580,7 +3676,7 @@ def run_verify(args: argparse.Namespace) -> int:
         prychyny = load_pryiniaty_api(root)
     if accept is None and args.include_legacy:
         targets += [(r["nreg"], it) for r in report for it in r["items"] if it["state"] == "legacy_unverified"]
-    maibutni_pending: dict[str, str] = {}
+    maibutni_pending: dict[str, dict[str, Any]] = {}
     if accept is None and (getattr(args, "api_text_issue", False) or args.include_legacy):
         # v4.2.2: і з --include-legacy — щоденна порція сама один раз перевіряє позначки попередніх версій.
         # v4.1.9: повторна перевірка редакцій з позначкою api_text_issue (старий текст залишено або
@@ -3601,7 +3697,9 @@ def run_verify(args: argparse.Namespace) -> int:
             # v4.5.1: одноразова структурна перевірка збережених текстів (struktura_targets).
             targets += struktura_targets(root, report, {(n, it["ed"]) for n, it in targets})
             # v4.5.2: майбутні й умовні редакції — повторно, коли акт змінився на порталі (maibutni_targets).
-            m_targets, maibutni_pending = maibutni_targets(root, report, {(n, it["ed"]) for n, it in targets})
+            m_targets, maibutni_pending = maibutni_targets(
+                root, report, {(n, it["ed"]) for n, it in targets},
+                include_conditional=bool(args.include_conditional))
             targets += m_targets
         recheck = {(n, it["ed"]) for n, it in targets[n_before:]}
         # Ті самі редакції, що вже потрапили до цілей через --include-legacy: перевірити повторно теж.
@@ -3612,8 +3710,11 @@ def run_verify(args: argparse.Namespace) -> int:
         recheck = set()
     if spysok is not None:
         targets = [(n, it) for n, it in targets if it["ed"] in spysok]
+    if accept is not None:
+        _, maibutni_pending = maibutni_targets(root, report, set(), include_conditional=args.include_conditional)
+    retained: set[tuple[str, str]] = set()
     if not targets:
-        zapysaty_maibutni(root, maibutni_pending, [], set())
+        zapysaty_maibutni(root, maibutni_pending, set())
         print("Відновлювати нічого.")
         return 1 if missing_cards else 0
     client = make_client(args, root)
@@ -3749,6 +3850,7 @@ def run_verify(args: argparse.Namespace) -> int:
                         atomic_write(root / "akty" / slug(nreg) / "kartka.json",
                                      (json.dumps(card, ensure_ascii=False, indent=1) + "\n").encode("utf-8"))
                     kept += 1
+                    retained.add((nreg, it["ed"]))
                     continue
             elif ed and info is not None:
                 if it.get("onovlennia") and info.get("sha256") and info.get("sha256") != digest:
@@ -3798,7 +3900,9 @@ def run_verify(args: argparse.Namespace) -> int:
     finally:
         if args.request_log:
             client.save_request_log(Path(args.request_log))
-        zapysaty_maibutni(root, maibutni_pending, targets, done)
+        if stopped or client.blocked:
+            print("NPA_STOP=budget" if stopped == "бюджет трафіку" else "NPA_STOP=blocked", file=sys.stderr)
+        zapysaty_maibutni(root, maibutni_pending, done, retained)
     remaining = len(targets) - fixed - kept
     print(f"Ціль: {len(targets)}; відновлено: {fixed}; залишено старий текст: {kept}; не вдалося: {failed}; "
           f"пропущено: {skipped}; "
