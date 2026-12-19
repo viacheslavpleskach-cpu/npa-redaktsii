@@ -9,7 +9,8 @@
   npa.py akty                                   перелік актів в архіві
   npa.py redaktsii КК                           усі редакції з датами й підставами
   npa.py stattia КК 375 --na 15.06.2020         текст статті в редакції, чинній на дату
-  npa.py zminy ЦПК 189                          у яких редакціях змінювалася стаття
+  npa.py zminy ЦПК 189 [--z 01.01.2018]         у яких редакціях змінювалася стаття (з дати)
+  npa.py chastota КАС --z 01.01.2018 --po 31.12.2026          які статті змінювалися найчастіше
   npa.py porivniaty КАС 193 --z 01.01.2019 --po 01.01.2024   різниця між редакціями статті
   npa.py poshuk КПК "розумні строки" --na 01.03.2023          пошук у тексті редакції
   npa.py tekst "Закон про ВРП" --na 01.01.2020  шлях до файлу повного тексту редакції
@@ -179,7 +180,7 @@ def rezhym_z_daty(k):
 
 def redaktsiia_na(k, na):
     """(редакція, попередження) — редакція, чинна на дату na."""
-    pop = []
+    pop = list(k.get('_pop', []))
     realni = [r for r in k['redaktsii'] if ed2d(r['ed'])]
     pered = [r for r in realni if ed2d(r['ed']) <= na]
     if not k['redaktsii'] and k.get('bez_redaktsii'):
@@ -214,7 +215,14 @@ def redaktsiia_na(k, na):
     if vtr and na >= vtr:
         pop.append(f'акт втратив чинність {ukr(vtr)}')
     elif 'Втратив' in (k.get('stan') or ''):
-        pop.append(f'стан акта: {k["stan"]}')
+        pop.append(f'стан акта на {ukr(data_perevirky(k))}: {k["stan"]} (дату втрати чинності в картці не зазначено — '
+                   f'перевірити, чи діяв акт на {ukr(na)})')
+    nova = [x for x in realni if 'Нова редакція' in (x.get('opys') or '') and ed2d(x['ed']) <= na and x is not realni[0]]
+    if nova:                                 # 4.5.0: ГПК, ЦПК, КАС з 15.12.2017 — та сама стаття може бути іншою нормою
+        nv = nova[-1]
+        pop.append(f'акт викладено в новій редакції з {ukr(ed2d(nv["ed"]))} ({", ".join(nv["pidstava"]) or "—"}): нумерація '
+                   f'статей до і після неї інша — норму в редакції до цієї дати шукати на дату, ранішу за '
+                   f'{ukr(ed2d(nv["ed"]))}')
     umovni = [x for x in k['redaktsii'] if x['ed'].startswith('3000')]
     if umovni:
         pop.append('є редакції з умовною датою набрання чинності: '
@@ -272,21 +280,203 @@ def fail_tekstu(nreg, ed):
     return str(out)
 
 
-MEZHA = re.compile(r'^(Стаття\s+\d|Розділ\s|РОЗДІЛ\s|Глава\s|ГЛАВА\s|Параграф\s|§\s*\d|Книга\s|КНИГА\s)')
+MEZHA = re.compile(r'^(Розділ\s|РОЗДІЛ\s|Глава\s|ГЛАВА\s|Параграф\s|§\s*\d|Книга\s|КНИГА\s|ПРОТОКОЛ\b|Протокол\s+№|Додатковий протокол)')
+# 4.5.0: заголовок статті — «Стаття 5.», «Стаття 5» цілим рядком (Кодекс суддівської етики) або «СТАТТЯ 1» (ЄКПЛ з 2021 р.);
+# не заголовок — речення «Стаття 24 цього Закону набирає чинності …» у прикінцевих положеннях
+ZAHOLOVOK = re.compile(r'^(?:Стаття|СТАТТЯ)\s+(\d+(?:-\d+)*)(?:\.(?:\s|$)|\s*$|\s+(?=[А-ЯІЇЄҐ«"\'({]))')
+# (без крапки, але з назвою з великої літери — «Стаття 51-2 Порушення …» у старих текстах КУпАП)
+KINTSEVI = re.compile(r'^(?:(?:Розділ|РОЗДІЛ)\s+[IVXLC\d]+\.?\s*)?(?:ПРИКІНЦЕВІ|ПЕРЕХІДНІ|Прикінцеві\s+(?:і|та)\s+перехідні|'
+                      r'Прикінцеві\s+положення|Перехідні\s+положення)', re.I)
+KONTEKST = re.compile(r'^(Розділ\s|РОЗДІЛ\s|Глава\s|ГЛАВА\s|§\s*\d|Параграф\s|Книга\s|КНИГА\s|ПРОТОКОЛ\b|Протокол\s+№|'
+                      r'Додатковий протокол|ПРИКІНЦЕВІ|ПЕРЕХІДНІ|Прикінцеві|Перехідні)')
+NADRYAD = str.maketrans({'⁰': '0', '¹': '1', '²': '2', '³': '3', '⁴': '4', '⁵': '5', '⁶': '6', '⁷': '7', '⁸': '8', '⁹': '9'})
 
 
-def stattia_z(radky, n):
-    # «Стаття 5.» у законах і кодексах; «Стаття 5» без крапки — у Кодексі суддівської етики та інших актах
-    rx = re.compile(r'^Стаття\s+' + re.escape(n) + r'\.?(\s|$)')
-    idx = [i for i, l in enumerate(radky) if rx.match(l)]
-    idx = [i for i in idx if not radky[i].rstrip().endswith('…')] or idx  # пропускаємо зміст
-    if not idx:
+def norm_nomer(n):
+    """4.5.0: «289–3», «289³», «ст. 289-3», «289-3.» → «289-3»."""
+    n = str(n).strip()
+    n = re.sub(r'^(?:ст(?:атт[яіюи])?\.?)\s*', '', n, flags=re.I).rstrip('. ')
+    n = n.replace('–', '-').replace('—', '-').replace('‑', '-')
+    m = re.fullmatch(r'(\d+)([⁰¹²³⁴⁵⁶⁷⁸⁹]+)', n)
+    if m:
+        n = f'{m.group(1)}-{m.group(2).translate(NADRYAD)}'
+    return n
+
+
+def je_mezha(l):
+    return bool(ZAHOLOVOK.match(l) or MEZHA.match(l))
+
+
+def zaholovky(radky):
+    """4.5.0: заголовки статей редакції — [[рядок, номер у тексті, номер з індексом, підозра на втрачений індекс]].
+    Рядки змісту пропускаються лише для номерів, що трапляються в тексті більше одного разу (Конституція, бюджетні
+    закони — однорядкові статті поспіль): «…» в кінці, наступний рядок — заголовок або закінчується «…».
+    Втрачений дефіс верхнього індексу («Стаття 211» між 21 і 22, TXT API): є попередній заголовок a — початок номера,
+    між ними лише номери, що починаються з a (191, 192 …), а наступний заголовок з іншим початком c: a < c < номер;
+    береться найдовше таке a; номер з індексом — «21-1»."""
+    vsi = []
+    for i, l in enumerate(radky):
+        m = ZAHOLOVOK.match(l)
+        if m:
+            vsi.append((i, m.group(1)))
+    skilky = {}
+    for _, n in vsi:
+        skilky[n] = skilky.get(n, 0) + 1
+    res = []
+    for i, n in vsi:
+        l = radky[i]
+        if skilky[n] > 1:
+            nxt = next((x for x in radky[i + 1:i + 3] if x.strip()), '')
+            zmist = l.rstrip().endswith('…') or (
+                (ZAHOLOVOK.match(nxt) or re.match(r'^(Розділ|РОЗДІЛ|Глава|ГЛАВА|Параграф|§|Книга|КНИГА)', nxt) or nxt.rstrip().endswith('…'))
+                and not re.search(r'[{(]|виключ', l, re.I) and len(l) < 200)
+            if zmist:
+                continue
+        res.append([i, n, n, False])
+    for j, z in enumerate(res):
+        b = z[1]
+        if '-' in b or len(b) < 2:
+            continue
+        for L in range(len(b) - 1, 0, -1):
+            a = b[:L]
+            k = j - 1
+            while k >= 0 and res[k][1] != a and res[k][1].startswith(a) and len(res[k][1]) > len(a):
+                k -= 1
+            if k < 0 or res[k][1] != a:
+                continue
+            c = next((x[1] for x in res[j + 1:] if not x[1].startswith(a) or x[1] == a), None)
+            if c and '-' not in c and c != a and int(a) < int(c) < int(b):
+                z[2], z[3] = f'{a}-{b[L:]}', True
+                break
+    return res
+
+
+def _kintsevi(radky):
+    """Початок прикінцевих / перехідних положень (останній такий заголовок) або None."""
+    idx = [i for i, l in enumerate(radky) if KINTSEVI.match(l.strip()) and len(l) < 200]
+    return idx[-1] if idx else None
+
+
+def _kontekst(radky, i, pershyi=0):
+    """Найближчий заголовок розділу (глави, протоколу) над рядком i; назви протоколів у змісті до першої статті
+    (ЄКПЛ: «Протокол № 16» у змісті) — не розділ."""
+    for j in range(i, -1, -1):
+        if KONTEKST.match(radky[j]) and not (j < pershyi and re.match(r'^(ПРОТОКОЛ|Протокол|Додатковий)', radky[j])):
+            return radky[j].strip()[:80]
+    return ''
+
+
+def kandydaty_statti(radky, n, z=None):
+    """4.5.0: усі місця статті n — [{'pochatok', 'kinets', 'kontekst', 'kintsevi', 'indeks'}]: спершу ті, що в основному
+    тексті (не в прикінцевих положеннях, де бувають зміни до інших актів), у порядку тексту."""
+    n = norm_nomer(n)
+    z = z if z is not None else zaholovky(radky)
+    kin = _kintsevi(radky)
+    out = []
+    for i, tekst_n, nomer, pidozra in z:
+        if nomer != n:
+            continue
+        j = i + 1
+        while j < len(radky) and not je_mezha(radky[j]):
+            j += 1
+        out.append({'pochatok': i, 'kinets': j, 'kontekst': _kontekst(radky, i - 1, z[0][0] if z else 0) if i else '',
+                    'kintsevi': kin is not None and i > kin, 'indeks': pidozra, 'u_teksti': tekst_n})
+    osn = [c for c in out if not c['kintsevi']]
+    return osn + [c for c in out if c['kintsevi']] if osn else out
+
+
+def stattia_z(radky, n, z=None):
+    """Рядки статті n: місце в основному тексті (4.5.0; до того — остання поява заголовка, що повертало статтю з
+    прикінцевих положень — зміни до іншого акта — замість статті самого акта). Кілька місць в одному розділі (колізія
+    нумерації, «виключено» + нова стаття) — разом, щоб порівняння редакцій бачило зміни в кожному."""
+    k = kandydaty_statti(radky, n, z)
+    if not k:
         return None
-    i = idx[-1]
-    j = i + 1
-    while j < len(radky) and not MEZHA.match(radky[j]):
-        j += 1
-    return radky[i:j]
+    odn = [c for c in k if not c['kintsevi'] and c['kontekst'] == k[0]['kontekst']] or k[:1]
+    return [l for c in odn for l in radky[c['pochatok']:c['kinets']]]
+
+
+PRYMITKA = re.compile(r'^\{.*\}\s*$')          # примітка редакції сайту: «{Частину … доповнено … згідно із Законом № …}»
+ZAKON_U_PRYMITTSI = re.compile(r'(?:№|\bN)\s*(\d+(?:[-–]\d+)?[-–][IVX]+)\b')
+_PRYM_U_RYADKU = re.compile(r'\{[^{}]*\}')
+_POSYLANNIA_STARE = re.compile(r'\(\s+(?=[^)]*\d)(?=[^)]*[-_/])[0-9A-Za-zА-Яа-яІіЇїЄєҐґ_/\-]+\s+\)')  # «( 3206-17 )» — гіперпосилання старих текстів
+# найстаріший запис приміток — у круглих дужках: «( Стаття 153 із змінами, внесеними згідно із Законом N 2276-IV ( 2276-15 ) … )»
+_PRYM_STARA = re.compile(r'\(\s[^()]*?(?:згідно з|виключен|в редакції|доповнен|із змінами|втратил|визнано неконституц)[^()]*\)', re.I)
+
+
+def _prymitky(l):
+    """4.5.0: примітки сайту в рядку — {…} і старий запис у круглих дужках (без гіперпосилань «( 2276-15 )»)."""
+    b = _POSYLANNIA_STARE.sub(' ', l)
+    return _PRYM_U_RYADKU.findall(b) + _PRYM_STARA.findall(b)
+
+
+def _bez_prymitok(rr):
+    """4.5.0: зміст без приміток сайту — і окремими рядками, і в кінці рядка старого формату («… { Пункт … N 2453-VI
+    ( 2453-17 ) … }») і гіперпосилань старих текстів «( 3206-17 )»; пробіли нормалізуються. Так перехід сайту на новий запис приміток (≈2013) не є зміною норми."""
+    out = []
+    for l in rr or []:
+        t = re.sub(r'\s+', ' ', _PRYM_STARA.sub(' ', _POSYLANNIA_STARE.sub(' ', _PRYM_U_RYADKU.sub(' ', l)))).strip()
+        t = re.sub(r'\s+([,.;:])', r'\1', t)
+        if t:
+            out.append(t)
+    return out
+
+
+def _zakony(rr):
+    zz = set()
+    for l in rr or []:
+        for p in _prymitky(l):
+            zz |= {x.replace('–', '-') for x in ZAKON_U_PRYMITTSI.findall(p)}
+    return zz
+
+
+def statti_z(radky):
+    """4.5.0: усі статті редакції — {номер (з індексом): рядки}; місце — як у stattia_z (основний текст; кілька місць
+    в одному розділі — разом). Один прохід (для chastota: сотні редакцій)."""
+    import bisect
+    z = zaholovky(radky)
+    if not z:
+        return {}
+    kin = _kintsevi(radky)
+    mezhi = [i for i, l in enumerate(radky) if je_mezha(l)]
+    pershyi = z[0][0]
+    kont, ostannii = {}, ''
+    poz = {x[0] for x in z}
+    for i, l in enumerate(radky):
+        if i in poz:
+            kont[i] = ostannii
+        if KONTEKST.match(l) and not (i < pershyi and re.match(r'^(ПРОТОКОЛ|Протокол|Додатковий)', l)):
+            ostannii = l.strip()[:80]
+    grupy = {}
+    for i, _, n, _ in z:
+        j = bisect.bisect_right(mezhi, i)
+        kinets = mezhi[j] if j < len(mezhi) else len(radky)
+        grupy.setdefault(n, []).append((i, kinets, kont.get(i, ''), kin is not None and i > kin))
+    out = {}
+    for n, kk in grupy.items():
+        osn = [c for c in kk if not c[3]]
+        if osn:
+            odn = [c for c in osn if c[2] == osn[0][2]]
+        else:
+            odn = kk[:1]
+        out[n] = [l for c in odn for l in radky[c[0]:c[1]]]
+    return out
+
+
+def vyd_zminy(do, pislia, pidstava):
+    """4.5.0: (лише примітки?, закони зміни) для двох текстів статті (рядки з нормалізованими апострофами).
+    Закони — номери, що з'явилися в примітках статті «{… згідно із Законом № …}»; якщо редакція має кілька підстав,
+    вони показують, яка саме змінила статтю. Без нових номерів у примітках — підстава редакції."""
+    lyshe_prym = do is not None and pislia is not None and _bez_prymitok(do) == _bez_prymitok(pislia)
+    novi = _zakony(pislia) - _zakony(do)
+    spilni = [z for z in pidstava if z in novi]
+    zakony = spilni or sorted(novi) or list(pidstava)
+    return lyshe_prym, zakony
+
+
+def pidozra_indeksiv(radky):
+    """4.5.0: заголовки з імовірно втраченим дефісом верхнього індексу — [(у тексті, номер з індексом)]."""
+    return [(x[1], x[2]) for x in zaholovky(radky) if x[3]]
 
 
 def shapka(k, r, na, pop):
@@ -306,11 +496,36 @@ def shapka(k, r, na, pop):
     return '\n'.join(s)
 
 
+def poperednyk(nreg, na):
+    """4.5.0: акт-попередник з тим самим скороченням і роком у дужках («Закон про судоустрій (2010)» для 1402-19),
+    якщо на дату na першого ще не було, а попередник тоді діяв. (nreg, скорочення) або None."""
+    rows = perelik()
+    r = next((x for x in rows if x['nreg'] == nreg), None)
+    if not r or not r['skorocheno']:
+        return None
+    for x in rows:
+        if x['nreg'] and x['nreg'] != nreg and re.fullmatch(re.escape(r['skorocheno']) + r'\s*\(\d{4}\)', x['skorocheno']):
+            k = kartka(x['nreg'])
+            if k and any(ed2d(e['ed']) and ed2d(e['ed']) <= na for e in k['redaktsii']):
+                return x['nreg'], x['skorocheno']
+    return None
+
+
 def potribna_kartka(akt, na=None, stattia=None):
+    if not str(akt).strip():
+        sys.exit('Не вказано акт (номер на сайті, скорочення або слово з назви). Перелік: npa.py akty.')
     nreg = znaity(akt, na, stattia)
     k = kartka(nreg)
     if not k:
         sys.exit(f'{nreg}: акт є в переліку, але ще не завантажений в архів.')
+    pershi = [ed2d(e['ed']) for e in k['redaktsii'] if ed2d(e['ed'])]
+    if na and pershi and na < min(pershi) and str(akt).strip() != nreg:
+        p = poperednyk(nreg, na)
+        if p:
+            k2 = kartka(p[0])
+            k2['_pop'] = [f'на {ukr(na)} «{akt}» ({nreg}) ще не діяв: показано акт, що діяв тоді, — {p[0]} «{p[1]}»; '
+                          'нумерація статей у ньому інша']
+            return k2
     return k
 
 
@@ -358,10 +573,54 @@ def cmd_stattia(a):
     if radky is None:
         sys.exit(shapka(k, r, na, pop) + f'\nТексту цієї редакції в архіві немає (режим «{k["rezhym"]}»). '
                  f'Отримати з сайту: {k["dzherelo"] + ("/ed" + r["ed"] if "zakon.rada.gov.ua" in k["dzherelo"] else "")}')
-    st = stattia_z(radky, a.stattia)
+    n = norm_nomer(a.stattia)
+    z = zaholovky(radky)
+    pidoz = [x for x in z if x[3]]
+    if pidoz:                                   # 4.5.0: втрачені дефіси верхніх індексів (TXT API), навіть без позначки
+        pop.append(f'текст редакції: імовірно втрачено дефіси верхніх індексів у {len(pidoz)} заголовках статей '
+                   f'(напр. «Стаття {pidoz[0][1]}» — це стаття {pidoz[0][2]}); номери з індексами в тексті '
+                   f'(посилання, пункти) можуть бути спотворені — звірити із сайтом')
+    kand = kandydaty_statti(radky, n, z)
+    if re.search(r'протокол', k.get('nazva', ''), re.I) and not any(re.match(r'^(ПРОТОКОЛ|Протокол\s+№|Додатковий протокол)\s*$', l.strip())
+                                                                 and i > 40 for i, l in enumerate(radky)):
+        pop.append('протоколів у тексті немає (на сайті це окремі документи): стаття тут — стаття самого договору; '
+                   'для статті протоколу потрібен окремий акт (напр. Перший протокол до ЄКПЛ — 994_535), в архіві його немає')
     print(shapka(k, r, na, pop))
     print('—' * 40)
-    print('\n'.join(st) if st else f'Статтю {a.stattia} в тексті цієї редакції не знайдено (можливо, її тоді ще не було).')
+    if not kand:
+        print(f'Статтю {n} в тексті цієї редакції не знайдено (можливо, її тоді ще не було).')
+        return
+    rozd = getattr(a, 'rozdil', None)
+    if rozd:
+        vybr = [c for c in kand if rozd.lower() in c['kontekst'].lower()]
+        if not vybr:
+            sys.exit(f'Статтю {n} під «{rozd}» не знайдено; місця: ' + '; '.join(c['kontekst'] or '—' for c in kand))
+        kand = vybr
+    osn = [c for c in kand if not c['kintsevi']] or kand
+    # кілька місць в одному розділі — колізія номерів (КК, ст. 286-1 у 2021 р.) або «виключено» + нова стаття: усі;
+    # у різних розділах (ЄКПЛ і протоколи до неї) — перше, решта переліком
+    pershyi = osn[0]
+    odnakovi = [c for c in osn if c['kontekst'] == pershyi['kontekst']]
+    pokaz = odnakovi if len(odnakovi) > 1 else [pershyi]
+    if len(pokaz) > 1:
+        print(f'⚠ у тексті {len(pokaz)} статті з номером {n} в одному розділі ({pershyi["kontekst"] or "—"}): '
+              'показано всі — перевірити, яка застосовна (колізія нумерації або виключена й нова стаття)')
+    lat = [m.group() for c in pokaz for l in radky[c['pochatok']:c['kinets']] for m in _LAT_U_KYR.finditer(l)]
+    if lat:
+        print(f'⚠ у тексті статті {len(lat)} латинських літер усередині кириличних слів (так у TXT API; на сайті — '
+              'кирилиця): для дослівного цитування замінити або звірити із сайтом')
+    for c in pokaz:
+        if len(pokaz) > 1:
+            print(f'— місце {pokaz.index(c) + 1}, рядок {c["pochatok"] + 1}:')
+        if c['indeks']:
+            print(f'⚠ у тексті цієї редакції заголовок — «Стаття {c["u_teksti"]}» (втрачено дефіс індексу); показано як статтю {n}')
+        print('\n'.join(radky[c['pochatok']:c['kinets']]))
+    inshi = [c for c in kand if c not in pokaz]
+    if inshi:
+        print('—' * 40)
+        print(f'Стаття {n} є також: ' + '; '.join(
+            (c['kontekst'] or '—') + (' (прикінцеві положення — імовірно зміни до іншого акта)' if c['kintsevi'] else '')
+            for c in inshi) + f' — показати: npa.py stattia {a.akt} {n} --rozdil "<частина назви розділу>"')
 
 
 def cmd_tekst(a):
@@ -387,26 +646,61 @@ def cmd_tekst(a):
 
 def cmd_zminy(a):
     k = potribna_kartka(a.akt, None, a.stattia)
-    prev, bulo, bez = None, False, []
+    z = dataz(a.z) if getattr(a, 'z', None) else None      # 4.5.0: --z / --po — лише події періоду
+    po = dataz(a.po) if getattr(a, 'po', None) else None
+    prev, bulo, bez, buv_tekst, prev_r = None, False, [], False, None
+    podii, stan_na_z = [], None                              # (дата або None для умовної, рядок)
     for r in k['redaktsii']:
-        d = ukr(ed2d(r['ed'])) or r['data_na_saiti']
+        dd = ed2d(r['ed'])
+        d = ukr(dd) or r['data_na_saiti']
+        if not dd and r['ed'] != 'bez_redaktsii':
+            d = f'{d} (умовна)'
         radky = tekst(k['nreg'], r['ed'])[0] if r['tekst'] else None
         if radky is None:                       # тексту редакції немає: зміну в ній не видно
             bez.append(d)
             continue
         st = stattia_z(radky, a.stattia)
-        cur = '\n'.join(norm_apos(st)) if st else None
+        cur_r = norm_apos(st) if st else None
+        cur = '\n'.join(cur_r) if st else None
+        if z and dd and dd < z:
+            stan_na_z = (d, cur is not None)
+        if 'Нова редакція' in (r.get('opys') or '') and buv_tekst:
+            podii.append((dd, f'{d:12} ⚠ нова редакція акта ({", ".join(r["pidstava"]) or "—"}): нумерація статей до і після '
+                              f'неї може не збігатися — стаття {a.stattia} до цієї дати може бути іншою нормою; '
+                              f'історія лише після неї — --z {d}'))
         if cur != prev:
             prym = (f' (перед нею {len(bez)} ред. без тексту: {bez[0]}–{bez[-1]} — зміну могла внести будь-яка з них)'
                     if bez and prev is not None else '')
             if cur is None:
-                print(f'{d:12} статті немає в тексті{prym}')
+                ryadok = f'{d:12} статті немає в тексті{prym}'
             elif prev is None:
-                print(f'{d:12} стаття є в тексті ({"перша поява" if bulo else "перша редакція в архіві"}), підстава {", ".join(r["pidstava"]) or "—"}')
+                # 4.5.0: «перша редакція в архіві» — лише якщо раніших текстів немає; інакше статтю додано (знову з'явилася)
+                yak = ('знову є в тексті' if bulo else 'додано') if buv_tekst else 'стаття є в тексті (перша редакція в архіві)'
+                ryadok = f'{d:12} {yak}, підстава {", ".join(r["pidstava"]) or "—"}{prym}'
             else:
-                print(f'{d:12} змінено, підстава {", ".join(r["pidstava"]) or "—"}{prym}')
+                lp, zak = vyd_zminy(prev_r, cur_r, r['pidstava'])
+                pid = ', '.join(zak) or '—'
+                if len(r['pidstava']) > 1 and zak != r['pidstava']:
+                    pid += f' (підстави редакції: {", ".join(r["pidstava"])})'
+                ryadok = f'{d:12} змінено{" лише примітки чи оформлення (норма та сама)" if lp else ""}, підстава {pid}{prym}'
+            podii.append((dd, ryadok))
             bulo = bulo or cur is not None
-        prev, bez = cur, []
+        prev, prev_r, bez, buv_tekst = cur, cur_r, [], True
+    if z or po:
+        print(f'Період: {ukr(z) if z else "з першої редакції"} – {ukr(po) if po else "останньої редакції"}'
+              + ('; умовні редакції не показано' if po else ''))
+        if z and stan_na_z:
+            print(f'{stan_na_z[0]:12} чинна на {ukr(z)}: стаття ' + ('є в тексті' if stan_na_z[1] else 'відсутня'))
+    pokazano = 0
+    for dd, ryadok in podii:
+        if dd is None and po:
+            continue
+        if dd and ((z and dd < z) or (po and dd > po)):
+            continue
+        print(ryadok)
+        pokazano += 1
+    if (z or po) and not pokazano:
+        print('У періоді стаття не змінювалася.')
     if rezhym_z_daty(k):
         print(f'⚠ історія змін — з {ukr(rezhym_z_daty(k))} (режим «{k["rezhym"]}»): раніші зміни статті не показано')
     elif k['rezhym'] != 'povna':
@@ -427,7 +721,131 @@ def cmd_zminy(a):
               + '; '.join(f"npa.py zminy {r['nreg']} {a.stattia}  ({r['skorocheno']})" for r in inshi))
 
 
+def cmd_chastota(a):
+    """4.5.0: рейтинг статей акта за кількістю змін у редакціях, що набрали чинності з --z по --po."""
+    k = potribna_kartka(a.akt)
+    sohodni = dt.date.today()
+    z = dataz(a.z) if a.z else None
+    po = dataz(a.po) if a.po else sohodni
+    realni = [r for r in k['redaktsii'] if ed2d(r['ed'])]
+    if not realni:
+        sys.exit('В акта немає переліку редакцій: історії змін в архіві немає.')
+    baza = [r for r in realni if z and ed2d(r['ed']) < z]
+    v_period = [r for r in realni if (not z or ed2d(r['ed']) >= z) and ed2d(r['ed']) <= po]
+    if not baza:                         # редакції до --z немає: перша редакція періоду — вихідний текст
+        baza, v_period = v_period[:1], v_period[1:]
+    pop = []
+    if rezhym_z_daty(k) and (not z or z < rezhym_z_daty(k)):
+        pop.append(f'тексти редакцій в архіві — з {ukr(rezhym_z_daty(k))}: раніші зміни не враховано')
+    elif k.get('rezhym') != 'povna':
+        pop.append(f'режим «{k.get("rezhym")}»: в архіві не вся історія редакцій — рейтинг неповний')
+    api = k.get('api') or {}
+    if api.get('history_complete') is False and k.get('rezhym') == 'povna':
+        pop.append('повноту історії редакцій не підтверджено: ' + str(api.get('history_reason') or ''))
+    nova = [r for r in v_period if 'Нова редакція' in (r.get('opys') or '')]
+    if nova:
+        pop.append('у періоді є нова редакція акта (' + ', '.join(ukr(ed2d(r['ed'])) for r in nova)
+                   + '): нумерація статей до і після неї може не збігатися — обмежте період датою нової редакції')
+    umovni = [r for r in k['redaktsii'] if not ed2d(r['ed']) and r['ed'] != 'bez_redaktsii']
+    if umovni:
+        pop.append(f'умовні редакції ({len(umovni)}) не враховано: дата набрання чинності не настала')
+    mayb = [r for r in v_period if ed2d(r['ed']) > sohodni]
+    if mayb:
+        pop.append('враховано редакції, що ще не набрали чинності: ' + ', '.join(ukr(ed2d(r['ed'])) for r in mayb))
+    pizni = [r for r in realni if ed2d(r['ed']) > po]
+    if pizni:
+        pop.append(f'редакції після {ukr(po)} не враховано ({len(pizni)}; перша — {ukr(ed2d(pizni[0]["ed"]))})')
+    skor = next((r['skorocheno'] for r in perelik() if r['nreg'] == k['nreg']), '')
+    baza_skor = re.sub(r'\s*\(до \d{2}\.\d{2}\.\d{4}[^)]*\)', '', skor)
+    inshi = [r['nreg'] for r in perelik() if r['nreg'] and r['nreg'] != k['nreg'] and r['rezhym'] != 'nemaie'
+             and re.sub(r'\s*\(до \d{2}\.\d{2}\.\d{4}[^)]*\)', '', r['skorocheno']) == baza_skor]
+    if skor and inshi and (not z or z < ed2d(realni[0]['ed'])):
+        pop.append(f'показано лише документ {k["nreg"]}; решта історії акта — в документах ' + ', '.join(inshi))
+    if po > data_perevirky(k):
+        pop.append(f'архів перевірено станом на {ukr(data_perevirky(k))}; пізніші зміни можуть бути не враховані')
+
+    def statti_red(r):
+        radky = tekst(k['nreg'], r['ed'])[0] if r['tekst'] else None
+        return None if radky is None else {n: norm_apos(v) for n, v in statti_z(radky).items()}
+
+    if not v_period:
+        for p in pop:
+            print('⚠ ' + p)
+        sys.exit(f'У періоді немає редакцій {k["nreg"]}: рахувати нічого (в архіві {len(realni)} ред., '
+                 f'остання — {ukr(ed2d(realni[-1]["ed"]))}).')
+    prev = statti_red(baza[-1]) if baza else None
+    if prev is None:
+        sys.exit(f'Тексту вихідної редакції ({ukr(ed2d(baza[-1]["ed"])) if baza else "—"}, режим «{k.get("rezhym")}») '
+                 'в архіві немає — без неї зміни першої редакції періоду не видно. Змініть --z на дату редакції з текстом '
+                 f'(npa.py redaktsii {k["nreg"]}) або візьміть текст із сайту.')
+    if not prev:
+        sys.exit(f'У тексті {k["nreg"]} статей не знайдено (акт поділено на пункти чи розділи) — chastota не застосовується; '
+                 'використовуйте poshuk або tekst.')
+    zminy, bez = {}, []
+    for r in v_period:
+        cur = statti_red(r)
+        d = ukr(ed2d(r['ed']))
+        if cur is None:
+            bez.append(d)
+            continue
+        for n in set(prev) | set(cur):
+            do, pislia = prev.get(n), cur.get(n)
+            if do == pislia:
+                continue
+            lp, zak = vyd_zminy(do, pislia, r['pidstava'])
+            vyd = 'додано' if do is None else ('немає в тексті' if pislia is None else ('примітки' if lp else 'змінено'))
+            zminy.setdefault(n, []).append({'data': d, 'zakony': zak, 'vyd': vyd, 'bez_tekstu_pered': list(bez)})
+        prev, bez = cur, []
+    if bez:
+        pop.append('без тексту в архіві (зміни в них не видно): ' + ', '.join(bez))
+    pered_bez = sorted({x for v in zminy.values() for zm in v for x in zm['bez_tekstu_pered']})
+    if pered_bez:
+        pop.append('між деякими редакціями є редакції без тексту (' + ', '.join(pered_bez)
+                   + '): зміну, показану наступною датою, могла внести будь-яка з них')
+
+    def kilk(v):
+        return sum(1 for zm in v if a.z_prymitkamy or zm['vyd'] != 'примітки')
+    rei = sorted(((n, v) for n, v in zminy.items() if kilk(v)), key=lambda x: (-kilk(x[1]), [int(c) for c in x[0].split('-')]))
+    if a.statti:
+        tsili = [x.strip() for x in a.statti.split(',') if x.strip()]
+        rei = [(n, zminy.get(n, [])) for n in tsili]
+    pershyi = ukr(ed2d(v_period[0]['ed'])) if v_period else '—'
+    print(f"{k['nazva']} ({k['nreg']})")
+    print(f"Період: {ukr(z) if z else 'з першої редакції'} – {ukr(po)}; вихідна редакція — "
+          f"{ukr(ed2d(baza[-1]['ed']))}; редакцій у періоді: {len(v_period)} (перша — {pershyi})")
+    print('Зміною вважається кожна редакція, у якій текст статті відрізняється від попередньої'
+          + ('' if a.z_prymitkamy else '; зміни лише приміток ({…}) чи оформлення старих текстів не рахуються (--z-prymitkamy — рахувати)') + '.')
+    for p in pop:
+        print('⚠ ' + p)
+    print('—' * 40)
+    nazvy = {}
+    ost = statti_red(v_period[-1]) if v_period else None
+    for n, v in (ost or {}).items():
+        t = re.sub(r'^Стаття\s+\S+\.?\s*', '', v[0])
+        nazvy[n] = t if len(t) <= 90 else t[:89].rsplit(' ', 1)[0] + '…'
+    for i, (n, v) in enumerate(rei[:a.top] if not a.statti else rei, 1):
+        print(f"{i:>3}. Стаття {n}{(' «' + nazvy[n] + '»') if nazvy.get(n) else ''} — змін: {kilk(v)}")
+        if not a.korotko:
+            for zm in v:
+                if zm['vyd'] == 'примітки' and not a.z_prymitkamy:
+                    continue
+                vyd = {'додано': ' (додано)', 'немає в тексті': ' (статті немає в тексті)',
+                       'примітки': ' (лише примітки чи оформлення)'}.get(zm['vyd'], '')
+                print(f"       {zm['data']}{vyd} — {', '.join(zm['zakony']) or '—'}")
+    if a.csv:
+        with open(a.csv, 'w', encoding='utf-8-sig', newline='') as f:
+            w = csv.writer(f, delimiter=';')
+            w.writerow(['Стаття', 'Назва', 'Кількість змін', 'Дата набрання чинності редакції', 'Закон', 'Вид'])
+            for n, v in rei:
+                for zm in v:
+                    w.writerow([n, nazvy.get(n, ''), kilk(v), zm['data'], ', '.join(zm['zakony']), zm['vyd']])
+        print(f'Файл: {a.csv}')
+
+
 def cmd_porivniaty(a):
+    if a.z and a.po and dataz(a.z) > dataz(a.po):
+        print(f'⚠ --z ({a.z}) пізніша за --po ({a.po}): дати поміняно місцями')
+        a.z, a.po = a.po, a.z
     d1, d2 = dataz(a.z), dataz(a.po)
     # акт із кількох документів (КУпАП до 07.05.2017): документ для кожної дати свій, а не лише за пізнішою датою
     k1, k2 = potribna_kartka(a.akt, d1, a.stattia), potribna_kartka(a.akt, d2, a.stattia)
@@ -455,12 +873,21 @@ def cmd_porivniaty(a):
         print(l)
 
 
+_LAT2CYR = str.maketrans('aceiopxyABCEHIKMOPTX', 'асеіорхуАВСЕНІКМОРТХ')
+_LAT_U_KYR = re.compile(r'(?<=[а-яіїєґА-ЯІЇЄҐ’\'])[aceiopxyABCEHIKMOPTX]+|[aceiopxyABCEHIKMOPTX]+(?=[а-яіїєґА-ЯІЇЄҐ’\'])')
+
+
 def _dlia_poshuku(s):
-    """Для порівняння: апостроф будь-якого коду, нерозривний пробіл = звичайний, кілька пробілів = один."""
-    return re.sub(r'[ \t\xa0]+', ' ', s.translate(APOS))
+    """Для порівняння: апостроф будь-якого коду, нерозривний пробіл = звичайний, кілька пробілів = один;
+    4.5.0: латинські літери-двійники всередині кириличного слова («резервiстами» з латинською i — так у TXT API,
+    на сайті кирилиця) — кириличні."""
+    s = _LAT_U_KYR.sub(lambda m: m.group().translate(_LAT2CYR), s.translate(APOS))
+    return re.sub(r'[ \t\xa0]+', ' ', s)
 
 
 def cmd_poshuk(a):
+    if not str(a.fraza).strip():
+        sys.exit('Порожня фраза пошуку.')
     na = dataz(a.na)
     nregs = znaity(a.akt, na, vsi=True)
     if len(nregs) > 1:
@@ -493,9 +920,17 @@ def main():
     sp = ap.add_subparsers(dest='cmd', required=True)
     sp.add_parser('akty').set_defaults(f=cmd_akty)
     p = sp.add_parser('redaktsii'); p.add_argument('akt'); p.set_defaults(f=cmd_redaktsii)
-    p = sp.add_parser('stattia'); p.add_argument('akt'); p.add_argument('stattia'); p.add_argument('--na'); p.set_defaults(f=cmd_stattia)
+    p = sp.add_parser('stattia'); p.add_argument('akt'); p.add_argument('stattia'); p.add_argument('--na')
+    p.add_argument('--rozdil', help='лише стаття під заголовком, що містить цей текст (напр. «Протокол № 1»; 4.5.0)'); p.set_defaults(f=cmd_stattia)
     p = sp.add_parser('tekst'); p.add_argument('akt'); p.add_argument('--na'); p.add_argument('--ed', help='ідентифікатор редакції (напр. 201503286)'); p.set_defaults(f=cmd_tekst)
-    p = sp.add_parser('zminy'); p.add_argument('akt'); p.add_argument('stattia'); p.set_defaults(f=cmd_zminy)
+    p = sp.add_parser('zminy'); p.add_argument('akt'); p.add_argument('stattia')
+    p.add_argument('--z', help='з дати (включно; 4.5.0)'); p.add_argument('--po', help='по дату (включно)'); p.set_defaults(f=cmd_zminy)
+    p = sp.add_parser('chastota', help='які статті змінювалися найчастіше (4.5.0)'); p.add_argument('akt')
+    p.add_argument('--z', help='з дати набрання чинності редакції (включно)'); p.add_argument('--po', help='по дату (включно; без неї — сьогодні)')
+    p.add_argument('--top', type=int, default=10); p.add_argument('--statti', help='лише ці статті, через кому: 22,151')
+    p.add_argument('--z-prymitkamy', action='store_true', help='рахувати й зміни лише приміток редакції {…}')
+    p.add_argument('--korotko', action='store_true', help='без дат змін'); p.add_argument('--csv', help='зберегти всі зміни в CSV')
+    p.set_defaults(f=cmd_chastota)
     p = sp.add_parser('porivniaty'); p.add_argument('akt'); p.add_argument('stattia'); p.add_argument('--z', required=True); p.add_argument('--po', required=True); p.set_defaults(f=cmd_porivniaty)
     p = sp.add_parser('poshuk'); p.add_argument('akt'); p.add_argument('fraza'); p.add_argument('--na'); p.add_argument('--max', type=int, default=30); p.set_defaults(f=cmd_poshuk)
     a = ap.parse_args()

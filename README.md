@@ -25,7 +25,8 @@ cd npa-redaktsii
 python3 skrypty/npa.py akty                                  # що є в архіві
 python3 skrypty/npa.py redaktsii КК                          # редакції з датами й підставами
 python3 skrypty/npa.py stattia КК 375 --na 15.06.2020        # стаття в редакції, чинній на дату
-python3 skrypty/npa.py zminy ЦПК 189                         # коли змінювалася стаття
+python3 skrypty/npa.py zminy ЦПК 189 --z 01.01.2018           # коли змінювалася стаття (з дати)
+python3 skrypty/npa.py chastota КАС --z 01.01.2018 --po 31.12.2026   # які статті змінювалися найчастіше
 python3 skrypty/npa.py porivniaty КАС 193 --z 01.01.2019 --po 01.01.2024
 python3 skrypty/npa.py poshuk КПК "розумні строки" --na 01.03.2023
 python3 skrypty/npa.py tekst ЦПК --na 01.03.2023               # файл повного тексту редакції
@@ -63,8 +64,8 @@ python3 skrypty/npa.py tekst ЦПК --na 01.03.2023               # файл п�
 | `skrypty/onovlennia.py` | попередній спосіб щотижневого оновлення (через `zbir.js`); замінено `sync_api_v4_1.py` |
 | `skrypty/novi_akty.py` | акти, згадані в нових висновках, яких немає в архіві (пропозиції) |
 | `dani/` | службові дані: `novi_akty.py` (переглянуті висновки, кількість згадок); `manual_only.json` (акти, недоступні через API) і `perevirka.json` (дати перевірки) — створює `sync_api_v4_1.py`; `pryiniaty_api.json` — редакції, для яких власник після звірки із сайтом прийняв текст API; `zvirka_saitu.json` — звірки зі сторінкою сайту (`zvirka_saitu.py`) |
-| `tests/` | 258 офлайн-тестів синхронізатора, патча й звірки (`python -m unittest discover -s tests -p "test_*.py"`), `tests/live/` — живі перевірки на копії архіву |
-| `docs/sync_api_v4_1/` | звіти розробки й аудиту v4.1–v4.1.6, `CHANGELOG.md` (до 4.4.1), результати тестів, перелік актів без API |
+| `tests/` | 272 офлайн-тести синхронізатора, патча й звірки (`python -m unittest discover -s tests -p "test_*.py"`), `tests/live/` — живі перевірки на копії архіву |
+| `docs/sync_api_v4_1/` | звіти розробки й аудиту v4.1–v4.1.6, `CHANGELOG.md` (до 4.5.0), результати тестів, перелік актів без API |
 | `docs/План_розвитку_бази_НПА.md` | як влаштовано оновлення, правила заміни текстів, прийняті рішення і план розвитку |
 
 Режими зберігання: `povna` — усі редакції; `povna:РРРР-ММ-ДД` — редакції з дати і чинна на цю дату (з 4.4.0; Податковий кодекс — з 01.01.2021); `chynna` — лише чинна;
