@@ -3142,16 +3142,6 @@
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "api_text_issue": "TXT API втрачає верхні індекси (6-1); номери з верхніми індексами і формули звіряти із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-19T05:57:38+00:00",
-    "api_sha256": "cbe50e6688e99828ad1fb8ed393bd2744796cc08e08dfbbddd56eb3647d5794a",
-    "vtracheni_indeksy": [
-     "6-1"
-    ],
-    "versiia": "4.4.1",
-    "html": "у HTML немає верхніх індексів чи символів, яких бракує в TXT"
-   },
    "sha256": "cbe50e6688e99828ad1fb8ed393bd2744796cc08e08dfbbddd56eb3647d5794a",
    "document_date": "20201223",
    "text_source": "txt-api"
