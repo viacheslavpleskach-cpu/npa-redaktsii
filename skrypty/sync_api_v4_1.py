@@ -26,6 +26,10 @@
 * старі офіційні номери підстав зберігаються; нові номери беруться з картки акта-підстави,
   а не виводяться евристично із суфікса nreg.
 
+v4.5.1 (19.12.2026): verify --repair --include-legacy (денна порція NAS) один раз перевіряє struktura_loss і вже
+збережені тексти verified (за SHA-256; перевірені без втрат — у dani/struktura.json): текст із втратою відновлюється за
+HTML API, як позначена редакція, — без ручних позначок власника.
+
 v4.5.0 (19.12.2026): struktura_loss — втрата дефісів верхніх індексів у заголовках статей за послідовністю заголовків
 («Стаття 191» між 19 і 20), без порівняння з іншою редакцією: для актів з одним текстом і першої завантаженої редакції;
 у sync, verify --repair (позначені редакції) і після відновлення за HTML API.
@@ -268,7 +272,7 @@ except ImportError as exc:  # pragma: no cover - runtime diagnostic
 
 DATA_HOST = "https://data.rada.gov.ua"
 PUBLIC_HOST = "https://zakon.rada.gov.ua"
-VERSION = "4.5.0"
+VERSION = "4.5.1"
 USER_AGENT = "OpenData"
 DOC_UPDATE_URL = f"{DATA_HOST}/ogd/zak/laws/data/csv/doc-update.txt"
 PODIA_URL = f"{DATA_HOST}/ogd/zak/laws/data/csv/podia.txt"
@@ -703,6 +707,68 @@ def struktura_loss(body: str) -> list[str]:
                     lost.append(tok)
                 break
     return lost
+
+
+STRUKTURA_FILE = "struktura.json"
+
+
+def struktura_targets(root: Path, report: list[dict[str, Any]], seen: set[tuple[str, str]],
+                      dry_run: bool = False) -> list[tuple[str, dict[str, str]]]:
+    """v4.5.1: одноразова структурна перевірка вже збережених перевірених текстів (verified).
+
+    Тексти, збережені до 4.5.0 без порівняння з іншою редакцією (режим chynna, перша завантажена редакція), могли
+    втратити дефіси верхніх індексів непоміченими (стрес-тест 19.12.2026: ПК ed20261213, 265/95-вр ed20260626,
+    4452-17 ed20261004). Кожен текст перевіряється struktura_loss один раз — за SHA-256 з картки: перевірені без
+    втрат записуються в dani/struktura.json ({"<nreg>": {"<ed>": "<sha256>"}}), тож наступні порції читають лише
+    нові чи змінені тексти. Текст із втратою стає ціллю verify --repair (відновлення за HTML API, як для позначених
+    редакцій) і в файл не записується, доки його не відновлено; редакції з позначкою «верхні індекси» пропускаються —
+    їх веде needs_issue_recheck."""
+    path = root / "dani" / STRUKTURA_FILE
+    try:
+        done = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+        if not isinstance(done, dict):
+            raise ValueError("не об'єкт")
+    except (ValueError, OSError) as exc:
+        print(f"⚠ dani/{STRUKTURA_FILE} не прочитано ({exc}); структурна перевірка — заново")
+        done = {}
+    out: list[tuple[str, dict[str, str]]] = []
+    changed = False
+    checked = found = 0
+    for r in report:
+        nreg = r["nreg"]
+        c = _load_old_card(root, nreg) or {}
+        entries = {x.get("ed"): x for x in c.get("redaktsii", [])}
+        d = root / "akty" / slug(nreg)
+        for it in r["items"]:
+            ed = it.get("ed")
+            if it.get("state") != "verified" or not ed or ed == "bez_redaktsii" or (nreg, ed) in seen:
+                continue
+            e = entries.get(ed) or {}
+            sha = e.get("sha256") or ""
+            if not sha or done.get(nreg, {}).get(ed) == sha or "верхні індекси" in (e.get("api_text_issue") or ""):
+                continue
+            try:
+                raw = skh.chytaty(d, ed, perevirka=False)
+            except Exception:  # noqa: BLE001 — нечитаний текст перевіряє сам verify
+                raw = None
+            if raw is None:
+                continue
+            body = split_text_file(raw.decode("utf-8"))[1] if raw.startswith(b"# ") else raw.decode("utf-8")
+            checked += 1
+            lost = struktura_loss(body)
+            if lost:
+                found += 1
+                print(f"{nreg} {ed}: структурна перевірка — імовірно втрачено верхні індекси ({', '.join(lost[:5])}); "
+                      "відновлення за HTML API")
+                out.append((nreg, it))
+            else:
+                done.setdefault(nreg, {})[ed] = sha
+                changed = True
+    if checked:
+        print(f"Структурна перевірка збережених текстів: перевірено {checked}, з імовірною втратою індексів {found}")
+    if changed and not dry_run:
+        atomic_write(path, (json.dumps(done, ensure_ascii=False, indent=0, sort_keys=True) + "\n").encode("utf-8"))
+    return out
 
 
 def text_loss(reference: str, new: str) -> list[str]:
@@ -3414,6 +3480,9 @@ def run_verify(args: argparse.Namespace) -> int:
             targets += [(r["nreg"], it) for it in r["items"]
                         if it["ed"] in flagged and it["state"] in ("legacy_unverified", "verified")
                         and (r["nreg"], it["ed"]) not in seen]
+        if args.include_legacy:
+            # v4.5.1: одноразова структурна перевірка збережених текстів (struktura_targets).
+            targets += struktura_targets(root, report, {(n, it["ed"]) for n, it in targets})
         recheck = {(n, it["ed"]) for n, it in targets[n_before:]}
         # Ті самі редакції, що вже потрапили до цілей через --include-legacy: перевірити повторно теж.
         for r in report:

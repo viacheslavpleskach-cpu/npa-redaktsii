@@ -47,7 +47,7 @@ def world_odna(api_text, html_text=None, ed="20200101", flag=True):
     c = {"nreg": NREG, "nazva": "Тест", "rezhym": "chynna", "dzherelo": f"https://zakon.rada.gov.ua/laws/show/{NREG}",
          "perevireno": "2026-11-24T00:00:00+00:00", "podii": [], "redaktsii": [e]}
     import hashlib
-    digest = hashlib.sha256(LOST.encode("utf-8")).hexdigest()
+    digest = hashlib.sha256(LOST.rstrip().encode("utf-8")).hexdigest()
     S.write_text_file(root, NREG, c, ed, LOST, e, ed, digest)
     e.update({"sha256": digest, "document_date": ed})
     (d / "kartka.json").write_text(json.dumps(c, ensure_ascii=False), encoding="utf-8")
@@ -76,6 +76,45 @@ class TestRepairOneText(unittest.TestCase):
         self.assertIn("верхні індекси", e["api_text_issue"])
         self.assertEqual(e["api_check"]["versiia"], S.VERSION)
         self.assertFalse(S.needs_issue_recheck(e))  # наступна порція не повторює
+
+
+class TestStrukturnaPerevirkaZberezhenykh(unittest.TestCase):
+    """4.5.1: verify --repair --include-legacy сам знаходить уже збережений текст без позначки й відновлює його."""
+
+    def test_unflagged_verified_restored(self):
+        root, sess, client = world_odna(LOST, html_text=GOOD, flag=False)
+        rc, out = repair(root, client)
+        self.assertIn("структурна перевірка", out)
+        e = card(root)["redaktsii"][0]
+        self.assertNotIn("api_text_issue", e, out)
+        self.assertIn("Стаття 15-1.", body_of(root))
+        # Наступна порція: текст уже без втрат — записано в dani/struktura.json, повторно не читається.
+        rc, out = repair(root, client)
+        self.assertNotIn("структурна перевірка —", out)
+        done = json.loads((root / "dani" / S.STRUKTURA_FILE).read_text(encoding="utf-8"))
+        self.assertEqual(done[NREG]["20200101"], card(root)["redaktsii"][0]["sha256"])
+
+    def test_good_text_checked_once(self):
+        root, sess, client = world_odna(GOOD, flag=False)
+        # world_odna записує LOST — замінюємо цілим текстом
+        import hashlib
+        c = card(root); e = c["redaktsii"][0]
+        digest = hashlib.sha256(GOOD.rstrip().encode("utf-8")).hexdigest()
+        S.write_text_file(root, NREG, c, "20200101", GOOD, e, "20200101", digest)
+        e["sha256"] = digest
+        (root / "akty" / NREG / "kartka.json").write_text(json.dumps(c, ensure_ascii=False), encoding="utf-8")
+        rc, out = repair(root, client)
+        self.assertEqual(sess.calls, [], out)
+        done = json.loads((root / "dani" / S.STRUKTURA_FILE).read_text(encoding="utf-8"))
+        self.assertEqual(done[NREG]["20200101"], digest)
+
+    def test_html_missing_flag_not_rescanned(self):
+        root, sess, client = world_odna(LOST, flag=False)
+        repair(root, client)
+        e = card(root)["redaktsii"][0]
+        self.assertIn("верхні індекси", e["api_text_issue"])
+        rc, out = repair(root, client)  # позначка з api_check — структурна перевірка її не повторює
+        self.assertNotIn("структурна перевірка —", out)
 
 
 class TestSyncFirstEdition(unittest.TestCase):
