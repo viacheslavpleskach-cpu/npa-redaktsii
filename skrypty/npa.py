@@ -55,10 +55,14 @@ SKH = _skhovyshche()
 SAIT = 'https://zakon.rada.gov.ua'
 
 
-def dataz(s):
+def dataz(s, rik=None):
+    """Дата з ДД.ММ.РРРР, РРРР-ММ-ДД, РРРРММДД; з rik='z' / 'po' (лише --z / --po команд zminy і chastota; 4.5.0)
+    приймається й рік: «2018» → 01.01.2018 (z) або 31.12.2018 (po)."""
     if not s:
         return dt.date.today()
     s = s.strip()
+    if rik and re.fullmatch(r'(19|20)\d\d', s):
+        return dt.date(int(s), 1, 1) if rik == 'z' else dt.date(int(s), 12, 31)
     for f in ('%d.%m.%Y', '%Y-%m-%d', '%Y%m%d'):
         try:
             return dt.datetime.strptime(s, f).date()
@@ -329,7 +333,7 @@ def zaholovky(radky):
             nxt = next((x for x in radky[i + 1:i + 3] if x.strip()), '')
             zmist = l.rstrip().endswith('…') or (
                 (ZAHOLOVOK.match(nxt) or re.match(r'^(Розділ|РОЗДІЛ|Глава|ГЛАВА|Параграф|§|Книга|КНИГА)', nxt) or nxt.rstrip().endswith('…'))
-                and not re.search(r'[{(]|виключ', l, re.I) and len(l) < 200)
+                and not re.search(r'\{|виключено|втратил', l, re.I) and len(l) < 200)
             if zmist:
                 continue
         res.append([i, n, n, False])
@@ -581,10 +585,10 @@ def cmd_stattia(a):
                    f'(напр. «Стаття {pidoz[0][1]}» — це стаття {pidoz[0][2]}); номери з індексами в тексті '
                    f'(посилання, пункти) можуть бути спотворені — звірити із сайтом')
     kand = kandydaty_statti(radky, n, z)
-    if re.search(r'протокол', k.get('nazva', ''), re.I) and not any(re.match(r'^(ПРОТОКОЛ|Протокол\s+№|Додатковий протокол)\s*$', l.strip())
+    if (k['nreg'] == '995_004' or 'з протоколами' in k.get('nazva', '')) and not any(re.match(r'^(ПРОТОКОЛ|Протокол\s+№|Додатковий протокол)\s*$', l.strip())
                                                                  and i > 40 for i, l in enumerate(radky)):
-        pop.append('протоколів у тексті немає (на сайті це окремі документи): стаття тут — стаття самого договору; '
-                   'для статті протоколу потрібен окремий акт (напр. Перший протокол до ЄКПЛ — 994_535), в архіві його немає')
+        pop.append('протоколів у тексті немає (на сайті це окремі документи): стаття тут — стаття Конвенції; стаття '
+                   'протоколу — окремим актом: npa.py stattia "Протокол № 1" 1 (994_535; також № 4, 6, 7, 12, 13)')
     print(shapka(k, r, na, pop))
     print('—' * 40)
     if not kand:
@@ -646,8 +650,8 @@ def cmd_tekst(a):
 
 def cmd_zminy(a):
     k = potribna_kartka(a.akt, None, a.stattia)
-    z = dataz(a.z) if getattr(a, 'z', None) else None      # 4.5.0: --z / --po — лише події періоду
-    po = dataz(a.po) if getattr(a, 'po', None) else None
+    z = dataz(a.z, 'z') if getattr(a, 'z', None) else None      # 4.5.0: --z / --po — лише події періоду
+    po = dataz(a.po, 'po') if getattr(a, 'po', None) else None
     prev, bulo, bez, buv_tekst, prev_r = None, False, [], False, None
     podii, stan_na_z = [], None                              # (дата або None для умовної, рядок)
     for r in k['redaktsii']:
@@ -725,8 +729,8 @@ def cmd_chastota(a):
     """4.5.0: рейтинг статей акта за кількістю змін у редакціях, що набрали чинності з --z по --po."""
     k = potribna_kartka(a.akt)
     sohodni = dt.date.today()
-    z = dataz(a.z) if a.z else None
-    po = dataz(a.po) if a.po else sohodni
+    z = dataz(a.z, 'z') if a.z else None
+    po = dataz(a.po, 'po') if a.po else sohodni
     realni = [r for r in k['redaktsii'] if ed2d(r['ed'])]
     if not realni:
         sys.exit('В акта немає переліку редакцій: історії змін в архіві немає.')
@@ -924,9 +928,9 @@ def main():
     p.add_argument('--rozdil', help='лише стаття під заголовком, що містить цей текст (напр. «Протокол № 1»; 4.5.0)'); p.set_defaults(f=cmd_stattia)
     p = sp.add_parser('tekst'); p.add_argument('akt'); p.add_argument('--na'); p.add_argument('--ed', help='ідентифікатор редакції (напр. 201503286)'); p.set_defaults(f=cmd_tekst)
     p = sp.add_parser('zminy'); p.add_argument('akt'); p.add_argument('stattia')
-    p.add_argument('--z', help='з дати (включно; 4.5.0)'); p.add_argument('--po', help='по дату (включно)'); p.set_defaults(f=cmd_zminy)
+    p.add_argument('--z', help='з дати (включно; можна рік; 4.5.0)'); p.add_argument('--po', help='по дату (включно; можна рік)'); p.set_defaults(f=cmd_zminy)
     p = sp.add_parser('chastota', help='які статті змінювалися найчастіше (4.5.0)'); p.add_argument('akt')
-    p.add_argument('--z', help='з дати набрання чинності редакції (включно)'); p.add_argument('--po', help='по дату (включно; без неї — сьогодні)')
+    p.add_argument('--z', help='з дати набрання чинності редакції (включно; можна рік: 2018)'); p.add_argument('--po', help='по дату (включно; без неї — сьогодні; можна рік: 2026)')
     p.add_argument('--top', type=int, default=10); p.add_argument('--statti', help='лише ці статті, через кому: 22,151')
     p.add_argument('--z-prymitkamy', action='store_true', help='рахувати й зміни лише приміток редакції {…}')
     p.add_argument('--korotko', action='store_true', help='без дат змін'); p.add_argument('--csv', help='зберегти всі зміни в CSV')

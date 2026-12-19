@@ -50,6 +50,35 @@ class Arkhiv(unittest.TestCase):
         self.assertIn('Редакція від 11.06.2020', t)
         self.assertIn('Стаття 375.', t)
 
+    def test_rik_u_z_po(self):
+        """4.5.0: --z / --po у zminy і chastota приймають рік; інші дати — як раніше."""
+        self.assertEqual(npa.dataz('2018', 'z'), dt.date(2018, 1, 1))
+        self.assertEqual(npa.dataz('2026', 'po'), dt.date(2026, 12, 31))
+        self.assertEqual(npa.dataz('15.03.2020', 'z'), dt.date(2020, 3, 15))
+        t = out(npa.cmd_chastota, akt='КАС', z='2018', po='2026', top=1, statti=None,
+                z_prymitkamy=False, korotko=True, csv=None)
+        self.assertIn('Період: 01.01.2018 – 31.12.2026', t)
+
+    def test_zmist_z_duzhkamy_u_nazvi(self):
+        """4.5.0: рядок змісту з дужками в назві («Стаття 36. Підстави для відводу (самовідводу) судді») — зміст, а
+        «Стаття 27. Виключна підсудність» — не «виключено»: у КАС ed30000101 стаття — з основного тексту."""
+        radky = npa.tekst('2747-15', '30000101')[0]
+        z = npa.zaholovky(radky)
+        self.assertEqual(sum(1 for x in z if x[2] == '36'), 1)
+        self.assertEqual(sum(1 for x in z if x[2] == '27'), 1)
+
+    def test_stres_arkhiv_baza(self):
+        """4.5.0: стрес-перевірка tests/live/stres_arkhiv.py на кількох актах — нових вад відносно бази немає."""
+        import importlib.util
+        p = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'live', 'stres_arkhiv.py')
+        spec = importlib.util.spec_from_file_location('stres_arkhiv', p)
+        m = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(m)
+        buf = io.StringIO()
+        with redirect_stdout(buf):
+            kod = m.main(['--akty', 'КАС', 'КК', '2755-17', '8073-10'])
+        self.assertEqual(kod, 0, buf.getvalue())
+
     def test_chastota_kas_2018_2026(self):
         """4.5.0: рейтинг статей КАС за змінами 2018–2026 (перевірено вручну 19.12.2026): ст. 22 — 12, ст. 151 — 11."""
         t = out(npa.cmd_chastota, akt='КАС', z='01.01.2018', po='31.12.2026', top=3, statti=None,

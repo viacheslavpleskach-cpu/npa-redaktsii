@@ -26,6 +26,10 @@
 * старі офіційні номери підстав зберігаються; нові номери беруться з картки акта-підстави,
   а не виводяться евристично із суфікса nreg.
 
+v4.5.0 (19.12.2026): struktura_loss — втрата дефісів верхніх індексів у заголовках статей за послідовністю заголовків
+(«Стаття 191» між 19 і 20), без порівняння з іншою редакцією: для актів з одним текстом і першої завантаженої редакції;
+у sync, verify --repair (позначені редакції) і після відновлення за HTML API.
+
 v4.4.1 (18.12.2026): verify --include-conditional робить умовні редакції 3000xxxx актів у режимі povna очікуваними —
 verify --repair --include-conditional дозавантажує відсутні умовні тексти (58 на 18.12.2026; NAS — денна порція).
 
@@ -264,7 +268,7 @@ except ImportError as exc:  # pragma: no cover - runtime diagnostic
 
 DATA_HOST = "https://data.rada.gov.ua"
 PUBLIC_HOST = "https://zakon.rada.gov.ua"
-VERSION = "4.4.1"
+VERSION = "4.5.0"
 USER_AGENT = "OpenData"
 DOC_UPDATE_URL = f"{DATA_HOST}/ogd/zak/laws/data/csv/doc-update.txt"
 PODIA_URL = f"{DATA_HOST}/ogd/zak/laws/data/csv/podia.txt"
@@ -653,6 +657,54 @@ def symbol_loss(reference: str, new: str, limit: int = 10) -> list[str]:
     return lost
 
 
+_ZAHOLOVOK_RE = re.compile(r"^(?:Стаття|СТАТТЯ)\s+(\d+(?:-\d+)*)(?:\.(?:\s|$)|\s*$|\s+(?=[А-ЯІЇЄҐ«\"'({]))", re.M)
+
+
+def struktura_loss(body: str) -> list[str]:
+    """v4.5.0: втрачені дефіси верхніх індексів у заголовках статей — без порівняння з іншою редакцією.
+
+    Для актів з одним текстом (режим chynna, перша завантажена редакція) previous_text немає, і superscript_loss
+    нічого не бачить (ПК ed20261213, 265/95-вр ed20260626, 4452-17 ed20261004 — «Стаття 211» між 21 і 22).
+    Заголовок b вважається втраченим «a-…», якщо перед ним є заголовок a (між ними — лише номери, що починаються
+    з a і довші), а наступний заголовок з іншим початком c: a < c < b. Той самий алгоритм — npa.py zaholovky.
+    Повертає позначки «21-1» (як superscript_loss)."""
+    radky = body.split("\n")
+    vsi = [(i, m.group(1)) for i, l in enumerate(radky) if (m := _ZAHOLOVOK_RE.match(l))]
+    count: dict[str, int] = {}
+    for _, n in vsi:
+        count[n] = count.get(n, 0) + 1
+    seq: list[str] = []
+    for i, n in vsi:   # рядки змісту — лише для номерів, що повторюються (як npa.zaholovky)
+        l = radky[i]
+        if count[n] > 1:
+            nxt = next((x for x in radky[i + 1:i + 3] if x.strip()), "")
+            zmist = l.rstrip().endswith("…") or (
+                (_ZAHOLOVOK_RE.match(nxt) or re.match(r"^(Розділ|РОЗДІЛ|Глава|ГЛАВА|Параграф|§|Книга|КНИГА)", nxt)
+                 or nxt.rstrip().endswith("…"))
+                and not re.search(r"\{|виключено|втратил", l, re.I) and len(l) < 200)
+            if zmist:
+                continue
+        seq.append(n)
+    lost: list[str] = []
+    for j, b in enumerate(seq):
+        if "-" in b or len(b) < 2:
+            continue
+        for L in range(len(b) - 1, 0, -1):
+            a = b[:L]
+            k = j - 1
+            while k >= 0 and seq[k] != a and seq[k].startswith(a) and len(seq[k]) > len(a):
+                k -= 1
+            if k < 0 or seq[k] != a:
+                continue
+            c = next((x for x in seq[j + 1:] if not x.startswith(a) or x == a), None)
+            if c and "-" not in c and c != a and int(a) < int(c) < int(b):
+                tok = f"{a}-{b[L:]}"
+                if tok not in lost:
+                    lost.append(tok)
+                break
+    return lost
+
+
 def text_loss(reference: str, new: str) -> list[str]:
     """v4.2.9: втрачені верхні індекси («15-1») і символи формул («∑→е») відносно reference."""
     return superscript_loss(reference, new) + symbol_loss(reference, new)
@@ -940,6 +992,7 @@ def html_superscript_fix(client: "RadaHTTP", nreg: str, ed: str | None, prefix: 
         return None, report
     report["osnova"] = osnova  # txt — текст TXT з дефісами; html — текст HTML (TXT відрізнявся лише в примітках)
     still = text_loss(reference, fixed) if reference else []
+    still += [x for x in struktura_loss(fixed) if x not in still]   # v4.5.0
     if still:
         report["problem"] = "і в HTML бракує верхніх індексів чи символів (" + ", ".join(still[:5]) + ")"
         return None, report
@@ -2747,6 +2800,7 @@ def sync_one(client: RadaHTTP, root: Path, row: dict[str, str],
                 prev_body = previous_text(root, nreg, editions, ed)
                 if prev_body:
                     lost = text_loss(prev_body, body)
+                lost += [x for x in struktura_loss(body) if x not in lost]   # v4.5.0: і без попередньої редакції
                 if lost:
                     # v4.1.9: верхні індекси — з HTML API тієї самої редакції.
                     fixed_body, fix = html_superscript_fix(
@@ -3422,6 +3476,7 @@ def run_verify(args: argparse.Namespace) -> int:
                 # v4.2.4: власник звірив редакцію із сайтом і прийняв текст API; зміст зі старим не порівнюється.
                 old_body = split_text_file(text_path.read_bytes().decode("utf-8"))[1] if text_path.exists() else ""
                 lost = text_loss(old_body, body) if old_body else []
+                lost += [x for x in struktura_loss(body) if x not in lost]   # v4.5.0
                 if lost:
                     fixed_body, fix = html_superscript_fix(client, nreg, ed, prefix, body, None, **fetch_kw)
                     if fix.get("budget") or fix.get("blocked"):
@@ -3506,6 +3561,7 @@ def run_verify(args: argparse.Namespace) -> int:
             elif ed and info is not None:
                 prev_body = previous_text(root, nreg, card.get("redaktsii", []), ed)
                 lost = text_loss(prev_body, body) if prev_body else []
+                lost += [x for x in struktura_loss(body) if x not in lost]   # v4.5.0: і для акта з одним текстом
                 if lost:
                     fixed_body, fix = html_superscript_fix(client, nreg, ed, prefix, body, prev_body, **fetch_kw)
                     if fix.get("budget") or fix.get("blocked"):
