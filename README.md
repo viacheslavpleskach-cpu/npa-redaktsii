@@ -63,8 +63,8 @@ python3 skrypty/npa.py tekst ЦПК --na 01.03.2023               # файл п�
 | `skrypty/import.py` | розкладання зібраного `zbir.js` в архів і перевірки |
 | `skrypty/onovlennia.py` | попередній спосіб щотижневого оновлення (через `zbir.js`); замінено `sync_api_v4_1.py` |
 | `skrypty/novi_akty.py` | акти, згадані в нових висновках, яких немає в архіві (пропозиції) |
-| `dani/` | службові дані: `novi_akty.py` (переглянуті висновки, кількість згадок); `manual_only.json` (акти, недоступні через API) і `perevirka.json` (дати перевірки) — створює `sync_api_v4_1.py`; `pryiniaty_api.json` — редакції, для яких власник після звірки із сайтом прийняв текст API; `zvirka_saitu.json` — звірки зі сторінкою сайту (`zvirka_saitu.py`); `struktura.json` — тексти, уже перевірені на втрату верхніх індексів у заголовках статей (пише `sync_api_v4_1.py` 4.5.1+, SHA-256 за редакціями); `maibutni.json` — стан за актом і редакціями (4.5.6) з полями `modified`, `expected`, `checked`, `kept`, `deferred`, `complete` |
-| `tests/` | 324 офлайн-тести (23 потребують повного архіву) для перевірки синхронізатора, патча й звірки (`python -m unittest discover -s tests -p "test_*.py"`), `tests/live/` — живі перевірки на копії архіву і стрес-перевірка даних `stres_arkhiv.py` (без мережі; нове відносно бази `stres_bazova.json`) |
+| `dani/` | службові дані: `novi_akty.py` (переглянуті висновки, кількість згадок); `manual_only.json` (акти, недоступні через API) і `perevirka.json` (дати перевірки) — створює `sync_api_v4_1.py`; `pryiniaty_api.json` — редакції, для яких власник після звірки із сайтом прийняв текст API; `zvirka_saitu.json` — звірки зі сторінкою сайту (`zvirka_saitu.py`); `struktura.json` — тексти, уже перевірені на втрату верхніх індексів у заголовках статей (пише `sync_api_v4_1.py` 4.5.1+, SHA-256 за редакціями; з 4.5.7 `nechytanyi:<sha256>` — текст не прочитано, потрібна звірка); `maibutni.json` — стан за актом і редакціями (4.5.6) з полями `modified`, `expected`, `checked`, `kept`, `deferred`, `complete` |
+| `tests/` | 329 офлайн-тестів (23 потребують повного архіву) для перевірки синхронізатора, патча й звірки (`python -m unittest discover -s tests -p "test_*.py"`), `tests/live/` — живі перевірки на копії архіву і стрес-перевірка даних `stres_arkhiv.py` (без мережі; нове відносно бази `stres_bazova.json`) |
 | `docs/sync_api_v4_1/` | звіти розробки й аудиту v4.1–v4.1.6, `CHANGELOG.md` (до 4.5.6), результати тестів, перелік актів без API |
 | `docs/План_розвитку_бази_НПА.md` | як влаштовано оновлення, правила заміни текстів, прийняті рішення і план розвитку |
 
@@ -97,7 +97,7 @@ python3 skrypty/sync_api_v4_1.py status --out stan.md    # стан актів: 
 редакції мають позначку `api_text_issue`, і `npa.py` попереджає про неї. Текст API однієї редакції, звіреної із
 сайтом, власник може прийняти явно: `verify --repair --include-legacy --nreg … --ed … --pryiniaty-api --prychyna «…»`.
 З 4.5.6 один процес записує стан архіву. Перед зміною версії зберегти знімок, включно з dani.
-Команда `verify --include-conditional --json report.json` показує future_targets, future_kept та other_targets.
+Команда `verify --include-conditional --json report.json` показує future_targets, future_kept та other_targets; з 4.5.7 — також other_prychyny (кількість інших цілей за причиною) і nechytani.
 У maibutni.json checked містить успішно оброблені редакції, kept потребують звірки, deferred відкладено.
 Для переходу з 4.5.2–4.5.3 без часткових запусків див. CHANGELOG. Не замінювати стан автоматично.
 

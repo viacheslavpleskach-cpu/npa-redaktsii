@@ -26,6 +26,10 @@
 * старі офіційні номери підстав зберігаються; нові номери беруться з картки акта-підстави,
   а не виводяться евристично із суфікса nreg.
 
+v4.5.7 (20.12.2026): verify --json — other_prychyny (кількість інших цілей за причиною) і nechytani; текст, який
+структурна перевірка не прочитала, позначається в dani/struktura.json («nechytanyi:<sha256>») і більше не тримає акт у
+черзі щодня.
+
 v4.5.6 (20.12.2026; після трьох незалежних рецензій): прогрес майбутніх редакцій за ed, окремий облік kept і deferred;
 verify --json — future_targets, future_kept, other_targets; сигнали NPA_STOP. Офлайн-план перенесення стану з 4.5.2–4.5.3
 без --spysok — plan_452.py. Транспорт 4.5.3 (ZIP doc-update не вводиться).
@@ -283,7 +287,7 @@ except ImportError as exc:  # pragma: no cover - runtime diagnostic
 
 DATA_HOST = "https://data.rada.gov.ua"
 PUBLIC_HOST = "https://zakon.rada.gov.ua"
-VERSION = "4.5.6"
+VERSION = "4.5.7"
 USER_AGENT = "OpenData"
 DOC_UPDATE_URL = f"{DATA_HOST}/ogd/zak/laws/data/csv/doc-update.txt"
 PODIA_URL = f"{DATA_HOST}/ogd/zak/laws/data/csv/podia.txt"
@@ -721,6 +725,9 @@ def struktura_loss(body: str) -> list[str]:
 
 
 STRUKTURA_FILE = "struktura.json"
+# v4.5.7: текст, який структурна перевірка не змогла прочитати, позначається в dani/struktura.json значенням
+# «nechytanyi:<sha256>» — щоб він не повертався в чергу щодня; коли текст замінено (інший SHA-256), — перевірка знову.
+NECHYTANYI = "nechytanyi:"
 
 
 def struktura_targets(root: Path, report: list[dict[str, Any]], seen: set[tuple[str, str]],
@@ -756,15 +763,23 @@ def struktura_targets(root: Path, report: list[dict[str, Any]], seen: set[tuple[
                 continue
             e = entries.get(ed) or {}
             sha = e.get("sha256") or ""
-            if not sha or (isinstance(done.get(nreg), dict) and done[nreg].get(ed) == sha) or "верхні індекси" in (e.get("api_text_issue") or ""):
+            if not sha or (isinstance(done.get(nreg), dict) and done[nreg].get(ed) in (sha, NECHYTANYI + sha)) \
+                    or "верхні індекси" in (e.get("api_text_issue") or ""):
                 continue
             try:
                 raw = skh.chytaty(d, ed, perevirka=False)
-            except Exception:  # noqa: BLE001 — нечитаний текст перевіряє сам verify
-                raw = None
-            if raw is None:
+                if raw is None:
+                    raise ValueError("тексту немає")
+                body = split_text_file(raw.decode("utf-8"))[1] if raw.startswith(b"# ") else raw.decode("utf-8")
+            except Exception as exc:  # noqa: BLE001
+                # v4.5.7: раніше такий текст мовчки пропускався й лишався в other_targets назавжди.
+                print(f"{nreg} {ed}: текст не прочитано для структурної перевірки ({exc}) — позначено "
+                      f"«{NECHYTANYI}…» у dani/{STRUKTURA_FILE}; потрібна звірка власника")
+                if not isinstance(done.get(nreg), dict):
+                    done[nreg] = {}
+                done[nreg][ed] = NECHYTANYI + sha
+                changed = True
                 continue
-            body = split_text_file(raw.decode("utf-8"))[1] if raw.startswith(b"# ") else raw.decode("utf-8")
             checked += 1
             lost = struktura_loss(body)
             if lost:
@@ -3563,8 +3578,14 @@ def load_spysok(path: str, nreg: str | None) -> set[str]:
     return eds
 
 
-def other_targets(root, report, include_conditional):
-    """Черга для NAS без запису стану. Структуру перевіряє repair і за відсутності втрат."""
+OTHER_PRYCHYNY = ("poshkodzheni", "rishennia_vlasnyka", "povtorna_perevirka", "struktura")
+
+
+def other_targets(root, report, include_conditional, prychyny=None, nechytani=None):
+    """Черга для NAS без запису стану. Структуру перевіряє repair і за відсутності втрат.
+
+    v4.5.7: prychyny (dict) — кількість цілей за причиною (OTHER_PRYCHYNY; кожна ціль — за першою причиною в
+    цьому порядку); nechytani (list) — тексти з позначкою «nechytanyi:» у dani/struktura.json (не цілі)."""
     decisions = load_pryiniaty_api(root)
     try:
         cache = json.loads((root / "dani" / STRUKTURA_FILE).read_text(encoding="utf-8"))
@@ -3586,12 +3607,25 @@ def other_targets(root, report, include_conditional):
                 continue
             entry = entries.get(ed, {})
             sha = entry.get("sha256")
-            if (state in ("corrupt", "date_mismatch")
-                    or (state == "legacy_unverified" and (n, ed) in decisions)
-                    or (state in ("legacy_unverified", "verified") and needs_issue_recheck(entry))
-                    or (state == "verified" and ed != "bez_redaktsii" and sha
-                        and saved.get(ed) != sha and "верхні індекси" not in (entry.get("api_text_issue") or ""))):
+            if state == "verified" and sha and saved.get(ed) == NECHYTANYI + sha:
+                if nechytani is not None:
+                    nechytani.append([n, ed])
+                continue
+            if state in ("corrupt", "date_mismatch"):
+                why = "poshkodzheni"
+            elif state == "legacy_unverified" and (n, ed) in decisions:
+                why = "rishennia_vlasnyka"
+            elif state in ("legacy_unverified", "verified") and needs_issue_recheck(entry):
+                why = "povtorna_perevirka"
+            elif (state == "verified" and ed != "bez_redaktsii" and sha
+                  and saved.get(ed) != sha and "верхні індекси" not in (entry.get("api_text_issue") or "")):
+                why = "struktura"
+            else:
+                continue
+            if (n, ed) not in out:
                 out.add((n, ed))
+                if prychyny is not None:
+                    prychyny[why] = prychyny.get(why, 0) + 1
     return sorted(out)
 
 
@@ -3635,7 +3669,11 @@ def run_verify(args: argparse.Namespace) -> int:
     if args.json:
         future, progress = maibutni_targets(root, report, set(), include_conditional=args.include_conditional)
         Path(args.json).parent.mkdir(parents=True, exist_ok=True)
-        Path(args.json).write_text(json.dumps({"other_targets": other_targets(root, report, args.include_conditional),
+        prychyny = {k: 0 for k in OTHER_PRYCHYNY}
+        nechytani: list[list[str]] = []
+        cili = other_targets(root, report, args.include_conditional, prychyny, nechytani)
+        Path(args.json).write_text(json.dumps({"other_targets": cili, "other_prychyny": prychyny,
+                                               "nechytani": nechytani,
                                                "future_targets": [[n, it["ed"]] for n, it in future],
                                                "future_kept": [[n, ed] for n, st in progress.items() for ed in st["kept"]],
                                                "version": VERSION, "total": total, "missing_card": missing_cards,
