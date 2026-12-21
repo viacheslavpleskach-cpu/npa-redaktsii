@@ -218,7 +218,8 @@ def main():
     if not (COPY / "skrypty" / "npa.py").exists():
         shutil.copy2(PKG / "tests" / "fixtures" / "npa.py", COPY / "skrypty" / "npa.py")
         info["npa_py"] = "у копії не було skrypty/npa.py — узято чинний npa.py з пакета"
-    for f in ("sync_api_v4_1.py", "patch_npa_v4_1.py"):
+    (COPY / "skrypty" / "stari").mkdir(exist_ok=True)
+    for f in ("sync_api_v4_1.py", "stari/patch_npa_v4_1.py"):
         shutil.copy2(PKG / "skrypty" / f, COPY / "skrypty" / f)
     shutil.copy2(COPY / "skrypty" / "npa.py", OUT / "npa_original.py")
     (OUT / "env.json").write_text(json.dumps(info, ensure_ascii=False, indent=1), encoding="utf-8")
@@ -255,7 +256,7 @@ def main():
               ("redaktsii", "КАС"), ("redaktsii", "2343-12"), ("porivniaty", "КАС", "193", "--z", "01.01.2019", "--po", "23.11.2026")]
     for i, c in enumerate(checks):
         run(f"npa_before_{i}", npa(*c))
-    run("patch_npa", [sys.executable, COPY / "skrypty" / "patch_npa_v4_1.py"])
+    run("patch_npa", [sys.executable, COPY / "skrypty" / "stari" / "patch_npa_v4_1.py"])
     for i, c in enumerate(checks):
         run(f"npa_after_{i}", npa(*c))
 

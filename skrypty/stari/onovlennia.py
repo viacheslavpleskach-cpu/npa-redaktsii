@@ -13,7 +13,7 @@
 """
 import csv, json, os, sys
 
-KORIN = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+KORIN = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 
 def perelik():

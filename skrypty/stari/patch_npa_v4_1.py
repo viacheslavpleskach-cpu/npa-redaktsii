@@ -131,7 +131,7 @@ REPLACEMENTS = [
 
 def main():
     ap = argparse.ArgumentParser(description="Патч npa.py v4.1")
-    ap.add_argument("--file", default=os.path.join(os.path.dirname(os.path.abspath(__file__)), "npa.py"))
+    ap.add_argument("--file", default=os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "npa.py"))
     ap.add_argument("--check", action="store_true")
     ap.add_argument("--revert", action="store_true")
     a = ap.parse_args()

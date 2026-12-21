@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Перевірка skrypty/npa.py на самому архіві (решта тестів перевіряє patch_npa_v4_1.py на копії tests/fixtures/npa.py).
+"""Перевірка skrypty/npa.py на самому архіві (решта тестів перевіряє stari/patch_npa_v4_1.py на копії tests/fixtures/npa.py).
 Запуск: python -m pytest tests/test_npa_arkhiv.py  або  python -m unittest tests.test_npa_arkhiv"""
 import datetime as dt
 import io
@@ -185,6 +185,90 @@ class Arkhiv(unittest.TestCase):
         if len(rows) > 1:
             with self.assertRaises(SystemExit):
                 npa.znaity('Закон про зміни до КПК', dt.date(2026, 1, 1))
+
+
+def kod(f, **kw):
+    """(код виходу, вивід разом із повідомленням sys.exit)."""
+    buf, k = io.StringIO(), 0
+    with redirect_stdout(buf):
+        try:
+            f(SimpleNamespace(**kw))
+        except SystemExit as e:
+            k = 1 if e.code else 0
+            if isinstance(e.code, str):
+                print(e.code)
+    return k, buf.getvalue()
+
+
+class Vidpovid458(unittest.TestCase):
+    """4.5.8: відсутність статті — не «не змінювалася»; попередження порівняння; примітки; пошук із «*»."""
+
+    def por(self, akt, st, z, po):
+        return kod(npa.cmd_porivniaty, akt=akt, stattia=st, z=z, po=po)
+
+    def test_porivniaty_statti_nemaie(self):
+        for akt, st in (('КПК', '999'), ('1210-2011-п', '9')):
+            k, t = self.por(akt, st, '01.01.2020', '01.01.2026')
+            self.assertEqual(k, 1, akt)
+            self.assertIn('не знайдено в жодній із двох редакцій', t)
+            self.assertNotIn('Текст статті не змінився', t)
+        self.assertIn('не поділено на статті', t)
+
+    def test_porivniaty_dodana(self):
+        k, t = self.por('КК', '111-1', '01.01.2020', '01.01.2024')
+        self.assertEqual(k, 0)
+        self.assertIn('Статті 111-1 немає в редакції від 01.01.2020', t)
+
+    def test_porivniaty_nova_redaktsiia_i_poperedzhennia(self):
+        k, t = self.por('КАС', '99', '01.01.2015', '01.01.2026')
+        self.assertIn('між датами акт викладено в новій редакції (15.12.2017)', t)
+        self.assertIn('умовною датою', t)
+        self.assertNotIn('нової редакції (', self.por('КАС', '286', '01.01.2018', '01.01.2024')[1])
+        self.assertNotIn('між датами акт викладено', self.por('КАС', '286', '01.01.2018', '01.01.2024')[1])
+
+    def test_porivniaty_lyshe_prymitky(self):
+        for akt, st, z, po in (('КУпАП', '247', '01.01.2016', '01.01.2024'), ('ЄКПЛ', '6', '01.01.2005', '01.01.2026')):
+            self.assertIn('різниця лише в примітках чи оформленні', self.por(akt, st, z, po)[1], akt)
+
+    def test_prymitka_pro_nekonstytutsiinist(self):
+        """КК, ст. 375: 26.06.2020 додано лише примітку про неконституційність — це не «норма та сама»."""
+        t = self.por('КК', '375', '15.06.2020', '01.07.2020')[1]
+        self.assertIn('додано примітку про неконституційність', t)
+        z = out(npa.cmd_zminy, akt='КК', stattia='375', z='2020', po='2021')
+        self.assertIn('перевірити, чи норма діяла', z)
+        self.assertNotIn('норма та сама', z)
+
+    def test_stara_i_nova_forma_prymitky(self):
+        do = ['1. Текст. ( Частина втратила чинність згідно із Законом N 1-IV ( 1-15 ) )']
+        self.assertEqual(npa.prymitky_pro_diiu(do, ['1. Текст.', '{Частина втратила чинність згідно із Законом № 1-IV}']), [])
+        self.assertEqual(len(npa.prymitky_pro_diiu(['1. Текст.'], ['1. Текст.', '{Положення визнано неконституційним}'])), 1)
+
+    def test_stattia_i_zminy_nemaie(self):
+        k, t = kod(npa.cmd_stattia, akt='КПК', stattia='999', na=None)
+        self.assertEqual(k, 1)
+        self.assertNotIn('її тоді ще не було', t)
+        self.assertIn('zminy КК 111-1', kod(npa.cmd_stattia, akt='КК', stattia='111-1', na='01.01.2020')[1])
+        k, t = kod(npa.cmd_zminy, akt='КПК', stattia='999', z='2020', po='2024')
+        self.assertEqual(k, 1)
+        self.assertNotIn('У періоді стаття не змінювалася', t)
+
+    def test_nomer_z_chastynoiu(self):
+        for s, n in (('ч. 3 ст. 286', '286'), ('286 ч. 3', '286'), ('106 ч.1 п.3', '106'), ('частина 2 статті 289-3', '289-3'),
+                     ('ст. 15¹', '15-1'), ('286 ', '286'), ('п. 3', 'п. 3')):
+            self.assertEqual(npa.norm_nomer(s), n, s)
+
+    def test_maibutnia_data(self):
+        self.assertIn('ще не настало', kod(npa.cmd_stattia, akt='Закон про судоустрій', stattia='106', na='01.01.2099')[1])
+
+    def test_poshuk_zirochka_i_pidkazka(self):
+        def p(fraza, slova=False):
+            return out(npa.cmd_poshuk, akt='Закон про судоустрій', fraza=fraza, na='01.12.2026', max=30, slova=slova)
+        self.assertIn('[Стаття 109]', p('істотн* дисциплінарн* проступ*'))
+        self.assertIn('[Стаття 109]', p('проступ* істотн*', True))
+        t = p('істотний дисциплінарний проступок')
+        self.assertIn('Знайдено рядків: 0', t)
+        self.assertIn('"істотн* дисциплінарн* проступ*" --slova', t)
+        self.assertIn('[Стаття 109]', p('істотного дисциплінарного проступку'))
 
 
 if __name__ == '__main__':

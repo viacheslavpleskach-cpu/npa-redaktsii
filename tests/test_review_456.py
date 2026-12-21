@@ -60,7 +60,7 @@ class Other(unittest.TestCase):
 
     def test_isolated_migration(self):
         r, s, c, eds, mod = world_two_future()
-        cmd = [sys.executable, "-I", "-B", str(SKRYPTY/"plan_452.py"), str(r)]
+        cmd = [sys.executable, "-I", "-B", str(SKRYPTY/"stari"/"plan_452.py"), str(r)]
         def run(*args):
             return subprocess.run(cmd+list(args), text=True, capture_output=True)
         err = run()

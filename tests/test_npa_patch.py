@@ -12,7 +12,7 @@ import unittest
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-PATCH = HERE.parent / "skrypty" / "patch_npa_v4_1.py"
+PATCH = HERE.parent / "skrypty" / "stari" / "patch_npa_v4_1.py"
 NPA = Path(os.environ.get("NPA_PY", HERE / "fixtures" / "npa.py"))
 
 LEG = "# Тест | редакція від {d} | Редакція\n# Підстава: —\n# Джерело: https://zakon.rada.gov.ua/laws/show/{n}/ed{e} (© Верховна Рада України, CC BY 4.0)\n\n"

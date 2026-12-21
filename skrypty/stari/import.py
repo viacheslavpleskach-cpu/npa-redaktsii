@@ -11,7 +11,7 @@
 """
 import csv, json, os, sys, glob
 
-KORIN = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+KORIN = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 
 def slug(nreg):

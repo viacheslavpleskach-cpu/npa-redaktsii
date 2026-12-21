@@ -5,7 +5,7 @@ from test_v4_1_9_html_superscripts import world, OLD
 from test_sync_integration import World, DOC_UPDATE_URL
 import sys
 from helpers import SKRYPTY
-sys.path.insert(0, str(SKRYPTY))
+sys.path.insert(0, str(SKRYPTY / "stari"))
 from plan_452 import plan
 sys.path.pop(0)
 

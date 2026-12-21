@@ -14,7 +14,7 @@ from helpers import S, SKRYPTY, http_date_for, txt_url
 from test_v4_1_9_html_superscripts import NREG, card, repair, body_of
 from test_v4_5_3_spysok import world_two_future, spysok_file, tekst
 
-sys.path.insert(0, str(SKRYPTY))
+sys.path.insert(0, str(SKRYPTY / "stari"))
 from plan_452 import plan  # noqa: E402
 sys.path.pop(0)
 
