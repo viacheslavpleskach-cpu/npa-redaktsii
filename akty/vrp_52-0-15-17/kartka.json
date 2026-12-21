@@ -4,7 +4,7 @@
  "stan": "",
  "rezhym": "chynna",
  "dzherelo": "https://hcj.gov.ua/sites/default/files/field/reglament_vrp_05.11.2026_aktualizovanyy_tekst.pdf",
- "perevireno": "2026-11-28T18:20:00+00:00",
+ "perevireno": "2026-12-21T21:27:55+00:00",
  "redaktsii": [
   {
    "ed": "20261105",
@@ -23,8 +23,8 @@
  "podii": [],
  "bez_redaktsii": false,
  "ruchna_perevirka": {
-  "data": "2026-11-28T18:20:00+00:00",
-  "sposib": "PDF актуалізованого тексту з сайту ВРП, наданий власником архіву",
+  "data": "2026-12-21T21:27:55+00:00",
+  "sposib": "сторінка «Локальні нормативні акти ВРП» сайту ВРП у браузері власника (Chrome): посилання на той самий PDF; текст узято з PDF, наданого власником 28.11.2026",
   "rezultat": "текст станом на 05.11.2026 (15 рішень про внесення змін після редакції від 21.11.2023)",
   "chomu_vruchnu": "акта немає на zakon.rada.gov.ua і в API data.rada.gov.ua"
  }
