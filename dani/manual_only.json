@@ -71,6 +71,20 @@
    "checked_at": "2026-12-16T06:22:21+00:00",
    "dzherelo": "https://hcj.gov.ua/sites/default/files/field/reglament_vrp_05.11.2026_aktualizovanyy_tekst.pdf",
    "api_reason": "HTTP 302 → https://data.rada.gov.ua/go/a"
+  },
+  "vrp_3713-0-15-24": {
+   "nazva": "Положення про службу дисциплінарних інспекторів Вищої ради правосуддя (рішення ВРП від 19.12.2024 № 3713/0/15-24)",
+   "reason": "акта немає на zakon.rada.gov.ua і в API data.rada.gov.ua; PDF актуалізованого тексту з сайту ВРП",
+   "http": [],
+   "checked_at": "2026-12-21T21:32:28+00:00",
+   "dzherelo": "https://hcj.gov.ua/sites/default/files/field/polozhennya_pro_sdi_18.12.2025.pdf"
+  },
+  "vrp_3689-0-15-17": {
+   "nazva": "Положення про автоматизовану систему розподілу справ (рішення ВРП від 16.11.2017 № 3689/0/15-17, у редакції рішення від 19.12.2024 № 3714/0/15-24)",
+   "reason": "акта немає на zakon.rada.gov.ua і в API data.rada.gov.ua; PDF актуалізованого тексту з сайту ВРП",
+   "http": [],
+   "checked_at": "2026-12-21T21:32:28+00:00",
+   "dzherelo": "https://hcj.gov.ua/sites/default/files/field/avtorozpodil_05.11.2026.pdf"
   }
  }
 }
