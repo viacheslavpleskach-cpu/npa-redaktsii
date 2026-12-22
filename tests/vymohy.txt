@@ -1,0 +1,3 @@
+# Залежності тестів npa-redaktsii (процес «Тести npa-redaktsii»). Автор: В'ячеслав Плескач.
+requests      # sync_api_v4_1.py (мережу в тестах імітовано)
+pdfplumber    # pdf_vrp.py

@@ -1,0 +1,48 @@
+# Офлайн-тести скриптів і цілісність архіву після кожного push у main (зокрема після щотижневого надсилання даних).
+# Автор: В'ячеслав Плескач. З 22.12.2026 («НПА_план_перевірок_2026-12-22.md», п. 3.1).
+# До порталу Верховної Ради процес не звертається; даних не змінює. Щотижневий запуск ловить помилки, що залежать від дати.
+name: Тести npa-redaktsii
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 5 * * 1'
+permissions:
+  contents: read
+env:
+  TZ: Europe/Kyiv
+jobs:
+  testy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Залежності тестів
+        run: python3 -m pip install -q -r tests/vymohy.txt
+      - name: Офлайн-тести
+        # Пропущений тест не має ставати непомітним: дозволено лише один (test_reference_453_behaviour — потрібен оригінал 4.5.3).
+        run: |
+          set -o pipefail
+          python3 -W ignore -m unittest discover -s tests 2>&1 | tee "$RUNNER_TEMP/testy.txt"
+          grep -qE '^OK( \(skipped=1\))?$' "$RUNNER_TEMP/testy.txt" || { echo "::error::Пропущено більше тестів, ніж дозволено"; exit 1; }
+      - name: Цілісність сховища (SHA-256 кожної редакції)
+        if: '!cancelled()'
+        run: python3 -I skrypty/skhovyshche.py perevirka .
+      - name: Картки й тексти (пошкоджених і з чужою датою немає)
+        if: '!cancelled()'
+        # Код 1 від verify — це й відсутні тексти, які NAS ще дозавантажує; тому зупиняють лише corrupt, date_mismatch і акт без картки.
+        run: |
+          python3 -I skrypty/sync_api_v4_1.py --root . verify --include-conditional --json "$RUNNER_TEMP/verify.json" | tail -4 || true
+          python3 -I - "$RUNNER_TEMP/verify.json" <<'PY'
+          import json, sys
+          v = json.load(open(sys.argv[1], encoding="utf-8"))
+          bez = [n for n in v["missing_card"] if n not in {"994_535", "994_059", "994_802", "994_804", "994_537", "994_180"}]
+          vady = v["total"]["corrupt"] + v["total"]["date_mismatch"]
+          print("corrupt + date_mismatch:", vady, "| без картки:", ", ".join(bez) or "—")
+          sys.exit(1 if vady or bez else 0)
+          PY
