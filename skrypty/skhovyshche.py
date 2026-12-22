@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """skhovyshche.py — сховище текстів редакцій акта: звичайні файли або абзаци.
 
-Автор: В'ячеслав Плескач. 18.12.2026, версія 1.0.
+Автор: В'ячеслав Плескач. 18.12.2026, версія 1.1 (22.12.2026 — команда dani).
 
 Два формати теки акта `akty/<номер>/` (формат визначається за наявністю `sklad.json`):
 
@@ -24,6 +24,8 @@
   konvertuvaty <корінь> [--akt НОМЕР …]   txt → абзаци; кожну редакцію відтворено й звірено побайтово до видалення red/
   eksport <тека акта> <тека-вихід>          абзаци → red/<ед>.txt у теці-вихід (NAS)
   import <корінь> <тека з akty/…/red/*.txt> тексти дня NAS (txt) → абзаци відповідних актів репозиторію
+  dani <корінь> <тека з dani/*.json>         службові файли дня NAS → dani/ репозиторію: perevirka.json і
+                                             manual_only.json об'єднуються, решта копіюється побайтово
   tekst <корінь> <номер> <ед>                текст редакції у stdout (побайтово)
   perevirka <корінь> [--akt НОМЕР …]         відтворити всі редакції і звірити SHA-256 зі складом
   rozmir <корінь>                            розмір сховища за форматами
@@ -37,7 +39,7 @@ import os
 import sys
 from pathlib import Path
 
-VERSIIA = "1.0"
+VERSIIA = "1.1"
 POOL = "abzatsy.txt"
 SKLAD = "sklad.json"
 
@@ -303,6 +305,108 @@ def import_txt(root: Path, src: Path) -> list[str]:
     return done
 
 
+# ---------------------------------------------------------------- службові файли дня NAS
+def _avto_prychyna(z: dict) -> bool:
+    """Причину в manual_only.json записав синхронізатор, а не власник (= sync_api_v4_1._auto_manual_reason)."""
+    r = str(z.get("reason") or "")
+    return (not r or r == "endpoint недоступний" or r == z.get("api_reason") or r.startswith(("HTTP ", "Картка "))
+            or any(str(h).endswith(r) for h in z.get("http") or []))
+
+
+def _kartka(d: Path) -> dict:
+    try:
+        k = json.loads((d / "kartka.json").read_text(encoding="utf-8"))
+        return k if isinstance(k, dict) else {}
+    except (OSError, ValueError):
+        return {}
+
+
+def obiednaty_perevirku(repo: dict, nas: dict) -> dict:
+    """dani/perevirka.json: для кожного акта — запис із пізнішим checked_at."""
+    out = dict(repo)
+    for n, z in nas.items():
+        if n not in out or str(z.get("checked_at") or "") > str(out[n].get("checked_at") or ""):
+            out[n] = z
+    return dict(sorted(out.items()))
+
+
+def obiednaty_manual_only(repo: dict, nas: dict, api_z: dict[str, str] | None = None) -> tuple[dict, list[str]]:
+    """dani/manual_only.json: версія NAS не затирає репозиторій.
+
+    NAS не бере цей файл із GitHub, тож акти й описи, які власник додав у репозиторії (з 21.12.2026 — два положення ВРП),
+    у його версії відсутні. Відповідь API (http, checked_at, api_reason) — із пізнішого запису; назва, джерело і
+    причина, яку записав власник, — із репозиторію. Акт, якого немає у версії NAS, лишається; знімається лише тоді, коли
+    синхронізатор уже отримав його картку з API пізніше за запис (api_z: номер → api.checked_at картки)."""
+    a, b = dict(repo.get("akty") or {}), dict(nas.get("akty") or {})
+    out: dict[str, dict] = {}
+    zniato: list[str] = []
+    for n in sorted(set(a) | set(b)):
+        x, y = a.get(n), b.get(n)
+        if y is None:
+            if (api_z or {}).get(n, "") > str(x.get("checked_at") or ""):
+                zniato.append(n)
+            else:
+                out[n] = x
+            continue
+        if x is None:
+            out[n] = y
+            continue
+        z = dict(x)
+        if str(y.get("checked_at") or "") > str(x.get("checked_at") or ""):
+            z = {**x, **y}
+            for k in ("nazva", "dzherelo"):
+                if x.get(k):
+                    z[k] = x[k]
+            if not _avto_prychyna(x):
+                z["reason"] = x["reason"]
+                if _avto_prychyna(y) and y.get("reason"):
+                    z["api_reason"] = y["reason"]
+        out[n] = z
+    return {**nas, **repo, "akty": out}, zniato
+
+
+def import_dani(root: Path, src: Path) -> list[str]:
+    """dani/*.json дня NAS → репозиторій. Спершу читаються всі файли (пошкоджений JSON — помилка до запису)."""
+    novi: dict[str, bytes] = {}
+    zvit: list[str] = []
+
+    def chyt(p: Path) -> dict:
+        try:
+            v = json.loads(p.read_text(encoding="utf-8"))
+        except (OSError, ValueError) as exc:
+            raise SkhovyshcheError(f"{p}: не читається ({exc})")
+        if not isinstance(v, dict):
+            raise SkhovyshcheError(f"{p}: очікувався об'єкт JSON")
+        return v
+
+    for f in sorted((src / "dani").glob("*.json")):
+        nas, stare = chyt(f), root / "dani" / f.name
+        if f.name not in ("perevirka.json", "manual_only.json") or not stare.exists():
+            novi[f.name] = f.read_bytes()
+            zvit.append(f"{f.name}: скопійовано")
+            continue
+        repo = chyt(stare)
+        if f.name == "perevirka.json":
+            res = obiednaty_perevirku(repo, nas)
+            zvit.append(f"{f.name}: об'єднано, актів {len(res)}")
+        else:
+            api_z = {}
+            for n in set(repo.get("akty") or {}) - set(nas.get("akty") or {}):
+                api = (_kartka(akt_dir(src, n)) or _kartka(akt_dir(root, n))).get("api") or {}
+                if api.get("source") == "json-card":
+                    api_z[n] = str(api.get("checked_at") or "")
+            res, zniato = obiednaty_manual_only(repo, nas, api_z)
+            zvit.append(f"{f.name}: об'єднано, актів {len(res['akty'])}"
+                        + (f"; знято (тепер в API): {', '.join(zniato)}" if zniato else ""))
+        novi[f.name] = (json.dumps(res, ensure_ascii=False, indent=1) + "\n").encode("utf-8")
+    (root / "dani").mkdir(exist_ok=True)
+    for name, data in novi.items():
+        tmp = root / "dani" / (name + ".tmp")
+        tmp.write_bytes(data)
+        os.replace(tmp, root / "dani" / name)
+    return zvit
+
+
 # ---------------------------------------------------------------- CLI
 def _akty(root: Path, only: list[str] | None) -> list[Path]:
     if only:
@@ -316,6 +420,7 @@ def main(argv=None) -> int:
     p = sub.add_parser("konvertuvaty"); p.add_argument("root"); p.add_argument("--akt", nargs="*")
     p = sub.add_parser("eksport"); p.add_argument("akt_dir"); p.add_argument("out")
     p = sub.add_parser("import"); p.add_argument("root"); p.add_argument("src")
+    p = sub.add_parser("dani"); p.add_argument("root"); p.add_argument("src")
     p = sub.add_parser("tekst"); p.add_argument("root"); p.add_argument("nreg"); p.add_argument("ed")
     p = sub.add_parser("perevirka"); p.add_argument("root"); p.add_argument("--akt", nargs="*")
     p = sub.add_parser("rozmir"); p.add_argument("root")
@@ -335,6 +440,9 @@ def main(argv=None) -> int:
             print(f"Імпортовано текстів: {len(done)}")
             for x in done:
                 print("  " + x)
+        elif a.cmd == "dani":
+            for x in import_dani(Path(a.root), Path(a.src)):
+                print(x)
         elif a.cmd == "tekst":
             data = chytaty(akt_dir(a.root, a.nreg), a.ed)
             if data is None:

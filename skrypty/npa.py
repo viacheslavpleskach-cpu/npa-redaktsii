@@ -535,6 +535,8 @@ def shapka(k, r, na, pop):
     st = {'verified': 'перевірено (SHA-256 і DocumentDate з API)',
           'legacy_unverified': 'старий імпорт без контрольної суми — для цитування звірити із сайтом',
           'corrupt': 'ПОШКОДЖЕНО', 'date_mismatch': 'ДАТА НЕ ЗБІГАЄТЬСЯ'}.get(r.get('text_status'))
+    if r.get('text_status') == 'verified' and r.get('document_date_osnova'):   # 4.5.9: редакції до 1970 року
+        st = 'перевірено (SHA-256 з API; ' + r['document_date_osnova'] + ')'
     if st:
         s.append(f'Перевірка тексту: {st}')
     s += ['⚠ ' + p for p in pop]

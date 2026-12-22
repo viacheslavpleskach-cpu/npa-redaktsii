@@ -12,13 +12,15 @@
                       з sync_api_v4_1.py 4.5.1 такі тексти знаходить і відновлює денна порція NAS сама — нова знахідка
                       означає, що порція ще не дійшла до тексту (перевірити наступного тижня);
   smittia_*         — mojibake, символ заміни U+FFFD, теги й сутності HTML, керівні символи, рядки інтерфейсу сайту;
-  latyn             — латинські літери-двійники всередині кириличних слів (рядків);
+  latyn             — латинські літери-двійники всередині кириличних слів; з 22.12.2026 ключ — акт і слово, а не
+                      редакція: описка тексту API переходить у кожну наступну редакцію акта, і нова редакція з тими
+                      самими словами — не нова вада (22.12.2026: 66 хибних у 2755-17);
   dubl_statti       — номер статті двічі в основному тексті (поза змістом і прикінцевими положеннями);
   identychna        — текст редакції збігається з попередньою (буває законно — тоді в базу);
   bez_tekstu        — у картці tekst=true, а тексту немає; tekst_bez_kartky — текст є, редакції в картці немає.
 Також: npa.py stattia / zminy / chastota на кількох кодексах — без винятків.
 
-База відомих вад — tests/live/stres_bazova.json ({"<код>": ["<акт> <ед> <деталь>", …]}). Скрипт повідомляє лише
+База відомих вад — tests/live/stres_bazova.json ({"<код>": ["<акт> <ед> <деталь>", …]}; latyn — "<акт> <слово>"). Скрипт повідомляє лише
 нові; базу оновлює лише власник (--onovyty-bazu після його рішення). Код виходу: 0 — нових вад немає; 1 — є;
 2 — помилка запуску. Щотижневе завдання надсилання НПА запускає його після імпорту днів і перед push; нові вади —
 у підсумок, надсилання не зупиняють (крім bez_tekstu і помилки запуску).
@@ -42,6 +44,12 @@ SMITTIA = [("mojibake", re.compile(r"Ð[\x80-\xbf]|Ñ[\x80-\xbf]|â€|Ã[\x80-\
            ("keruvalni", re.compile(r"[\x00-\x08\x0b\x0c\x0e-\x1f\x7f]")),
            ("saity", re.compile(r"^\s*(?:Друкувати|Пошук|Перейти|Шрифт|Головна|Картка документа|Шукати в документі)\s*$"))]
 LATYN = re.compile(r"[а-яіїєґА-ЯІЇЄҐ][aceiopxyKMHTBCEAOPX][а-яіїєґ]")
+SLOVO = re.compile(r"[\w'’ʼ-]+")
+
+
+def slova_latyn(radky) -> set:
+    """Слова з латинськими двійниками; регістр не розрізняється («Бiодизель» = «бiодизель»)."""
+    return {s.strip("'’ʼ-").casefold() for l in radky if LATYN.search(l) for s in SLOVO.findall(l) if LATYN.search(s)}
 
 
 def zavantazhyty_npa():
@@ -57,6 +65,7 @@ def zavantazhyty_npa():
 
 def perevirka(npa, akty=None):
     rez = collections.defaultdict(list)
+    latyn = collections.defaultdict(list)   # "<акт> <слово>" → редакції
 
     def dod(kod, nreg, ed, detal=""):
         rez[kod].append(f"{nreg} {ed} {detal}".strip())
@@ -99,14 +108,15 @@ def perevirka(npa, akty=None):
                 n = sum(1 for l in radky if rx.search(l))
                 if n:
                     dod("smittia_" + kod, nreg, ed)
-            n = sum(1 for l in radky if LATYN.search(l))
-            if n:
-                dod("latyn", nreg, ed)
+            for s in slova_latyn(radky):
+                latyn[f"{nreg} {s}"].append(ed)
             h = hashlib.sha256("\n".join(radky).encode("utf-8")).hexdigest()
             if poperednii and poperednii[1] == h:
                 dod("identychna", nreg, ed, f"= {poperednii[0]}")
             poperednii = (ed, h)
-    return rez
+    if latyn:
+        rez["latyn"] = sorted(latyn)
+    return rez, latyn
 
 
 def komandy(npa):
@@ -140,7 +150,7 @@ def main(argv=None):
     a = ap.parse_args(argv)
     try:
         npa = zavantazhyty_npa()
-        rez = perevirka(npa, set(a.akty) if a.akty else None)
+        rez, latyn = perevirka(npa, set(a.akty) if a.akty else None)
         zbii = komandy(npa) if not a.akty else []
     except Exception as e:  # noqa: BLE001
         print(f"ПОМИЛКА ЗАПУСКУ: {type(e).__name__}: {e}")
@@ -162,7 +172,8 @@ def main(argv=None):
     for k, v in sorted(novi.items()):
         print(f"НОВЕ {k}:")
         for x in v[:20]:
-            print(f"   {x}")
+            print(f"   {x}" + (f" — ред. {latyn[x][0]}" + (f" і ще {len(latyn[x]) - 1}" if len(latyn[x]) > 1 else "")
+                             if k == "latyn" else ""))
         if len(v) > 20:
             print(f"   … ще {len(v) - 20}")
     for k, v in sorted(znykly.items()):
@@ -170,7 +181,7 @@ def main(argv=None):
     for z in zbii:
         print(f"ЗБІЙ КОМАНДИ: {z}")
     if a.json:
-        Path(a.json).write_text(json.dumps({"vsi": rez, "novi": novi, "znykly": znykly, "zbii": zbii},
+        Path(a.json).write_text(json.dumps({"vsi": rez, "novi": novi, "znykly": znykly, "zbii": zbii, "latyn_redaktsii": latyn},
                                            ensure_ascii=False, indent=1), encoding="utf-8")
     if not novi and not zbii:
         print("Нових вад немає.")

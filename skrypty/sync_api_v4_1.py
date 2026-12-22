@@ -26,6 +26,11 @@
 * старі офіційні номери підстав зберігаються; нові номери беруться з картки акта-підстави,
   а не виводяться евристично із суфікса nreg.
 
+v4.5.9 (22.12.2026): редакції до 01.01.1970. Для них портал віддає правильний текст, але в DocumentDate ставить час зміни
+файла (= Last-Modified), тож текст щодня відхилявся (994_535 ed19520320, 994_059 ed19630916 — звірено із сайтом у Chrome).
+Такий текст приймається, лише якщо DocumentDate і Last-Modified — той самий момент, в архіві є чинна редакція акта і
+текст відрізняється від усіх збережених редакцій; у шапці й картці (document_date_osnova) це зазначено.
+
 v4.5.7 (20.12.2026): verify --json — other_prychyny (кількість інших цілей за причиною) і nechytani; текст, який
 структурна перевірка не прочитала, позначається в dani/struktura.json («nechytanyi:<sha256>») і більше не тримає акт у
 черзі щодня.
@@ -287,7 +292,7 @@ except ImportError as exc:  # pragma: no cover - runtime diagnostic
 
 DATA_HOST = "https://data.rada.gov.ua"
 PUBLIC_HOST = "https://zakon.rada.gov.ua"
-VERSION = "4.5.7"
+VERSION = "4.5.9"
 USER_AGENT = "OpenData"
 DOC_UPDATE_URL = f"{DATA_HOST}/ogd/zak/laws/data/csv/doc-update.txt"
 PODIA_URL = f"{DATA_HOST}/ogd/zak/laws/data/csv/podia.txt"
@@ -544,6 +549,35 @@ def _conditional_header_matches(raw: str | None, requested_ed: str) -> bool:
         return False
 
 
+POCHATOK_UNIX = "19700101"
+
+
+def do_1970(ed: str | None) -> bool:
+    """Датована редакція до 01.01.1970 (умовні 3000xxxx — ні)."""
+    day = edition_date(ed)
+    return bool(day) and day < POCHATOK_UNIX
+
+
+def zaminena_data_do_1970(headers: Any, requested_ed: str | None) -> str | None:
+    """v4.5.9: день, який портал поставив у DocumentDate замість дати редакції до 1970 року, або None.
+
+    Дату до 01.01.1970 портал не передає: DocumentDate дорівнює Last-Modified (22.12.2026: 994_535 ed19520320 —
+    обидва «Fri, 28 Sep 2018 09:05:05 GMT»), хоча тіло — саме запитана редакція. Для решти редакцій DocumentDate —
+    дата редакції з поточним часом доби, тож збіг із Last-Modified до секунди означає, що дати немає, а не що
+    повернуто іншу редакцію."""
+    if not do_1970(requested_ed):
+        return None
+    moments = []
+    for name in ("DocumentDate", "Last-Modified"):
+        try:
+            moments.append(email.utils.parsedate_to_datetime(str(header_value(headers, name) or "").strip()))
+        except (TypeError, ValueError, OverflowError):
+            return None
+    if None in moments or moments[0] != moments[1]:
+        return None
+    return kyiv_date(moments[0]).strftime("%Y%m%d")
+
+
 def validate_document_date(headers: Any, *, requested_ed: str | None = None,
                            expected_current_ed: str | None = None,
                            allow_unversioned_current: bool = False,
@@ -572,6 +606,8 @@ def validate_document_date(headers: Any, *, requested_ed: str | None = None,
             raise EditionDateMismatch(
                 "Немає datred у картці для перевірки поточного тексту; текст не збережено."
             )
+    if actual != expected and zaminena_data_do_1970(headers, requested_ed):
+        return expected   # v4.5.9; зміст додатково перевіряє osnova_do_1970
     if actual != expected:
         raise EditionDateMismatch(
             f"Сервер повернув редакцію від {date_display(actual)}, "
@@ -1368,7 +1404,42 @@ def previous_text(root: Path, nreg: str, editions: list[dict[str, Any]], ed: str
 
 
 # v4.2.6: метадані щойно записаного тексту — поза карткою, щоб перерваний запуск (бюджет, закрите вікно) їх не губив.
-TEKST_META_KEYS = ("sha256", "document_date", "text_source", "api_text_issue", "api_check", "api_text_fix")
+TEKST_META_KEYS = ("sha256", "document_date", "document_date_osnova", "text_source", "api_text_issue", "api_check", "api_text_fix")
+
+
+def osnova_do_1970(root: Path, nreg: str, ed: str | None, headers: Any, body: str,
+                   editions: list[dict[str, Any]], today: dt.date | None = None) -> str:
+    """v4.5.9: підстава прийняти текст редакції до 1970 року, коли DocumentDate її дати не підтверджує ('' — дату
+    підтверджено, як звичайно). Текст має відрізнятися від усіх збережених редакцій акта, зокрема від чинної: якби
+    портал мовчки віддав іншу редакцію, зміст збігся б. Немає з чим порівняти чи збіг — EditionDateMismatch."""
+    day = zaminena_data_do_1970(headers, ed)
+    if not day or _date_from_http_header(header_value(headers, "DocumentDate")) == edition_date(ed):
+        return ""
+    inshi = [x["ed"] for x in sorted(editions, key=edition_sort_key)
+             if x.get("ed") and x["ed"] != ed and not x["ed"].startswith("3000")]
+    norm = " ".join(body.split())
+    porivniano: list[str] = []
+    for x in inshi:
+        path = skh.tekst_path(root / "akty" / slug(nreg), x)
+        if not path.exists():
+            continue
+        if " ".join(split_text_file(path.read_bytes().decode("utf-8"))[1].split()) == norm:
+            raise EditionDateMismatch(
+                f"DocumentDate не підтверджує редакцію до 1970 року {ed}, а текст збігається з редакцією {x}. "
+                "Текст не збережено.")
+        porivniano.append(x)
+    now = (today or dt.date.today()).strftime("%Y%m%d")
+    chynna = next((x for x in reversed(inshi) if (edition_date(x) or x[:8]) <= now), None)
+    if inshi and (chynna or inshi[-1]) not in porivniano:
+        raise EditionDateMismatch(
+            f"DocumentDate не підтверджує редакцію до 1970 року {ed}, а чинної редакції для порівняння в архіві немає. "
+            "Текст не збережено; повторити, коли її буде завантажено.")
+    return (f"дату до 1970 року портал не передає: DocumentDate = Last-Modified ({date_display(day)}); "
+            + ("текст відрізняється від редакцій " + ", ".join(porivniano) if porivniano else "інших редакцій акт не має"))
+
+
+def _do_1970_label(ed: str) -> str:
+    return f"редакція {date_display(edition_date(ed))} до 1970 року, дату портал не передає"
 
 
 def _tekst_meta_path(root: Path, nreg: str, key: str) -> Path:
@@ -1414,6 +1485,9 @@ def restore_tekst_meta(root: Path, nreg: str, editions: list[dict[str, Any]], ed
         info["document_date"] = ed
     elif dd and parse_yyyymmdd(dd.group(1).strip()):
         info["document_date"] = parse_yyyymmdd(dd.group(1).strip())
+    elif dd and do_1970(ed) and dd.group(1).strip() == _do_1970_label(ed):
+        info["document_date"] = edition_date(ed)
+        info["document_date_osnova"] = "дату до 1970 року портал не передає (за шапкою файла)"
     if not ed or ed.startswith("3000"):
         return ""
     prev = previous_text(root, nreg, editions, ed)
@@ -2552,7 +2626,7 @@ def _merge_edition_metadata(new_item: dict[str, Any], old_item: dict[str, Any] |
     if not item.get("comment") and old_item.get("comment"):
         item["comment"] = old_item["comment"]
     # Метадані завантаження тексту (SHA-256, DocumentDate, джерело) не губимо між запусками.
-    for key in ("sha256", "document_date", "text_source"):
+    for key in ("sha256", "document_date", "document_date_osnova", "text_source"):
         if old_item.get(key) and not item.get(key):
             item[key] = old_item[key]
     if item.get("ed", "").startswith("3000") and old_item.get("data_na_saiti") and not item.get("comment"):
@@ -2654,6 +2728,8 @@ def classify_text_file(path: Path, ed: str | None, nreg: str | None = None,
         if ed and ed.startswith("3000"):
             if f"умовна редакція {ed}" not in label:
                 return "date_mismatch", f"DocumentDate «{label}» не підтверджує умовну редакцію {ed}"
+        elif ed and do_1970(ed) and label == _do_1970_label(ed):
+            return "verified", "SHA-256 збігається; дату редакції до 1970 року портал не передає"
         elif ed:
             if parse_yyyymmdd(label) != (edition_date(ed) or ed):
                 return "date_mismatch", f"DocumentDate {label} ≠ редакція {date_display(ed)}"
@@ -2716,7 +2792,7 @@ def normalized_card(root: Path, nreg: str, row: dict[str, str], parsed: dict[str
             "bez_posylannia": bool(merged.get("bez_posylannia")),
             "source": merged.get("source", "api"),
             "snapshot_only": bool(merged.get("snapshot_only")),
-            **{k: merged[k] for k in ("sha256", "document_date", "text_source") if merged.get(k)},
+            **{k: merged[k] for k in ("sha256", "document_date", "document_date_osnova", "text_source") if merged.get(k)},
         })
         _apply_manual(editions[-1], old_editions.get(ed))
     # Bulk дати для документів без історії залишаються єдиним snapshot, а не редакціями.
@@ -2869,7 +2945,7 @@ def existing_text_editions(root: Path, nreg: str) -> set[str]:
 
 def write_text_file(root: Path, nreg: str, card: dict[str, Any], ed: str | None,
                     text: str, info: dict[str, Any] | None, actual_date: str,
-                    digest: str) -> Path:
+                    digest: str, *, osnova_daty: str = "") -> Path:
     try:
         skh.vymahaty_txt(root / "akty" / slug(nreg), "запис тексту")
     except skh.SkhovyshcheError as exc:
@@ -2882,7 +2958,8 @@ def write_text_file(root: Path, nreg: str, card: dict[str, Any], ed: str | None,
         display = date_display(ed) or (info or {}).get("data_na_saiti") or "дата залежить від події"
         desc = (info or {}).get("opys", "Редакція")
         bases = ", ".join((info or {}).get("pidstava") or []) or "—"
-        doc_date_label = f"умовна редакція {ed} (штучний DocumentDate перевірено)" if ed.startswith("3000") else date_display(actual_date)
+        doc_date_label = (f"умовна редакція {ed} (штучний DocumentDate перевірено)" if ed.startswith("3000")
+                          else _do_1970_label(ed) if osnova_daty else date_display(actual_date))
         header = (
             f"# {card['nazva']} | {desc} | {display}\n"
             f"# Підстава: {bases}\n"
@@ -2958,6 +3035,8 @@ def sync_one(client: RadaHTTP, root: Path, row: dict[str, str],
         selected: list[str | None] = [requested]
     else:
         selected = choose_editions(mode, editions, include_conditional=include_conditional)
+        # v4.5.9: редакції до 1970 року — останніми: їхній текст порівнюється з рештою (osnova_do_1970).
+        selected.sort(key=do_1970)
 
     if parsed.get("invalid_source_ids"):
         info_messages.append("у наборі doc-update пропущено записи з некоректною датою редакції: "
@@ -3002,6 +3081,7 @@ def sync_one(client: RadaHTTP, root: Path, row: dict[str, str],
                 allow_unversioned_current=(ed is None),
                 allow_conditional=bool(include_conditional),
             )
+            osnova = osnova_do_1970(root, nreg, ed, headers, body, editions)
             digest = hashlib.sha256(body.encode("utf-8")).hexdigest()
             if len(body.strip()) < 20:
                 info_messages.append(f"{key}: короткий текст ({len(body)} символів); перевірте його окремо")
@@ -3028,13 +3108,16 @@ def sync_one(client: RadaHTTP, root: Path, row: dict[str, str],
                         digest = hashlib.sha256(body.encode("utf-8")).hexdigest()
                     else:
                         lost = drop_confirmed_symbols(lost, fix)
-            path = write_text_file(root, nreg, card, ed, body, info, actual_date, digest)
+            path = write_text_file(root, nreg, card, ed, body, info, actual_date, digest, osnova_daty=osnova)
             written.append(str(path.relative_to(root)))
             if info is not None:
                 info["tekst"] = True
                 info["text_status"] = "verified"
                 info["sha256"] = digest
                 info["document_date"] = actual_date
+                info.pop("document_date_osnova", None)
+                if osnova:
+                    info["document_date_osnova"] = osnova
                 info["text_source"] = text_source
                 if lost:
                     info["api_text_issue"] = (f"TXT API втрачає {loss_label(lost)} (" + ", ".join(lost[:5])
@@ -3791,6 +3874,7 @@ def run_verify(args: argparse.Namespace) -> int:
                 body, prefix, headers, actual, source = client.fetch_verified_text(
                     nreg, ed, (re.search(r"/(laws|rada)/show/", card.get("dzherelo", "")) or [None, "laws"])[1],
                     **fetch_kw)
+                osnova = osnova_do_1970(root, nreg, ed, headers, body, card.get("redaktsii", []))
             except BudgetExceeded as exc:
                 print(f"ЗУПИНКА ЗА БЮДЖЕТОМ: {exc}")
                 stopped = "бюджет трафіку"
@@ -3916,10 +4000,14 @@ def run_verify(args: argparse.Namespace) -> int:
                                          "html": str(fix.get("problem", ""))[:300]}
                     print(f"{nreg} {it['ed']}: [УВАГА] у тексті API втрачено {loss_label(lost)} ({', '.join(lost[:5])}); "
                           f"HTML API: {fix.get('problem', '')}")
-            write_text_file(root, nreg, card, ed, body, info, actual, digest)
+            write_text_file(root, nreg, card, ed, body, info, actual, digest, osnova_daty=osnova)
             if info is not None:
                 info.update({"tekst": True, "text_status": "verified", "sha256": digest,
                              "document_date": actual, "text_source": source})
+                info.pop("document_date_osnova", None)
+                if osnova:
+                    info["document_date_osnova"] = osnova
+                    print(f"{nreg} {ed}: {osnova}")
                 if not lost:
                     info.pop("api_text_issue", None)
                     info.pop("api_check", None)
