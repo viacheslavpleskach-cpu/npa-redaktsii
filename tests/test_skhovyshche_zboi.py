@@ -299,6 +299,82 @@ class TestPoshkodzhennia(Baza):
         self.assertIn("НЕМАЄ СКЛАДУ: 1-20", t)
 
 
+class TestKomandy(Baza):
+    """Команди й запобіжники, яких не перевіряв жоден тест (мутаційна перевірка 22.12.2026)."""
+
+    def txt(self, n, **teksty):
+        red = self.tmp / "akty" / n / "red"
+        red.mkdir(parents=True)
+        for ed, b in teksty.items():
+            (red / f"{ed}.txt").write_bytes(b)
+
+    def test_konvertuvaty_eksport_tekst_rozmir(self):
+        self.txt("1-20", e20200101=b"a\nb", e20210101=b"a\nc")
+        self.txt("2-20", e20200101=b"x" * 2000000)
+        self.assertEqual(zapusk("konvertuvaty", self.tmp, "--akt", "1/20", "1-20")[0], 0)
+        self.assertEqual(zapusk("rozmir", self.tmp), (0, "abzatsy: актів 1, редакцій 2, 0.0 МБ\ntxt: актів 1, редакцій 1, 1.9 МБ\n"))
+        self.assertEqual(zapusk("konvertuvaty", self.tmp), (0, "Перетворено актів: 1, редакцій: 1\n"))
+        self.assertEqual(zapusk("konvertuvaty", self.tmp), (0, "Перетворено актів: 0, редакцій: 0\n"))
+        self.assertIn("abzatsy: актів 2, редакцій 3, 1.9 МБ\ntxt: актів 0", zapusk("rozmir", self.tmp)[1])
+        self.assertEqual(zapusk("eksport", self.tmp / "akty" / "1-20", self.tmp / "o"), (0, "Розгорнуто редакцій: 2\n"))
+        self.assertEqual((self.tmp / "o" / "red" / "e20210101.txt").read_bytes(), b"a\nc")
+        cmd = [sys.executable, "-I", str(SKRYPTY / "skhovyshche.py"), "tekst", str(self.tmp), "1-20"]
+        r = subprocess.run([*cmd, "e20210101"], capture_output=True)
+        self.assertEqual((r.returncode, r.stdout, r.stderr), (0, b"a\nc", b""))
+        r = subprocess.run([*cmd, "e2099"], capture_output=True)
+        self.assertEqual((r.returncode, r.stdout), (1, b""))
+        self.assertIn("немає", r.stderr.decode())
+        self.assertEqual(H.tekst_path(self.tmp / "akty" / "1-20", "e20210101").read_text(), "a\nc")
+
+    def test_import_u_chastkovyi_klon(self):
+        """Картка називає тексти, яких у робочій копії немає (частковий клон): запис затер би сховище — відмова."""
+        d = self.tmp / "akty" / "1-20"
+        d.mkdir(parents=True)
+
+        def kartka(*eds):
+            (d / "kartka.json").write_text(json.dumps({"redaktsii": [{"ed": e, "tekst": t} for e, t in eds]}), encoding="utf-8")
+        den = self.tmp / "den" / "akty" / "1-20" / "red"
+        den.mkdir(parents=True)
+        (den / "20220101.txt").write_bytes(b"n")
+        kartka(("20200101", True), ("20220101", True))
+        rc, t = zapusk("import", self.tmp, self.tmp / "den")
+        self.assertEqual(rc, 2)
+        self.assertIn("ще 1 (напр. 20200101)", t)
+        self.assertEqual([p.name for p in d.iterdir()], ["kartka.json"])
+        kartka(("20200101", False), ("20220101", True))                  # решта текстів і так відсутня — можна
+        self.assertEqual(zapusk("import", self.tmp, self.tmp / "den"), (0, "Імпортовано текстів: 1\n  1-20/20220101\n"))
+        kartka(("20200101", True), ("20220101", True), ("20230101", True))   # акт розгорнуто — картка не заважає
+        self.assertEqual(zapusk("import", self.tmp, self.tmp / "den")[0], 0)
+
+    def test_import_dani_novyi_fail(self):
+        (self.tmp / "den" / "dani").mkdir(parents=True)
+        (self.tmp / "den" / "dani" / "perevirka.json").write_text('{"1-20": {}}', encoding="utf-8")
+        self.assertEqual(zapusk("dani", self.tmp, self.tmp / "den"), (0, "perevirka.json: скопійовано\n"))
+        (self.tmp / "den" / "dani" / "perevirka.json").write_text('{"2-20": {}}', encoding="utf-8")
+        self.assertIn("perevirka.json: об'єднано, актів 2", zapusk("dani", self.tmp, self.tmp / "den")[1])
+
+    def test_zapobizhnyky_zapysu(self):
+        d = self.tmp / "akty" / "1-20"
+        for ed in ("", "2020\n0101"):
+            with self.assertRaises(H.SkhovyshcheError):
+                H.zapysaty(d, ed, b"x")
+        self.assertFalse(d.exists())
+        self.txt("2-20", e2020=b"\xff")
+        with self.assertRaises(H.SkhovyshcheError):
+            H.konvertuvaty(self.tmp / "akty" / "2-20")
+        self.assertEqual((self.tmp / "akty" / "2-20" / "red" / "e2020.txt").read_bytes(), b"\xff")
+        self.assertIn("НЕМАЄ ТЕКИ: 7-20", zapusk("perevirka", self.tmp, "--akt", "7-20")[1])
+        (self.tmp / "akty" / "2-20" / "kartka.json").write_text("{", encoding="utf-8")
+        self.assertIn("КАРТКА НЕ ЧИТАЄТЬСЯ: 2-20", zapusk("perevirka", self.tmp)[1])
+
+    def test_nevdale_peretvorennia_skasovuietsia(self):
+        """Якщо відтворення не збіглося, склад і абзаци прибираються, а red/ лишається."""
+        self.txt("1-20", e2020=b"a")
+        with mock.patch.object(H, "_zibraty", lambda *a: b"inshe"), self.assertRaises(H.SkhovyshcheError):
+            H.konvertuvaty(self.tmp / "akty" / "1-20")
+        self.assertEqual([p.name for p in (self.tmp / "akty" / "1-20").iterdir()], ["red"])
+
+
 class TestNpaPoshkodzheno(Baza):
     def test_prychyna_bez_trasuvannia(self):
         (self.tmp / "skrypty").mkdir()
@@ -401,7 +477,7 @@ class TestVidnovyty(Baza):
         with mock.patch.object(H, "eksport", side_effect=OSError(28, "No space left on device")):
             rc, t = zapusk("vidnovyty", self.root, self.out)
         self.assertEqual(rc, 2)
-        self.assertNotIn("Traceback", t)
+        self.assertIn("ПОМИЛКА ФАЙЛОВОЇ СИСТЕМИ", t)
         self.assertFalse((self.out / ".npa_arkhiv.json").exists())
 
 

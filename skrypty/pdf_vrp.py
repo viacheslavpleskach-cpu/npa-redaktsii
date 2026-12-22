@@ -2,7 +2,7 @@
 """Перетворення PDF актуалізованого тексту акта ВРП (сайт hcj.gov.ua) на текст архіву.
 
 Автор: В'ячеслав Плескач
-Версія 1.0.0 (21.12.2026)
+Версія 1.0.1 (22.12.2026)
 
 Для актів, яких немає на zakon.rada.gov.ua (Регламент ВРП, Положення про службу дисциплінарних інспекторів,
 Положення про автоматизовану систему розподілу справ). Мережі не використовує: PDF завантажує власник або
@@ -24,11 +24,13 @@ import argparse
 import datetime
 import hashlib
 import json
+import os
 import re
 import sys
+import tempfile
 from pathlib import Path
 
-VERSION = "1.0.0"
+VERSION = "1.0.1"
 KIN_NOMERA = re.compile(r"№\s*\d+/0/15-\d\d$")                     # кінець примітки про зміну
 POCHATOK_ZMINY = re.compile(r"^(Абзац|Пункт|Підпункт|Глав|Розділ|Назв|Додат|Преамбул|Речення)")
 DODATOK = re.compile(r"^Додаток\s*\d*$")
@@ -148,6 +150,8 @@ def onovyty(a) -> int:
     k = json.loads(kf.read_text(encoding="utf-8"))
     if not a.nreg.startswith("vrp_"):
         raise SystemExit("ПОМИЛКА: лише акти ВРП поза zakon.rada.gov.ua (номер починається з vrp_)")
+    if not re.fullmatch(r"\d{8}", a.ed):
+        raise SystemExit(f"ПОМИЛКА: --ed {a.ed} — потрібно РРРРММДД")
     data_s = datetime.datetime.strptime(a.ed, "%Y%m%d").strftime("%d.%m.%Y")
     naiavni = [r["ed"] for r in k["redaktsii"]]
     if a.ed not in naiavni and naiavni and a.ed < max(naiavni):
@@ -162,10 +166,13 @@ def onovyty(a) -> int:
     vsi = {e: SK.chytaty(d, e) for e in naiavni if e != a.ed}
     if any(v is None for v in vsi.values()):
         raise SystemExit("ПОМИЛКА: текст наявної редакції не прочитано — нічого не змінено")
-    for f in ("abzatsy.txt", "sklad.json"):
-        (d / f).unlink(missing_ok=True)
-    for e, v in sorted({**vsi, a.ed: vmist}.items()):
-        SK.zapysaty(d, e, v)
+    # 1.0.1: новий вміст спершу повністю в тимчасовій теці — збій під час запису не лишає акт без текстів
+    with tempfile.TemporaryDirectory(dir=d.parent, prefix=".pdf_vrp_") as tmp:
+        nova = Path(tmp) / d.name
+        for e, v in sorted({**vsi, a.ed: vmist}.items()):
+            SK.zapysaty(nova, e, v)
+        for f in ("abzatsy.txt", "sklad.json"):
+            os.replace(nova / f, d / f)
     sha = hashlib.sha256(S.split_text_file(vmist.decode("utf-8"))[1].encode("utf-8")).hexdigest()
     now = datetime.datetime.now(datetime.timezone.utc).replace(microsecond=0).isoformat()
     zapys = {"ed": a.ed, "data": data_s, "umovna": False, "data_na_saiti": data_s,
@@ -178,7 +185,9 @@ def onovyty(a) -> int:
                                  sposib="PDF актуалізованого тексту зі сторінки «Локальні нормативні акти ВРП» сайту ВРП, "
                                         "завантажено в браузері власника (Chrome); текст — pdf_vrp.py, звірено з текстовим шаром PDF",
                                  rezultat=f"текст станом на {data_s}; верхніх індексів відновлено: {len(ind)}")
-    kf.write_text(json.dumps(k, ensure_ascii=False, indent=1), encoding="utf-8")
+    nova_kf = kf.with_name("kartka.json.tmp")
+    nova_kf.write_text(json.dumps(k, ensure_ascii=False, indent=1), encoding="utf-8")
+    os.replace(nova_kf, kf)
     print(f"{a.nreg}: редакцію {a.ed} {'замінено' if a.ed in naiavni else 'додано'}; абзаців {len(t.splitlines())}, "
           f"індексів {len(ind)}, sha256 {sha[:12]}…, PDF {pdf_sha[:12]}…")
     return 0
