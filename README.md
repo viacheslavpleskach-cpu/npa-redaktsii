@@ -59,14 +59,14 @@ python3 skrypty/npa.py tekst ЦПК --na 01.03.2023               # файл п�
 | `akty/<номер>/kartka.json` | картка: назва, стан, усі редакції (дата, підстава), події (рішення КСУ, тлумачення тощо) |
 | `akty/<номер>/abzatsy.txt`, `akty/<номер>/sklad.json` | тексти всіх редакцій акта (з 18.12.2026): унікальні рядки (лише дописуються) і склад кожної редакції з SHA-256; редакція — ключ `РРРРММДД`, `3000xxxx` — редакції з умовною датою набрання чинності. Читати — `npa.py` або `skhovyshche.py tekst`; розгорнути у файли `red/<ед>.txt` — `skhovyshche.py eksport` |
 | `skrypty/npa.py` | інструмент для роботи з архівом |
-| `skrypty/skhovyshche.py` | сховище текстів: формат абзаців (репозиторій) або `red/<ед>.txt` (NAS, ПК); `konvertuvaty`, `eksport`, `import`, `dani` (службові файли дня NAS: `manual_only.json` і `perevirka.json` об'єднуються), `tekst`, `perevirka`, `rozmir` |
+| `skrypty/skhovyshche.py` | сховище текстів: формат абзаців (репозиторій) або `red/<ед>.txt` (NAS, ПК); `konvertuvaty`, `eksport`, `import`, `dani` (службові файли дня NAS: `manual_only.json` і `perevirka.json` об'єднуються), `tekst`, `perevirka` (з 1.2 називає кожен пошкоджений чи неповний акт і йде далі), `vidnovyty` (весь архів → нова робоча копія NAS), `rozmir` |
 | `skrypty/sync_api_v4_1.py` | синхронізація архіву через API data.rada.gov.ua: `probe`, `sync`, `verify`, `anomaly`, `status` |
 | `skrypty/zvirka_saitu.py` | постатейна звірка тексту редакції зі сторінкою zakon.rada.gov.ua у браузері власника (хеші статей; без мережі): `skrypt` → фрагмент JS для сторінки → `zapysaty` (запис у `dani/zvirka_saitu.json`), `perevirka` (той самий текст пізніше — без браузера), `sehmenty` / `fragment` / `rozkod` (точне місце розбіжності) |
 | `skrypty/pdf_vrp.py` | PDF актуалізованого тексту акта ВРП (hcj.gov.ua) → текст архіву: абзаци за відступами, верхні індекси за розміром шрифту («79⁶» → «79-6»), звірка з текстовим шаром PDF: `indeksy`, `tekst`, `onovyty` (без мережі; потрібен `pdfplumber`; на NAS не запускається) |
 | `skrypty/stari/` | скрипти, які більше не використовуються (браузерний збір, старий патч, разове перенесення стану); не запускати |
 | `skrypty/novi_akty.py` | акти, згадані в нових висновках, яких немає в архіві (пропозиції) |
 | `dani/` | службові дані: `novi_akty.py` (переглянуті висновки, кількість згадок); `manual_only.json` (акти, недоступні через API) і `perevirka.json` (дати перевірки) — створює `sync_api_v4_1.py`; `pryiniaty_api.json` — редакції, для яких власник після звірки із сайтом прийняв текст API; `zvirka_saitu.json` — звірки зі сторінкою сайту (`zvirka_saitu.py`); `struktura.json` — тексти, уже перевірені на втрату верхніх індексів у заголовках статей (пише `sync_api_v4_1.py` 4.5.1+, SHA-256 за редакціями; з 4.5.7 `nechytanyi:<sha256>` — текст не прочитано, потрібна звірка); `maibutni.json` — стан за актом і редакціями (4.5.6) з полями `modified`, `expected`, `checked`, `kept`, `deferred`, `complete` |
-| `tests/` | 374 офлайн-тести (32 потребують повного архіву) для перевірки синхронізатора, патча й звірки (`python -m unittest discover -s tests -p "test_*.py"`), `tests/live/` — живі перевірки на копії архіву і стрес-перевірка даних `stres_arkhiv.py` (без мережі; нове відносно бази `stres_bazova.json`); після кожного push тести й цілісність архіву перевіряє процес GitHub «Тести npa-redaktsii» |
+| `tests/` | 391 офлайн-тест (32 потребують повного архіву) для перевірки синхронізатора, патча й звірки (`python -m unittest discover -s tests -p "test_*.py"`), `tests/live/` — живі перевірки на копії архіву і стрес-перевірка даних `stres_arkhiv.py` (без мережі; нове відносно бази `stres_bazova.json`); після кожного push тести й цілісність архіву перевіряє процес GitHub «Тести npa-redaktsii» |
 | `docs/sync_api_v4_1/` | звіти розробки й аудиту v4.1–v4.1.6, `CHANGELOG.md`, результати тестів, перелік актів без API |
 | `docs/План_розвитку_бази_НПА.md` | як влаштовано оновлення, правила заміни текстів, прийняті рішення і план розвитку |
 
@@ -112,6 +112,29 @@ python3 skrypty/sync_api_v4_1.py status --out stan.md    # стан актів: 
 (`edition_catalog_complete`) і чи перевірено тексти; `npa.py` попереджає, якщо ні. Шість актів,
 недоступних через API, перелічено в `dani/manual_only.json` (оновлюються вручну). Нові акти додає
 власник репозиторію.
+
+### Відновлення робочої копії NAS
+
+Якщо теку `npa-arkhiv` на NAS втрачено чи пошкоджено, тексти повертаються з цього репозиторію без звернень до порталу
+(372 акти, 9 256 редакцій — менше хвилини й 3,8 ГБ на звичайному комп'ютері; на NAS може бути довше).
+
+1. Дні з `npa-vkhid/dni`, яких немає в `nadislano`, спершу надіслати сюди (щотижневе завдання) — інакше вони не потраплять у копію.
+2. На NAS зупинити цикл (`docker stop npa-nas`), стару теку не видаляти, а перейменувати: `mv /Volume1/npa/npa-arkhiv /Volume1/npa/npa-arkhiv-stara`.
+3. Розгорнути (теки `npa-klon` і `npa-arkhiv` мають бути відсутні):
+
+```bash
+D='docker run --rm --user '"$(id -u):$(id -g)"' -v /Volume1/npa:/data npa-nas'
+$D git clone --depth 1 https://github.com/viacheslavpleskach-cpu/npa-redaktsii /data/npa-klon
+$D python -I /data/npa-klon/skrypty/skhovyshche.py vidnovyty /data/npa-klon /data/npa-arkhiv
+$D python -I /data/npa-arkhiv/skrypty/sync_api_v4_1.py --root /data/npa-arkhiv verify   # corrupt 0, date_mismatch 0
+```
+
+4. Код 0 і рядок «Відновлено актів…» — `docker start npa-nas`; теки `npa-klon` і `npa-arkhiv-stara` прибрати після першого
+   успішного дня. Інший код — позначки `.npa_arkhiv.json` немає, планувальник таку теку не візьме: видалити її, усунути
+   причину й повторити.
+
+Якщо втрачено всю теку `/Volume1/npa`: набір NAS і образ — з `npa-vkhid/nas` (README там), стан —
+`npa-vkhid/stan/stan.json` у `out_v41/legacy/`; токен `.secrets/gh_token` ніде не зберігається — створити новий.
 
 ## Скіл для Claude
 

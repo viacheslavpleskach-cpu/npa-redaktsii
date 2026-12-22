@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """skhovyshche.py — сховище текстів редакцій акта: звичайні файли або абзаци.
 
-Автор: В'ячеслав Плескач. 18.12.2026, версія 1.1 (22.12.2026 — команда dani).
+Автор: В'ячеслав Плескач. 18.12.2026, версія 1.2 (22.12.2026 — команди dani, vidnovyty; пошкоджений акт — рядок у звіті).
 
 Два формати теки акта `akty/<номер>/` (формат визначається за наявністю `sklad.json`):
 
@@ -27,7 +27,10 @@
   dani <корінь> <тека з dani/*.json>         службові файли дня NAS → dani/ репозиторію: perevirka.json і
                                              manual_only.json об'єднуються, решта копіюється побайтово
   tekst <корінь> <номер> <ед>                текст редакції у stdout (побайтово)
-  perevirka <корінь> [--akt НОМЕР …]         відтворити всі редакції і звірити SHA-256 зі складом
+  perevirka <корінь> [--akt НОМЕР …]         відтворити всі редакції і звірити SHA-256 зі складом; пошкоджений чи неповний
+                                             акт (немає складу, а картка називає тексти) — рядок звіту, решта перевіряється
+  vidnovyty <корінь> <нова тека>             весь архів → робоча копія NAS (red/<ед>.txt, картки, dani/, skrypty/) у
+                                             порожню теку; позначка .npa_arkhiv.json — останньою, лише за повного збігу
   rozmir <корінь>                            розмір сховища за форматами
 """
 from __future__ import annotations
@@ -36,10 +39,11 @@ import argparse
 import hashlib
 import json
 import os
+import shutil
 import sys
 from pathlib import Path
 
-VERSIIA = "1.1"
+VERSIIA = "1.2"
 POOL = "abzatsy.txt"
 SKLAD = "sklad.json"
 
@@ -102,8 +106,13 @@ def _load(d: Path) -> tuple[list[str], dict]:
     c = _CACHE.get(key)
     if c and (c[0], c[1]) == mt:
         return c[2], c[3]
-    lines = pp.read_bytes().decode("utf-8").split("\n")
-    sklad = json.loads(sp.read_text(encoding="utf-8"))
+    try:
+        lines = pp.read_bytes().decode("utf-8").split("\n")
+        sklad = json.loads(sp.read_text(encoding="utf-8"))
+    except (OSError, ValueError) as exc:   # ValueError: некоректні UTF-8 і JSON
+        raise SkhovyshcheError(f"{d.name}: сховище не читається ({exc})")
+    if not isinstance(sklad, dict) or not all(isinstance(e, dict) for e in sklad.values()):
+        raise SkhovyshcheError(f"{d.name}: {SKLAD} — неочікувана будова")
     _CACHE[key] = (mt[0], mt[1], lines, sklad)
     return lines, sklad
 
@@ -115,18 +124,30 @@ def _dump_sklad(sklad: dict) -> str:
     return "{\n" + ",\n".join(items) + "\n}\n"
 
 
+def _na_dysk(p: Path, data: bytes) -> None:
+    with p.open("wb") as f:
+        f.write(data)
+        f.flush()
+        os.fsync(f.fileno())
+
+
 def _save(d: Path, lines: list[str], sklad: dict) -> None:
+    # Порядок важливий: абзаци лише дописуються, тож обрив між двома замінами лишає старий склад із новими абзацами —
+    # усі попередні редакції читаються. Обидва файли спершу повністю на диску.
     d.mkdir(parents=True, exist_ok=True)
     tmp_p, tmp_s = d / (POOL + ".tmp"), d / (SKLAD + ".tmp")
-    tmp_p.write_bytes("\n".join(lines).encode("utf-8"))
-    tmp_s.write_text(_dump_sklad(sklad), encoding="utf-8")
+    _na_dysk(tmp_p, "\n".join(lines).encode("utf-8"))
+    _na_dysk(tmp_s, _dump_sklad(sklad).encode("utf-8"))
     os.replace(tmp_p, d / POOL)
     os.replace(tmp_s, d / SKLAD)
     _CACHE.pop(str(d.resolve()), None)
 
 
 def _zibraty(lines: list[str], entry: dict) -> bytes:
-    return "\n".join(lines[i] for i in unranges(entry["riadky"])).encode("utf-8")
+    try:
+        return "\n".join(lines[i] for i in unranges(entry["riadky"])).encode("utf-8")
+    except (IndexError, KeyError, ValueError, AttributeError) as exc:
+        raise SkhovyshcheError(f"склад редакції не відповідає абзацам ({type(exc).__name__}: {exc})")
 
 
 def redaktsii(d: Path) -> set[str]:
@@ -184,10 +205,18 @@ def tekst_path(d: Path, ed: str):
     return TekstAbzatsiv(d, ed) if format_akta(d) == "abzatsy" else d / "red" / f"{ed}.txt"
 
 
+def _utf8(data: bytes, shcho: str) -> str:
+    try:
+        return data.decode("utf-8")
+    except UnicodeDecodeError as exc:
+        raise SkhovyshcheError(f"{shcho}: текст не в UTF-8 ({exc}) — не записано")
+
+
 def zapysaty(d: Path, ed: str, data: bytes) -> None:
     """Записати (замінити) текст редакції в акт у форматі абзаців; абзаци лише дописуються."""
     if "\n" in ed or not ed:
         raise SkhovyshcheError(f"некоректний ключ редакції: {ed!r}")
+    tekst = _utf8(data, f"{d.name} {ed}")
     if (d / SKLAD).exists():
         lines, sklad = _load(d)
         lines, sklad = list(lines), dict(sklad)
@@ -197,7 +226,7 @@ def zapysaty(d: Path, ed: str, data: bytes) -> None:
         lines, sklad = [], {}
     index = {ln: i for i, ln in enumerate(lines)}
     ids: list[int] = []
-    for ln in data.decode("utf-8").split("\n"):
+    for ln in tekst.split("\n"):
         i = index.get(ln)
         if i is None:
             i = len(lines)
@@ -219,10 +248,25 @@ def vymahaty_txt(d: Path, dija: str = "запис") -> None:
 
 
 # ---------------------------------------------------------------- перетворення
+def _prybraty_red(red: Path, files: list[Path]) -> None:
+    for f in files:
+        f.unlink()
+    try:
+        red.rmdir()
+    except OSError:
+        pass
+
+
 def konvertuvaty(d: Path) -> int:
     """txt → абзаци. red/ видаляється лише після побайтової звірки всіх редакцій."""
     red = d / "red"
     if format_akta(d) == "abzatsy":
+        # 1.2: перерване після запису складу перетворення — доприбрати red/, але лише тексти, що є у сховищі побайтово
+        zalyshok = sorted(red.glob("*.txt")) if red.is_dir() else []
+        for f in zalyshok:
+            if chytaty(d, f.stem) != f.read_bytes():
+                raise SkhovyshcheError(f"{d.name}: {f.stem} у red/ не збігається зі сховищем абзаців — розібрати вручну")
+        _prybraty_red(red, zalyshok)
         return 0
     files = sorted(red.glob("*.txt"), key=lambda p: p.stem) if red.is_dir() else []
     if not files:
@@ -233,6 +277,7 @@ def konvertuvaty(d: Path) -> int:
     originals: dict[str, bytes] = {}
     for f in files:
         raw = f.read_bytes()
+        _utf8(raw, f"{d.name} {f.stem}")
         originals[f.stem] = raw
         ids = []
         for ln in raw.decode("utf-8").split("\n"):
@@ -250,12 +295,7 @@ def konvertuvaty(d: Path) -> int:
             (d / POOL).unlink()
             (d / SKLAD).unlink()
             raise SkhovyshcheError(f"{d.name} {ed}: перетворення не відтворює текст — скасовано")
-    for f in files:
-        f.unlink()
-    try:
-        red.rmdir()
-    except OSError:
-        pass
+    _prybraty_red(red, files)
     return len(files)
 
 
@@ -280,6 +320,7 @@ def import_txt(root: Path, src: Path) -> list[str]:
     po_aktakh: dict[str, list[Path]] = {}
     for f in sorted((src / "akty").glob("*/red/*.txt")):
         po_aktakh.setdefault(f.parent.parent.name, []).append(f)
+        _utf8(f.read_bytes(), f"{f.parent.parent.name} {f.stem}")   # пошкоджений файл дня зупиняє до першого запису
     for name, files in po_aktakh.items():  # спершу перевірка всіх актів, потім запис
         d = root / "akty" / name
         if format_akta(d) == "abzatsy" or ((d / "red").is_dir() and any((d / "red").glob("*.txt"))):
@@ -298,7 +339,9 @@ def import_txt(root: Path, src: Path) -> list[str]:
         d = root / "akty" / name
         for f in files:
             if format_akta(d) == "txt" and (d / "red").is_dir() and any((d / "red").glob("*.txt")):
-                (d / "red" / f.name).write_bytes(f.read_bytes())  # акт ще в форматі txt — як раніше
+                tmp = d / "red" / (f.name + ".tmp")   # акт ще в форматі txt — файлом, але цілим або ніяким
+                _na_dysk(tmp, f.read_bytes())
+                os.replace(tmp, d / "red" / f.name)
             else:
                 zapysaty(d, f.stem, f.read_bytes())
             done.append(f"{name}/{f.stem}")
@@ -402,9 +445,86 @@ def import_dani(root: Path, src: Path) -> list[str]:
     (root / "dani").mkdir(exist_ok=True)
     for name, data in novi.items():
         tmp = root / "dani" / (name + ".tmp")
-        tmp.write_bytes(data)
+        _na_dysk(tmp, data)
         os.replace(tmp, root / "dani" / name)
     return zvit
+
+
+# ---------------------------------------------------------------- перевірка і повне відновлення
+def perevirka_akta(d: Path) -> tuple[int, list[str]]:
+    """(перевірено редакцій, вади). Жодна вада не зупиняє перевірку решти редакцій і актів."""
+    if not d.is_dir():
+        return 0, [f"НЕМАЄ ТЕКИ: {d.name}"]
+    n, vady = 0, []
+    ye: set[str] = set()
+    if format_akta(d) == "abzatsy":
+        try:
+            lines, sklad = _load(d)
+        except SkhovyshcheError as exc:
+            return 0, [f"НЕ ЧИТАЄТЬСЯ: {exc}"]
+        for ed, e in sklad.items():
+            n += 1
+            ye.add(ed)
+            try:
+                if hashlib.sha256(_zibraty(lines, e)).hexdigest() != e.get("sha256"):
+                    vady.append(f"НЕ ЗБІГАЄТЬСЯ: {d.name} {ed}")
+            except SkhovyshcheError as exc:
+                vady.append(f"НЕ ЗБІГАЄТЬСЯ: {d.name} {ed} — {exc}")
+        if (d / "red").is_dir() and any((d / "red").glob("*.txt")):
+            vady.append(f"ЗАЛИШОК red/: {d.name} — перетворення перервано, повторити konvertuvaty")
+    else:
+        if (d / POOL).exists():
+            vady.append(f"НЕМАЄ СКЛАДУ: {d.name} — є {POOL}, а {SKLAD} немає")
+        ye = redaktsii(d)
+    k = d / "kartka.json"
+    if k.exists():
+        try:
+            nazvani = {e.get("ed") or "bez_redaktsii" for e in json.loads(k.read_text(encoding="utf-8")).get("redaktsii", [])
+                       if e.get("tekst")}
+        except (OSError, ValueError, AttributeError) as exc:
+            return n, vady + [f"КАРТКА НЕ ЧИТАЄТЬСЯ: {d.name} ({exc})"]
+        vady += [f"НЕМАЄ ТЕКСТУ: {d.name} {ed} — картка його називає" for ed in sorted(nazvani - ye)]
+    return n, vady
+
+
+def vidnovyty(root: Path, out: Path) -> tuple[int, int]:
+    """Робоча копія NAS з репозиторію: (актів, редакцій). Тека має бути порожня або не існувати.
+
+    Планувальник NAS упізнає архів за .npa_arkhiv.json, тож позначка пишеться останньою: перерване чи неповне
+    відновлення за архів не вважатиметься — теку видалити й почати знову."""
+    root, out = root.resolve(), out.resolve()
+    if root == out or root in out.parents:
+        raise SkhovyshcheError("нова тека має бути поза архівом")
+    if out.exists() and any(out.iterdir()):
+        raise SkhovyshcheError(f"{out}: тека не порожня — нічого не записано")
+    for rel in ("akty", "perelik_aktiv.csv", "skrypty/sync_api_v4_1.py"):
+        if not (root / rel).exists():
+            raise SkhovyshcheError(f"{root}: немає {rel} — це не архів npa-redaktsii")
+    akty = _akty(root, None)
+    vady = [v for d in akty for v in perevirka_akta(d)[1]]
+    if vady:
+        raise SkhovyshcheError(f"джерело пошкоджене, нічого не записано ({len(vady)}): " + "; ".join(vady[:5]))
+    out.mkdir(parents=True, exist_ok=True)
+    shutil.copyfile(root / "perelik_aktiv.csv", out / "perelik_aktiv.csv")
+    for teka in ("skrypty", "dani"):
+        (out / teka).mkdir()
+        for f in sorted((root / teka).iterdir()) if (root / teka).is_dir() else []:
+            if f.is_file():
+                shutil.copyfile(f, out / teka / f.name)
+    n = 0
+    for d in akty:
+        o = out / "akty" / d.name
+        o.mkdir(parents=True)
+        if (d / "kartka.json").exists():
+            shutil.copyfile(d / "kartka.json", o / "kartka.json")
+        n += eksport(d, o)
+        zapysano = redaktsii(o)
+        if zapysano != redaktsii(d) or any((o / "red" / f"{ed}.txt").read_bytes() != chytaty(d, ed) for ed in zapysano):
+            raise SkhovyshcheError(f"{d.name}: записане не збігається з архівом — відновлення не завершено")
+        _CACHE.clear()   # весь архів у пам'яті не потрібен
+    _na_dysk(out / ".npa_arkhiv.json",
+             (json.dumps({"dzherelo": "npa-redaktsii", "vidnovleno": "skhovyshche.py " + VERSIIA}) + "\n").encode("utf-8"))
+    return len(akty), n
 
 
 # ---------------------------------------------------------------- CLI
@@ -423,6 +543,7 @@ def main(argv=None) -> int:
     p = sub.add_parser("dani"); p.add_argument("root"); p.add_argument("src")
     p = sub.add_parser("tekst"); p.add_argument("root"); p.add_argument("nreg"); p.add_argument("ed")
     p = sub.add_parser("perevirka"); p.add_argument("root"); p.add_argument("--akt", nargs="*")
+    p = sub.add_parser("vidnovyty"); p.add_argument("root"); p.add_argument("out")
     p = sub.add_parser("rozmir"); p.add_argument("root")
     a = ap.parse_args(argv)
     try:
@@ -456,16 +577,17 @@ def main(argv=None) -> int:
         elif a.cmd == "perevirka":
             root = Path(a.root); n = bad = 0
             for d in _akty(root, a.akt):
-                if format_akta(d) != "abzatsy":
-                    continue
-                lines, sklad = _load(d)
-                for ed, e in sklad.items():
-                    n += 1
-                    if hashlib.sha256(_zibraty(lines, e)).hexdigest() != e.get("sha256"):
-                        bad += 1
-                        print(f"НЕ ЗБІГАЄТЬСЯ: {d.name} {ed}")
+                k, vady = perevirka_akta(d)
+                n += k; bad += len(vady)
+                for v in vady:
+                    print(v)
+                _CACHE.clear()
             print(f"Редакцій перевірено: {n}, розбіжностей: {bad}")
             return 1 if bad else 0
+        elif a.cmd == "vidnovyty":
+            k, n = vidnovyty(Path(a.root), Path(a.out))
+            print(f"Відновлено актів: {k}, редакцій: {n}; кожну прочитано з нової теки й звірено побайтово. "
+                  f"Позначку .npa_arkhiv.json записано: {a.out}")
         elif a.cmd == "rozmir":
             root = Path(a.root); r = {"abzatsy": [0, 0, 0], "txt": [0, 0, 0]}
             for d in _akty(root, None):
@@ -476,6 +598,9 @@ def main(argv=None) -> int:
                 print(f"{f}: актів {k}, редакцій {n}, {s / 1024 / 1024:.1f} МБ")
     except SkhovyshcheError as exc:
         print(f"ПОМИЛКА: {exc}", file=sys.stderr)
+        return 2
+    except OSError as exc:   # диск заповнено, немає прав
+        print(f"ПОМИЛКА ФАЙЛОВОЇ СИСТЕМИ: {exc}", file=sys.stderr)
         return 2
     return 0
 

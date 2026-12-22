@@ -1060,7 +1060,11 @@ def main():
     p = sp.add_parser('poshuk'); p.add_argument('akt'); p.add_argument('fraza'); p.add_argument('--na'); p.add_argument('--max', type=int, default=30)
     p.add_argument('--slova', action='store_true', help='усі слова в одному рядку, у будь-якому порядку (4.5.8)'); p.set_defaults(f=cmd_poshuk)
     a = ap.parse_args()
-    a.f(a)
+    try:
+        a.f(a)
+    except getattr(SKH, 'SkhovyshcheError', ()) as exc:   # пошкоджене сховище — причина замість трасування
+        sys.exit(f'Текст в архіві пошкоджено, йому не довіряти: {exc}. Норму взяти із сайту; архів — '
+                 'skhovyshche.py perevirka <корінь>')
 
 
 if __name__ == '__main__':
