@@ -19,7 +19,8 @@
 Скрипт сам попереджає, якщо дата раніша за прийняття / набрання чинності, акт втратив
 чинність, є редакції з умовною датою набрання чинності або дата пізніша за останню перевірку архіву.
 Код виходу 1 — відповіді немає (акта, редакції, тексту чи статті не знайдено); «не змінювалася» друкується лише тоді,
-коли статтю знайдено в обох редакціях (4.5.8).
+коли статтю знайдено в обох редакціях (4.5.8). Порожня, обрізана чи не того типу картка акта — зупинка з поясненням
+(4.5.10).
 """
 import argparse, csv, datetime as dt, difflib, json, os, re, sys, tempfile
 
@@ -90,7 +91,7 @@ def data_perevirky(k):
         try:
             z = json.load(open(p, encoding='utf-8')).get(k['nreg'], {})
             d = max(d, dt.date.fromisoformat(str(z.get('checked_at', ''))[:10]))
-        except (ValueError, OSError):
+        except (ValueError, OSError, AttributeError, TypeError):   # зіпсований чи не того типу — лише дата картки (4.5.10)
             pass
     return d
 
@@ -110,7 +111,17 @@ def perelik():
 
 def kartka(nreg):
     p = os.path.join(KORIN, 'akty', nreg.replace('/', '_'), 'kartka.json')
-    return json.load(open(p, encoding='utf-8')) if os.path.exists(p) else None
+    try:
+        with open(p, encoding='utf-8') as f:
+            k = json.load(f)
+        if not (isinstance(k, dict) and isinstance(k.get('redaktsii'), list) and all(isinstance(r, dict) for r in k['redaktsii'])):
+            raise ValueError('не той тип даних')
+        return k
+    except FileNotFoundError:
+        return None
+    except ValueError as e:                         # 4.5.10: порожня чи обрізана картка — зупинка з поясненням
+        sys.exit(f'{nreg}: картка акта в архіві пошкоджена ({str(e)[:80]}) — відповідь неможлива. Відновіть архів (новий клон '
+                 'npa-redaktsii або git checkout -- akty) і повторіть.')
 
 
 def znaity(zapyt, na=None, stattia=None, vsi=False):
@@ -290,7 +301,10 @@ def fail_tekstu(nreg, ed):
         return None
     out = Path(tempfile.gettempdir()) / 'npa_tekst' / f"{nreg.replace('/', '_')}_{ed}.txt"
     out.parent.mkdir(parents=True, exist_ok=True)
-    out.write_bytes(data)
+    if not (out.is_file() and out.read_bytes() == data):   # 4.5.10: заміна одним кроком — інший процес не прочитає частину тексту
+        tmp = out.with_name(f'{out.name}.{os.getpid()}.tmp')
+        tmp.write_bytes(data)
+        os.replace(tmp, out)
     return str(out)
 
 
