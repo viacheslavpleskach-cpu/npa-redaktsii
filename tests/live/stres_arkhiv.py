@@ -15,7 +15,9 @@
   latyn             — латинські літери-двійники всередині кириличних слів; з 22.12.2026 ключ — акт і слово, а не
                       редакція: описка тексту API переходить у кожну наступну редакцію акта, і нова редакція з тими
                       самими словами — не нова вада (22.12.2026: 66 хибних у 2755-17);
-  dubl_statti       — номер статті двічі в основному тексті (поза змістом і прикінцевими положеннями);
+  dubl_statti       — номер статті двічі в основному тексті (поза змістом і прикінцевими положеннями); з 23.12.2026 не
+                      рахується номер, усі заголовки якого — лише позначки «{Статтю … виключено …}» (двічі виключена
+                      стаття, як ст. 219 ПК у редакціях 2027–2028 років: так подає її TXT API);
   identychna        — текст редакції збігається з попередньою (буває законно — тоді в базу);
   bez_tekstu        — у картці tekst=true, а тексту немає; tekst_bez_kartky — текст є, редакції в картці немає.
 Також: npa.py stattia / zminy / chastota на кількох кодексах — без винятків.
@@ -45,6 +47,22 @@ SMITTIA = [("mojibake", re.compile(r"Ð[\x80-\xbf]|Ñ[\x80-\xbf]|â€|Ã[\x80-\
            ("saity", re.compile(r"^\s*(?:Друкувати|Пошук|Перейти|Шрифт|Головна|Картка документа|Шукати в документі)\s*$"))]
 LATYN = re.compile(r"[а-яіїєґА-ЯІЇЄҐ][aceiopxyKMHTBCEAOPX][а-яіїєґ]")
 SLOVO = re.compile(r"[\w'’ʼ-]+")
+VYKLIUCHENO = re.compile(r"^\s*\{[^{}]*\bвиключено\b[^{}]*\}\s*$", re.I)
+NOMER_ZAHOLOVKA = re.compile(r"^\s*(?:Стаття|СТАТТЯ)\s+\d+(?:-\d+)*\.?")
+
+
+def lyshe_vykliucheno(radky, i) -> bool:
+    """23.12.2026: заголовок статті — лише позначка виключення: «Стаття 219. {Статтю 219 виключено …}» або
+    «Стаття 219.» і наступний непорожній рядок — така позначка (а за нею — інший заголовок чи кінець тексту)."""
+    m = NOMER_ZAHOLOVKA.match(radky[i])
+    zalyshok = radky[i][m.end():] if m else radky[i]
+    if zalyshok.strip():
+        return bool(VYKLIUCHENO.match(zalyshok))
+    dali = [j for j in range(i + 1, min(i + 4, len(radky))) if radky[j].strip()]
+    if not dali or not VYKLIUCHENO.match(radky[dali[0]]):
+        return False
+    pislia = next((radky[j] for j in range(dali[0] + 1, len(radky)) if radky[j].strip()), "")
+    return not pislia or bool(NOMER_ZAHOLOVKA.match(pislia))
 
 
 def slova_latyn(radky) -> set:
@@ -100,8 +118,10 @@ def perevirka(npa, akty=None):
             if vtr and not vidomo:
                 dod("vtracheni_indeksy", nreg, ed, ",".join(vtr[:8]) + (f" (+{len(vtr) - 8})" if len(vtr) > 8 else ""))
             kin = npa._kintsevi(radky)
-            nomery = collections.Counter(t[2] for t in z if kin is None or t[0] < kin)
-            dubl = sorted(n for n, c in nomery.items() if c > 1)
+            osnovni = [t for t in z if kin is None or t[0] < kin]
+            nomery = collections.Counter(t[2] for t in osnovni)
+            vykl = collections.Counter(t[2] for t in osnovni if lyshe_vykliucheno(radky, t[0]))
+            dubl = sorted(n for n, c in nomery.items() if c > 1 and vykl[n] < c)
             if dubl:
                 dod("dubl_statti", nreg, ed, ",".join(dubl[:8]))
             for kod, rx in SMITTIA:
