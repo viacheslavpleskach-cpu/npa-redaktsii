@@ -1,0 +1,150 @@
+{
+ "nreg": "994_535",
+ "nazva": "Протокол до Конвенції про захист прав людини і основоположних свобод",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/994_535",
+ "perevireno": "2026-12-22T05:51:26+00:00",
+ "redaktsii": [
+  {
+   "ed": "19520320",
+   "data": "20.03.1952",
+   "umovna": false,
+   "data_na_saiti": "20.03.1952",
+   "opys": "Підписання",
+   "podid": "22",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": false,
+   "text_status": "missing",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false
+  },
+  {
+   "ed": "19940511",
+   "data": "11.05.1994",
+   "umovna": false,
+   "data_na_saiti": "11.05.1994",
+   "opys": "Редакція",
+   "podid": "0",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "d705b9989929afd5cb80f1ce68149c2923e2c0e540f3abcb58fbc0d751960bf8",
+   "document_date": "19940511",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "19970717",
+   "data": "17.07.1997",
+   "umovna": false,
+   "data_na_saiti": "17.07.1997",
+   "opys": "Ратифікація, підстава - 475/97-ВР",
+   "podid": "8",
+   "pidstava": [
+    "475/97-ВР"
+   ],
+   "pidstava_nreg": [
+    "475/97-вр"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "13625e93d325e7ee200b7c6d884e5a4e75c452fffe73016c869aabcb4a4f0161",
+   "document_date": "19970717",
+   "text_source": "txt-api"
+  }
+ ],
+ "podii": [
+  {
+   "data": "20.03.1952",
+   "opys": "Підписання",
+   "podid": "22",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "17.07.1997",
+   "opys": "Ратифікація, підстава - 475/97-вр",
+   "podid": "8",
+   "pidstava": [
+    "475/97-вр"
+   ],
+   "pidstava_nreg": [
+    "475/97-вр"
+   ],
+   "basis_unresolved": [
+    "475/97-вр"
+   ]
+  },
+  {
+   "data": "11.09.1997",
+   "opys": "Набрання чинності для України міжнародного договору, підстава - n0001697-06",
+   "podid": "21",
+   "pidstava": [
+    "n0001697-06"
+   ],
+   "pidstava_nreg": [
+    "n0001697-06"
+   ],
+   "basis_unresolved": [
+    "n0001697-06"
+   ]
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "19970717",
+  "edcnt": 3,
+  "orgdat": "19520320",
+  "orgnum": "",
+  "poddat": "19970717",
+  "status_id": "5",
+  "pidstava_nreg": [
+   "475/97-вр"
+  ],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 3 з edcnt=3",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 3,
+   "json_valid_dates": 3,
+   "doc_update_added": [],
+   "datred": "19970717",
+   "editions_total": 3,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 2,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 1,
+   "expected": 3
+  },
+  "all_texts_verified": false,
+  "doc_update_modified": "2018-09-28T12:05:05",
+  "sync_version": "4.5.7",
+  "checked_at": "2026-12-22T05:51:26+00:00",
+  "snapshot_only": false
+ }
+}

@@ -4,7 +4,7 @@
  "stan": "Чинний",
  "rezhym": "povna",
  "dzherelo": "https://zakon.rada.gov.ua/laws/show/1540-19",
- "perevireno": "2026-12-15T06:38:29+00:00",
+ "perevireno": "2026-12-23T07:54:28+00:00",
  "redaktsii": [
   {
    "ed": "20160922",
@@ -713,14 +713,9 @@
    "expected": 25
   },
   "all_texts_verified": true,
-  "doc_update_modified": "2026-10-05T16:50:06",
-  "sync_version": "4.2.7",
-  "checked_at": "2026-12-15T06:38:29+00:00",
-  "snapshot_only": false,
-  "pidstavy_offline": {
-   "data": "2026-12-15",
-   "dzherelo": "автори комітів lexifina/ukraine-law (з карток Ради); NNN/РР-вр — верхній регістр",
-   "lyshylos_syrykh": []
-  }
+  "doc_update_modified": "2026-12-22T17:25:17",
+  "sync_version": "4.5.7",
+  "checked_at": "2026-12-23T07:54:28+00:00",
+  "snapshot_only": false
  }
 }

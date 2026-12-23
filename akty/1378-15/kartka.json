@@ -4,7 +4,7 @@
  "stan": "Чинний",
  "rezhym": "povna",
  "dzherelo": "https://zakon.rada.gov.ua/laws/show/1378-15",
- "perevireno": "2026-12-15T05:02:46+00:00",
+ "perevireno": "2026-12-23T07:53:56+00:00",
  "redaktsii": [
   {
    "ed": "20031211",
@@ -712,9 +712,9 @@
    "expected": 27
   },
   "all_texts_verified": true,
-  "doc_update_modified": "2026-11-09T16:50:05",
-  "sync_version": "4.2.7",
-  "checked_at": "2026-12-15T05:02:46+00:00",
+  "doc_update_modified": "2026-12-16T11:05:08",
+  "sync_version": "4.5.7",
+  "checked_at": "2026-12-23T07:53:56+00:00",
   "snapshot_only": false
  }
 }

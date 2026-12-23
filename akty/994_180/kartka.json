@@ -1,0 +1,113 @@
+{
+ "nreg": "994_180",
+ "nazva": "Протокол N 13 до Конвенції про захист прав людини і основоположних свобод, який стосується скасування смертної кари за всіх обставин",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/994_180",
+ "perevireno": "2026-12-22T05:56:21+00:00",
+ "redaktsii": [
+  {
+   "ed": "20021128",
+   "data": "28.11.2002",
+   "umovna": false,
+   "data_na_saiti": "28.11.2002",
+   "opys": "Ратифікація, підстава - 318-IV",
+   "podid": "8",
+   "pidstava": [
+    "318-IV"
+   ],
+   "pidstava_nreg": [
+    "318-15"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "5540bb89c50887133f555c733a4a3a5fa0d7b3eadec9b2274ddd134b95a0b0b5",
+   "document_date": "20021128",
+   "text_source": "txt-api"
+  }
+ ],
+ "podii": [
+  {
+   "data": "03.05.2002",
+   "opys": "Прийняття",
+   "podid": "4",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "28.11.2002",
+   "opys": "Ратифікація, підстава - 318-15",
+   "podid": "8",
+   "pidstava": [
+    "318-15"
+   ],
+   "pidstava_nreg": [
+    "318-15"
+   ],
+   "basis_unresolved": [
+    "318-15"
+   ]
+  },
+  {
+   "data": "01.07.2003",
+   "opys": "Набрання чинності для України міжнародного договору, підстава - n0001697-06",
+   "podid": "21",
+   "pidstava": [
+    "n0001697-06"
+   ],
+   "pidstava_nreg": [
+    "n0001697-06"
+   ],
+   "basis_unresolved": [
+    "n0001697-06"
+   ]
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20021128",
+  "edcnt": 1,
+  "orgdat": "20020503",
+  "orgnum": "13",
+  "poddat": "20021128",
+  "status_id": "5",
+  "pidstava_nreg": [
+   "318-15"
+  ],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 1 з edcnt=1",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 1,
+   "json_valid_dates": 1,
+   "doc_update_added": [],
+   "datred": "20021128",
+   "editions_total": 1,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 1,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 1
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2010-06-21T18:45:20",
+  "sync_version": "4.5.7",
+  "checked_at": "2026-12-22T05:56:21+00:00",
+  "snapshot_only": false
+ }
+}

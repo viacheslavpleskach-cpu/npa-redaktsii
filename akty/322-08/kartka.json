@@ -4,7 +4,7 @@
  "stan": "Чинний",
  "rezhym": "povna",
  "dzherelo": "https://zakon.rada.gov.ua/laws/show/322-08",
- "perevireno": "2026-12-16T06:20:46+00:00",
+ "perevireno": "2026-12-23T06:51:53+00:00",
  "redaktsii": [
   {
    "ed": "19960723",
@@ -3744,9 +3744,9 @@
    "expected": 146
   },
   "all_texts_verified": true,
-  "doc_update_modified": "2026-12-14T17:25:08",
-  "sync_version": "4.2.10",
-  "checked_at": "2026-12-16T06:20:46+00:00",
+  "doc_update_modified": "2026-12-21T11:15:25",
+  "sync_version": "4.5.7",
+  "checked_at": "2026-12-23T06:51:53+00:00",
   "snapshot_only": false
  }
 }

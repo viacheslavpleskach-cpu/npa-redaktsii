@@ -4,7 +4,7 @@
  "stan": "Чинний",
  "rezhym": "povna",
  "dzherelo": "https://zakon.rada.gov.ua/laws/show/2269-19",
- "perevireno": "2026-12-17T06:01:53+00:00",
+ "perevireno": "2026-12-23T07:55:34+00:00",
  "redaktsii": [
   {
    "ed": "20180118",
@@ -953,9 +953,9 @@
    "expected": 36
   },
   "all_texts_verified": true,
-  "doc_update_modified": "2026-07-23T17:25:06",
-  "sync_version": "4.2.9",
-  "checked_at": "2026-12-17T06:01:53+00:00",
+  "doc_update_modified": "2026-12-17T16:40:10",
+  "sync_version": "4.5.7",
+  "checked_at": "2026-12-23T07:55:34+00:00",
   "snapshot_only": false
  }
 }

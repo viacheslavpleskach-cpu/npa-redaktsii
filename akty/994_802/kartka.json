@@ -1,0 +1,153 @@
+{
+ "nreg": "994_802",
+ "nazva": "Протокол N 6 до Конвенції про захист прав людини і основоположних свобод, який стосується скасування смертної кари (укр/рос)",
+ "stan": "Чинний",
+ "rezhym": "povna",
+ "dzherelo": "https://zakon.rada.gov.ua/laws/show/994_802",
+ "perevireno": "2026-12-22T05:53:38+00:00",
+ "redaktsii": [
+  {
+   "ed": "19830428",
+   "data": "28.04.1983",
+   "umovna": false,
+   "data_na_saiti": "28.04.1983",
+   "opys": "Підписання",
+   "podid": "22",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "75d01abf641eca3865cf331b7b8d0b7a22cceb59916b770572241c6539c9d6b9",
+   "document_date": "19830428",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "19940511",
+   "data": "11.05.1994",
+   "umovna": false,
+   "data_na_saiti": "11.05.1994",
+   "opys": "Редакція",
+   "podid": "0",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "6ca6b20552b0ac6925cb231568bf1bce6179b2aee569ccf4c1911375e46a6f82",
+   "document_date": "19940511",
+   "text_source": "txt-api"
+  },
+  {
+   "ed": "20000222",
+   "data": "22.02.2000",
+   "umovna": false,
+   "data_na_saiti": "22.02.2000",
+   "opys": "Ратифікація, підстава - 1484-III",
+   "podid": "8",
+   "pidstava": [
+    "1484-III"
+   ],
+   "pidstava_nreg": [
+    "1484-14"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "6318e1ca79df0f3368974c525c090dfa2e1c0c40da087340db77a0127566b10c",
+   "document_date": "20000222",
+   "text_source": "txt-api"
+  }
+ ],
+ "podii": [
+  {
+   "data": "28.04.1983",
+   "opys": "Підписання",
+   "podid": "22",
+   "pidstava": [],
+   "pidstava_nreg": [],
+   "basis_unresolved": []
+  },
+  {
+   "data": "22.02.2000",
+   "opys": "Ратифікація, підстава - 1484-14",
+   "podid": "8",
+   "pidstava": [
+    "1484-14"
+   ],
+   "pidstava_nreg": [
+    "1484-14"
+   ],
+   "basis_unresolved": [
+    "1484-14"
+   ]
+  },
+  {
+   "data": "01.05.2000",
+   "opys": "Набрання чинності для України міжнародного договору, підстава - 994_545",
+   "podid": "21",
+   "pidstava": [
+    "994_545"
+   ],
+   "pidstava_nreg": [
+    "994_545"
+   ],
+   "basis_unresolved": [
+    "994_545"
+   ]
+  }
+ ],
+ "bez_redaktsii": false,
+ "api": {
+  "datred": "20000222",
+  "edcnt": 3,
+  "orgdat": "19830428",
+  "orgnum": "6",
+  "poddat": "20000222",
+  "status_id": "5",
+  "pidstava_nreg": [
+   "1484-14"
+  ],
+  "source": "json-card",
+  "history_complete": true,
+  "history_reason": "знайдено 3 з edcnt=3",
+  "edition_catalog_complete": true,
+  "unresolved_edition_ids": [],
+  "invalid_source_records": [],
+  "resolved_edition_ids": [],
+  "separate_edition_ids": [],
+  "counts": {
+   "edcnt": 3,
+   "json_valid_dates": 3,
+   "doc_update_added": [],
+   "datred": "20000222",
+   "editions_total": 3,
+   "invalid_unique": 0
+  },
+  "texts": {
+   "verified": 3,
+   "legacy_unverified": 0,
+   "corrupt": 0,
+   "date_mismatch": 0,
+   "missing": 0,
+   "expected": 3
+  },
+  "all_texts_verified": true,
+  "doc_update_modified": "2022-09-06T16:25:06",
+  "sync_version": "4.5.7",
+  "checked_at": "2026-12-22T05:53:38+00:00",
+  "snapshot_only": false
+ }
+}

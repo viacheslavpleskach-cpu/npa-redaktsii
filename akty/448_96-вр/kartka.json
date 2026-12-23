@@ -4,7 +4,7 @@
  "stan": "Чинний",
  "rezhym": "povna",
  "dzherelo": "https://zakon.rada.gov.ua/laws/show/448/96-вр",
- "perevireno": "2026-12-16T06:23:48+00:00",
+ "perevireno": "2026-12-23T07:54:12+00:00",
  "redaktsii": [
   {
    "ed": "19961030",
@@ -1579,9 +1579,9 @@
    "expected": 60
   },
   "all_texts_verified": true,
-  "doc_update_modified": "2026-12-15T17:10:11",
-  "sync_version": "4.2.10",
-  "checked_at": "2026-12-16T06:23:48+00:00",
+  "doc_update_modified": "2026-12-18T15:40:23",
+  "sync_version": "4.5.7",
+  "checked_at": "2026-12-23T07:54:12+00:00",
   "snapshot_only": false
  }
 }

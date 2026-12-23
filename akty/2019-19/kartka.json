@@ -4,7 +4,7 @@
  "stan": "Чинний",
  "rezhym": "povna",
  "dzherelo": "https://zakon.rada.gov.ua/laws/show/2019-19",
- "perevireno": "2026-12-17T06:01:36+00:00",
+ "perevireno": "2026-12-23T07:54:57+00:00",
  "redaktsii": [
   {
    "ed": "20170413",
@@ -1262,6 +1262,30 @@
    "text_source": "txt-api"
   },
   {
+   "ed": "20270324",
+   "data": "24.03.2027",
+   "umovna": false,
+   "data_na_saiti": "24.03.2027",
+   "opys": "Редакція, підстава - 4888-IX",
+   "podid": "0",
+   "pidstava": [
+    "4888-IX"
+   ],
+   "pidstava_nreg": [
+    "4888-20"
+   ],
+   "basis_unresolved": [],
+   "comment": "",
+   "tekst": true,
+   "text_status": "verified",
+   "bez_posylannia": false,
+   "source": "api",
+   "snapshot_only": false,
+   "sha256": "e32de35a18719d8c6842a21a632ccd45102a3d8dcdc20cdda220b1e464fe8b04",
+   "document_date": "20270324",
+   "text_source": "txt-api"
+  },
+  {
    "ed": "20270501",
    "data": "01.05.2027",
    "umovna": false,
@@ -1415,7 +1439,7 @@
  "bez_redaktsii": false,
  "api": {
   "datred": "20261001",
-  "edcnt": 58,
+  "edcnt": 59,
   "orgdat": "20170413",
   "orgnum": "2019-VIII",
   "poddat": "20261001",
@@ -1426,32 +1450,32 @@
   ],
   "source": "json-card",
   "history_complete": true,
-  "history_reason": "знайдено 58 з edcnt=58",
+  "history_reason": "знайдено 59 з edcnt=59",
   "edition_catalog_complete": true,
   "unresolved_edition_ids": [],
   "invalid_source_records": [],
   "resolved_edition_ids": [],
   "separate_edition_ids": [],
   "counts": {
-   "edcnt": 58,
-   "json_valid_dates": 58,
+   "edcnt": 59,
+   "json_valid_dates": 59,
    "doc_update_added": [],
    "datred": "20261001",
-   "editions_total": 58,
+   "editions_total": 59,
    "invalid_unique": 0
   },
   "texts": {
-   "verified": 54,
+   "verified": 55,
    "legacy_unverified": 0,
    "corrupt": 0,
    "date_mismatch": 0,
    "missing": 0,
-   "expected": 54
+   "expected": 55
   },
   "all_texts_verified": true,
-  "doc_update_modified": "2026-10-07T16:50:05",
-  "sync_version": "4.2.9",
-  "checked_at": "2026-12-17T06:01:36+00:00",
+  "doc_update_modified": "2026-12-18T11:01:24",
+  "sync_version": "4.5.7",
+  "checked_at": "2026-12-23T07:54:57+00:00",
   "snapshot_only": false
  }
 }

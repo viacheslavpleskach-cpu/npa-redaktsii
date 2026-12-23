@@ -4,7 +4,7 @@
  "stan": "Чинний",
  "rezhym": "povna",
  "dzherelo": "https://zakon.rada.gov.ua/laws/show/2456-17",
- "perevireno": "2026-12-13T07:48:25+00:00",
+ "perevireno": "2026-12-23T07:53:41+00:00",
  "redaktsii": [
   {
    "ed": "20100708",
@@ -840,6 +840,7 @@
    "snapshot_only": false,
    "sha256": "a75a055da7a78b20a6cd029007cd44baa2b1a2cc83e55eccb420c83ceb89e640",
    "document_date": "20150101",
+   "text_source": "txt-api",
    "api_text_issue": "TXT API втрачає верхні індекси (2-1); номери з верхніми індексами і формули звіряти із сайтом",
    "api_check": {
     "checked_at": "2026-12-16T06:24:55+00:00",
@@ -849,8 +850,7 @@
     ],
     "versiia": "4.2.10",
     "html": "у HTML немає верхніх індексів чи символів, яких бракує в TXT"
-   },
-   "text_source": "txt-api"
+   }
   },
   {
    "ed": "20150125",
@@ -2053,9 +2053,7 @@
    "pidstava_nreg": [
     "2098-20"
    ],
-   "basis_unresolved": [
-    "2098-20"
-   ],
+   "basis_unresolved": [],
    "comment": "",
    "tekst": true,
    "text_status": "verified",
@@ -2636,9 +2634,7 @@
    "pidstava_nreg": [
     "4468-20"
    ],
-   "basis_unresolved": [
-    "4468-20"
-   ],
+   "basis_unresolved": [],
    "comment": "",
    "tekst": true,
    "text_status": "verified",
@@ -2881,17 +2877,9 @@
    "expected": 112
   },
   "all_texts_verified": true,
-  "doc_update_modified": "2026-12-02T17:35:08",
-  "sync_version": "4.2.4",
-  "checked_at": "2026-12-13T07:48:25+00:00",
-  "snapshot_only": false,
-  "pidstavy_offline": {
-   "data": "2026-12-13",
-   "dzherelo": "автори комітів lexifina/ukraine-law (з карток Ради); NNN/РР-вр — верхній регістр",
-   "lyshylos_syrykh": [
-    "2098-20",
-    "4468-20"
-   ]
-  }
+  "doc_update_modified": "2026-12-18T15:40:24",
+  "sync_version": "4.5.7",
+  "checked_at": "2026-12-23T07:53:41+00:00",
+  "snapshot_only": false
  }
 }

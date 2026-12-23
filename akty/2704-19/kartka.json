@@ -4,7 +4,7 @@
  "stan": "Чинний",
  "rezhym": "povna",
  "dzherelo": "https://zakon.rada.gov.ua/laws/show/2704-19",
- "perevireno": "2026-11-24T16:22:08+00:00",
+ "perevireno": "2026-12-23T07:02:56+00:00",
  "redaktsii": [
   {
    "ed": "20190425",
@@ -649,17 +649,17 @@
    "invalid_unique": 0
   },
   "texts": {
-   "verified": 0,
-   "legacy_unverified": 23,
+   "verified": 23,
+   "legacy_unverified": 0,
    "corrupt": 0,
    "date_mismatch": 0,
    "missing": 0,
    "expected": 23
   },
-  "all_texts_verified": false,
-  "doc_update_modified": "2026-10-13T16:55:05",
-  "sync_version": "4.1.7",
-  "checked_at": "2026-11-24T16:22:08+00:00",
+  "all_texts_verified": true,
+  "doc_update_modified": "2026-12-16T17:10:15",
+  "sync_version": "4.5.7",
+  "checked_at": "2026-12-23T07:02:56+00:00",
   "snapshot_only": false
  }
 }

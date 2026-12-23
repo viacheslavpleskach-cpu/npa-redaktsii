@@ -4,7 +4,7 @@
  "stan": "Чинний",
  "rezhym": "povna",
  "dzherelo": "https://zakon.rada.gov.ua/laws/show/2768-14",
- "perevireno": "2026-11-24T16:23:13+00:00",
+ "perevireno": "2026-12-23T07:53:26+00:00",
  "redaktsii": [
   {
    "ed": "20011025",
@@ -4351,17 +4351,17 @@
    "invalid_unique": 0
   },
   "texts": {
-   "verified": 0,
-   "legacy_unverified": 175,
+   "verified": 175,
+   "legacy_unverified": 0,
    "corrupt": 0,
    "date_mismatch": 0,
    "missing": 0,
    "expected": 175
   },
-  "all_texts_verified": false,
-  "doc_update_modified": "2026-11-03T17:55:06",
-  "sync_version": "4.1.7",
-  "checked_at": "2026-11-24T16:23:13+00:00",
+  "all_texts_verified": true,
+  "doc_update_modified": "2026-12-16T11:05:08",
+  "sync_version": "4.5.7",
+  "checked_at": "2026-12-23T07:53:26+00:00",
   "snapshot_only": false
  }
 }
