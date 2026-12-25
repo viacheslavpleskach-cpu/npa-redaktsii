@@ -41,7 +41,9 @@ jobs:
           python3 -I - "$RUNNER_TEMP/verify.json" <<'PY'
           import json, sys
           v = json.load(open(sys.argv[1], encoding="utf-8"))
-          bez = [n for n in v["missing_card"] if n not in {"994_535", "994_059", "994_802", "994_804", "994_537", "994_180"}]
+          # Нові акти переліку, картки яких іще завантажує NAS (додано 25.12.2026):
+          ochikuiut = {"1165-2019-п", "1246-2010-п", "560-2024-п", "z1245-19", "z0745-18"}
+          bez = [n for n in v["missing_card"] if n not in ochikuiut]
           vady = v["total"]["corrupt"] + v["total"]["date_mismatch"]
           print("corrupt + date_mismatch:", vady, "| без картки:", ", ".join(bez) or "—")
           sys.exit(1 if vady or bez else 0)
