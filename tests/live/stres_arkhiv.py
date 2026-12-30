@@ -17,7 +17,9 @@
                       самими словами — не нова вада (22.12.2026: 66 хибних у 2755-17);
   dubl_statti       — номер статті двічі в основному тексті (поза змістом і прикінцевими положеннями); з 23.12.2026 не
                       рахується номер, усі заголовки якого — лише позначки «{Статтю … виключено …}» (двічі виключена
-                      стаття, як ст. 219 ПК у редакціях 2027–2028 років: так подає її TXT API);
+                      стаття, як ст. 219 ПК у редакціях 2027–2028 років: так подає її TXT API); з 30.12.2026 нова вада — лише
+                      номер, якого в базі для цього акта ще не було: колізія «{виключено}» + нова стаття переходить у
+                      кожну наступну редакцію акта (30.12.2026: 4 хибні в умовних редакціях 448/96-вр, 5067-17, 2269-19);
   identychna        — текст редакції збігається з попередньою (буває законно — тоді в базу);
   bez_tekstu        — у картці tekst=true, а тексту немає; tekst_bez_kartky — текст є, редакції в картці немає.
 Також: npa.py stattia / zminy / chastota на кількох кодексах — без винятків.
@@ -63,6 +65,17 @@ def lyshe_vykliucheno(radky, i) -> bool:
         return False
     pislia = next((radky[j] for j in range(dali[0] + 1, len(radky)) if radky[j].strip()), "")
     return not pislia or bool(NOMER_ZAHOLOVKA.match(pislia))
+
+
+def nomery_dubl(zapysy) -> set:
+    """30.12.2026: записи dubl_statti «<акт> <ед> <номери через кому>» → {(акт, номер)}. Деталь обрізано до 8 номерів,
+    тож номер поза першими вісьмома не порівнюється (вада лишається новою, доки її не внесено в базу)."""
+    rez = set()
+    for z in zapysy:
+        chastyny = z.rsplit(" ", 2)
+        if len(chastyny) == 3:
+            rez.update((chastyny[0], n) for n in chastyny[2].split(",") if n)
+    return rez
 
 
 def slova_latyn(radky) -> set:
@@ -182,6 +195,9 @@ def main(argv=None):
         return 0
     baza = json.loads(BAZA.read_text(encoding="utf-8")) if BAZA.exists() else {}
     novi = {k: [x for x in v if x not in set(baza.get(k, []))] for k, v in rez.items()}
+    if "dubl_statti" in novi:   # 30.12.2026: відомий номер акта в новій редакції — не нова вада
+        vidomi = nomery_dubl(baza.get("dubl_statti", []))
+        novi["dubl_statti"] = [x for x in novi["dubl_statti"] if not nomery_dubl([x]) <= vidomi]
     novi = {k: v for k, v in novi.items() if v}
     znykly = {k: [x for x in v if x not in set(rez.get(k, []))] for k, v in baza.items()} if not a.akty else {}
     znykly = {k: v for k, v in znykly.items() if v}

@@ -82,5 +82,35 @@ class DvichiVykliuchena(unittest.TestCase):
         self.assertEqual(kod, 1, out)
 
 
+class VidomaKoliziiaAkta(unittest.TestCase):
+    """30.12.2026: колізія, уже відома в базі для акта, у новій (умовній) редакції — не нова вада."""
+    TEKST = POCHATOK + ["Стаття 219. {Статтю 219 виключено на підставі Закону № 4915-VI від 07.06.2012}",
+                        "Стаття 219. Нова норма", "Текст нової статті 219."] + KINETS
+
+    def test_vidomyi_nomer_v_novii_redaktsii(self):
+        kod, out = zapusk({"30000101": self.TEKST}, {"dubl_statti": ["1-1 20270701 219"]})
+        self.assertEqual(kod, 0, out)
+        self.assertNotIn("НОВЕ dubl_statti", out)
+
+    def test_novyi_nomer_tse_nova_vada(self):
+        kod, out = zapusk({"30000101": self.TEKST}, {"dubl_statti": ["1-1 20270701 218"]})
+        self.assertEqual(kod, 1, out)
+        self.assertIn("1-1 30000101 219", out)
+
+    def test_inshyi_akt_ne_zarakhovuietsia(self):
+        kod, out = zapusk({"30000101": self.TEKST}, {"dubl_statti": ["2-2 20270701 219"]})
+        self.assertEqual(kod, 1, out)
+
+    def test_chastkovo_vidomi_nomery(self):
+        """Серед номерів є невідомий — уся знахідка нова (як 448/96-вр, коли до 12, 13, 17 додалася 18)."""
+        tekst = self.TEKST[:-2] + ["Стаття 220. {Статтю 220 виключено}", "Стаття 220. Інша", "Текст."]
+        kod, out = zapusk({"30000101": tekst}, {"dubl_statti": ["1-1 20270701 219"]})
+        self.assertEqual(kod, 1, out)
+
+    def test_nomery_dubl(self):
+        self.assertEqual(ST.nomery_dubl(["448/96-вр 20280427 12,13,17,18", "зле"]),
+                         {("448/96-вр", "12"), ("448/96-вр", "13"), ("448/96-вр", "17"), ("448/96-вр", "18")})
+
+
 if __name__ == "__main__":
     unittest.main()
