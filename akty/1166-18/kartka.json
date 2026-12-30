@@ -312,11 +312,14 @@
    ],
    "basis_unresolved": [],
    "comment": "через 6 місяців з дня припинення або скасування воєнного стану в Україні",
-   "tekst": false,
-   "text_status": "missing",
+   "tekst": true,
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "125acb22ba835e1069f9675959a896982668058ff66ab7a27007d5556eeab6b1",
+   "document_date": "30000101",
+   "text_source": "txt-api"
   }
  ],
  "podii": [

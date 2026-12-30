@@ -1590,11 +1590,14 @@
    ],
    "basis_unresolved": [],
    "comment": "з дня припинення чи скасування воєнного стану",
-   "tekst": false,
-   "text_status": "missing",
+   "tekst": true,
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "be2d9cf1970a49205164769c31053c0f7c841a2a093f7efe1208eb5462740418",
+   "document_date": "30000101",
+   "text_source": "txt-api"
   }
  ],
  "podii": [

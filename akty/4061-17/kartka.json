@@ -46,18 +46,15 @@
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "sha256": "177769ecdcb503c58837ce9754d16fea8aa0f6e2af38ca10e866429947feb211",
+   "sha256": "3fc080bb08e5535bcb4f5b2cb697bde5ec210aa89354b9041466d6179aa02e8a",
    "document_date": "20121202",
-   "text_source": "txt-api",
-   "api_text_issue": "TXT API втрачає верхні індекси (7-1); номери з верхніми індексами і формули звіряти із сайтом",
-   "api_check": {
-    "checked_at": "2026-12-16T06:25:51+00:00",
-    "api_sha256": "177769ecdcb503c58837ce9754d16fea8aa0f6e2af38ca10e866429947feb211",
-    "vtracheni_indeksy": [
-     "7-1"
-    ],
-    "versiia": "4.2.10",
-    "html": "зміст HTML відрізняється від TXT біля «зі вважаються такими, що не відбулися. РОЗДІЛ VIII ІНФОРМАЦІЙНЕ ЗАБЕЗПЕЧЕННЯ ВИБ» (і поза примітками)"
+   "text_source": "txt-api+html-api",
+   "api_text_fix": {
+    "checked_at": "2026-12-25T06:09:56+00:00",
+    "txt_sha256": "177769ecdcb503c58837ce9754d16fea8aa0f6e2af38ca10e866429947feb211",
+    "dzherelo": "https://data.rada.gov.ua/laws/show/4061-17/ed20121202.htm",
+    "osnova": "txt",
+    "vidnovleno_indeksiv": 2
    }
   },
   {

@@ -4,7 +4,7 @@
  "stan": "Чинний",
  "rezhym": "povna",
  "dzherelo": "https://zakon.rada.gov.ua/laws/show/994_535",
- "perevireno": "2026-12-22T05:51:26+00:00",
+ "perevireno": "2026-12-25T05:51:02+00:00",
  "redaktsii": [
   {
    "ed": "19520320",
@@ -17,11 +17,15 @@
    "pidstava_nreg": [],
    "basis_unresolved": [],
    "comment": "",
-   "tekst": false,
-   "text_status": "missing",
+   "tekst": true,
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "e3deaee07fe944ffbb82968f92bb88f90c019f764e129482ea0bd077b0394506",
+   "document_date": "19520320",
+   "document_date_osnova": "дату до 1970 року портал не передає: DocumentDate = Last-Modified (28.09.2018); текст відрізняється від редакцій 19940511, 19970717",
+   "text_source": "txt-api"
   },
   {
    "ed": "19940511",
@@ -134,17 +138,17 @@
    "invalid_unique": 0
   },
   "texts": {
-   "verified": 2,
+   "verified": 3,
    "legacy_unverified": 0,
    "corrupt": 0,
    "date_mismatch": 0,
-   "missing": 1,
+   "missing": 0,
    "expected": 3
   },
-  "all_texts_verified": false,
+  "all_texts_verified": true,
   "doc_update_modified": "2018-09-28T12:05:05",
-  "sync_version": "4.5.7",
-  "checked_at": "2026-12-22T05:51:26+00:00",
+  "sync_version": "4.5.9",
+  "checked_at": "2026-12-25T05:51:02+00:00",
   "snapshot_only": false
  }
 }

@@ -1459,7 +1459,7 @@
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "sha256": "a72ea997e31276e88d1cfdc1d459187e8dd721025bea0b989236adca50724d2d",
+   "sha256": "371459d097553a319d97518b719ed05ae00dc3906ebde1cdebed20ba4bf8395f",
    "document_date": "20280427",
    "text_source": "txt-api"
   },
@@ -1478,11 +1478,14 @@
    ],
    "basis_unresolved": [],
    "comment": "через 1 рік з дня припинення або скасування воєнного стану",
-   "tekst": false,
-   "text_status": "missing",
+   "tekst": true,
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "6cc40cf7d5641afcfb36d3348cd1b8a04c17919a4c760cbdf95a2e0a274de790",
+   "document_date": "30000101",
+   "text_source": "txt-api"
   },
   {
    "ed": "30000102",
@@ -1499,11 +1502,14 @@
    ],
    "basis_unresolved": [],
    "comment": "з дня набуття Україною статусу держави - члена Європейського Союзу",
-   "tekst": false,
-   "text_status": "missing",
+   "tekst": true,
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "f60c89fb9972a70267096951b684aa76234f15fb2e0b10913d7a36b3a494702c",
+   "document_date": "30000102",
+   "text_source": "txt-api"
   }
  ],
  "podii": [

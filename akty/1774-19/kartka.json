@@ -192,11 +192,14 @@
    ],
    "basis_unresolved": [],
    "comment": "не раніше ніж через шість місяців з дня припинення або скасування воєнного стану в Україні",
-   "tekst": false,
-   "text_status": "missing",
+   "tekst": true,
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "bfc9fe8de698299d10ce39cd4437cc4ab1d3ac2b6cdb369237abd64ea8a70dc0",
+   "document_date": "30000101",
+   "text_source": "txt-api"
   }
  ],
  "podii": [

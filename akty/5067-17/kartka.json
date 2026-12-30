@@ -1321,11 +1321,14 @@
    ],
    "basis_unresolved": [],
    "comment": "через 6 місяців з дня припинення чи скасування воєнного стану",
-   "tekst": false,
-   "text_status": "missing",
+   "tekst": true,
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "9dfc0aaa62a351b9cb3b8d47011aca60e20d164651f28b5d7dad428797df0eb6",
+   "document_date": "30000101",
+   "text_source": "txt-api"
   }
  ],
  "podii": [

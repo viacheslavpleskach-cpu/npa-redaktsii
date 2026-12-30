@@ -504,11 +504,14 @@
    ],
    "basis_unresolved": [],
    "comment": "вводиться в дію з дня припинення чи скасування воєнного стану в Україні",
-   "tekst": false,
-   "text_status": "missing",
+   "tekst": true,
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "82de2883d7293bae0aae77f00e0cb62bf275a793211143b5b8e61aa6a785840a",
+   "document_date": "30000101",
+   "text_source": "txt-api"
   },
   {
    "ed": "30000102",
@@ -525,11 +528,14 @@
    ],
    "basis_unresolved": [],
    "comment": "через шість місяців з дня скасування чи припинення воєнного стану",
-   "tekst": false,
-   "text_status": "missing",
+   "tekst": true,
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "9f7f99b567c70454fca1c150d566540fcb26e57ef878fbec9a3d31a1c3a0dbf9",
+   "document_date": "30000102",
+   "text_source": "txt-api"
   },
   {
    "ed": "30000103",
@@ -546,11 +552,14 @@
    ],
    "basis_unresolved": [],
    "comment": "через шість місяців з дня скасування чи припинення воєнного стану",
-   "tekst": false,
-   "text_status": "missing",
+   "tekst": true,
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "2b4d2b945abb03a355a93997ecfb04c894517d7c4b60c7a966158f0de0dab3c9",
+   "document_date": "30000103",
+   "text_source": "txt-api"
   }
  ],
  "podii": [

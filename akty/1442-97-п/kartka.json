@@ -473,11 +473,14 @@
    ],
    "basis_unresolved": [],
    "comment": "",
-   "tekst": false,
-   "text_status": "missing",
+   "tekst": true,
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "eaedd00c62c63086c662359efc96868d76a4afe01dde8ad2e499902deab675f4",
+   "document_date": "30000101",
+   "text_source": "txt-api"
   }
  ],
  "podii": [

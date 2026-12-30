@@ -1130,11 +1130,14 @@
    ],
    "basis_unresolved": [],
    "comment": "з дня офіційного оприлюднення результатів наступних чергових або позачергових виборів народних депутатів України, проведених після набрання чинності Законом № 3337-IX",
-   "tekst": false,
-   "text_status": "missing",
+   "tekst": true,
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "959abfcd9233d591870fd40beb21e3627eb770e0c57596d702ab1d403c400914",
+   "document_date": "30000101",
+   "text_source": "txt-api"
   },
   {
    "ed": "30000102",
@@ -1151,11 +1154,14 @@
    ],
    "basis_unresolved": [],
    "comment": "не раніше ніж через шість місяців з дня припинення або скасування воєнного стану в Україні",
-   "tekst": false,
-   "text_status": "missing",
+   "tekst": true,
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "3cedbe63a38472b1056f6f978dd042c2e7f518cc8a54963b095883e6141b03bf",
+   "document_date": "30000102",
+   "text_source": "txt-api"
   }
  ],
  "podii": [

@@ -1336,11 +1336,14 @@
     "3077-20"
    ],
    "comment": "не раніше ніж через шість місяців з дня припинення або скасування воєнного стану в Україні",
-   "tekst": false,
-   "text_status": "missing",
+   "tekst": true,
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "4e368aac282196bf79a7b233416c088fc9f4834226500ba4211c26ca369d9018",
+   "document_date": "30000101",
+   "text_source": "txt-api"
   },
   {
    "ed": "30000102",
@@ -1357,11 +1360,14 @@
    ],
    "basis_unresolved": [],
    "comment": "через два роки з дня припинення або скасування воєнного стану в Україні",
-   "tekst": false,
-   "text_status": "missing",
+   "tekst": true,
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "337e5039ebdde64acff5ea0b26caf8cb1ae07a7d6a23e701aaccb6696597bde8",
+   "document_date": "30000102",
+   "text_source": "txt-api"
   },
   {
    "ed": "30000103",
@@ -1378,11 +1384,14 @@
    ],
    "basis_unresolved": [],
    "comment": "через чотири роки з дня припинення або скасування воєнного стану в Україні",
-   "tekst": false,
-   "text_status": "missing",
+   "tekst": true,
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "d8eaa09cd3d5bfc0d26b5556c1f17500640cabd9e5920909bc1259292e481a61",
+   "document_date": "30000103",
+   "text_source": "txt-api"
   }
  ],
  "podii": [

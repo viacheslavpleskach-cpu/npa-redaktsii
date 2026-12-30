@@ -475,11 +475,14 @@
     "2147а-19"
    ],
    "comment": "через 30 днів із дня опублікування ДСА України повідомлення про початок функціонування Єдиного державного реєстру виконавчих документів у газеті \"Голос України\"",
-   "tekst": false,
-   "text_status": "missing",
+   "tekst": true,
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "f471417b2a8893dbd17f1dd244bc45c456c75ff38413946b1c1f37e73ae8c969",
+   "document_date": "30000101",
+   "text_source": "txt-api"
   }
  ],
  "podii": [

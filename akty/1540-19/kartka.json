@@ -624,11 +624,14 @@
    ],
    "basis_unresolved": [],
    "comment": "через один рік з дня припинення або скасування воєнного стану в Україні",
-   "tekst": false,
-   "text_status": "missing",
+   "tekst": true,
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "cbc170855fd62bd27c4dcc4eb47e2c01cabb3f76fd5c376df69f6f4110051837",
+   "document_date": "30000101",
+   "text_source": "txt-api"
   }
  ],
  "podii": [

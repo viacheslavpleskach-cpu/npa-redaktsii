@@ -4270,10 +4270,13 @@
    "basis_unresolved": [],
    "comment": "через 6 місяців з дня скасування чи припинення воєнного стану",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "ce7ae3b8af57714f45cdb7c2f99f8877dd78e0ea341b2b5af61a6eeac79f466c",
+   "document_date": "30000101",
+   "text_source": "txt-api"
   },
   {
    "ed": "30000102",
@@ -4291,10 +4294,13 @@
    "basis_unresolved": [],
    "comment": "через 6 місяців з дня скасування чи припинення воєнного стану",
    "tekst": true,
-   "text_status": "legacy_unverified",
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "69ef777bb1a139274339ae8b9f6a30077f0f2da74503b5db9c06081321a5cb33",
+   "document_date": "30000102",
+   "text_source": "txt-api"
   }
  ],
  "podii": [

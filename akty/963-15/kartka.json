@@ -481,11 +481,14 @@
    ],
    "basis_unresolved": [],
    "comment": "вводиться в дію з дня припинення чи скасування воєнного стану в Україні",
-   "tekst": false,
-   "text_status": "missing",
+   "tekst": true,
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "9b39cd83043977aac623f69b04dd82781b4141a623dcb9d16e39677f7b2a81ad",
+   "document_date": "30000101",
+   "text_source": "txt-api"
   }
  ],
  "podii": [

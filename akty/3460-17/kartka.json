@@ -779,11 +779,14 @@
     "4133-20"
    ],
    "comment": "через один рік з дня припинення або скасування воєнного стану в Україні",
-   "tekst": false,
-   "text_status": "missing",
+   "tekst": true,
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "a5a429d980cb636bce9e9b83611573341675311c8cc0fdc5a5935784721182a1",
+   "document_date": "30000101",
+   "text_source": "txt-api"
   }
  ],
  "podii": [

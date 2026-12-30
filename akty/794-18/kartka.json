@@ -1152,11 +1152,14 @@
    ],
    "basis_unresolved": [],
    "comment": "через один рік з дня припинення або скасування воєнного стану",
-   "tekst": false,
-   "text_status": "missing",
+   "tekst": true,
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "1ef1ab7b4b8978d947fb648e5b26781c61c7559033b98fcbbaac9cf3156bfbf1",
+   "document_date": "30000101",
+   "text_source": "txt-api"
   }
  ],
  "podii": [

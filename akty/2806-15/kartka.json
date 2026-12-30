@@ -1328,11 +1328,14 @@
    ],
    "basis_unresolved": [],
    "comment": "вводиться в дію з дня припинення чи скасування воєнного стану в Україні",
-   "tekst": false,
-   "text_status": "missing",
+   "tekst": true,
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "4833a6f0acee363622d64d259709d35fc871ea103e9d1dfba86dbb72ff697820",
+   "document_date": "30000101",
+   "text_source": "txt-api"
   },
   {
    "ed": "30000102",
@@ -1349,11 +1352,14 @@
    ],
    "basis_unresolved": [],
    "comment": "з дня набрання чинності законом України про внесення змін до Податкового кодексу України щодо особливостей оподаткування операцій з віртуальними активами",
-   "tekst": false,
-   "text_status": "missing",
+   "tekst": true,
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "168e715568c60cfb2407386196bac37554cf1506646f4ad4cf144e8d2e4a2205",
+   "document_date": "30000102",
+   "text_source": "txt-api"
   },
   {
    "ed": "30000103",
@@ -1370,11 +1376,14 @@
    ],
    "basis_unresolved": [],
    "comment": "не раніше дня повідомлення на офіційному вебсайті центрального органу виконавчої влади про початок роботи електронної системи простежуваності водних біоресурсів",
-   "tekst": false,
-   "text_status": "missing",
+   "tekst": true,
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "875dcfe2312ba756d264bdeda7123315fda8aa36b4d2854248df6c2d569e34f5",
+   "document_date": "30000103",
+   "text_source": "txt-api"
   }
  ],
  "podii": [

@@ -4,7 +4,7 @@
  "stan": "Чинний",
  "rezhym": "povna",
  "dzherelo": "https://zakon.rada.gov.ua/laws/show/2456-17",
- "perevireno": "2026-12-23T07:53:41+00:00",
+ "perevireno": "2026-12-25T05:54:45+00:00",
  "redaktsii": [
   {
    "ed": "20100708",
@@ -2698,7 +2698,7 @@
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "sha256": "2548130042451614c407d1d7c1b79e4d5fadefa6ddfe1493b8e9e3b903235032",
+   "sha256": "6be508e75942b2701ca1ace8b6f6d7273eeeced54aa66953b5e9ef205ae0c2cd",
    "document_date": "20270101",
    "text_source": "txt-api"
   },
@@ -2717,11 +2717,14 @@
    ],
    "basis_unresolved": [],
    "comment": "одночасно з набранням чинності Законом України \"Про внесення змін до деяких законодавчих актів України щодо реформування сфери містобудівної діяльності\"",
-   "tekst": false,
-   "text_status": "missing",
+   "tekst": true,
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "24c93b7dcabe3214e11506772921db9bbb5b6ffd1d58d011d82c3aec6aace0de",
+   "document_date": "30000101",
+   "text_source": "txt-api"
   }
  ],
  "podii": [
@@ -2877,9 +2880,9 @@
    "expected": 112
   },
   "all_texts_verified": true,
-  "doc_update_modified": "2026-12-18T15:40:24",
-  "sync_version": "4.5.7",
-  "checked_at": "2026-12-23T07:53:41+00:00",
+  "doc_update_modified": "2026-12-24T15:35:08",
+  "sync_version": "4.5.9",
+  "checked_at": "2026-12-25T05:54:45+00:00",
   "snapshot_only": false
  }
 }

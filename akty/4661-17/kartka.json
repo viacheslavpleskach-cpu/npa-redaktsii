@@ -141,11 +141,14 @@
     "3077-20"
    ],
    "comment": "не раніше ніж через шість місяців з дня припинення або скасування воєнного стану в Україні",
-   "tekst": false,
-   "text_status": "missing",
+   "tekst": true,
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "f43b718517dc50d5f0667164e8e2cef0ebd2f1961e4b07b7bf9433bf382988da",
+   "document_date": "30000101",
+   "text_source": "txt-api"
   }
  ],
  "podii": [

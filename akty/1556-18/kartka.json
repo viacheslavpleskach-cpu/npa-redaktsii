@@ -1878,11 +1878,14 @@
    ],
    "basis_unresolved": [],
    "comment": "через 1 рік з дня припинення або скасування воєнного стану",
-   "tekst": false,
-   "text_status": "missing",
+   "tekst": true,
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "ff885a83ff6503199ef605ff589169060749e5c4233667e43810a17791846fae",
+   "document_date": "30000101",
+   "text_source": "txt-api"
   },
   {
    "ed": "30000102",
@@ -1899,11 +1902,14 @@
    ],
    "basis_unresolved": [],
    "comment": "через 2 роки з дня припинення або скасування воєнного стану",
-   "tekst": false,
-   "text_status": "missing",
+   "tekst": true,
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "7c0810b03e50385f0c252b0851a31fc5431bf0736f9177f4f0a9bd58c9402261",
+   "document_date": "30000102",
+   "text_source": "txt-api"
   }
  ],
  "podii": [

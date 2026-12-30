@@ -3506,11 +3506,14 @@
    ],
    "basis_unresolved": [],
    "comment": "через 30 днів із дня опублікування ДСА України повідомлення про початок функціонування Єдиного державного реєстру виконавчих документів у газеті \"Голос України\"",
-   "tekst": false,
-   "text_status": "missing",
+   "tekst": true,
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "19b375ef89d26eae093f3e08a5ca304e840f0379209acc9f8eca47cab08e321d",
+   "document_date": "30000101",
+   "text_source": "txt-api"
   },
   {
    "ed": "30000102",
@@ -3527,11 +3530,14 @@
    ],
    "basis_unresolved": [],
    "comment": "з дня набрання чинності законом України про внесення змін до Податкового кодексу України щодо особливостей оподаткування операцій з віртуальними активами",
-   "tekst": false,
-   "text_status": "missing",
+   "tekst": true,
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "f676857859331cd7a46accaba9653bf83272e5a60ac7c52808a287a14756a079",
+   "document_date": "30000102",
+   "text_source": "txt-api"
   }
  ],
  "podii": [

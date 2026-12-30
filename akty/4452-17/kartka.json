@@ -803,10 +803,16 @@
    "bez_posylannia": false,
    "source": "api",
    "snapshot_only": false,
-   "sha256": "49f72d6325de411493933482cf5e5b2ce66ba66e77ef356607fd637bb651fb81",
+   "sha256": "0334c91a4a3da565a9c513d9a42d3038cf3d542d02a5b31ded63716cd7a19305",
    "document_date": "20261004",
-   "text_source": "txt-api",
-   "api_text_issue": "TXT API втрачає верхні індекси (39-1, 41-1, 52-1, 54-1) — виявлено за послідовністю заголовків статей (стрес-тест 19.12.2026); номери з верхніми індексами звіряти із сайтом; щоденна порція NAS відновить їх за HTML API"
+   "text_source": "txt-api+html-api",
+   "api_text_fix": {
+    "checked_at": "2026-12-25T06:12:01+00:00",
+    "txt_sha256": "49f72d6325de411493933482cf5e5b2ce66ba66e77ef356607fd637bb651fb81",
+    "dzherelo": "https://data.rada.gov.ua/laws/show/4452-17/ed20261004.htm",
+    "osnova": "txt",
+    "vidnovleno_indeksiv": 144
+   }
   },
   {
    "ed": "20270103",

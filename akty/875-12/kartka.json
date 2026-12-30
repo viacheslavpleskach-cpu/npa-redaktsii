@@ -1526,11 +1526,14 @@
    ],
    "basis_unresolved": [],
    "comment": "з дня набрання чинності законом про внесення змін до Податкового кодексу щодо особливостей оподаткування підприємств/підприємців трудової інтеграції осіб з інвалідністю, підприємств захищеного працевлаштування",
-   "tekst": false,
-   "text_status": "missing",
+   "tekst": true,
+   "text_status": "verified",
    "bez_posylannia": false,
    "source": "api",
-   "snapshot_only": false
+   "snapshot_only": false,
+   "sha256": "ab8226ea9e49dc10c0dd341f2db6bee38ca7494ce7b3b4b54cc5ad528756267d",
+   "document_date": "30000101",
+   "text_source": "txt-api"
   }
  ],
  "podii": [
