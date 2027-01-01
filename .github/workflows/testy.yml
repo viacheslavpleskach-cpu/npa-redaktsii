@@ -49,7 +49,8 @@ jobs:
                        "4264-20", "4602-20", "5066-20",
                        "1046-2026-п",
                        "2168-19", "1115/2009", "z1566-05", "z0159-16", "285-2017-п",
-                       "57-95-п"}
+                       "57-95-п",
+                       "731-20", "3304-20", "3378-20"}
           bez = [n for n in v["missing_card"] if n not in ochikuiut]
           vady = v["total"]["corrupt"] + v["total"]["date_mismatch"]
           print("corrupt + date_mismatch:", vady, "| без картки:", ", ".join(bez) or "—")
