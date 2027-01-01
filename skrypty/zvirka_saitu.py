@@ -29,6 +29,10 @@
 --tekst — інший текст тієї самої редакції (напр. відновлений за HTML API до запису в архів); без нього — файл
 текст редакції з архіву (txt чи абзаци — через skhovyshche.py).
 
+Умовні редакції (3000xxxx, з 1.3): на сторінці замість дати — «Редакція від ??.??.????», тож редакція підтверджується
+адресою сторінки (…/edED) і підставою з картки акта. Звірка охоплює й те, чого немає в хешах статей: шапку з переліком змін
+і примітки у фігурних дужках (поля «pn», «px» відповіді; «0» — текст до першої статті або весь документ без статей).
+
 Мережі скрипт не використовує. Для записаних у dani/zvirka_saitu.json звірок діють правила надсилання даних
 скіла «npa-redaktsii».
 """
@@ -39,9 +43,10 @@ import json
 import os
 import re
 import sys
+from urllib.parse import unquote
 
 KORIN = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-VERSIIA = "1.2"
+VERSIIA = "1.3"
 SEHMENT = 500
 ZAPYS = os.path.join("dani", "zvirka_saitu.json")
 
@@ -55,7 +60,8 @@ _ART = re.compile(r"^\s*(?:/\*\s*)?Стаття (\d+(?:-\d+)*)\.")
 _ZAHOLOVOK_RE = re.compile(r"(?<![А-ЯІЇЄҐA-Zа-яіїєґ'])(РОЗДІЛ|ПІДРОЗДІЛ|ГЛАВА|ЧАСТИНА|КНИГА|ПАРАГРАФ)(?![А-ЯІЇЄҐA-Zа-яіїєґ'])")
 
 
-def norm(s: str, reiestr: bool = True) -> str:
+def norm(s: str, reiestr: bool = True, prymitky: bool = False) -> str:
+    """prymitky=True (1.3) — примітки у фігурних дужках залишаються."""
     if reiestr:
         s = _ZAHOLOVOK_RE.sub(lambda m: m.group(1)[0] + m.group(1)[1:].lower(), s)
     s = re.sub(r"[’ʼ`´']", "'", s)
@@ -65,7 +71,7 @@ def norm(s: str, reiestr: bool = True) -> str:
     s = re.sub(r"(?<!\d)/-|-/(?!\d)", " ", s)
     s = re.sub(r"\( [^()\s]*\d[^()\s]* \)", "", s)
     s = _TIGHT.sub("", s)
-    while True:
+    while not prymitky:
         p, s = s, re.sub(r"\{[^{}]*\}", "", s)
         if p == s:
             break
@@ -98,6 +104,13 @@ def statti(text: str) -> list[tuple[str, str]]:
     if cur:
         out.append((cur, "\n".join(buf)))
     return out
+
+
+def chastyny(text: str) -> list[tuple[str, str]]:
+    """1.3: увесь текст частинами: «0» — до першої статті, далі статті."""
+    L = text.split("\n")
+    k = next((i for i, ln in enumerate(L) if _ART.match(ln)), len(L))
+    return [("0", "\n".join(L[:k]))] + statti("\n".join(L[k:]))
 
 
 def tilo(text: str) -> str:
@@ -140,6 +153,11 @@ def kheshi(body: str, reiestr: bool = True) -> list[list[str]]:
     return [[l, fnv(norm(v, reiestr)), fnv(loose(norm(v, reiestr)))] for l, v in statti(body)]
 
 
+def kheshi_povni(body: str) -> list[list[str]]:
+    """1.3: хеші частин разом із примітками (без верхніх індексів не порівнюються — для цього є хеші статей)."""
+    return [[l, fnv(norm(v, prymitky=True))] for l, v in chastyny(body)]
+
+
 def _stara_normalizatsiia(z: dict) -> bool:
     """Запис звірки зроблено версією до 1.2 — її хеші пораховано без правила регістру заголовків."""
     m = re.search(r"(\d+)\.(\d+)", z.get("instrument", ""))
@@ -160,34 +178,35 @@ let nsup=0;
 orig.forEach((e,i)=>{ if(e.tagName==='SUP'||getComputedStyle(e).verticalAlign==='super'){ const c=cl[i]; const tx=c.textContent; if(/^\d/.test(tx)){c.textContent='-'+tx; nsup++;} } });
 document.body.appendChild(C); C.style.position='absolute'; C.style.left='-99999px';
 const t=C.innerText; C.remove();
-function norm(s){s=s.replace(/(?<![А-ЯІЇЄҐA-Zа-яіїєґ'])(РОЗДІЛ|ПІДРОЗДІЛ|ГЛАВА|ЧАСТИНА|КНИГА|ПАРАГРАФ)(?![А-ЯІЇЄҐA-Zа-яіїєґ'])/g,w=>w[0]+w.slice(1).toLowerCase());s=s.replace(/[’ʼ`´']/g,"'").replace(/[«»“”„"]/g,'"').replace(/[–—−‑]/g,'-');s=s.replace(/\s+/g,' ').split('/*').join('').split('*/').join('').split('|').join('');s=s.replace(/(?<!\d)\/-|-\/(?!\d)/g,' ');s=s.replace(/\( [^()\s]*\d[^()\s]* \)/g,'');s=s.replace(/\(\s?\d{2,5}[а-яіїєґ]?(?:\/\d{2}-(?:ВР|вр)|-\d{2})\s?\)/g,'');let p;do{p=s;s=s.replace(/\{[^{}]*\}/g,'');}while(s!==p);return s.replace(/\s+/g,'');}
+function norm(s,prym){s=s.replace(/(?<![А-ЯІЇЄҐA-Zа-яіїєґ'])(РОЗДІЛ|ПІДРОЗДІЛ|ГЛАВА|ЧАСТИНА|КНИГА|ПАРАГРАФ)(?![А-ЯІЇЄҐA-Zа-яіїєґ'])/g,w=>w[0]+w.slice(1).toLowerCase());s=s.replace(/[’ʼ`´']/g,"'").replace(/[«»“”„"]/g,'"').replace(/[–—−‑]/g,'-');s=s.replace(/\s+/g,' ').split('/*').join('').split('*/').join('').split('|').join('');s=s.replace(/(?<!\d)\/-|-\/(?!\d)/g,' ');s=s.replace(/\( [^()\s]*\d[^()\s]* \)/g,'');s=s.replace(/\(\s?\d{2,5}[а-яіїєґ]?(?:\/\d{2}-(?:ВР|вр)|-\d{2})\s?\)/g,'');let p=prym?s:null;while(s!==p){p=s;s=s.replace(/\{[^{}]*\}/g,'');}return s.replace(/\s+/g,'');}
 function loose(s){return s.replace(/(?<=[\dIVXLC])-(?=\d)/g,'');}
 function fnv(s){let h=0x811c9dc5;for(let i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,0x01000193)>>>0;}return h.toString(16).padStart(8,'0');}
-const ART=[];{let cur=null,buf=[];for(const ln of t.split('\n')){const m=ln.match(/^\s*Стаття (\d+(?:-\d+)*)\./);if(m){if(cur)ART.push([cur,buf.join('\n')]);cur=m[1];buf=[ln];}else if(cur)buf.push(ln);}if(cur)ART.push([cur,buf.join('\n')]);}
-const RED=(document.body.innerText.match(/Редакція від[^\n]{0,40}/)||[''])[0];
+const ART=[],POV=[];{let cur=null,buf=[],sh=[];for(const ln of t.split('\n')){const m=ln.match(/^\s*Стаття (\d+(?:-\d+)*)\./);if(m){if(cur)ART.push([cur,buf.join('\n')]);cur=m[1];buf=[ln];}else if(cur)buf.push(ln);else sh.push(ln);}if(cur)ART.push([cur,buf.join('\n')]);POV.push(['0',sh.join('\n')],...ART);}
+const RED=(document.body.innerText.match(/Редакція від[^\n]{0,60}/)||[''])[0];
 """
 
 JS_STATTI = r"""
-const E=__E__;
+const E=__E__, P=__P__;
 return (()=>{const S=ART.map(([l,v])=>{const n=norm(v);return [l,fnv(n),fnv(loose(n))];});
 let s=0,lo=0;const x=[];const N=Math.max(S.length,E.length);
 for(let i=0;i<N;i++){const a=S[i],e=E[i];if(a&&e&&a[0]===e[0]&&a[1]===e[1]){s++;lo++;continue;}
 const L=(a&&e&&a[2]===e[2])?1:0;lo+=L;x.push(i+'|'+(e?e[0]:'-')+'|'+(a?a[0]:'-')+'|'+L);}
-return JSON.stringify({red:RED,d:t.length,sup:nsup,n:S.length,s,l:lo,xn:x.length,x:x.slice(0,25)});})()
+const y=[];for(let i=0;i<Math.max(POV.length,P.length);i++){const a=POV[i],e=P[i];if(!(a&&e&&a[0]===e[0]&&fnv(norm(a[1],true))===e[1]))y.push((e?e[0]:'-')+'|'+(a?a[0]:'-'));}
+return JSON.stringify({red:RED,u:location.pathname,d:t.length,sup:nsup,n:S.length,s,l:lo,xn:x.length,x:x.slice(0,25),pn:y.length,px:y.slice(0,25)});})()
 """
 
 JS_SEHMENTY = r"""
 const L=__L__, H=__H__, SEG=__SEG__;
-return (()=>{const a=ART.find(x=>x[0]===L);if(!a)return JSON.stringify({red:RED,pomylka:'статті '+L+' на сторінці немає'});
+return (()=>{const a=ART.find(x=>x[0]===L);if(!a)return JSON.stringify({red:RED,u:location.pathname,pomylka:'статті '+L+' на сторінці немає'});
 const n=norm(a[1]);let z=-1;for(let k=0;k<H.length;k++){if(fnv(n.slice(k*SEG,(k+1)*SEG))!==H[k]){z=k*SEG;break;}}
 if(z<0&&n.length>H.length*SEG)z=H.length*SEG;
-return JSON.stringify({red:RED,stattia:L,dovzhyna:n.length,zsuv:z});})()
+return JSON.stringify({red:RED,u:location.pathname,stattia:L,dovzhyna:n.length,zsuv:z});})()
 """
 
 JS_FRAGMENT = r"""
 const L=__L__, Z=__Z__, D=__D__;
-return (()=>{const a=ART.find(x=>x[0]===L);if(!a)return JSON.stringify({red:RED,pomylka:'статті '+L+' на сторінці немає'});
-const n=norm(a[1]);return JSON.stringify({red:RED,stattia:L,zsuv:Z,kody:[...n.slice(Z,Z+D)].map(c=>c.codePointAt(0).toString(36)).join('.')});})()
+return (()=>{const a=ART.find(x=>x[0]===L);if(!a)return JSON.stringify({red:RED,u:location.pathname,pomylka:'статті '+L+' на сторінці немає'});
+const n=norm(a[1]);return JSON.stringify({red:RED,u:location.pathname,stattia:L,zsuv:Z,kody:[...n.slice(Z,Z+D)].map(c=>c.codePointAt(0).toString(36)).join('.')});})()
 """
 
 
@@ -198,8 +217,9 @@ def _obhortka(js: str) -> str:
 
 
 def js_statti(body: str) -> str:
-    return _obhortka(JS_CORE + JS_STATTI.replace("__E__", json.dumps(kheshi(body), ensure_ascii=False,
-                                                                     separators=(",", ":"))))
+    def j(x) -> str:
+        return json.dumps(x, ensure_ascii=False, separators=(",", ":"))
+    return _obhortka(JS_CORE + JS_STATTI.replace("__E__", j(kheshi(body))).replace("__P__", j(kheshi_povni(body))))
 
 
 def sehmenty(text_norm: str) -> list[str]:
@@ -225,6 +245,34 @@ def rozbir(x: str) -> dict:
     vyd = "немає на сайті" if s == "-" else "немає в архіві" if a == "-" else \
           "лише верхні індекси" if lo == "1" else "зміст"
     return {"i": int(i), "arkhiv": None if a == "-" else a, "sait": None if s == "-" else s, "vyd": vyd}
+
+
+def umovna(ed: str) -> bool:
+    return ed.startswith("3000")
+
+
+def pidstavy(nreg: str, ed: str) -> list[str]:
+    """Підстави редакції з картки акта (порожньо — картки чи редакції немає)."""
+    try:
+        with open(os.path.join(KORIN, "akty", slug(nreg), "kartka.json"), encoding="utf-8") as f:
+            return next((r.get("pidstava") or [] for r in json.load(f).get("redaktsii", []) if r.get("ed") == ed), [])
+    except (OSError, ValueError):
+        return []
+
+
+def ne_ta_umovna(res: dict, nreg: str, ed: str, pidst: list[str]) -> str:
+    """1.3: чому відповідь не є сторінкою умовної редакції ed ('' — це вона). Дати на сторінці немає, а номери
+    3000xxxx мають усі умовні редакції акта, тож потрібні і адреса, і підстава."""
+    red = res.get("red") or ""
+    if "??.??.????" not in red:
+        return f"Сторінка показує «{red}», а не умовну редакцію («??.??.????»)"
+    shliakh = unquote(str(res.get("u") or "")).rstrip("/")
+    if not re.search(rf"/show/{re.escape(nreg)}/ed{re.escape(ed)}$", shliakh, re.I):
+        return f"Адреса сторінки «{shliakh or '—'}», а очікувалася …/show/{nreg}/ed{ed}"
+    if not pidst:
+        return f"У картці {nreg} немає підстави редакції {ed}: підтвердити, що це та сама умовна редакція, нічим"
+    bez = [p for p in pidst if p not in red]
+    return f"Сторінка показує «{red}», а підстава редакції {ed} за карткою — {', '.join(pidst)}" if bez else ""
 
 
 def zapys_load(root: str) -> dict:
@@ -287,6 +335,13 @@ def main(argv=None) -> int:
         res = json.loads(raw)
         if isinstance(res, str):          # браузер повертає рядок JSON
             res = json.loads(res)
+        if umovna(a.ed):
+            problema = ne_ta_umovna(res, a.nreg, a.ed, pidstavy(a.nreg, a.ed))
+            if problema:
+                sys.exit(problema + " — результат не використано")
+            if res.get("pomylka"):
+                sys.exit(res["pomylka"])
+            return res
         want = data_red(a.ed)
         if want not in (res.get("red") or ""):
             sys.exit(f"Сторінка показує «{res.get('red')}», а не редакцію від {want}: сайт мовчки показав іншу "
@@ -303,7 +358,7 @@ def main(argv=None) -> int:
 
     if a.cmd == "skrypt":
         vyvid(js_statti(body), f"Фрагмент JS: {len(statti(body))} статей з {path}")
-        print(f"Відкрити {url} (постанови — /rada/show/…), перевірити рядок «Редакція від {data_red(a.ed)}», виконати "
+        print(f"Відкрити {url} (постанови — /rada/show/…), перевірити рядок «Редакція від {'??.??.????, підстава - ' + ', '.join(pidstavy(a.nreg, a.ed)) if umovna(a.ed) else data_red(a.ed)}», виконати "
               "фрагмент на сторінці, відповідь зберегти у файл і передати команді zapysaty.", file=sys.stderr)
         return 0
 
@@ -366,6 +421,11 @@ def main(argv=None) -> int:
         print(f"  … показано {len(rozb)} з {res['xn']}")
     if any(x["vyd"] == "зміст" for x in rozb):
         print("Місце розбіжності в статті: sehmenty NREG ED СТАТТЯ → на сторінці → зсув; fragment … ЗСУВ → rozkod")
+    povni = {}
+    if "pn" in res:
+        povni = {"chastyn": len(kheshi_povni(body)), "rozbizhnykh": res["pn"], "rozbizhni": res.get("px", [])}
+        print("Шапка й примітки: " + ("збігаються" if not res["pn"] else
+              f"розбіжних частин {res['pn']} (архів|сайт; «0» — до першої статті): " + ", ".join(res.get("px", []))))
     data = zapys_load(KORIN)
     data.setdefault(a.nreg, {})[a.ed] = {
         "data": dt.date.today().isoformat(), "red": res.get("red", ""), "url": url,
@@ -373,6 +433,7 @@ def main(argv=None) -> int:
         "tekst": "архів" if not a.tekst else "інший файл тієї самої редакції (не з архіву)",
         "statei_arkhiv": len(arkh), "statei_sait": res["n"], "zbih_strohyi": res["s"], "zbih_bez_indeksiv": res["l"],
         "rozbizhni": [{k: v for k, v in x.items() if k != "i"} for x in rozb], "rozbizhnykh": res.get("xn", 0),
+        **({"shapka_i_prymitky": povni} if povni else {}),
         "prymitka": a.prymitka, "zbih": zbih}
     zapys_save(KORIN, data)
     print(f"Записано: {ZAPYS} → {a.nreg} / {a.ed}")

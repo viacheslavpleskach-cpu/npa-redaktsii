@@ -61,7 +61,7 @@ python3 skrypty/npa.py tekst ЦПК --na 01.03.2023               # файл п�
 | `skrypty/npa.py` | інструмент для роботи з архівом |
 | `skrypty/skhovyshche.py` | сховище текстів: формат абзаців (репозиторій) або `red/<ед>.txt` (NAS, ПК); `konvertuvaty`, `eksport`, `import`, `dani` (службові файли дня NAS: `manual_only.json` і `perevirka.json` об'єднуються), `tekst`, `perevirka` (з 1.2 називає кожен пошкоджений чи неповний акт і йде далі), `vidnovyty` (весь архів → нова робоча копія NAS), `rozmir` |
 | `skrypty/sync_api_v4_1.py` | синхронізація архіву через API data.rada.gov.ua: `probe`, `sync`, `verify`, `anomaly`, `status` |
-| `skrypty/zvirka_saitu.py` | постатейна звірка тексту редакції зі сторінкою zakon.rada.gov.ua у браузері власника (хеші статей; без мережі): `skrypt` → фрагмент JS для сторінки → `zapysaty` (запис у `dani/zvirka_saitu.json`), `perevirka` (той самий текст пізніше — без браузера), `sehmenty` / `fragment` / `rozkod` (точне місце розбіжності) |
+| `skrypty/zvirka_saitu.py` | постатейна звірка тексту редакції зі сторінкою zakon.rada.gov.ua у браузері власника (хеші статей; без мережі): `skrypt` → фрагмент JS для сторінки → `zapysaty` (запис у `dani/zvirka_saitu.json`), `perevirka` (той самий текст пізніше — без браузера), `sehmenty` / `fragment` / `rozkod` (точне місце розбіжності); з 1.3 — і умовні редакції, шапка та примітки |
 | `skrypty/pdf_vrp.py` | PDF актуалізованого тексту акта ВРП (hcj.gov.ua) → текст архіву: абзаци за відступами, верхні індекси за розміром шрифту («79⁶» → «79-6»), звірка з текстовим шаром PDF: `indeksy`, `tekst`, `onovyty` (без мережі; потрібен `pdfplumber`; на NAS не запускається) |
 | `skrypty/stari/` | скрипти, які більше не використовуються (браузерний збір, старий патч, разове перенесення стану); не запускати |
 | `skrypty/novi_akty.py` | акти, згадані в нових висновках, яких немає в архіві (пропозиції) |
@@ -103,6 +103,10 @@ python3 skrypty/sync_api_v4_1.py status --out stan.md    # стан актів: 
 сайтом, власник може прийняти явно: `verify --repair --include-legacy --nreg … --ed … --pryiniaty-api --prychyna «…»`.
 З 4.5.6 один процес записує стан архіву. Перед зміною версії зберегти знімок, включно з dani.
 Команда `verify --include-conditional --json report.json` показує future_targets, future_kept та other_targets; з 4.5.7 — також other_prychyny (кількість інших цілей за причиною) і nechytani.
+
+З 4.6.0 `verify --repair --include-legacy` повторно завантажує й чинну редакцію, якщо акт змінено на порталі після завантаження її
+тексту (поле редакції `otrymano`), а коли зміст змінився — попередні редакції з тими самими старими рядками (`zadnim_chyslom`).
+`--vidkhyleni <тека>` (перед назвою команди) зберігає текст TXT API, якого не прийнято.
 У maibutni.json checked містить успішно оброблені редакції, kept потребують звірки, deferred відкладено.
 Для переходу з 4.5.2–4.5.3 без часткових запусків див. CHANGELOG. Не замінювати стан автоматично.
 

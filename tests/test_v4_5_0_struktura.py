@@ -169,8 +169,11 @@ class TestMaibutniRedaktsii(unittest.TestCase):
         repair(root, client)
         self.assertGreater(len(sess.calls), n)
 
-    def test_in_force_edition_not_refetched(self):
+    def test_in_force_edition_not_future_target(self):
+        # 4.6.0: чинну редакцію перевіряє окрема черга (chynni_targets); тут акт змінено до завантаження її тексту
         root, sess, client = world_maibutnia(GOOD, GOOD, ed="20200101")
+        c = card(root); c["redaktsii"][0]["otrymano"] = "2099-01-01T00:00:00"
+        (root / "akty" / NREG / "kartka.json").write_text(json.dumps(c, ensure_ascii=False), encoding="utf-8")
         rc, out = repair(root, client)
         self.assertEqual(sess.calls, [], out)
 

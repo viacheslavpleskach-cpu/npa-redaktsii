@@ -26,7 +26,8 @@ class Prychyny(unittest.TestCase):
         v = zvit(r, c)
         self.assertEqual(v["other_targets"], [[NREG, ED]])
         self.assertEqual(v["other_prychyny"], {"poshkodzheni": 0, "rishennia_vlasnyka": 0,
-                                               "povtorna_perevirka": 0, "struktura": 1})
+                                               "povtorna_perevirka": 0, "struktura": 1,
+                                               "chynna": 0, "zadnim_chyslom": 0})
         self.assertEqual(v["nechytani"], [])
         self.assertEqual(s.calls, [])
 

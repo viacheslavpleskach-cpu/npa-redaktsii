@@ -26,6 +26,12 @@
 * старі офіційні номери підстав зберігаються; нові номери беруться з картки акта-підстави,
   а не виводяться евристично із суфікса nreg.
 
+v4.6.0 (01.01.2027): чинна редакція — повторно, коли акт змінився на порталі після завантаження її тексту (otrymano у
+картці). Портал виправляє тексти й заднім числом: у 2704-19 ed20261013 зник пп. 10 п. 7 розд. IX (Закон № 463-IX 2020 року),
+а перевірений текст архіву лишався старим. Якщо зміст чинної редакції змінився, попередні редакції, де є ті самі старі
+рядки, дістають позначку zadnim_chyslom і завантажуються повторно. --vidkhyleni ТЕКА — зберегти текст TXT API, який
+синхронізатор не прийняв (старий текст лишився), для звірки із сайтом.
+
 v4.5.9 (22.12.2026): редакції до 01.01.1970. Для них портал віддає правильний текст, але в DocumentDate ставить час зміни
 файла (= Last-Modified), тож текст щодня відхилявся (994_535 ed19520320, 994_059 ed19630916 — звірено із сайтом у Chrome).
 Такий текст приймається, лише якщо DocumentDate і Last-Modified — той самий момент, в архіві є чинна редакція акта і
@@ -228,6 +234,7 @@ from __future__ import annotations
 import argparse
 import csv
 import datetime as dt
+import difflib
 import email.utils
 import hashlib
 import html
@@ -292,7 +299,7 @@ except ImportError as exc:  # pragma: no cover - runtime diagnostic
 
 DATA_HOST = "https://data.rada.gov.ua"
 PUBLIC_HOST = "https://zakon.rada.gov.ua"
-VERSION = "4.5.9"
+VERSION = "4.6.0"
 USER_AGENT = "OpenData"
 DOC_UPDATE_URL = f"{DATA_HOST}/ogd/zak/laws/data/csv/doc-update.txt"
 PODIA_URL = f"{DATA_HOST}/ogd/zak/laws/data/csv/podia.txt"
@@ -954,6 +961,160 @@ def zapysaty_maibutni(root: Path, pending: dict[str, dict[str, Any]],
     atomic_write(path, (json.dumps(data, ensure_ascii=False, indent=0, sort_keys=True) + "\n").encode("utf-8"))
 
 
+# ------------------------------------------------ v4.6.0: чинна редакція і зміни заднім числом
+# Тексти API збирають з 24.11.2026; якщо часу завантаження в картці немає (тексти до 4.6.0), перевіряється лише акт,
+# змінений на порталі з цієї дати: інакше текст завантажено вже після зміни.
+PERSHI_TEKSTY_API = "2026-11-24"
+# Запас: пояс часу поля modified у doc-update порталом не описаний.
+ZAPAS_MODIFIED_H = 3
+ZADNIM_MIB_ZA_ZAPUSK = 40
+ONOVLENNIA_ZBEREZHENYKH = ("chynna", "zadnim_chyslom")
+
+
+def zaraz_kyiv() -> str:
+    """Час завантаження тексту для картки (otrymano): Київ, без поясу, як modified у doc-update."""
+    utc = dt.datetime.now(dt.timezone.utc)
+    return (utc + _kyiv_offset_fallback(utc)).strftime("%Y-%m-%dT%H:%M:%S")
+
+
+def zastarilyi_za_modified(entry: dict[str, Any], mod: str) -> bool:
+    """Чи завантажено текст редакції до останньої зміни акта на порталі."""
+    try:
+        zmina = dt.datetime.fromisoformat(mod)
+    except ValueError:
+        return False
+    try:
+        otrymano = dt.datetime.fromisoformat(str(entry.get("otrymano") or ""))
+    except ValueError:
+        return mod[:10] >= PERSHI_TEKSTY_API
+    return otrymano < zmina + dt.timedelta(hours=ZAPAS_MODIFIED_H)
+
+
+def chynna_redaktsiia(editions: list[dict[str, Any]], today: str) -> dict[str, Any] | None:
+    """Остання редакція картки, що вже набрала чинності."""
+    cands = [e for e in editions if not str(e.get("ed") or "").startswith("3000")
+             and (edition_date(e.get("ed")) or "9") <= today]
+    return max(cands, key=edition_sort_key) if cands else None
+
+
+def chynni_targets(root: Path, report: list[dict[str, Any]], seen: set[tuple[str, str]], today: str | None = None,
+                   mezha_mib: float | None = None) -> list[tuple[str, dict[str, str]]]:
+    """v4.6.0: перевірені тексти, які треба завантажити повторно: чинна редакція, якщо акт змінено на порталі після її
+    завантаження, і редакції з позначкою zadnim_chyslom (новіші — першими). mezha_mib обмежує позначені редакції одного
+    акта за запуск: решта чекає наступної порції. Стан — у картці, окремого файла немає."""
+    today = today or dt.date.today().strftime("%Y%m%d")
+    out: list[tuple[str, dict[str, str]]] = []
+    for r in report:
+        nreg = r["nreg"]
+        c = _load_old_card(root, nreg) or {}
+        mod = str((c.get("api") or {}).get("doc_update_modified") or "")
+        if not mod:
+            continue   # акт поза API (локальні акти ВРП, ручне оновлення)
+        verified = {it["ed"]: it for it in r["items"] if it.get("state") == "verified"}
+        chynna = chynna_redaktsiia(c.get("redaktsii", []), today)
+        ed = (chynna or {}).get("ed")
+        if ed in verified and (nreg, ed) not in seen and zastarilyi_za_modified(chynna, mod):
+            out.append((nreg, dict(verified[ed], onovlennia="chynna")))
+        obsiah = 0
+        for e in sorted(c.get("redaktsii", []), key=edition_sort_key, reverse=True):
+            x = e.get("ed")
+            if not e.get("zadnim_chyslom") or x not in verified or (nreg, x) in seen \
+                    or any(n == nreg and i["ed"] == x for n, i in out):
+                continue
+            path = skh.tekst_path(root / "akty" / slug(nreg), x)
+            rozmir = path.stat().st_size if path.exists() else 0
+            if mezha_mib is not None and obsiah and obsiah + rozmir > mezha_mib * 1024 * 1024:
+                break
+            obsiah += rozmir
+            out.append((nreg, dict(verified[x], onovlennia="zadnim_chyslom")))
+    return out
+
+
+def _riadky_zmistu(body: str) -> list[str]:
+    """Рядки змісту для порівняння: без приміток, посилань на ВВР, пробілів і форми апострофів."""
+    while (bez := re.sub(r"\{[^{}]*\}", "", body)) != body:   # примітки й перелік змін у шапці займають кілька рядків
+        body = bez
+    return [x for x in (_VVR_RE.sub("", _flat_content(ln)) for ln in body.split("\n")) if x]
+
+
+KOROTKYI_RIADOK = 25
+
+
+def stari_mistsia(old_body: str, new_body: str) -> list[tuple[str, ...]]:
+    """Місця старого тексту, яких у новому вже немає: рядок, а для короткого рядка чи вставки — пара сусідніх рядків."""
+    a, b = _riadky_zmistu(old_body), _riadky_zmistu(new_body)
+    i = 0
+    while i < min(len(a), len(b)) and a[i] == b[i]:
+        i += 1
+    j = 0
+    while j < min(len(a), len(b)) - i and a[-1 - j] == b[-1 - j]:
+        j += 1
+    res: list[tuple[str, ...]] = []
+    for op, x, y, _m, _n in difflib.SequenceMatcher(None, a[i:len(a) - j], b[i:len(b) - j], autojunk=False).get_opcodes():
+        x, y = x + i, y + i
+        if op == "equal":
+            continue
+        if op == "insert":
+            res.append(tuple(a[max(0, x - 1):x + 1]))
+            continue
+        for k in range(x, y):
+            res.append((a[k],) if len(a[k]) >= KOROTKYI_RIADOK else tuple(a[max(0, k - 1):k + 1]))
+    return [m for m in dict.fromkeys(res) if m]
+
+
+def maie_mistse(body: str, mistsia: list[tuple[str, ...]]) -> bool:
+    L = _riadky_zmistu(body)
+    odyn, pary = set(L), set(zip(L, L[1:]))
+    return any((m[0] in odyn) if len(m) == 1 else (m in pary) for m in mistsia)
+
+
+def poznachyty_zadnim_chyslom(root: Path, nreg: str, card: dict[str, Any], ed: str, old_body: str, new_body: str,
+                              opys: str) -> list[str]:
+    """Чинну редакцію ed портал змінив під тим самим ідентифікатором: позначити попередні перевірені редакції, у яких є
+    ті самі старі рядки. Зміна, внесена самою редакцією ed, попередніх не зачіпає — таких рядків у них немає або вони
+    правильні, і повторне завантаження лише зніме позначку."""
+    mistsia = stari_mistsia(old_body, new_body)
+    if not mistsia:
+        return []
+    res = []
+    editions = sorted(card.get("redaktsii", []), key=edition_sort_key)
+    for e in editions:
+        x = e.get("ed")
+        if x == ed:
+            break
+        if not x or e.get("text_status") != "verified":
+            continue
+        try:
+            body = split_text_file(skh.tekst_path(root / "akty" / slug(nreg), x).read_bytes().decode("utf-8"))[1]
+        except (OSError, UnicodeDecodeError):
+            continue
+        if maie_mistse(body, mistsia):
+            e["zadnim_chyslom"] = {"vyiavleno": dt.date.today().isoformat(), "za_redaktsiieiu": ed, "mistse": opys[:300]}
+            res.append(x)
+    return res
+
+
+def sha_txt_api(info: dict[str, Any]) -> str:
+    """SHA-256 відповіді TXT API, з якої отримано збережений текст (до відновлення індексів чи заміни текстом HTML)."""
+    fix = info.get("api_text_fix") or {}
+    return str(fix.get("txt_sha256") or (fix.get("txt_api") or {}).get("sha256") or info.get("sha256") or "")
+
+
+def zberehty_vidkhylenyi(teka: Path | None, nreg: str, ed: str, body: str, digest: str) -> str:
+    """Текст TXT API, який не прийнято, — файлом для звірки із сайтом; SHA-256 файла = api_check.api_sha256."""
+    if teka is None:
+        return ""
+    name = f"vidkhylenyi_{slug(nreg)}_{ed}_{digest[:12]}.txt"
+    try:
+        teka.mkdir(parents=True, exist_ok=True)
+        atomic_write(teka / name, body.encode("utf-8"))
+    except OSError as exc:
+        print(f"{nreg} {ed}: відхилений текст API не збережено ({exc})")
+        return ""
+    print(f"{nreg} {ed}: відхилений текст API збережено — {name}")
+    return name
+
+
 def text_loss(reference: str, new: str) -> list[str]:
     """v4.2.9: втрачені верхні індекси («15-1») і символи формул («∑→е») відносно reference."""
     return superscript_loss(reference, new) + symbol_loss(reference, new)
@@ -1404,7 +1565,7 @@ def previous_text(root: Path, nreg: str, editions: list[dict[str, Any]], ed: str
 
 
 # v4.2.6: метадані щойно записаного тексту — поза карткою, щоб перерваний запуск (бюджет, закрите вікно) їх не губив.
-TEKST_META_KEYS = ("sha256", "document_date", "document_date_osnova", "text_source", "api_text_issue", "api_check", "api_text_fix")
+TEKST_META_KEYS = ("sha256", "document_date", "document_date_osnova", "text_source", "otrymano", "api_text_issue", "api_check", "api_text_fix")
 
 
 def osnova_do_1970(root: Path, nreg: str, ed: str | None, headers: Any, body: str,
@@ -2626,7 +2787,7 @@ def _merge_edition_metadata(new_item: dict[str, Any], old_item: dict[str, Any] |
     if not item.get("comment") and old_item.get("comment"):
         item["comment"] = old_item["comment"]
     # Метадані завантаження тексту (SHA-256, DocumentDate, джерело) не губимо між запусками.
-    for key in ("sha256", "document_date", "document_date_osnova", "text_source"):
+    for key in ("sha256", "document_date", "document_date_osnova", "text_source", "otrymano"):
         if old_item.get(key) and not item.get(key):
             item[key] = old_item[key]
     if item.get("ed", "").startswith("3000") and old_item.get("data_na_saiti") and not item.get("comment"):
@@ -2792,7 +2953,7 @@ def normalized_card(root: Path, nreg: str, row: dict[str, str], parsed: dict[str
             "bez_posylannia": bool(merged.get("bez_posylannia")),
             "source": merged.get("source", "api"),
             "snapshot_only": bool(merged.get("snapshot_only")),
-            **{k: merged[k] for k in ("sha256", "document_date", "document_date_osnova", "text_source") if merged.get(k)},
+            **{k: merged[k] for k in ("sha256", "document_date", "document_date_osnova", "text_source", "otrymano") if merged.get(k)},
         })
         _apply_manual(editions[-1], old_editions.get(ed))
     # Bulk дати для документів без історії залишаються єдиним snapshot, а не редакціями.
@@ -2889,7 +3050,7 @@ def _apply_manual(item: dict[str, Any], old: dict[str, Any] | None) -> None:
         return
     if old.get("poriadok_u_dni") not in (None, "", 0):
         item["poriadok_u_dni"] = old["poriadok_u_dni"]
-    for key in ("api_text_issue", "api_check", "api_text_fix"):
+    for key in ("api_text_issue", "api_check", "api_text_fix", "zadnim_chyslom"):
         if old.get(key) and not item.get(key):
             item[key] = old[key]
     pr = old.get("ruchna_pravka")
@@ -3119,6 +3280,8 @@ def sync_one(client: RadaHTTP, root: Path, row: dict[str, str],
                 if osnova:
                     info["document_date_osnova"] = osnova
                 info["text_source"] = text_source
+                info["otrymano"] = zaraz_kyiv()
+                info.pop("zadnim_chyslom", None)
                 if lost:
                     info["api_text_issue"] = (f"TXT API втрачає {loss_label(lost)} (" + ", ".join(lost[:5])
                                               + " — порівняно з попередньою редакцією); номери з верхніми "
@@ -3661,7 +3824,7 @@ def load_spysok(path: str, nreg: str | None) -> set[str]:
     return eds
 
 
-OTHER_PRYCHYNY = ("poshkodzheni", "rishennia_vlasnyka", "povtorna_perevirka", "struktura")
+OTHER_PRYCHYNY = ("poshkodzheni", "rishennia_vlasnyka", "povtorna_perevirka", "struktura", "chynna", "zadnim_chyslom")
 
 
 def other_targets(root, report, include_conditional, prychyny=None, nechytani=None):
@@ -3677,6 +3840,7 @@ def other_targets(root, report, include_conditional, prychyny=None, nechytani=No
     except (OSError, ValueError):
         cache = {}
     out = set()
+    onovlennia = {(n, it["ed"]): it["onovlennia"] for n, it in chynni_targets(root, report, set())}   # v4.6.0
     for row in report:
         n = row["nreg"]
         card = _load_old_card(root, n) or {}
@@ -3703,6 +3867,8 @@ def other_targets(root, report, include_conditional, prychyny=None, nechytani=No
             elif (state == "verified" and ed != "bez_redaktsii" and sha
                   and saved.get(ed) != sha and "верхні індекси" not in (entry.get("api_text_issue") or "")):
                 why = "struktura"
+            elif (n, ed) in onovlennia:
+                why = onovlennia[(n, ed)]
             else:
                 continue
             if (n, ed) not in out:
@@ -3817,6 +3983,8 @@ def run_verify(args: argparse.Namespace) -> int:
         if args.include_legacy:
             # v4.5.1: одноразова структурна перевірка збережених текстів (struktura_targets).
             targets += struktura_targets(root, report, {(n, it["ed"]) for n, it in targets})
+            # v4.6.0: чинна редакція після зміни акта на порталі і редакції, змінені заднім числом (chynni_targets).
+            targets += chynni_targets(root, report, {(n, it["ed"]) for n, it in targets}, mezha_mib=ZADNIM_MIB_ZA_ZAPUSK)
             # v4.5.2: майбутні й умовні редакції — повторно, коли акт змінився на порталі (maibutni_targets).
             m_targets, maibutni_pending = maibutni_targets(
                 root, report, {(n, it["ed"]) for n, it in targets},
@@ -3839,7 +4007,8 @@ def run_verify(args: argparse.Namespace) -> int:
         print("Відновлювати нічого.")
         return 1 if missing_cards else 0
     client = make_client(args, root)
-    fixed = failed = skipped = kept = 0
+    fixed = failed = skipped = kept = bez_zmin = 0
+    vidkhyleni = getattr(args, "vidkhyleni", None)
     stopped = ""
     done: set[tuple[str, str]] = set()
     try:
@@ -3967,6 +4136,9 @@ def run_verify(args: argparse.Namespace) -> int:
                         info["api_check"] = {"checked_at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
                                              "api_sha256": digest, "zbih_zmistu": same,
                                              "vtracheni_indeksy": lost[:10], "versiia": VERSION, "rozbizhnist": why[:400]}
+                        fail = zberehty_vidkhylenyi(vidkhyleni, nreg, it["ed"], body, digest)
+                        if fail:
+                            info["api_check"]["vidkhylenyi"] = fail
                         if html_note:
                             info["api_check"]["html"] = html_note[2:][:300]
                         atomic_write(root / "akty" / slug(nreg) / "kartka.json",
@@ -3975,14 +4147,58 @@ def run_verify(args: argparse.Namespace) -> int:
                     retained.add((nreg, it["ed"]))
                     continue
             elif ed and info is not None:
-                if it.get("onovlennia") and info.get("sha256") and info.get("sha256") != digest:
+                zberezhenyi = it.get("onovlennia") in ONOVLENNIA_ZBEREZHENYKH and text_path.exists()
+                old_body = split_text_file(text_path.read_bytes().decode("utf-8"))[1] if zberezhenyi else ""
+                if zberezhenyi:
+                    bez, why = digest == sha_txt_api(info), ""
+                    if not bez and info.get("text_source") == "html-api":
+                        # TXT API цієї редакції був неточний; новий TXT не доводить, що виправлено саме ваду.
+                        hbody, hrep = html_text_for_legacy(client, nreg, ed, prefix, old_body, **fetch_kw)
+                        if hrep.get("budget") or hrep.get("blocked"):
+                            print(f"ЗУПИНКА: {hrep['problem']}")
+                            stopped = "бюджет трафіку" if hrep.get("budget") else hrep["blocked"]
+                            break
+                        if hbody is None and "зміст HTML теж відрізняється" not in hrep.get("problem", ""):
+                            print(f"{nreg} {ed}: НЕ відновлено — HTML API: {hrep.get('problem', '')}")
+                            failed += 1
+                            continue
+                        bez = hbody is not None
+                        if bez:
+                            info.setdefault("api_text_fix", {})["txt_api"] = {"sha256": digest, "problema": "TXT API змінився, HTML API — ні"}
+                        else:
+                            why = legacy_matches_api(old_body, body)[1]
+                            info["api_text_issue"] = keep_issue_text(info, "TXT і HTML API змінилися після завантаження; "
+                                                                     "залишено збережений текст HTML API, звірити із сайтом")
+                            info["api_check"] = {"checked_at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
+                                                 "api_sha256": digest, "versiia": VERSION, "rozbizhnist": why[:400]}
+                            fail = zberehty_vidkhylenyi(vidkhyleni, nreg, ed, body, digest)
+                            if fail:
+                                info["api_check"]["vidkhylenyi"] = fail
+                            print(f"{nreg} {ed}: залишено старий текст — TXT і HTML API змінилися, потрібна звірка; {why[:220]}")
+                    if bez or why:
+                        info["otrymano"] = zaraz_kyiv()
+                        info.pop("zadnim_chyslom", None)
+                        atomic_write(root / "akty" / slug(nreg) / "kartka.json",
+                                     (json.dumps(card, ensure_ascii=False, indent=1) + "\n").encode("utf-8"))
+                        if bez:
+                            bez_zmin += 1
+                            print(f"{nreg} {ed}: текст на порталі не змінився")
+                        else:
+                            kept += 1
+                            retained.add((nreg, ed))
+                        continue
+                elif it.get("onovlennia") and info.get("sha256") and info.get("sha256") != digest:
                     print(f"{nreg} {it['ed']}: [ЗМІНА] текст редакції, що ще не набрала чинності, на порталі змінився "
                           "(пізніший закон) — замінено новим")
                 prev_body = previous_text(root, nreg, card.get("redaktsii", []), ed)
                 lost = text_loss(prev_body, body) if prev_body else []
                 lost += [x for x in struktura_loss(body) if x not in lost]   # v4.5.0: і для акта з одним текстом
+                if zberezhenyi:
+                    # v4.6.0: і відносно власного попереднього тексту, де індекси вже відновлено.
+                    lost += [x for x in text_loss(old_body, body) if x not in lost]
                 if lost:
-                    fixed_body, fix = html_superscript_fix(client, nreg, ed, prefix, body, prev_body, **fetch_kw)
+                    fixed_body, fix = html_superscript_fix(client, nreg, ed, prefix, body,
+                                                           old_body if zberezhenyi else prev_body, **fetch_kw)
                     if fix.get("budget") or fix.get("blocked"):
                         print(f"ЗУПИНКА: {fix['problem']}")
                         stopped = "бюджет трафіку" if fix.get("budget") else fix["blocked"]
@@ -3991,6 +4207,11 @@ def run_verify(args: argparse.Namespace) -> int:
                         body, source, lost, fix_report = fixed_body, source + "+html-api", [], fix
                         digest = hashlib.sha256(body.encode("utf-8")).hexdigest()
                     else:
+                        if zberezhenyi and not fix.get("dzherelo"):
+                            # HTML API не відповів: збережений текст з індексами кращий за новий без них — наступного разу
+                            print(f"{nreg} {ed}: НЕ відновлено — HTML API: {fix.get('problem', '')}; залишено збережений текст")
+                            failed += 1
+                            continue
                         lost = drop_confirmed_symbols(lost, fix)
                 if lost:
                     info["api_text_issue"] = keep_issue_text(info, (f"TXT API втрачає {loss_label(lost)} (" + ", ".join(lost[:5])
@@ -4000,10 +4221,20 @@ def run_verify(args: argparse.Namespace) -> int:
                                          "html": str(fix.get("problem", ""))[:300]}
                     print(f"{nreg} {it['ed']}: [УВАГА] у тексті API втрачено {loss_label(lost)} ({', '.join(lost[:5])}); "
                           f"HTML API: {fix.get('problem', '')}")
+                if zberezhenyi:
+                    same, why = legacy_matches_api(old_body, body)
+                    print(f"{nreg} {ed}: [ЗМІНА] портал змінив текст редакції, що вже набрала чинності, — "
+                          + ("лише примітки чи реквізити" if same else f"замінено новим; {why[:220]}"))
+                    if not same and it["onovlennia"] == "chynna":
+                        poper = poznachyty_zadnim_chyslom(root, nreg, card, ed, old_body, body, why)
+                        if poper:
+                            print(f"{nreg}: попередні редакції з тими самими рядками — повторно: {len(poper)} "
+                                  f"({', '.join(poper[-5:])})")
             write_text_file(root, nreg, card, ed, body, info, actual, digest, osnova_daty=osnova)
             if info is not None:
                 info.update({"tekst": True, "text_status": "verified", "sha256": digest,
-                             "document_date": actual, "text_source": source})
+                             "document_date": actual, "text_source": source, "otrymano": zaraz_kyiv()})
+                info.pop("zadnim_chyslom", None)
                 info.pop("document_date_osnova", None)
                 if osnova:
                     info["document_date_osnova"] = osnova
@@ -4029,8 +4260,9 @@ def run_verify(args: argparse.Namespace) -> int:
         if stopped or client.blocked:
             print("NPA_STOP=budget" if stopped == "бюджет трафіку" else "NPA_STOP=blocked", file=sys.stderr)
         zapysaty_maibutni(root, maibutni_pending, done, retained)
-    remaining = len(targets) - fixed - kept
-    print(f"Ціль: {len(targets)}; відновлено: {fixed}; залишено старий текст: {kept}; не вдалося: {failed}; "
+    remaining = len(targets) - fixed - kept - bez_zmin
+    print(f"Ціль: {len(targets)}; відновлено: {fixed}; без змін на порталі: {bez_zmin}; "
+          f"залишено старий текст: {kept}; не вдалося: {failed}; "
           f"пропущено: {skipped}; "
           f"залишилося невідновленими: {remaining}" + (f" (зупинка: {stopped})" if stopped else ""))
     print_traffic(client, args.daily_budget_mb)
@@ -4342,6 +4574,8 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument("--pause-max", type=float, default=7.0, help="максимальна пауза між запитами")
     parser.add_argument("--timeout", type=float, default=60.0, help="тайм-аут HTTP-запиту")
     parser.add_argument("--daily-budget-mb", type=float, default=150.0, help="локальний денний бюджет MiB")
+    parser.add_argument("--vidkhyleni", type=Path, help="v4.6.0: тека для текстів TXT API, які verify --repair не прийняв "
+                        "(старий текст лишився): vidkhylenyi_<акт>_<ед>_<sha12>.txt")
     parser.add_argument("--request-log", help="дописати журнал HTTP-запитів (JSONL) у цей файл")
     sub = parser.add_subparsers(dest="command", required=True)
     probe = sub.add_parser("probe", help="перевірити JSON/TXT API для акта")

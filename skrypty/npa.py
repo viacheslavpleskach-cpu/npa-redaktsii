@@ -23,7 +23,8 @@
 (4.5.10). Дію акта зупинено, у статті є примітка про неконституційність чи зупинення, статтю знайдено лише в
 прикінцевих положеннях — попередження ⚠ (4.5.11). poshuk позначає обрізаний рядок і показує номер статті з індексом, навіть
 коли в тексті втрачено його дефіс («Стаття 191» — це 19-1); стара примітка «( Пункт … втратив чинність … )» — не текст норми
-(4.5.12). Знаки «/*» і «*/» — розмітка TXT API: статтю за ними видно, на порівняння редакцій вони не впливають (4.5.13).
+(4.5.12). Знаки «/*» і «*/» — розмітка TXT API: статтю за ними видно, на порівняння редакцій вони не впливають (4.5.13). Текст акта портал змінив заднім числом, а цю редакцію ще не завантажено
+повторно — попередження ⚠ (4.5.14).
 """
 import argparse, csv, datetime as dt, difflib, json, os, re, sys, tempfile
 
@@ -188,6 +189,16 @@ def znaity(zapyt, na=None, stattia=None, vsi=False):
     sys.exit('Неоднозначно, уточніть: ' + '; '.join(f"{r['nreg']} — {r['skorocheno']}" for r in tochni))
 
 
+def zadnim_chyslom(r):
+    """4.5.14: портал змінив текст акта під тими самими ідентифікаторами, а цю редакцію ще не завантажено повторно."""
+    z = r.get('zadnim_chyslom')
+    if not isinstance(z, dict):
+        return []
+    return [f"портал змінив текст акта заднім числом (виявлено {z.get('vyiavleno', '?')} у редакції {z.get('za_redaktsiieiu', '?')}); "
+            'у цій редакції є той самий старий рядок, її ще не завантажено повторно — текст звірити із сайтом. '
+            f"Місце: {z.get('mistse', '')}"]
+
+
 def podiia(k, slovo):
     for p in k.get('podii', []):
         if slovo in p['opys']:
@@ -248,6 +259,7 @@ def redaktsiia_na(k, na):
     # v4.1.8: неточний текст API (втрата верхніх індексів тощо)
     if r.get('api_text_issue'):
         pop.append(f"текст редакції: {r['api_text_issue']}")
+    pop += zadnim_chyslom(r)
     nch = podiia(k, 'Набрання чинності')
     if nch and na < nch:
         pop.append(f'на {ukr(na)} акт прийнято, але він ще не набрав чинності (набрання чинності — {ukr(nch)})')
@@ -749,7 +761,7 @@ def cmd_tekst(a):
             r = next((x for x in k['redaktsii'] if x.get('ed') == a.ed), None)
             if not r:
                 sys.exit(f"{nreg}: редакції {a.ed} в картці немає")
-            pop = [f"текст редакції: {r['api_text_issue']}"] if r.get('api_text_issue') else []
+            pop = ([f"текст редакції: {r['api_text_issue']}"] if r.get('api_text_issue') else []) + zadnim_chyslom(r)
         else:
             r, pop = redaktsiia_na(k, na)
         if not r:
